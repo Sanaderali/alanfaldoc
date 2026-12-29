@@ -223,6 +223,24 @@ function aad_row_image( $post_id, $r, $site ) {
 	require_once ABSPATH . 'wp-admin/includes/media.php';
 	require_once ABSPATH . 'wp-admin/includes/file.php';
 	require_once ABSPATH . 'wp-admin/includes/image.php';
+	$path  = (string) wp_parse_url( $src, PHP_URL_PATH );
+	$local = ABSPATH . ltrim( $path, '/' );
+	if ( 0 === strpos( $path, '/uploads/' ) && false === strpos( $path, '..' ) && is_file( $local ) ) {
+		$tmp = wp_tempnam( basename( $path ) );
+		copy( $local, $tmp );
+		$img = media_handle_sideload(
+			array(
+				'name'     => basename( $path ),
+				'tmp_name' => $tmp,
+			),
+			$post_id
+		);
+		if ( ! is_wp_error( $img ) ) {
+			update_post_meta( $img, '_wp_attachment_image_alt', isset( $r['imageAlt'] ) ? sanitize_text_field( $r['imageAlt'] ) : '' );
+			set_post_thumbnail( $post_id, $img );
+			return;
+		}
+	}
 	$img = media_sideload_image( esc_url_raw( $src ), $post_id, isset( $r['imageAlt'] ) ? sanitize_text_field( $r['imageAlt'] ) : null, 'id' );
 	if ( ! is_wp_error( $img ) ) {
 		set_post_thumbnail( $post_id, $img );
@@ -269,6 +287,13 @@ function aad_import_row( $kind, $r, $i, $update, $site = '' ) {
 		'post_status'  => aad_row_status( $r ),
 		'menu_order'   => $i + 1,
 	);
+	if ( isset( $r['status'] ) && 'trash' === $r['status'] ) {
+		return 'kept';
+	}
+	if ( 'publish' === $post['post_status'] && ! empty( $r['publishAt'] ) && strtotime( $r['publishAt'] ) > time() ) {
+		$post                = array_merge( $post, aad_row_date( $r['publishAt'] ) );
+		$post['post_status'] = 'future';
+	}
 	switch ( $kind ) {
 		case 'services':
 			$post['post_content']  = aad_to_blocks( aad_row_html( $r ) );
@@ -820,13 +845,61 @@ function aad_import_page() {
 	echo '<p><button type="submit" class="button button-primary button-hero">' . esc_html__( 'Start import', 'alanfal-core' ) . '</button></p><div class="aad-bar" hidden><i></i></div><p class="aad-msg" role="status"></p></form></div>';
 }
 
-/** Terminal: wp alanfal import [--file=export.json] [--update] */
+/** Contact links and verification codes kept in the old dashboard. */
+function aad_import_options( $dir ) {
+	$read = function ( $name ) use ( $dir ) {
+		$d = is_readable( "$dir/$name.json" ) ? json_decode( file_get_contents( "$dir/$name.json" ), true ) : array(); // phpcs:ignore WordPress.WP.AlternativeFunctions
+		return is_array( $d ) ? $d : array();
+	};
+	$opts = (array) get_option( 'aad_settings', array() );
+	foreach ( $read( 'social' ) as $s ) {
+		$k = strtolower( isset( $s['platform'] ) ? $s['platform'] : '' );
+		$k = 0 === strpos( $k, 'x' ) || 'twitter' === $k ? 'x' : $k;
+		if ( ! empty( $s['active'] ) && ! empty( $s['url'] ) && in_array( $k, array( 'facebook', 'instagram', 'linkedin', 'x', 'youtube', 'tiktok' ), true ) ) {
+			$opts[ $k ] = esc_url_raw( $s['url'] );
+		}
+	}
+	foreach ( $read( 'whatsapp' ) as $w ) {
+		if ( ! empty( $w['active'] ) && ! empty( $w['number'] ) ) {
+			$opts['whatsapp'] = preg_replace( '/\D/', '', $w['number'] );
+			if ( ! empty( $w['message'] ) ) {
+				$opts['wa_message'] = sanitize_text_field( $w['message'] );
+			}
+			break;
+		}
+	}
+	foreach ( $read( 'settings' ) as $s ) {
+		foreach ( array(
+			'googleVerification' => 'google_code',
+			'bingVerification'   => 'bing_code',
+		) as $from => $to ) {
+			if ( ! empty( $s[ $from ] ) ) {
+				$opts[ $to ] = sanitize_text_field( $s[ $from ] );
+			}
+		}
+	}
+	update_option( 'aad_settings', $opts );
+}
+
+/** Terminal: wp alanfal import [--file=export.json | --dir=/path/to/old/content] [--update] */
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
 	WP_CLI::add_command(
 		'alanfal import',
 		function ( $args, $flags ) {
 			$job = '';
-			if ( ! empty( $flags['file'] ) ) {
+			if ( ! empty( $flags['dir'] ) ) {
+				// The data folder of the previous website: the same lists as in an export file, one file each.
+				$dir  = untrailingslashit( $flags['dir'] );
+				$pack = array( 'site' => home_url() );
+				foreach ( array_merge( array_keys( aad_import_labels() ), array( 'pages' ) ) as $k ) {
+					$rows       = is_readable( "$dir/$k.json" ) ? json_decode( file_get_contents( "$dir/$k.json" ), true ) : null; // phpcs:ignore WordPress.WP.AlternativeFunctions
+					$pack[ $k ] = is_array( $rows ) && $rows ? $rows : ( 'pages' === $k ? array() : aad_import_rows( $k ) );
+					WP_CLI::log( sprintf( '%-10s %d %s', $k, count( $pack[ $k ] ), is_array( $rows ) && $rows ? 'from the old website' : 'built-in' ) );
+				}
+				$job = wp_generate_password( 32, false );
+				file_put_contents( aad_job_file( $job ), wp_json_encode( $pack ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+				aad_import_options( $dir );
+			} elseif ( ! empty( $flags['file'] ) ) {
 				$job = wp_generate_password( 32, false );
 				if ( ! copy( $flags['file'], aad_job_file( $job ) ) ) {
 					WP_CLI::error( 'Cannot read the file.' );

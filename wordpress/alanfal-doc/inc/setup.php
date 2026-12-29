@@ -67,12 +67,15 @@ add_action(
 	'wp_enqueue_scripts',
 	function () {
 		$dir = get_template_directory_uri();
-		wp_enqueue_style( 'alanfal-doc', $dir . '/assets/css/main.css', array(), AADT_VERSION );
+		$ver = function ( $file ) {
+			return AADT_VERSION . '.' . filemtime( get_template_directory() . $file );
+		};
+		wp_enqueue_style( 'alanfal-doc', $dir . '/assets/css/main.css', array(), $ver( '/assets/css/main.css' ) );
 		wp_enqueue_script(
 			'alanfal-doc',
 			$dir . '/assets/js/main.js',
 			array(),
-			AADT_VERSION,
+			$ver( '/assets/js/main.js' ),
 			array(
 				'strategy'  => 'defer',
 				'in_footer' => true,

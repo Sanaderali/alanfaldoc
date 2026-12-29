@@ -29,7 +29,7 @@ function aad_defaults() {
 		'x'            => '',
 		'youtube'      => '',
 		'tiktok'       => '',
-		'ga_id'        => '',
+		'ga_id'        => 'G-KVNZMJ27DM',
 		'google_code'  => '',
 		'bing_code'    => '',
 		'header_tpl'   => '',
