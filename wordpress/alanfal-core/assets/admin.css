@@ -1,0 +1,7 @@
+.aad-field{margin:0 0 16px}.aad-field>label{display:block;margin-bottom:4px}.aad-field input[type=text],.aad-field textarea,.aad-field select{width:100%;max-width:100%}.aad-field input[type=number],.aad-field input[type=datetime-local]{width:240px}
+.aad-row{display:flex;gap:8px;align-items:flex-start;margin:0 0 8px}.aad-row>*{flex:1}.aad-row textarea{flex:2}.aad-row .aad-del{flex:0 0 24px;font-size:20px;line-height:28px;text-decoration:none;color:#b32d2e}
+@media(max-width:700px){.aad-row{flex-wrap:wrap}.aad-row>input,.aad-row>textarea{flex:1 1 100%}}
+.aad-card{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:20px 24px;margin:16px 0;max-width:860px}.aad-card h2{margin-top:0}
+.aad-bar{height:10px;background:#e5e7eb;border-radius:5px;overflow:hidden;margin:14px 0 6px}.aad-bar i{display:block;height:100%;width:0;background:#0a5c36;transition:width .2s}
+.aad-badge{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;background:#edf7f1;color:#0a5c36}.aad-badge.new{background:#fdeded;color:#b71c1c}
+.aad-ok{color:#0a5c36}.aad-warn{color:#b71c1c}

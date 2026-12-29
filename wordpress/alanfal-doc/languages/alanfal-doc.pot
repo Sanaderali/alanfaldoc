@@ -1,0 +1,436 @@
+# Copyright (C) 2026 Al Anfal Documents Clearing Services LLC
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-29T19:45:31+00:00\n"
+"Project-Id-Version: Al Anfal Doc 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/alanfal-doc\n"
+"X-Domain: alanfal-doc\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Al Anfal Doc"
+msgstr ""
+
+#. Theme URI of the theme
+#. Author URI of the theme
+#: style.css:3
+#: style.css:5
+msgid "https://alanfaldoc.com"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "Light and fast website theme for Al Anfal Doc: services, countries, events, blog and enquiries. Every page is made of sections that can be edited with the free version of Elementor."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Al Anfal Documents Clearing Services LLC"
+msgstr ""
+
+#: 404.php:12
+msgid "This page was not found"
+msgstr ""
+
+#: 404.php:13
+msgid "The address may have changed. Search the website or start from one of our services."
+msgstr ""
+
+#. translators: %s: number of comments.
+#: comments.php:14
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: footer.php:15
+msgid "Chat with us on WhatsApp"
+msgstr ""
+
+#: header.php:17
+msgid "Skip to content"
+msgstr ""
+
+#: inc/install.php:13
+#: inc/install.php:42
+msgid "Al Anfal setup"
+msgstr ""
+
+#: inc/install.php:22
+msgid "finish the setup to add your services, countries, events and pages."
+msgstr ""
+
+#: inc/install.php:22
+msgid "Open the setup"
+msgstr ""
+
+#: inc/install.php:47
+msgid "Al Anfal Core plugin"
+msgstr ""
+
+#: inc/install.php:47
+msgid "Services, countries, events, enquiries and the editable sections. It is included in this theme."
+msgstr ""
+
+#: inc/install.php:47
+msgid "Update"
+msgstr ""
+
+#: inc/install.php:47
+#: inc/install.php:48
+msgid "Install and activate"
+msgstr ""
+
+#: inc/install.php:48
+msgid "Elementor (free)"
+msgstr ""
+
+#: inc/install.php:48
+msgid "Edit every page visually. The free version is enough."
+msgstr ""
+
+#: inc/install.php:49
+msgid "Content"
+msgstr ""
+
+#: inc/install.php:49
+msgid "Fill the website with all pages, services, countries and articles."
+msgstr ""
+
+#: inc/install.php:49
+msgid "Go to the import"
+msgstr ""
+
+#: inc/install.php:58
+msgid "You are not allowed to install plugins."
+msgstr ""
+
+#: inc/install.php:80
+msgid "The plugin could not be installed. Upload it in Plugins > Add New instead."
+msgstr ""
+
+#: inc/setup.php:33
+msgid "Main menu"
+msgstr ""
+
+#: inc/setup.php:34
+msgid "Footer: useful links"
+msgstr ""
+
+#: inc/setup.php:35
+msgid "Footer: services"
+msgstr ""
+
+#: inc/setup.php:54
+msgid "Blog sidebar"
+msgstr ""
+
+#: inc/template.php:43
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/template.php:76
+msgid "WhatsApp"
+msgstr ""
+
+#. translators: %s: author.
+#: inc/template.php:84
+#, php-format
+msgid "Written by %s"
+msgstr ""
+
+#. translators: %s: date.
+#: inc/template.php:86
+#, php-format
+msgid "Updated %s"
+msgstr ""
+
+#: inc/template.php:98
+msgid "Quick answer"
+msgstr ""
+
+#: inc/template.php:101
+msgid "Key takeaways"
+msgstr ""
+
+#: inc/template.php:107
+msgid "At a glance"
+msgstr ""
+
+#: inc/template.php:126
+msgid "Sources"
+msgstr ""
+
+#: inc/template.php:172
+#: sidebar.php:18
+msgid "Get a free quote"
+msgstr ""
+
+#: inc/template.php:172
+#: sidebar.php:18
+msgid "We confirm the steps, documents and fees in writing before any work starts."
+msgstr ""
+
+#: inc/template.php:173
+#: template-parts/site-footer.php:33
+msgid "Services"
+msgstr ""
+
+#: inc/template.php:173
+msgid "All services"
+msgstr ""
+
+#. translators: %s: search words.
+#: index.php:11
+#, php-format
+msgid "Results for \"%s\""
+msgstr ""
+
+#: index.php:15
+msgid "Blog"
+msgstr ""
+
+#: index.php:45
+msgid "Read more"
+msgstr ""
+
+#: index.php:53
+#: single.php:40
+msgid "Previous"
+msgstr ""
+
+#: index.php:54
+#: single.php:41
+msgid "Next"
+msgstr ""
+
+#: index.php:58
+msgid "Nothing found. Try another word."
+msgstr ""
+
+#: searchform.php:11
+#: searchform.php:13
+#: sidebar.php:12
+msgid "Search"
+msgstr ""
+
+#: searchform.php:12
+msgid "Search..."
+msgstr ""
+
+#: sidebar.php:14
+msgid "Categories"
+msgstr ""
+
+#. translators: %s: country.
+#: single-aad_country.php:38
+#, php-format
+msgid "%s: useful facts"
+msgstr ""
+
+#. translators: %s: country.
+#: single-aad_country.php:65
+#, php-format
+msgid "Our services for investors from %s"
+msgstr ""
+
+#. translators: %s: country.
+#: single-aad_country.php:80
+#, php-format
+msgid "Regions of %s"
+msgstr ""
+
+#: single-aad_country.php:82
+msgid "Open the guide"
+msgstr ""
+
+#. translators: %s: country.
+#: single-aad_country.php:90
+#, php-format
+msgid "%s: frequently asked questions"
+msgstr ""
+
+#: single-aad_country.php:97
+msgid "Other countries"
+msgstr ""
+
+#: single-aad_event.php:13
+#: single-aad_event.php:50
+msgid "Register"
+msgstr ""
+
+#: single-aad_event.php:15
+msgid "Add to calendar"
+msgstr ""
+
+#: single-aad_event.php:19
+msgid "Event"
+msgstr ""
+
+#: single-aad_event.php:28
+msgid "When"
+msgstr ""
+
+#: single-aad_event.php:29
+msgid "Where"
+msgstr ""
+
+#: single-aad_event.php:30
+msgid "Price"
+msgstr ""
+
+#: single-aad_event.php:31
+msgid "Host"
+msgstr ""
+
+#: single-aad_event.php:32
+msgid "Seats left"
+msgstr ""
+
+#: single-aad_event.php:41
+msgid "This event has ended."
+msgstr ""
+
+#: single-aad_event.php:42
+msgid "This event is fully booked. Contact us to hear about the next date."
+msgstr ""
+
+#: single-aad_event.php:43
+msgid "Registration for this event is closed."
+msgstr ""
+
+#: single-aad_event.php:46
+msgid "Register for this event"
+msgstr ""
+
+#: single-aad_event.php:54
+msgid "Contact us"
+msgstr ""
+
+#: single-aad_event.php:60
+msgid "Event details"
+msgstr ""
+
+#: single-aad_landing.php:34
+#: single-aad_region.php:32
+#: single.php:35
+msgid "Frequently asked questions"
+msgstr ""
+
+#. translators: %s: country.
+#: single-aad_landing.php:57
+#, php-format
+msgid "More services for %s"
+msgstr ""
+
+#: single-aad_landing.php:58
+msgid "The same service for other countries"
+msgstr ""
+
+#: single-aad_region.php:28
+msgid "Useful facts"
+msgstr ""
+
+#. translators: %s: service.
+#: single-aad_service.php:32
+#, php-format
+msgid "Questions about %s"
+msgstr ""
+
+#. translators: %s: service.
+#: single-aad_service.php:45
+#, php-format
+msgid "%s for investors from your country"
+msgstr ""
+
+#: single-aad_service.php:45
+msgid "Each guide covers the tax points, document route, currency and payment rules of the home country."
+msgstr ""
+
+#: single-aad_service.php:61
+msgid "Related services"
+msgstr ""
+
+#. translators: %s: service.
+#: single-aad_service.php:71
+#, php-format
+msgid "Need help with %s?"
+msgstr ""
+
+#. translators: %d: minutes.
+#: single.php:26
+#, php-format
+msgid "%d min read"
+msgstr ""
+
+#: single.php:53
+msgid "More articles"
+msgstr ""
+
+#: template-parts/site-footer.php:32
+msgid "Useful Links"
+msgstr ""
+
+#: template-parts/site-footer.php:38
+msgid "Need help with paperwork?"
+msgstr ""
+
+#: template-parts/site-footer.php:39
+msgid "Tell us what you need and we confirm the steps, documents and fees."
+msgstr ""
+
+#: template-parts/site-footer.php:54
+msgid "Back to top"
+msgstr ""
+
+#: template-parts/site-header.php:34
+msgid "Menu"
+msgstr ""
+
+#: template-parts/site-header.php:35
+msgid "Main"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Green"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark green"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Red"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Light green"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Light grey"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""

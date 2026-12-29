@@ -1,0 +1,1093 @@
+# Copyright (C) 2026 Al Anfal Documents Clearing Services LLC
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-29T19:45:35+00:00\n"
+"Project-Id-Version: Al Anfal Core 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/alanfal-core\n"
+"X-Domain: alanfal-core\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: alanfal-core.php:3
+msgid "Al Anfal Core"
+msgstr ""
+
+#. Description of the plugin
+#: alanfal-core.php:4
+msgid "Services, countries, events, FAQs, reviews, enquiries, Elementor widgets and the content importer for the Al Anfal Doc theme. Keeps your content safe if the theme is ever changed."
+msgstr ""
+
+#. Author of the plugin
+#: alanfal-core.php:8
+msgid "Al Anfal Documents Clearing Services LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: alanfal-core.php:9
+msgid "https://alanfaldoc.com"
+msgstr ""
+
+#: includes/elementor-widgets.php:49
+msgid "Content"
+msgstr ""
+
+#: includes/elementor.php:16
+msgid "Al Anfal sections"
+msgstr ""
+
+#: includes/enquiries.php:17
+#: includes/settings.php:27
+msgid "Enquiries"
+msgstr ""
+
+#: includes/enquiries.php:18
+#: includes/enquiries.php:19
+#: includes/enquiries.php:259
+msgid "Enquiry"
+msgstr ""
+
+#: includes/enquiries.php:37
+msgid "New"
+msgstr ""
+
+#: includes/enquiries.php:38
+msgid "Contacted"
+msgstr ""
+
+#: includes/enquiries.php:39
+msgid "Client"
+msgstr ""
+
+#: includes/enquiries.php:40
+msgid "Closed"
+msgstr ""
+
+#: includes/enquiries.php:54
+msgid "Send request"
+msgstr ""
+
+#: includes/enquiries.php:65
+msgid "Your name"
+msgstr ""
+
+#: includes/enquiries.php:65
+#: includes/enquiries.php:260
+#: includes/enquiries.php:295
+#: includes/settings.php:15
+msgid "Email"
+msgstr ""
+
+#: includes/enquiries.php:67
+msgid "Phone / WhatsApp"
+msgstr ""
+
+#: includes/enquiries.php:72
+#: includes/meta.php:74
+#: includes/post-types.php:13
+msgid "Service"
+msgstr ""
+
+#: includes/enquiries.php:72
+msgid "Select a service"
+msgstr ""
+
+#: includes/enquiries.php:79
+msgid "How can we help?"
+msgstr ""
+
+#: includes/enquiries.php:83
+msgid "Thank you! We have received your request and will reply as soon as possible."
+msgstr ""
+
+#: includes/enquiries.php:83
+msgid "Your request could not be sent. Please check the form and try again."
+msgstr ""
+
+#: includes/enquiries.php:98
+msgid "Please wait a moment and send the form again."
+msgstr ""
+
+#: includes/enquiries.php:107
+msgid "Please enter your name and a valid email address."
+msgstr ""
+
+#: includes/enquiries.php:110
+msgid "Please remove some of the links from your message."
+msgstr ""
+
+#: includes/enquiries.php:116
+msgid "Too many requests. Please try again later or contact us on WhatsApp."
+msgstr ""
+
+#: includes/enquiries.php:120
+msgid "Registration for this event is closed."
+msgstr ""
+
+#: includes/enquiries.php:142
+msgid "This email address is already registered for the event."
+msgstr ""
+
+#: includes/enquiries.php:146
+msgid "General enquiry"
+msgstr ""
+
+#. translators: 1: number, 2: topic.
+#: includes/enquiries.php:181
+#, php-format
+msgid "New enquiry #%1$d: %2$s"
+msgstr ""
+
+#. translators: %d: reference number.
+#: includes/enquiries.php:213
+#, php-format
+msgid "Thank you! We have received your request (reference #%d) and will reply as soon as possible."
+msgstr ""
+
+#: includes/enquiries.php:261
+#: includes/enquiries.php:296
+#: includes/settings.php:14
+msgid "Phone"
+msgstr ""
+
+#: includes/enquiries.php:262
+#: includes/enquiries.php:303
+msgid "Status"
+msgstr ""
+
+#: includes/enquiries.php:263
+msgid "Received"
+msgstr ""
+
+#: includes/enquiries.php:289
+#: includes/meta.php:163
+msgid "Details"
+msgstr ""
+
+#: includes/enquiries.php:294
+#: includes/meta.php:62
+msgid "Name"
+msgstr ""
+
+#: includes/enquiries.php:297
+msgid "Topic"
+msgstr ""
+
+#: includes/enquiries.php:298
+msgid "Message"
+msgstr ""
+
+#: includes/enquiries.php:299
+msgid "Sent from"
+msgstr ""
+
+#: includes/enquiries.php:307
+msgid "Your notes (only your team sees them)"
+msgstr ""
+
+#: includes/events.php:26
+msgid "Date to be announced"
+msgstr ""
+
+#: includes/importer.php:14
+#: includes/post-types.php:13
+#: includes/sections.php:559
+#: includes/sections.php:844
+#: includes/seo.php:134
+msgid "Services"
+msgstr ""
+
+#: includes/importer.php:15
+msgid "Countries and regions"
+msgstr ""
+
+#: includes/importer.php:16
+msgid "Service × Country pages"
+msgstr ""
+
+#: includes/importer.php:17
+#: includes/post-types.php:18
+#: includes/sections.php:265
+msgid "FAQs"
+msgstr ""
+
+#: includes/importer.php:18
+msgid "Blog posts"
+msgstr ""
+
+#: includes/importer.php:19
+#: includes/post-types.php:19
+msgid "Reviews"
+msgstr ""
+
+#: includes/importer.php:742
+msgid "Please reload the page and try again."
+msgstr ""
+
+#: includes/importer.php:757
+msgid "This file has no content that can be imported. Use the export from your old dashboard (Import / Export > Export)."
+msgstr ""
+
+#: includes/importer.php:761
+msgid "The uploads folder is not writable."
+msgstr ""
+
+#: includes/importer.php:764
+msgid "The file could not be uploaded. It may be larger than the upload limit of your hosting."
+msgstr ""
+
+#: includes/importer.php:781
+msgid "Pages, menus and settings"
+msgstr ""
+
+#: includes/importer.php:810
+#: includes/settings.php:57
+msgid "Import content"
+msgstr ""
+
+#: includes/importer.php:812
+msgid "Elementor is not active yet. The website works without it, but install and activate the free Elementor plugin first if you want to edit the pages visually."
+msgstr ""
+
+#: includes/importer.php:812
+msgid "Install Elementor"
+msgstr ""
+
+#: includes/importer.php:814
+msgid "Fill the website"
+msgstr ""
+
+#: includes/importer.php:815
+msgid "Creates all services, countries, service × country pages, regions, FAQs and blog posts, the fixed pages, the menus and the logo. It also sets the web addresses, so they stay the same as on the previous website."
+msgstr ""
+
+#: includes/importer.php:816
+msgid "Optional: your own export file"
+msgstr ""
+
+#: includes/importer.php:816
+msgid "Old dashboard > Import / Export > Export. It carries your latest edits, reviews and pictures. Without a file the built-in content is used."
+msgstr ""
+
+#: includes/importer.php:817
+msgid "Overwrite items that already exist (your changes in WordPress to those items are replaced)"
+msgstr ""
+
+#: includes/importer.php:818
+msgid "Start import"
+msgstr ""
+
+#: includes/meta.php:13
+msgid "Label"
+msgstr ""
+
+#: includes/meta.php:14
+msgid "Value"
+msgstr ""
+
+#: includes/meta.php:17
+msgid "Quick answer (shown first; good for Google and AI answers)"
+msgstr ""
+
+#: includes/meta.php:18
+msgid "Key takeaways (one per line)"
+msgstr ""
+
+#: includes/meta.php:19
+msgid "At a glance table"
+msgstr ""
+
+#: includes/meta.php:21
+msgid "Frequently asked questions"
+msgstr ""
+
+#: includes/meta.php:24
+#: includes/post-types.php:18
+#: includes/sections.php:282
+msgid "Question"
+msgstr ""
+
+#: includes/meta.php:25
+#: includes/sections.php:282
+msgid "Answer"
+msgstr ""
+
+#: includes/meta.php:29
+msgid "Sources"
+msgstr ""
+
+#: includes/meta.php:32
+#: includes/sections.php:174
+#: includes/sections.php:223
+#: includes/sections.php:246
+#: includes/sections.php:308
+msgid "Title"
+msgstr ""
+
+#: includes/meta.php:33
+#: includes/sections.php:86
+#: includes/sections.php:106
+#: includes/sections.php:151
+#: includes/sections.php:201
+#: includes/sections.php:226
+#: includes/sections.php:246
+#: includes/sections.php:260
+#: includes/settings.php:25
+msgid "Link"
+msgstr ""
+
+#: includes/meta.php:36
+msgid "Written by"
+msgstr ""
+
+#: includes/meta.php:39
+msgid "Search title (about 60 characters)"
+msgstr ""
+
+#: includes/meta.php:40
+msgid "Search description (about 155 characters)"
+msgstr ""
+
+#: includes/meta.php:41
+msgid "Hide this page from search engines"
+msgstr ""
+
+#: includes/meta.php:43
+msgid "Featured: show first on the home page"
+msgstr ""
+
+#: includes/meta.php:47
+#: includes/sections.php:86
+#: includes/sections.php:106
+#: includes/sections.php:174
+#: includes/sections.php:223
+#: includes/sections.php:246
+msgid "Icon"
+msgstr ""
+
+#: includes/meta.php:47
+msgid "Related services"
+msgstr ""
+
+#: includes/meta.php:52
+msgid "Flag: two-letter country code, e.g. in, us, gb"
+msgstr ""
+
+#: includes/meta.php:53
+#: includes/meta.php:76
+#: includes/meta.php:85
+msgid "Page headline"
+msgstr ""
+
+#: includes/meta.php:54
+msgid "Small line above the headline"
+msgstr ""
+
+#: includes/meta.php:55
+#: includes/meta.php:87
+msgid "Facts"
+msgstr ""
+
+#: includes/meta.php:56
+msgid "Key statistics"
+msgstr ""
+
+#: includes/meta.php:56
+msgid "Note / source"
+msgstr ""
+
+#: includes/meta.php:57
+msgid "Services for this country"
+msgstr ""
+
+#: includes/meta.php:59
+msgid "States / regions shown as cards (regions with their own page are added automatically)"
+msgstr ""
+
+#: includes/meta.php:63
+msgid "Cities"
+msgstr ""
+
+#: includes/meta.php:64
+#: includes/sections.php:69
+#: includes/sections.php:86
+#: includes/sections.php:106
+#: includes/sections.php:115
+#: includes/sections.php:134
+#: includes/sections.php:149
+#: includes/sections.php:174
+#: includes/sections.php:184
+#: includes/sections.php:196
+#: includes/sections.php:211
+#: includes/sections.php:223
+#: includes/sections.php:246
+#: includes/sections.php:269
+#: includes/sections.php:292
+#: includes/sections.php:308
+#: includes/sections.php:318
+#: includes/sections.php:331
+#: includes/sections.php:354
+#: includes/settings.php:24
+msgid "Text"
+msgstr ""
+
+#: includes/meta.php:75
+#: includes/meta.php:84
+#: includes/post-types.php:15
+msgid "Country"
+msgstr ""
+
+#: includes/meta.php:86
+msgid "Main cities"
+msgstr ""
+
+#: includes/meta.php:96
+msgid "Starts (leave empty for \"Date to be announced\")"
+msgstr ""
+
+#: includes/meta.php:97
+msgid "Ends"
+msgstr ""
+
+#: includes/meta.php:98
+msgid "Venue or \"Online\""
+msgstr ""
+
+#: includes/meta.php:99
+#: includes/settings.php:18
+msgid "Address"
+msgstr ""
+
+#: includes/meta.php:100
+msgid "Online meeting link (sent only in the registration email)"
+msgstr ""
+
+#: includes/meta.php:101
+msgid "Price text, e.g. Free"
+msgstr ""
+
+#: includes/meta.php:102
+msgid "Seats (0 = no limit)"
+msgstr ""
+
+#: includes/meta.php:103
+msgid "Speaker / host"
+msgstr ""
+
+#: includes/meta.php:104
+msgid "Close registration"
+msgstr ""
+
+#: includes/meta.php:105
+#: includes/sections.php:338
+msgid "Icon (used when there is no picture)"
+msgstr ""
+
+#: includes/meta.php:111
+msgid "Service or company"
+msgstr ""
+
+#: includes/meta.php:112
+msgid "Stars (1 to 5)"
+msgstr ""
+
+#: includes/meta.php:163
+msgid "Search engines (SEO)"
+msgstr ""
+
+#: includes/meta.php:209
+msgid "Remove"
+msgstr ""
+
+#: includes/meta.php:212
+msgid "Add row"
+msgstr ""
+
+#: includes/post-types.php:14
+msgid "Service × Country"
+msgstr ""
+
+#: includes/post-types.php:14
+msgid "Service × Country page"
+msgstr ""
+
+#: includes/post-types.php:15
+#: includes/sections.php:180
+#: includes/sections.php:595
+#: includes/sections.php:845
+#: includes/seo.php:136
+msgid "Countries"
+msgstr ""
+
+#: includes/post-types.php:16
+#: includes/sections.php:846
+msgid "Regions"
+msgstr ""
+
+#: includes/post-types.php:16
+msgid "Region page"
+msgstr ""
+
+#: includes/post-types.php:17
+#: includes/seo.php:138
+msgid "Events"
+msgstr ""
+
+#: includes/post-types.php:17
+msgid "Event"
+msgstr ""
+
+#: includes/post-types.php:19
+msgid "Review"
+msgstr ""
+
+#. translators: %s: item name.
+#: includes/post-types.php:34
+#, php-format
+msgid "Add %s"
+msgstr ""
+
+#. translators: %s: item name.
+#: includes/post-types.php:36
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#. translators: %s: item name.
+#: includes/post-types.php:38
+#, php-format
+msgid "Search %s"
+msgstr ""
+
+#: includes/post-types.php:60
+msgid "Service groups"
+msgstr ""
+
+#: includes/post-types.php:72
+msgid "Event types"
+msgstr ""
+
+#: includes/post-types.php:84
+msgid "FAQ groups"
+msgstr ""
+
+#: includes/post-types.php:164
+msgid "Date"
+msgstr ""
+
+#: includes/post-types.php:164
+msgid "Seats"
+msgstr ""
+
+#: includes/sections.php:26
+msgid "Background"
+msgstr ""
+
+#: includes/sections.php:41
+msgid "All"
+msgstr ""
+
+#: includes/sections.php:64
+msgid "Hero (top of home page)"
+msgstr ""
+
+#: includes/sections.php:67
+#: includes/sections.php:132
+#: includes/sections.php:146
+#: includes/sections.php:162
+#: includes/sections.php:194
+#: includes/sections.php:209
+#: includes/sections.php:246
+#: includes/sections.php:255
+#: includes/sections.php:316
+#: includes/sections.php:329
+msgid "Small line"
+msgstr ""
+
+#: includes/sections.php:68
+msgid "Heading (*stars* = highlight colour)"
+msgstr ""
+
+#: includes/sections.php:70
+#: includes/sections.php:121
+#: includes/sections.php:135
+#: includes/sections.php:308
+#: includes/sections.php:320
+#: includes/sections.php:332
+msgid "Button"
+msgstr ""
+
+#: includes/sections.php:71
+#: includes/sections.php:122
+#: includes/sections.php:136
+#: includes/sections.php:333
+msgid "Button link"
+msgstr ""
+
+#: includes/sections.php:72
+msgid "Second link"
+msgstr ""
+
+#: includes/sections.php:73
+msgid "Second link address"
+msgstr ""
+
+#: includes/sections.php:74
+#: includes/sections.php:152
+msgid "Picture"
+msgstr ""
+
+#: includes/sections.php:75
+#: includes/sections.php:153
+#: includes/sections.php:337
+msgid "Picture description"
+msgstr ""
+
+#: includes/sections.php:76
+msgid "Video file (mp4), optional"
+msgstr ""
+
+#: includes/sections.php:77
+msgid "Line under the picture"
+msgstr ""
+
+#: includes/sections.php:80
+msgid "Quick links"
+msgstr ""
+
+#: includes/sections.php:91
+msgid "Picture cards"
+msgstr ""
+
+#: includes/sections.php:94
+#: includes/sections.php:114
+#: includes/sections.php:133
+#: includes/sections.php:147
+#: includes/sections.php:163
+#: includes/sections.php:183
+#: includes/sections.php:195
+#: includes/sections.php:210
+#: includes/sections.php:235
+#: includes/sections.php:256
+#: includes/sections.php:268
+#: includes/sections.php:291
+#: includes/sections.php:317
+#: includes/sections.php:330
+#: includes/sections.php:369
+msgid "Heading"
+msgstr ""
+
+#: includes/sections.php:98
+msgid "Cards"
+msgstr ""
+
+#: includes/sections.php:106
+#: includes/sections.php:246
+#: includes/sections.php:308
+#: includes/sections.php:336
+msgid "Picture (optional)"
+msgstr ""
+
+#: includes/sections.php:111
+msgid "Events list"
+msgstr ""
+
+#: includes/sections.php:116
+#: includes/sections.php:257
+#: includes/sections.php:293
+msgid "How many"
+msgstr ""
+
+#: includes/sections.php:117
+msgid "Event type"
+msgstr ""
+
+#: includes/sections.php:118
+msgid "Show"
+msgstr ""
+
+#: includes/sections.php:119
+msgid "Show month calendar"
+msgstr ""
+
+#: includes/sections.php:120
+msgid "Text when there are no events (empty = hide the whole section)"
+msgstr ""
+
+#: includes/sections.php:123
+msgid "Link under the list"
+msgstr ""
+
+#: includes/sections.php:124
+msgid "Link address"
+msgstr ""
+
+#: includes/sections.php:129
+msgid "Services slider with filter"
+msgstr ""
+
+#: includes/sections.php:137
+#: includes/sections.php:334
+msgid "Second button"
+msgstr ""
+
+#: includes/sections.php:138
+#: includes/sections.php:335
+msgid "Second button link"
+msgstr ""
+
+#: includes/sections.php:143
+msgid "Picture and text"
+msgstr ""
+
+#: includes/sections.php:148
+msgid "Large text"
+msgstr ""
+
+#: includes/sections.php:150
+#: includes/sections.php:200
+#: includes/sections.php:225
+#: includes/sections.php:246
+#: includes/sections.php:259
+msgid "Link text"
+msgstr ""
+
+#: includes/sections.php:154
+msgid "Picture on the other side"
+msgstr ""
+
+#: includes/sections.php:159
+msgid "How it works"
+msgstr ""
+
+#: includes/sections.php:164
+msgid "Show the logo mark"
+msgstr ""
+
+#: includes/sections.php:167
+msgid "Steps"
+msgstr ""
+
+#: includes/sections.php:185
+#: includes/sections.php:197
+msgid "How many (0 = all)"
+msgstr ""
+
+#: includes/sections.php:186
+msgid "Layout"
+msgstr ""
+
+#: includes/sections.php:191
+msgid "Services grid"
+msgstr ""
+
+#: includes/sections.php:198
+msgid "Service group"
+msgstr ""
+
+#: includes/sections.php:199
+msgid "Separate heading for each group"
+msgstr ""
+
+#: includes/sections.php:206
+msgid "Reasons / features"
+msgstr ""
+
+#: includes/sections.php:214
+msgid "Items"
+msgstr ""
+
+#: includes/sections.php:227
+msgid "Columns"
+msgstr ""
+
+#: includes/sections.php:232
+msgid "Two large links"
+msgstr ""
+
+#: includes/sections.php:236
+msgid "Line under the heading"
+msgstr ""
+
+#: includes/sections.php:237
+msgid "Side heading"
+msgstr ""
+
+#: includes/sections.php:238
+msgid "Side text"
+msgstr ""
+
+#: includes/sections.php:241
+msgid "Links"
+msgstr ""
+
+#: includes/sections.php:252
+msgid "Latest blog posts"
+msgstr ""
+
+#: includes/sections.php:258
+msgid "Only this category (slug, optional)"
+msgstr ""
+
+#: includes/sections.php:270
+msgid "Questions from"
+msgstr ""
+
+#: includes/sections.php:271
+msgid "FAQ group"
+msgstr ""
+
+#: includes/sections.php:274
+msgid "Questions"
+msgstr ""
+
+#: includes/sections.php:288
+msgid "Client reviews"
+msgstr ""
+
+#: includes/sections.php:298
+msgid "Two contact banners"
+msgstr ""
+
+#: includes/sections.php:303
+msgid "Banners"
+msgstr ""
+
+#: includes/sections.php:308
+msgid "Link (type whatsapp for a WhatsApp chat)"
+msgstr ""
+
+#: includes/sections.php:308
+msgid "Button colour"
+msgstr ""
+
+#: includes/sections.php:313
+msgid "Enquiry form"
+msgstr ""
+
+#: includes/sections.php:319
+msgid "Form"
+msgstr ""
+
+#: includes/sections.php:321
+msgid "Show phone, email and opening hours"
+msgstr ""
+
+#: includes/sections.php:326
+msgid "Page heading"
+msgstr ""
+
+#: includes/sections.php:342
+#: includes/sections.php:347
+msgid "Numbers"
+msgstr ""
+
+#: includes/sections.php:354
+msgid "Number"
+msgstr ""
+
+#: includes/sections.php:359
+#: includes/settings.php:12
+msgid "Contact details"
+msgstr ""
+
+#: includes/sections.php:362
+msgid "Text (phone, email and address come from Al Anfal > Settings)"
+msgstr ""
+
+#: includes/sections.php:366
+msgid "Sitemap (all pages)"
+msgstr ""
+
+#: includes/sections.php:475
+msgid "Register"
+msgstr ""
+
+#: includes/sections.php:476
+msgid "Fully booked"
+msgstr ""
+
+#: includes/sections.php:481
+msgid "Event details"
+msgstr ""
+
+#: includes/sections.php:494
+msgid "Only you see this: the Events section appears here as soon as you add an upcoming event."
+msgstr ""
+
+#: includes/sections.php:494
+msgid "Add an event"
+msgstr ""
+
+#: includes/sections.php:523
+msgid "Event calendar"
+msgstr ""
+
+#: includes/sections.php:523
+msgid "Previous month"
+msgstr ""
+
+#: includes/sections.php:523
+msgid "Next month"
+msgstr ""
+
+#: includes/sections.php:529
+msgid "Learn more"
+msgstr ""
+
+#: includes/sections.php:549
+msgid "Previous"
+msgstr ""
+
+#: includes/sections.php:549
+msgid "Next"
+msgstr ""
+
+#: includes/sections.php:555
+msgid "Filter services"
+msgstr ""
+
+#: includes/sections.php:555
+msgid "All services"
+msgstr ""
+
+#: includes/sections.php:600
+msgid "Open the guide"
+msgstr ""
+
+#: includes/sections.php:618
+msgid "More services"
+msgstr ""
+
+#: includes/sections.php:758
+msgid "Only you see this: client reviews appear here as soon as you publish one."
+msgstr ""
+
+#: includes/sections.php:758
+msgid "Add a review"
+msgstr ""
+
+#. translators: %d: number of stars.
+#: includes/sections.php:768
+#, php-format
+msgid "%d out of 5 stars"
+msgstr ""
+
+#: includes/sections.php:838
+msgid "Pages"
+msgstr ""
+
+#: includes/sections.php:866
+#: includes/seo.php:140
+#: includes/seo.php:148
+#: includes/seo.php:153
+msgid "Blog"
+msgstr ""
+
+#. translators: 1: topic, 2: site name.
+#: includes/seo.php:34
+#, php-format
+msgid "Articles about %1$s from %2$s."
+msgstr ""
+
+#: includes/seo.php:126
+msgid "Home"
+msgstr ""
+
+#: includes/seo.php:151
+msgid "Search"
+msgstr ""
+
+#: includes/settings.php:13
+msgid "Top bar line"
+msgstr ""
+
+#: includes/settings.php:16
+msgid "WhatsApp number with country code (empty = no button)"
+msgstr ""
+
+#: includes/settings.php:17
+msgid "WhatsApp first message"
+msgstr ""
+
+#: includes/settings.php:19
+msgid "Opening hours (one per line)"
+msgstr ""
+
+#: includes/settings.php:20
+msgid "Legal company name"
+msgstr ""
+
+#: includes/settings.php:21
+msgid "Short text in the footer"
+msgstr ""
+
+#: includes/settings.php:23
+msgid "Header button"
+msgstr ""
+
+#: includes/settings.php:28
+msgid "Send new enquiries to (empty = the email above; several addresses: separate with commas)"
+msgstr ""
+
+#: includes/settings.php:29
+msgid "Send a confirmation email to the visitor"
+msgstr ""
+
+#: includes/settings.php:31
+msgid "Social media links"
+msgstr ""
+
+#: includes/settings.php:39
+msgid "Google and Bing"
+msgstr ""
+
+#: includes/settings.php:40
+msgid "Google Analytics ID (G-...)"
+msgstr ""
+
+#: includes/settings.php:41
+msgid "Google Search Console verification code"
+msgstr ""
+
+#: includes/settings.php:42
+msgid "Bing verification code"
+msgstr ""
+
+#: includes/settings.php:44
+msgid "Layout and speed"
+msgstr ""
+
+#: includes/settings.php:45
+msgid "Header: use an Elementor template instead"
+msgstr ""
+
+#: includes/settings.php:46
+msgid "Footer: use an Elementor template instead"
+msgstr ""
+
+#: includes/settings.php:47
+msgid "Fast mode: pages made only of Al Anfal sections are shown to visitors without loading Elementor files"
+msgstr ""
+
+#: includes/settings.php:55
+msgid "Al Anfal"
+msgstr ""
+
+#: includes/settings.php:56
+msgid "Settings"
+msgstr ""
+
+#: includes/settings.php:106
+msgid "Al Anfal settings"
+msgstr ""
+
+#: includes/settings.php:123
+msgid "Theme default (fastest)"
+msgstr ""

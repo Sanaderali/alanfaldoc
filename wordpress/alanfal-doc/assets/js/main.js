@@ -1,0 +1,176 @@
+/* Al Anfal Doc: menu, sliders, event calendar and forms. No libraries. */
+( function () {
+	'use strict';
+	var d = document;
+	function all( s, c ) {
+		return Array.prototype.slice.call( ( c || d ).querySelectorAll( s ) );
+	}
+
+	/* menu on small screens */
+	d.addEventListener( 'click', function ( e ) {
+		var b = e.target.closest( '.menu-btn' );
+		if ( b ) {
+			b.setAttribute( 'aria-expanded', b.getAttribute( 'aria-expanded' ) !== 'true' );
+		}
+	} );
+	d.addEventListener( 'keydown', function ( e ) {
+		if ( e.key === 'Escape' ) {
+			var b = d.querySelector( '.menu-btn[aria-expanded=true]' );
+			if ( b ) {
+				b.setAttribute( 'aria-expanded', 'false' );
+				b.focus();
+			} else if ( d.activeElement && d.activeElement.closest( '.menu' ) ) {
+				d.activeElement.blur();
+			}
+		}
+	} );
+
+	/* sliders (delegated, so they also work inside the Elementor editor) */
+	function ends( track ) {
+		var nav = all( '[data-slide]', track.closest( '.slider' ) ), x = Math.abs( track.scrollLeft );
+		if ( nav.length === 2 ) {
+			nav[ 0 ].disabled = x < 4;
+			nav[ 1 ].disabled = x + track.clientWidth > track.scrollWidth - 8;
+		}
+	}
+	d.addEventListener( 'click', function ( e ) {
+		var b = e.target.closest( '[data-slide],[data-filter]' ), track;
+		if ( ! b ) {
+			return;
+		}
+		track = b.closest( '.slider' ).querySelector( '.track' );
+		if ( b.hasAttribute( 'data-slide' ) ) {
+			track.scrollBy( { left: track.clientWidth * b.getAttribute( 'data-slide' ) * ( getComputedStyle( track ).direction === 'rtl' ? -1 : 1 ), behavior: 'smooth' } );
+			return;
+		}
+		all( '[data-filter]', b.parentNode ).forEach( function ( x ) {
+			x.classList.toggle( 'on', x === b );
+			x.setAttribute( 'aria-pressed', x === b );
+		} );
+		all( 'li', track ).forEach( function ( li ) {
+			li.hidden = !! b.getAttribute( 'data-filter' ) && li.getAttribute( 'data-g' ) !== b.getAttribute( 'data-filter' );
+		} );
+		track.scrollLeft = 0;
+		ends( track );
+	} );
+	d.addEventListener( 'scroll', function ( e ) {
+		if ( e.target.classList && e.target.classList.contains( 'track' ) ) {
+			ends( e.target );
+		}
+	}, true );
+
+	/* month calendar */
+	function calendar( box, shift ) {
+		var today = box.getAttribute( 'data-today' ).split( '-' ), days = JSON.parse( box.getAttribute( 'data-cal' ) ) || {}, grid = box.querySelector( '.cal-grid' );
+		box.m = ( box.m || 0 ) + shift;
+		var first = new Date( +today[ 0 ], today[ 1 ] - 1 + box.m, 1 ), y = first.getFullYear(), m = first.getMonth(), n = new Date( y, m + 1, 0 ).getDate(), i, key, el;
+		try {
+			box.querySelector( 'strong' ).textContent = first.toLocaleDateString( box.getAttribute( 'data-locale' ), { month: 'long', year: 'numeric' } );
+		} catch ( err ) {
+			box.querySelector( 'strong' ).textContent = ( m + 1 ) + ' / ' + y;
+		}
+		grid.textContent = '';
+		box.querySelector( '.cal-info' ).textContent = '';
+		JSON.parse( box.getAttribute( 'data-days' ) ).forEach( function ( t ) {
+			el = d.createElement( 'b' );
+			el.textContent = t;
+			grid.appendChild( el );
+		} );
+		for ( i = 0; i < first.getDay(); i++ ) {
+			grid.appendChild( d.createElement( 'span' ) );
+		}
+		for ( i = 1; i <= n; i++ ) {
+			key = y + '-' + ( '0' + ( m + 1 ) ).slice( -2 ) + '-' + ( '0' + i ).slice( -2 );
+			el = d.createElement( days[ key ] ? 'button' : 'span' );
+			el.textContent = i;
+			if ( days[ key ] ) {
+				el.type = 'button';
+				el.setAttribute( 'data-key', key );
+				el.setAttribute( 'aria-label', i + ': ' + days[ key ].map( function ( x ) {
+					return x.t;
+				} ).join( ', ' ) );
+			}
+			if ( key === box.getAttribute( 'data-today' ) ) {
+				el.className = 'now';
+			}
+			grid.appendChild( el );
+		}
+	}
+	d.addEventListener( 'click', function ( e ) {
+		var nav = e.target.closest( '[data-m]' ), day = e.target.closest( '[data-key]' ), box, info;
+		if ( nav ) {
+			calendar( nav.closest( '.cal' ), +nav.getAttribute( 'data-m' ) );
+		} else if ( day ) {
+			box = day.closest( '.cal' );
+			info = box.querySelector( '.cal-info' );
+			info.textContent = '';
+			JSON.parse( box.getAttribute( 'data-cal' ) )[ day.getAttribute( 'data-key' ) ].forEach( function ( x ) {
+				var a = d.createElement( 'a' );
+				a.href = x.u;
+				a.textContent = x.t;
+				info.appendChild( a );
+			} );
+		}
+	} );
+
+	/* forms */
+	var opened = Date.now();
+	d.addEventListener( 'submit', function ( e ) {
+		var f = e.target, note, btn;
+		if ( ! f.classList.contains( 'aad-form' ) ) {
+			return;
+		}
+		e.preventDefault();
+		note = f.querySelector( '.form-note' );
+		btn = f.querySelector( '[type=submit]' );
+		f.elements.t.value = Math.round( ( Date.now() - opened ) / 1000 );
+		btn.disabled = true;
+		note.className = 'form-note f-wide';
+		note.textContent = '';
+		fetch( f.getAttribute( 'data-rest' ), { method: 'POST', body: new FormData( f ) } ).then( function ( r ) {
+			return r.json().then( function ( j ) {
+				if ( ! r.ok ) {
+					throw new Error( j.message );
+				}
+				note.classList.add( 'ok' );
+				note.textContent = j.message;
+				f.reset();
+				if ( window.gtag ) {
+					window.gtag( 'event', 'generate_lead' );
+				}
+			} );
+		} ).catch( function ( err ) {
+			note.classList.add( 'bad' );
+			note.textContent = err.message;
+		} ).then( function () {
+			btn.disabled = false;
+		} );
+	} );
+
+	function start( root ) {
+		all( '.slider .track', root ).forEach( ends );
+		all( '.cal', root ).forEach( function ( c ) {
+			var now = c.getAttribute( 'data-today' ), next = Object.keys( JSON.parse( c.getAttribute( 'data-cal' ) ) || {} ).sort().filter( function ( k ) {
+				return k >= now;
+			} )[ 0 ];
+			/* open on the month of the next event */
+			calendar( c, next ? ( next.slice( 0, 4 ) - now.slice( 0, 4 ) ) * 12 + ( next.slice( 5, 7 ) - now.slice( 5, 7 ) ) : 0 );
+		} );
+	}
+	start( d );
+	/* sections that are re-drawn while editing in Elementor */
+	if ( d.body.classList.contains( 'elementor-editor-active' ) && window.MutationObserver ) {
+		var wait;
+		new MutationObserver( function () {
+			clearTimeout( wait );
+			wait = setTimeout( function () {
+				all( '.cal' ).forEach( function ( c ) {
+					if ( ! c.querySelector( '.cal-grid' ).children.length ) {
+						calendar( c, 0 );
+					}
+				} );
+				all( '.slider .track' ).forEach( ends );
+			}, 300 );
+		} ).observe( d.body, { childList: true, subtree: true } );
+	}
+}() );

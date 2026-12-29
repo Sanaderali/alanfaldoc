@@ -1,0 +1,135 @@
+<?php
+/**
+ * Theme features, files and speed.
+ *
+ * @package AlAnfalDoc
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+add_action(
+	'after_setup_theme',
+	function () {
+		load_theme_textdomain( 'alanfal-doc', get_template_directory() . '/languages' );
+		add_theme_support( 'title-tag' );
+		add_theme_support( 'post-thumbnails' );
+		add_theme_support( 'automatic-feed-links' );
+		add_theme_support( 'responsive-embeds' );
+		add_theme_support( 'align-wide' );
+		add_theme_support( 'wp-block-styles' );
+		add_theme_support( 'editor-styles' );
+		add_editor_style( 'assets/css/editor.css' );
+		add_theme_support( 'html5', array( 'search-form', 'comment-form', 'comment-list', 'gallery', 'caption', 'style', 'script' ) );
+		add_theme_support(
+			'custom-logo',
+			array(
+				'width'       => 600,
+				'height'      => 200,
+				'flex-width'  => true,
+				'flex-height' => true,
+			)
+		);
+		register_nav_menus(
+			array(
+				'primary'         => __( 'Main menu', 'alanfal-doc' ),
+				'footer'          => __( 'Footer: useful links', 'alanfal-doc' ),
+				'footer-services' => __( 'Footer: services', 'alanfal-doc' ),
+			)
+		);
+	}
+);
+
+add_action(
+	'after_setup_theme',
+	function () {
+		$GLOBALS['content_width'] = 780; // phpcs:ignore WordPress.WP.GlobalVariablesOverride
+	},
+	0
+);
+
+add_action(
+	'widgets_init',
+	function () {
+		register_sidebar(
+			array(
+				'name'          => __( 'Blog sidebar', 'alanfal-doc' ),
+				'id'            => 'blog',
+				'before_widget' => '<div class="side-box %2$s">',
+				'after_widget'  => '</div>',
+				'before_title'  => '<h2>',
+				'after_title'   => '</h2>',
+			)
+		);
+	}
+);
+
+add_action(
+	'wp_enqueue_scripts',
+	function () {
+		$dir = get_template_directory_uri();
+		wp_enqueue_style( 'alanfal-doc', $dir . '/assets/css/main.css', array(), AADT_VERSION );
+		wp_enqueue_script(
+			'alanfal-doc',
+			$dir . '/assets/js/main.js',
+			array(),
+			AADT_VERSION,
+			array(
+				'strategy'  => 'defer',
+				'in_footer' => true,
+			)
+		);
+		if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
+			wp_enqueue_script( 'comment-reply' );
+		}
+	}
+);
+
+/** The one font file is on this server and is requested early, so text does not jump. */
+add_action(
+	'wp_head',
+	function () {
+		echo '<link rel="preload" href="' . esc_url( get_template_directory_uri() . '/assets/fonts/montserrat-latin-wght-normal.woff2' ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
+		echo '<meta name="theme-color" content="#0A5C36">' . "\n";
+	},
+	1
+);
+
+/** Files this theme does not need. */
+add_action(
+	'init',
+	function () {
+		remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+		remove_action( 'wp_print_styles', 'print_emoji_styles' );
+		remove_action( 'wp_enqueue_scripts', 'wp_enqueue_emoji_styles' );
+	}
+);
+add_filter( 'emoji_svg_url', '__return_false' );
+
+/** Block styles only where a block needs them, not on every page. */
+add_filter( 'should_load_separate_core_block_assets', '__return_true' );
+
+add_filter(
+	'excerpt_length',
+	function () {
+		return 28;
+	}
+);
+add_filter(
+	'excerpt_more',
+	function () {
+		return '...';
+	}
+);
+
+/** Elementor: this theme prints its own page headings. */
+add_filter( 'hello_elementor_page_title', '__return_false' );
+
+/** Search shows pages, services, countries, events and articles. */
+add_action(
+	'pre_get_posts',
+	function ( $q ) {
+		if ( ! is_admin() && $q->is_main_query() && $q->is_search() ) {
+			$q->set( 'posts_per_page', 12 );
+		}
+	}
+);
