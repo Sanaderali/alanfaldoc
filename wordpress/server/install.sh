@@ -6,7 +6,7 @@ set -Eeuo pipefail
 
 DOMAIN="${DOMAIN:-alanfaldoc.com}"
 OLD_APP="${OLD_APP:-$HOME/alanfaldoc-live}"
-BRANCH="${BRANCH:-claude/festive-sagan-nczibe}"
+BRANCH="${BRANCH:-main}"
 BASE="$HOME/alanfal-wp"
 URL="${URL:-https://$DOMAIN}"
 
