@@ -16,13 +16,14 @@ die() { printf '\n\033[1;31mSTOP: %s\033[0m\nThe live website was not changed.\n
 trap 'printf "\n\033[1;31mSTOP at line %s. The live website was not changed. Send this output to Claude, then run the script again.\033[0m\n" "$LINENO" >&2' ERR
 mkdir -p "$BASE/backup"; chmod 700 "$BASE"
 umask 022
+export PATH="/usr/local/cpanel/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
 
 say "1/8 Checking the server"
 command -v uapi >/dev/null || die "the cPanel command 'uapi' was not found. Run this in cPanel > Terminal."
 command -v git >/dev/null || die "git was not found."
 PHP=""
-for p in /opt/cpanel/ea-php8{4,3,2,1}/root/usr/bin/php /opt/alt/php8{4,3,2,1}/usr/bin/php "$(command -v php || true)"; do
-	if [ -x "$p" ] && "$p" -r 'exit(PHP_VERSION_ID >= 70400 && extension_loaded("mysqli") && extension_loaded("dom") && extension_loaded("mbstring") ? 0 : 1);' 2>/dev/null; then PHP="$p"; break; fi
+for p in "$(command -v php || true)" /opt/alt/php8{3,2,4,1}/usr/bin/php /opt/cpanel/ea-php8{3,2,4,1}/root/usr/bin/php; do
+	if [ -x "$p" ] && "$p" -r 'exit(PHP_VERSION_ID >= 70400 && extension_loaded("mysqli") && extension_loaded("dom") && extension_loaded("mbstring") && extension_loaded("phar") && PHP_SAPI === "cli" ? 0 : 1);' 2>/dev/null; then PHP="$p"; break; fi
 done
 [ -n "$PHP" ] || die "no PHP 7.4+ with mysqli, dom and mbstring was found. Choose PHP 8.2 or 8.3 in cPanel > MultiPHP Manager / Select PHP Version."
 DOCROOT="${DOCROOT:-$(uapi --output=json DomainInfo single_domain_data domain="$DOMAIN" | "$PHP" -r '$d=json_decode(stream_get_contents(STDIN),true);echo $d["result"]["data"]["documentroot"]??"";')}"
@@ -43,6 +44,7 @@ CONTENT="${CONTENT_DIR:-}"
 if [ -z "$CONTENT" ]; then
 	# The Node.js app can keep its data outside the app folder (CONTENT_DIR in its environment variables).
 	CONTENT=$(cat "$DOCROOT/.htaccess" "$OLD_APP/.env" "$OLD_APP/.env.local" "$OLD_APP/.env.production" 2>/dev/null | grep -oE '(SetEnv +)?CONTENT_DIR[ =]+[^ ]+' | head -1 | sed -E 's/.*CONTENT_DIR[ =]+//; s/["'"'"']//g' || true)
+	[ -n "$CONTENT" ] || CONTENT=$(grep -rhoE '"CONTENT_DIR": *"[^"]+"' "$HOME/.cl.selector" 2>/dev/null | head -1 | sed -E 's/.*: *"//; s/"$//' || true)
 	CONTENT="${CONTENT:-content}"
 fi
 case "$CONTENT" in /*) ;; *) CONTENT="$OLD_APP/${CONTENT#./}";; esac
@@ -131,6 +133,18 @@ fi
 say "8/8 Switching $DOMAIN to WordPress"
 NEW="$BASE/htaccess-wordpress"
 {
+	case "$URL" in https://*) cat <<'HT'
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+</IfModule>
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+</IfModule>
+
+HT
+	esac
 	cat <<'HT'
 # BEGIN WordPress
 DirectoryIndex index.php
@@ -158,6 +172,11 @@ ExpiresByType image/jpeg "access plus 1 month"
 </IfModule>
 <IfModule mod_deflate.c>
 AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json image/svg+xml text/plain application/xml
+</IfModule>
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
 <FilesMatch "^(xmlrpc\.php|wp-config\.php|\.ht.*|\.env.*)$">
 Require all denied
@@ -194,10 +213,10 @@ if [ -z "$OK" ]; then
 fi
 
 say "DONE: $URL now runs on WordPress"
-cat "$BASE/login.txt" 2>/dev/null || true
+[ -t 1 ] && cat "$BASE/login.txt" 2>/dev/null || true
 cat <<INFO
 
-These login details are also in $BASE/login.txt
+The login details are in $BASE/login.txt
 Old website back:  bash $BASE/rollback.sh
 Do not press Start/Restart for the old app in "Setup Node.js App": cPanel would put the old website in front again.
 INFO
