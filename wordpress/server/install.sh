@@ -113,6 +113,8 @@ if [ ! -f "$BASE/installed" ]; then
 		wp alanfal import
 	fi
 	touch "$BASE/installed"
+	# in a fresh process: the import itself still ran with the address style of the empty WordPress
+	wp rewrite flush
 else
 	echo "Already imported, your WordPress content is left as it is."
 fi
