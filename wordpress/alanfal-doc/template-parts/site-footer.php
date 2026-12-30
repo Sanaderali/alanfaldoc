@@ -51,8 +51,11 @@ $aadt_menu = function ( $place, $title ) {
 		<?php endif; ?>
 	</div>
 	<div class="wrap footer-end">
-		<span>&copy; <?php echo esc_html( wp_date( 'Y' ) . ' ' . ( aadt_opt( 'legal_name' ) ? aadt_opt( 'legal_name' ) : get_bloginfo( 'name' ) ) ); ?></span>
-		<span class="made"><?php esc_html_e( 'Designed and developed with', 'alanfal-doc' ); ?> <svg class="heart" viewBox="0 0 24 24" role="img" aria-label="<?php esc_attr_e( 'love', 'alanfal-doc' ); ?>"><path d="M12 21s-7.5-4.6-10-9.3C.3 8.300 2 4.500 5.700 4.100 8.200 3.800 10.500 5.200 12 7.500c1.500-2.300 3.800-3.700 6.300-3.400C22 4.500 23.700 8.300 22 11.700 19.500 16.400 12 21 12 21z"/></svg> <?php esc_html_e( 'by', 'alanfal-doc' ); ?> <a href="https://www.linkedin.com/in/sundarali/" target="_blank" rel="noopener">Sanader</a></span>
+		<span><bdi dir="ltr">&copy; <?php echo esc_html( wp_date( 'Y' ) . ' ' . ( aadt_opt( 'legal_name' ) ? aadt_opt( 'legal_name' ) : get_bloginfo( 'name' ) ) ); ?></bdi></span>
+		<p class="made"><?php
+			/* translators: 1: heart, 2: name with link. One sentence, so every language can use its own word order. */
+			echo wp_kses_post( sprintf( __( 'Designed and developed with %1$s by %2$s', 'alanfal-doc' ), '<i class="heart">&#9829;&#65038;</i>', '<a href="https://www.linkedin.com/in/sundarali/" target="_blank" rel="noopener">Sanader</a>' ) );
+		?></p>
 		<span><?php the_privacy_policy_link( '', ' ' ); ?><a href="#top"><?php esc_html_e( 'Back to top', 'alanfal-doc' ); ?></a></span>
 	</div>
 </footer>

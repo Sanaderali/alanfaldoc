@@ -124,7 +124,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .dock{display:grid;grid-template-columns:1fr 1.7fr;gap:8px;position:fixed;inset:auto 0 0;z-index:40;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 22px #062e1b1a;padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
 .dock a{display:grid;place-items:center;gap:2px;min-height:48px;border-radius:var(--r);font-size:.76rem;font-weight:700;color:var(--dark);text-decoration:none;line-height:1.2}
 .dock .aad-i{font-size:1.2rem;color:var(--brand)}.dock a:active{background:var(--pale)}
-.dock .dock-main{background:var(--brand) linear-gradient(180deg,#10794a,#0a5c36);color:#fff;font-size:.95rem;border-radius:99px}
+.dock .dock-main{background:var(--brand) linear-gradient(180deg,#10794a,#0a5c36);color:#fff;font-size:min(.95rem,4.2vw);border-radius:99px;padding:4px 10px;text-align:center;text-wrap:balance;overflow-wrap:anywhere}
 a.wa{display:none}.site-footer{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
 body:has(form :is(input,textarea):focus) .dock{display:none}
 }
@@ -521,7 +521,7 @@ main .cover-flag .flag{height:auto}
 .lang-btn[aria-expanded=true]+.lang-list,.no-js .lang:focus-within .lang-list{visibility:visible;opacity:1;transform:none}
 .lang-list a{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:99px;font-weight:700;font-size:.92rem;color:var(--dark);text-decoration:none}.lang-list small{color:var(--muted);font-size:.72rem}.lang-list a:hover{background:var(--pale)}.lang-list [aria-current]{background:var(--brand);color:#fff}.lang-list [aria-current] small{color:#fff}
 .lang-note{margin:0;background:#fdf3da;color:#5b4310;font-size:.9rem;font-weight:600;text-align:center;padding:10px 20px}
-.made{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.heart{width:17px;height:17px;fill:#ff5a6e;flex:none}.site-footer .made a{color:#ffd27a;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.made{margin:0}.heart{display:inline-block;font:1.35em/1 sans-serif;color:#ff5a6e;vertical-align:-.08em}.site-footer .made a{color:#ffd27a;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
 /* phone field: country code with flag */
 .tel{position:relative;display:flex}
