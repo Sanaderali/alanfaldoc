@@ -1,0 +1,143 @@
+=== monthly-pro-report-what-to-expect | Company Formation | Retainer management | 2027-01-05 10:40
+T The One-Page PRO Report: What Your Provider Should Send Every Month
+S Monthly PRO Report: What It Should Show You
+D A useful PRO report fits on one page: files finished, files waiting, next expiry dates, fees paid and decisions needed. A model you can copy and use.
+E "Everything is under control" is not a report.
+A A monthly PRO report should show five things: files completed with receipts, files in progress with the current stage, everything that expires in the next 90 days, government fees paid, and decisions needed from you. One page is enough. If a provider cannot produce it, nobody is tracking your file.
+K Five blocks on one page | Each open file has a stage, an owner and a next date | Receipts belong with the report
+Q How often should the report come? => Monthly suits most companies. In a hiring season, a short weekly list of open files is better.
+Q Who should read it in my company? => One named person, plus the owner for the list of decisions. If ten people receive it, nobody reads it.
+Q What if there was no activity? => Then the expiry list is the report. A quiet month is the best time to prepare the next renewals.
+Q May the report contain passport numbers? => Avoid it. Use the name and the last digits, and keep copies in a protected folder.
+X UAE Government portal: data protection <https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws>
+X Ministry of Human Resources and Emiratisation <https://www.mohre.gov.ae/en/>
+## The model
+**1. Finished.** What was completed, on which date, with the receipt number.
+
+**2. In progress.** Name of the file, present stage, who must act, next date.
+
+**3. Expiring within 90 days.** Licence, lease, establishment card, visas, passports, insurance.
+
+**4. Money.** Government fees paid, service fee, balance of any advance.
+
+**5. Decisions.** Questions only you can answer, each with a deadline.
+
+## What a good line looks like
+| Weak | Useful |
+| --- | --- |
+| Visa under process | Medical done on 6 May; biometrics booked for 11 May |
+| Waiting for authority | Returned on 3 May: photo refused; new photo needed from employee |
+| Fees paid | AED amount, receipt number, name of the file |
+
+The right-hand column can be checked. The left-hand column cannot.
+
+## Three numbers over time
+Keep a small record of these from month to month:
+
+- Files returned by an authority
+- Average days between sending the papers and submission
+- Expiry dates that were missed
+
+The first shows the quality of preparation. The second shows speed, separate from the authority's own time. The third should stay at zero.
+
+## Read it in five minutes
+Begin with the decisions. Then the 90-day list. Then look for a file that appears for the second month with the same stage and ask one question: "What exactly is it waiting for?"
+
+## If you do the work inside the company
+Write the same page for yourself. It takes fifteen minutes and shows whether the task still fits into somebody's normal day. When the page becomes two pages, it is time to think about help.
+
+Ask any provider for an anonymous sample before signing. For the work behind the report see [government transactions liaison](pro-services) and [trade licence renewal](trade-license).
+=== change-employer-uae-cancellation-grace-period | Visa | Visas & immigration | 2027-01-05 14:40
+T Changing Employer in the UAE: Cancellation, Transfer and Grace Period
+S Changing Jobs in the UAE: Visa and Grace Period
+D Moving to a new job in the UAE? The order of resignation, cancellation, new permit and residence, with the grace periods listed by ICP and what to keep.
+E Two companies, one passport, and a small space of time in between.
+A To change employer in the UAE, serve your notice, agree the last day, let the old employer cancel the work permit and residence, and let the new one apply for a permit and residence. ICP lists a grace period of 30 days for most people, 90 for skilled workers in levels 1 to 3 and 180 for some residence types.
+K Your grace period depends on your category | Read the date on your own cancellation paper | Do not sign for money you have not received
+Q How long can I stay after visa cancellation in the UAE? => ICP lists 30 days as the general rule, 60 for permits with a guarantor or host, 90 for skilled levels 1 to 3 and property owners, and 180 for groups such as Golden and Green visa holders.
+Q What if I stay longer? => A fine of AED 50 a day is listed. It can also make the next application harder.
+Q Can I start the new job before the new permit? => No. You need the permit of the new employer before the first working day.
+Q Does health insurance continue? => In Dubai, according to Gulf News, the employer keeps cover for 30 days after cancellation or until you leave, whichever is earlier. Ask for the end date in writing.
+X ICP: cancellation of residency permits <https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e68>
+X Gulf News: residence visa grace periods explained <https://gulfnews.com/living-in-uae/visa-immigration/how-to-check-uae-visa-grace-period-online-1.1712320106389>
+X MOHRE <https://www.mohre.gov.ae/en/>
+## The order that keeps you safe
+1. Signed offer from the new employer
+2. Written resignation with the notice in your contract
+3. Handover and last working day
+4. Final settlement, then signature
+5. Cancellation of work permit and residence
+6. New work permit, status change, medical, Emirates ID, residence
+
+Do not resign on a telephone promise. The registered offer is what counts.
+
+## Before you sign the cancellation
+The cancellation form may state that you have received all your dues. Read it. Salary, unused leave, end-of-service benefit, and air ticket if your contract gives one. If something is still open, ask for payment first or for a written date.
+
+## Family members
+If you sponsor your spouse or children, their residence depends on yours. Ask how it can be put on hold or renewed while you change. This needs to be planned **before** your own cancellation, and not after.
+
+## Things that follow the visa
+- Bank: the salary account may be reviewed, loans especially
+- Car, lease and phone contracts linked to your Emirates ID
+- School papers that ask for a valid residence
+
+## For the new employer
+Check the job category, the certificate required for it and the expiry of the passport. Ask for the old cancellation paper on the first day and note the last date for the status change in red.
+
+## If there is a dispute
+Labour complaints go to the ministry. Keep contract, salary slips and messages. A document office can prepare papers, but it does not represent you in a dispute.
+
+We prepare new permits and residence files under [visa processing and MOHRE support](visa-processing). For relatives see [family visa documentation](family-visit-visa-documentation).
+=== dubai-medical-fitness-test-day | Visa | ID, medical & labour coordination | 2027-01-05 20:40
+T Dubai Visa Medical Test: What to Bring and What Happens on the Day
+S Dubai Visa Medical Test: What to Bring, How Long
+D Going for a residence medical in Dubai? Documents to bring, the blood test and X-ray, standard, premium and 30-minute options, and what to do next.
+E Fifteen minutes in the chair, and everybody arrives nervous.
+A For a residence medical in Dubai, bring your passport, the entry permit or residence copy, Emirates ID for a renewal, a photo if requested and your mobile number. Staff take blood and normally a chest X-ray. Dubai lists results in about 24 working hours as standard, with faster paid options including 30-minute Smart Salem centres.
+K Bring originals and your own mobile number | Faster service changes the time and not the result | Tell staff if you may be pregnant
+Q Do I have to fast before the medical test? => It is not normally requested for the residence test. If you take medicine or have a condition, ask the centre.
+Q Which tests are done? => A blood sample and, for adults, normally a chest X-ray. Some jobs, such as domestic work, have additional checks.
+Q Can I choose any clinic? => No. Only approved medical fitness centres count for residence. A private laboratory report is not accepted in their place.
+Q How do I receive the result? => Electronically. The residence system receives it, and you can get a copy through the centre's channel.
+X Dubai Health: medical fitness centres <https://dubaihealth.ae/medical-fitness-centers>
+X Dubai Health: medical fitness packages <https://services.dubaihealth.ae/portalservices/documents/d/dubai-health/medical-fitness-packages>
+X Gulf News: medical fitness test in Dubai and Abu Dhabi <https://gulfnews.com/living-in-uae/visa-immigration/medical-fitness-test-for-uae-residence-visa-how-to-complete-it-in-30-minutes-in-dubai-and-abu-dhabi-1.1694099301884>
+## The evening before
+Put these in one envelope:
+
+- Original passport
+- Entry permit, or present residence for a renewal
+- Emirates ID, if you have one
+- Application form or appointment message
+- Payment card
+
+Wear a shirt without metal buttons. It sounds small, yet it saves time at the X-ray.
+
+## At the centre
+1. Registration: check the spelling of your name on the screen.
+2. Payment, if it was not paid with the typing.
+3. Blood sample.
+4. Chest X-ray in a separate room.
+5. You leave. Nobody tells you a result on the spot in the standard service.
+
+## Which speed do you need?
+| Service | Listed result time |
+| --- | --- |
+| Standard | About 24 working hours |
+| Premium | About 6 hours |
+| VIP | About 2 hours |
+| Smart Salem | About 30 minutes |
+
+Prices and opening hours change, so look at the centre's page on the day you book. The faster service is useful when a flight or an expiry date is close. In an ordinary renewal the standard one is fine.
+
+## If you are asked to come again
+A repeat does not mean bad news. Samples can be unclear, and old scars can show on an X-ray. Bring earlier medical reports if you have them, and follow the doctor's instructions. A document company has no influence on a medical result, and you should walk away from anyone who claims it.
+
+## What comes next
+The residence file continues with Emirates ID biometrics, if requested, and then the permit itself. Keep the receipt until the card is in your hand.
+
+## For companies
+Send people in pairs, and give them the address, the documents and the name of a contact. New arrivals often go to the wrong branch.
+
+We arrange appointments and follow the file under [Emirates ID and medical fitness](emirates-id-medical-fitness).

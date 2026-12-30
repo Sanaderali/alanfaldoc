@@ -52,6 +52,11 @@ main() {
 	[ "$NEW" != "$OLD" ] || extras
 	# after a deploy and every 6 hours
 	if [ "$NEW" = "$OLD" ] && { [ ! -e "$BASE/warm" ] || [ -n "$(find "$BASE/warm" -mmin +360)" ]; }; then warm; fi
+	# New articles of the daily plan go into WordPress once their files have arrived.
+	A=wordpress/content/daily/articles.json
+	if [ "$NEW" = "$OLD" ] && [ -f "$A" ] && ! cmp -s "$A" "$BASE/articles.json"; then
+		if R=$(wp alanfal articles "$REPO/$A" 2>&1); then cp "$A" "$BASE/articles.json"; log "articles: $(tail -1 <<<"$R")"; else log "articles NOT imported: $(tail -1 <<<"$R")"; fi
+	fi
 	if [ "$NEW" = "$OLD" ] || [ "$NEW" = "$BAD" ]; then exit 0; fi
 	git reset -q --hard "$NEW" || exit 1
 	T="$DOCROOT/wp-content/themes/alanfal-doc"; P="$DOCROOT/wp-content/plugins/alanfal-core"

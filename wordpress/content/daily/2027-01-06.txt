@@ -1,0 +1,141 @@
+=== uae-government-portals-company-logins | Company Formation | PRO services UAE | 2027-01-06 10:40
+T UAE Government Portals for Companies: What Each One Is For and Who Holds the Login
+S UAE Government Portals: A Map for Company Owners
+D MOHRE, GDRFA, ICP, EmaraTax, Invest in Dubai, UAE Pass: what each portal does for your company, and how to keep control of the logins.
+E Ask three colleagues where the company passwords are. You will hear four answers.
+A Most UAE companies use UAE Pass for identity, the licensing portal of their emirate or free zone, MOHRE for work permits, GDRFA in Dubai or ICP elsewhere for residence, and EmaraTax for tax. The company should own the email address and phone number behind each account, even when an outside PRO does the work.
+K Register accounts on a company email | Give access to people and not your password | Review who has access twice a year
+Q Can my PRO use my UAE Pass? => No. UAE Pass is your personal identity and signature. Approve requests yourself and read what you are approving.
+Q What if the account is on a former employee's phone? => Contact the portal's support with the licence and the signatory's ID, and change the number. Do it before the next deadline.
+Q Do free zone companies use the same portals? => Partly. Many zones have their own portal for licences and visas, while tax and identity services are federal.
+Q How do I know if a website is official? => Look for the .gov.ae ending or reach it through u.ae. Do not follow payment links in unexpected messages.
+X UAE Pass <https://uaepass.ae/>
+X UAE Government portal <https://u.ae/en>
+X Federal Tax Authority <https://tax.gov.ae/en/>
+X ICP <https://icp.gov.ae/en/>
+## The map
+| Portal | Used for |
+| --- | --- |
+| UAE Pass | Login and digital signature |
+| Invest in Dubai or your free zone | Licence, amendments, renewal |
+| MOHRE | Work permits, contracts, labour file |
+| GDRFA Dubai | Residence and entry permits in Dubai |
+| ICP | Emirates ID; residence in the other emirates |
+| EmaraTax | Corporate tax and VAT |
+| Dubai Trade | Customs registration and imports |
+| Dubai REST | Property and tenancy in Dubai |
+
+You will not need all of them. A consultant without staff may live with four.
+
+## Build a login register
+One table, four columns: portal, company email used, phone number used, person responsible. No passwords in it. Those belong in a password manager.
+
+Use an address such as admin@yourcompany and not the private address of the person who set up the account. Buy one company SIM card for verification codes and keep it in the office.
+
+## Rules that prevent trouble
+1. Two people know where the register is.
+2. When an employee leaves, access ends the same day.
+3. An outside office works through its own user account wherever the portal permits.
+4. Whoever receives a code asks what it is for before passing it on.
+
+## Messages that try to trick you
+Fake fines and fake parcel fees are common. An authority will not ask for your card number in a chat. Open the official app and look at your file. If nothing is there, delete the message.
+
+## Twice a year
+Log in to every portal once. Check the phone number, the email and the list of users. Download the current certificates. Twenty minutes in January and July are cheaper than one locked account in the week of a renewal.
+
+If you want somebody to work with these systems for you, see [government transactions liaison](pro-services) and [DET services](det-services).
+=== gdrfa-amer-icp-which-office-dubai | Visa | PRO services Dubai | 2027-01-06 14:40
+T GDRFA, Amer or ICP? Which Office Handles Your Dubai File
+S GDRFA, Amer or ICP: Where Your Dubai File Goes
+D Confused by GDRFA, Amer, ICP, Tasheel and MOHRE? A simple guide to which office decides, which one only receives, and where to ask about your file.
+E Right question, wrong counter: the most common way to lose a morning in Dubai.
+A GDRFA Dubai decides on entry permits and residence for Dubai files. Amer centres receive applications for GDRFA. ICP issues the Emirates ID for the whole country and handles residence in the other emirates. MOHRE decides on work permits, and Tasheel centres receive applications for it.
+K GDRFA, ICP and MOHRE decide | Amer and Tasheel receive applications | The emirate of the file matters and not where you live
+Q Is Amer the same as GDRFA? => No. Amer centres are service points for GDRFA Dubai transactions. The decision is made by GDRFA.
+Q I live in Sharjah but my visa is from Dubai. Where do I go? => Residence questions go to the authority that issued it, in this case GDRFA Dubai.
+Q Where do I ask about a delayed Emirates ID? => ICP. Use the application number to check the status before you visit.
+Q Is Tadbeer for all workers? => Tadbeer deals with domestic workers. Company employees go through MOHRE and its service centres.
+X GDRFA Dubai services <https://gdrfad.gov.ae/en/services>
+X ICP services <https://icp.gov.ae/en/>
+X MOHRE <https://www.mohre.gov.ae/en/>
+## Who decides, who receives
+| Topic | Decides | You can apply through |
+| --- | --- | --- |
+| Entry permit, Dubai | GDRFA | App, website, Amer |
+| Residence, Dubai | GDRFA | App, website, Amer |
+| Residence, other emirates | ICP | ICP website, app, typing centres |
+| Emirates ID | ICP | ICP channels, together with residence |
+| Work permit | MOHRE | MOHRE channels, service centres |
+| Domestic worker | MOHRE | Tadbeer |
+
+## Look at your papers
+The file number on a residence begins with a code for the emirate that issued it; Dubai residence files commonly begin with 201. This tells you more than your home address.
+
+## Three examples
+**"My wife's visa was returned."** If it is a Dubai file, open the application at GDRFA and read the comment. An Amer centre can send the corrected file, but it cannot overrule the comment.
+
+**"The new employee's card has not come."** The residence is ready, the card is not. Ask ICP and check the mobile number on the application.
+
+**"The labour contract shows the wrong salary."** That belongs to MOHRE. GDRFA cannot change it.
+
+## Before you leave home
+- Check the status online
+- Note the application number
+- Take the original Emirates ID
+- Confirm that the centre offers your service and is open today
+
+Many matters end at the first point. The status says "waiting for document", you upload it, and the trip is unnecessary.
+
+## Why the offices send people back and forth
+An employee's residence joins three systems. If one shows old data, the next one stops. The person at the counter sees only one part. Ask for the exact message on the screen, or photograph it if you are allowed. That sentence helps more than a description.
+
+We prepare files for these offices: see [Amer, Tasheel and Tadbeer services](amer-tasheel-tadbeer-services) and [visa processing](visa-processing).
+=== llc-sole-establishment-or-branch-uae | Company Formation | UAE company registration | 2027-01-06 20:40
+T LLC, Sole Establishment or Branch: Which Form Fits Which Owner in the UAE
+S LLC, Sole Establishment or Branch in the UAE?
+D Compare the three common legal forms in the UAE by liability, ownership, name and later changes, with short profiles of the owners each form suits.
+E The cheapest form on the first day can be the most expensive one on a bad day.
+A An LLC is a separate legal person and suits partners and businesses with risk. A sole establishment belongs to one person, who is personally responsible for its debts, and suits individual professionals. A branch extends an existing company, uses its name and activity, and leaves the parent responsible.
+K Liability is the first question and price the second | One owner can also have an LLC | A branch follows its parent's activity
+Q Can one person own an LLC in the UAE? => Yes, a single-owner LLC is possible. The rules and the wording of the name depend on the authority.
+Q Is a sole establishment a separate company? => Not in the way an LLC is. The owner and the business are treated as one for debts, so private assets can be affected.
+Q Can a sole establishment become an LLC later? => Usually yes, through a change of legal form. Contracts, bank and visas have to be updated, so plan it early.
+Q Does a branch pay corporate tax? => A branch of a foreign company can be taxable in the UAE. Ask a tax agent how your home country treats it as well.
+X Ministry of Economy and Tourism: companies legislation <https://www.moet.gov.ae/en/companies-legislations>
+X Invest in Dubai <https://www.investindubai.gov.ae/business-setup>
+X UAE Government portal: business <https://u.ae/en/information-and-services/business>
+## Side by side
+| | LLC | Sole establishment | Branch |
+| --- | --- | --- | --- |
+| Owner | One or more | One person | The parent company |
+| Responsible for debts | The company, in principle | The owner personally | The parent |
+| Name | Chosen name | Often linked to the owner | The parent's name |
+| Selling it | Transfer shares | Harder, tied to the person | Not sold separately |
+| Papers from abroad | For company shareholders | Few | Full parent file, attested |
+
+## Four owners
+**A photographer who works alone.** Low risk, few contracts. A sole establishment or a freelance permit can be enough.
+
+**Two friends opening a restaurant.** Staff, a lease, suppliers and a loan. An LLC with a clear memorandum, and a side agreement on money and exit.
+
+**A German machine maker with one big UAE client.** A branch shows the known name and track record. The parent has to accept that it carries the responsibility.
+
+**An investor who may sell in three years.** An LLC. Shares can be transferred without rebuilding the business.
+
+These people are invented, but the patterns are typical.
+
+## Questions that decide
+1. What is the worst thing that could go wrong, and who would pay?
+2. Will another person join within two years?
+3. Must the UAE business carry the name of the foreign company?
+4. Do clients or tenders ask for a certain form?
+5. Will a bank lend to this form?
+
+## Limits of limited liability
+An LLC does not protect an owner in every situation. Personal guarantees, mixed accounts and breaches of duty can reach the person behind it. Keep separate accounts, sign as manager, and keep minutes of big decisions.
+
+## Free zone versions
+Zones have their own names for similar forms. Ask what the form means for liability and for selling shares, not only what it is called.
+
+We put the options for your case into one written comparison. See [company formation](company-formation) and [MOA drafting](moa-drafting-amendments).

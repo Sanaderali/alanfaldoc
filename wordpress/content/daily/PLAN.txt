@@ -1,0 +1,91 @@
+date | Dubai time | keyword | service page | topic
+2027-01-03 | 10:40 | PRO services UAE | pro-services | PRO services for a one-person company: what you can do yourself
+2027-01-03 | 14:40 | PRO services Dubai | pro-services | Dubai mainland company: the first 90 days of government work
+2027-01-03 | 20:40 | UAE company registration | company-formation | Choosing the right activity code: five real-life descriptions translated
+2027-01-04 | 10:40 | Licensing & company changes | trade-license | Late licence renewal in Dubai: fines, blocked visas and the way back
+2027-01-04 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Degree attestation for a UAE work visa: planning backwards from the start date
+2027-01-04 | 20:40 | Customs & tax liaison | document-clearing | Corporate tax registration: the three-month clock for new companies
+2027-01-05 | 10:40 | Retainer management | pro-services | What a monthly PRO report should show you
+2027-01-05 | 14:40 | Visas & immigration | visa-processing | Changing employer in the UAE: cancellation, transfer and grace period
+2027-01-05 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | Medical fitness test in Dubai: which centre, what to bring, how long
+2027-01-06 | 10:40 | PRO services UAE | pro-services | Government portals every UAE company uses, and who should hold the login
+2027-01-06 | 14:40 | PRO services Dubai | pro-services | GDRFA, Amer and ICP: which office handles your Dubai file
+2027-01-06 | 20:40 | UAE company registration | company-formation | LLC, sole establishment or branch: which form fits which owner
+2027-01-07 | 10:40 | Licensing & company changes | trade-license | Changing your trade name: signboard, bank, contracts, website
+2027-01-07 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Marriage certificate attestation for family sponsorship
+2027-01-07 | 20:40 | Customs & tax liaison | document-clearing | AED 10,000 late registration penalty: how the waiver works
+2027-01-08 | 10:40 | Retainer management | pro-services | Setting up a document expiry tracker your team will really use
+2027-01-08 | 14:40 | Visas & immigration | visa-processing | Investor and partner visa: what the shareholding must show
+2027-01-08 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | New employee's first two weeks: medical, biometrics, contract, insurance
+2027-01-09 | 10:40 | PRO services UAE | pro-services | UAE Pass for company owners: signing, access and lost phones
+2027-01-09 | 14:40 | PRO services Dubai | pro-services | Construction and maintenance firms: the permits a Dubai PRO tracks
+2027-01-09 | 20:40 | UAE company registration | company-formation | Corporate shareholder: papers a foreign parent company must send
+2027-01-10 | 10:40 | Licensing & company changes | trade-license | Moving office in Dubai: Ejari, licence and customers in the right order
+2027-01-10 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Power of attorney for selling a car, a flat or a company share
+2027-01-10 | 20:40 | Customs & tax liaison | document-clearing | VAT registration: mandatory and voluntary thresholds in plain words
+2027-01-11 | 10:40 | Retainer management | pro-services | Service levels for government work: fair response times
+2027-01-11 | 14:40 | Visas & immigration | visa-processing | Family sponsorship: salary, housing and papers by relationship
+2027-01-11 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | Wage Protection System: how a small company pays correctly
+2027-01-12 | 10:40 | PRO services UAE | pro-services | PRO work in Abu Dhabi and Dubai: where the steps differ
+2027-01-12 | 14:40 | PRO services Dubai | pro-services | Clinics and salons: DHA and municipality papers beside the licence
+2027-01-12 | 20:40 | UAE company registration | company-formation | Trade name refused: common reasons and better alternatives
+2027-01-13 | 10:40 | Licensing & company changes | trade-license | Changing the manager on a licence without stopping the company
+2027-01-13 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Board resolution template points that UAE offices check
+2027-01-13 | 20:40 | Customs & tax liaison | document-clearing | E-invoicing: ten questions to ask an accredited provider
+2027-01-14 | 10:40 | Retainer management | pro-services | Retainer for a group of companies: one list, several licences
+2027-01-14 | 14:40 | Visas & immigration | visa-processing | Newborn baby in Dubai: birth certificate, passport, residence
+2027-01-14 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | Labour contract changes: salary, title and working hours
+2027-01-15 | 10:40 | PRO services UAE | pro-services | What happens to company files when your PRO leaves
+2027-01-15 | 14:40 | PRO services Dubai | pro-services | Your application was returned: how to read the reason and answer it
+2027-01-15 | 20:40 | UAE company registration | company-formation | Share classes and drag-along rights: what the amended companies law allows
+2027-01-16 | 10:40 | Licensing & company changes | trade-license | Adding a second activity: when one licence is enough
+2027-01-16 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Name spelled differently in passport and certificate: how to solve it
+2027-01-16 | 20:40 | Customs & tax liaison | document-clearing | Import documents for a first container: a page-by-page check
+2027-01-17 | 10:40 | Retainer management | pro-services | Onboarding a new PRO office: the 20 papers to hand over
+2027-01-17 | 14:40 | Visas & immigration | visa-processing | Golden visa for company owners: evidence that is often missing
+2027-01-17 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | Emiratisation for companies with 20 to 49 staff: who is included
+2027-01-18 | 10:40 | PRO services UAE | pro-services | Establishment card: what it is for and when to renew it
+2027-01-18 | 14:40 | PRO services Dubai | pro-services | Signing authority in Dubai: who may sign what for the company
+2027-01-18 | 20:40 | UAE company registration | company-formation | Registering a UAE company while living abroad
+2027-01-19 | 10:40 | Licensing & company changes | trade-license | Turning a sole establishment into an LLC
+2027-01-19 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Attesting UAE documents for use abroad
+2027-01-19 | 20:40 | Customs & tax liaison | document-clearing | HS codes for beginners: why the supplier's code may be wrong
+2027-01-20 | 10:40 | Retainer management | pro-services | Petty cash and government fees: a clean approval process
+2027-01-20 | 14:40 | Visas & immigration | visa-processing | Green visa for freelancers and skilled workers: who should look at it
+2027-01-20 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | Unemployment insurance: what employers should tell new staff
+2027-01-21 | 10:40 | PRO services UAE | pro-services | A yearly government calendar for a small UAE company
+2027-01-21 | 14:40 | PRO services Dubai | pro-services | In-house PRO or outside office: a yearly cost comparison method
+2027-01-21 | 20:40 | UAE company registration | company-formation | Beneficial owner register: who must be listed and when to update it
+2027-01-22 | 10:40 | Licensing & company changes | trade-license | Selling a Dubai shop: licence, lease, staff and stock
+2027-01-22 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Police clearance from your home country and from the UAE
+2027-01-22 | 20:40 | Customs & tax liaison | document-clearing | Tax residency certificate: who asks for it and which papers support it
+2027-01-23 | 10:40 | Retainer management | pro-services | When to end a retainer, and how to leave without losing files
+2027-01-23 | 14:40 | Visas & immigration | visa-processing | Visit visa extension and overstay: act before the last day
+2027-01-23 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | Cancelling a work permit without a dispute
+2027-01-24 | 10:40 | PRO services UAE | pro-services | Company closing down: cancelling visas, licence and accounts in order
+2027-01-24 | 14:40 | PRO services Dubai | pro-services | How to hand over your company files to a new PRO in one week
+2027-01-24 | 20:40 | UAE company registration | company-formation | Company bank account refused: what to fix before the second try
+2027-01-25 | 10:40 | Licensing & company changes | trade-license | Capital increase in an LLC: resolution, memorandum and proof
+2027-01-25 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Legal translation: why a normal translation is returned
+2027-01-25 | 20:40 | Customs & tax liaison | document-clearing | Changing your company details with the FTA after a licence amendment
+2027-01-26 | 10:40 | Retainer management | pro-services | Seasonal hiring: planning visas for a busy quarter
+2027-01-26 | 14:40 | Visas & immigration | visa-processing | Remote work visa: living in Dubai with a foreign employer
+2027-01-26 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | Occupational health card in Dubai: jobs that need it
+2027-01-27 | 10:40 | PRO services UAE | pro-services | Restaurant PRO checklist: licence, municipality, staff cards
+2027-01-27 | 14:40 | PRO services Dubai | pro-services | Dubai fines on a company file: where to check and how to clear them
+2027-01-27 | 20:40 | UAE company registration | company-formation | Freelance permit or company licence: the point where you should switch
+2027-01-28 | 10:40 | Licensing & company changes | trade-license | Freezing or cancelling a licence: which one saves more trouble
+2027-01-28 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Lost original certificate: replacement before attestation
+2027-01-28 | 20:40 | Customs & tax liaison | document-clearing | Free zone company and corporate tax: records you need to keep
+2027-01-29 | 10:40 | Retainer management | pro-services | Audit your past year of government spending in one afternoon
+2027-01-29 | 14:40 | Visas & immigration | visa-processing | Sponsoring parents: insurance, deposit and yearly renewal
+2027-01-29 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | Domestic worker contract through Tadbeer: steps for a family
+2027-01-30 | 10:40 | PRO services UAE | pro-services | Public holidays and Ramadan hours: planning government submissions
+2027-01-30 | 14:40 | PRO services Dubai | pro-services | E-commerce company in Dubai: government steps after the licence
+2027-01-30 | 20:40 | UAE company registration | company-formation | Home business licence in Dubai: who qualifies and the limits
+2027-01-31 | 10:40 | Licensing & company changes | trade-license | Subletting and shared offices: what your licence allows
+2027-01-31 | 14:40 | Attestation & legal docs | notary-public-legal-attestations | Wills for expatriates in the UAE: where to register and what to prepare
+2027-01-31 | 20:40 | Customs & tax liaison | document-clearing | Temporary import for an exhibition in Dubai
+2027-02-01 | 10:40 | Retainer management | pro-services | Protecting passport copies and staff data under UAE privacy rules
+2027-02-01 | 14:40 | Visas & immigration | visa-processing | Residence and long travel: the six-month rule and its exceptions
+2027-02-01 | 20:40 | ID, medical & labour coordination | emirates-id-medical-fitness | Employee leaves without notice: the correct report and its risks

@@ -1,0 +1,129 @@
+=== one-person-company-government-tasks | Company Formation | PRO services UAE | 2027-01-03 10:40
+T One-Person Company in the UAE: Which Government Tasks You Can Do Yourself
+S One-Person UAE Company: Government Tasks You Can Do
+D Running a UAE company alone? See which licence, visa, tax and attestation tasks you can finish from your phone and which ones are worth handing over.
+E You are the owner, the sales team and, since last month, the PRO.
+A A one-person company in the UAE can usually handle its own licence renewal, tax registration, UAE Pass signing and simple visa renewals online. Hand over tasks with several offices, foreign documents or a rejected file. The test is simple: one portal and one form, do it yourself; three offices, get help.
+K One portal and one form is normally safe to do alone | Foreign papers and rejections cost beginners the most time | Put four dates in your phone today
+Q Can the owner act as the PRO? => Yes, the owner or authorised signatory can normally sign and submit for the company. Some counters ask for the original Emirates ID and licence.
+Q Do I need UAE Pass? => For most online services, yes. It proves your identity and signs documents, so set it up before you need it in a hurry.
+Q Can a friend submit papers for me? => Often only with a proper authorisation. A power of attorney or an official representative card may be requested.
+Q What is the most common mistake? => Letting the licence, the lease and the visa expire in the same week. Each one needs the other to be valid.
+X UAE Government portal: doing business <https://u.ae/en/information-and-services/business>
+X UAE Pass <https://uaepass.ae/>
+X Federal Tax Authority <https://tax.gov.ae/en/>
+## Do these yourself
+**Licence renewal without changes.** In Dubai the voucher arrives by message, you pay, and the new licence can be downloaded. Check that the lease is still valid first.
+
+**Corporate tax and VAT registration.** The EmaraTax form asks for facts you know: licence, activity, owner, bank details. The difficult part is the later return and not the registration.
+
+**Certificates and letters.** Salary letters, simple contracts and quotations need your signature and no office.
+
+**Tracking.** Every authority has an enquiry page. Look there before you call anybody.
+
+## Think twice about these
+| Task | Why it takes longer than expected |
+| --- | --- |
+| First investor visa | Establishment card, permit, medical and card in a fixed order |
+| Family sponsorship | Attested certificates from another country |
+| Changing the activity | A regulator may have to agree |
+| Appeal after a rejection | You must find the real reason first |
+
+## An honest hour count
+Write down what your own hour is worth. A morning at a service centre is four hours with parking. If the job needs three such mornings, compare that with a quote. If it needs twenty minutes on a phone, no office should charge you for it.
+
+## Four dates for your phone
+1. Licence expiry, with an alarm sixty days before
+2. Lease expiry, ninety days before
+3. Residence and Emirates ID, sixty days before
+4. Passport, eight months before
+
+The passport comes first in practice. Without six months of validity, the other renewals stop.
+
+## Keep one folder
+Licence, memorandum, lease, establishment card, passport, visa, tax certificates. One folder in the cloud, with file names that start with the expiry date. When someone asks for "all company papers", you answer in a minute.
+
+If a file has already gone wrong, send us the rejection message. We read it before we quote. See [government transactions liaison](pro-services) and [legal typing and forms](legal-typing-form-drafting).
+=== dubai-mainland-company-first-90-days | Company Formation | PRO services Dubai | 2027-01-03 14:40
+T Your Dubai Mainland Company Has Its Licence: The First 90 Days
+S New Dubai Company: What to Do in the First 90 Days
+D The licence is issued, now what? A week-by-week list for a new Dubai mainland company: establishment card, visas, bank, tax registration and insurance.
+E Many owners celebrate the licence and discover the second list a month later.
+A After a Dubai mainland licence is issued, open the establishment card and labour file, apply for the owner's residence, prepare the bank file, register for corporate tax within three months of formation, and arrange health insurance. Do the bank and the visa side by side, because each asks about the other.
+K Tax registration has a three-month limit for new companies | Bank and residence run side by side | Keep a record of owners from the first day
+Q Can I invoice clients before the bank account is open? => The company may trade once it is licensed, but it needs a proper way to receive money. Avoid mixing company income with a personal account.
+Q When is the corporate tax registration due? => A company formed on or after 1 March 2024 has three months from formation. The late penalty is AED 10,000.
+Q Do I need staff before I open a labour file? => It depends on your plan. If you will sponsor employees, open it early, because the first work permit cannot start without it.
+Q Is a signboard required? => For premises with a sign, a permit normally applies. Ask before you print it.
+X Invest in Dubai <https://www.investindubai.gov.ae/business-setup>
+X Federal Tax Authority: corporate tax registration <https://tax.gov.ae/en/services/corporate.tax.registration.aspx>
+X GDRFA Dubai services <https://gdrfad.gov.ae/en/services>
+## Week 1: read and correct
+Read the licence and memorandum letter by letter. Check the name in Arabic and English, the activity, the manager and the shares. Ask for corrections now. Save clean scans of everything.
+
+## Weeks 1 to 3: open the files
+- Establishment card with the residence authority
+- Labour file with the ministry, if you will employ people
+- E-signature access for the manager
+- Company email and phone number that will not change
+
+## Weeks 2 to 6: owner's residence and the bank
+Begin both. Banks like to see an owner with a residence and an Emirates ID, and they ask for a business story: what you sell, to whom, from where the first money comes. One page with real client names, a website and two draft contracts does more than a thick folder.
+
+## Before day 90: tax
+Count three months from the date of formation and not from your first sale. The registration needs the licence, memorandum, owner's identification and contact details. VAT is a separate question and depends on turnover.
+
+## A table for the wall
+| By day | Finished |
+| --- | --- |
+| 7 | Licence checked, scans saved |
+| 21 | Establishment card issued |
+| 45 | Owner's residence in progress or done, bank file submitted |
+| 75 | Corporate tax registered |
+| 90 | Insurance, accounting and renewal calendar in place |
+
+These are targets we suggest, not legal limits, except the tax date.
+
+## Two quiet mistakes
+**No accounting until the end of the year.** Invoices from month one are hard to find in month twelve.
+
+**One person knows everything.** Write down where each login is kept. If you travel, someone must be able to answer a department.
+
+We prepare the visa and establishment files under [visa processing](visa-processing) and support the bank file through [bank account opening](bank-account-opening).
+=== choose-dubai-business-activity-examples | Company Formation | UAE company registration | 2027-01-03 20:40
+T Choosing a Business Activity in Dubai: Five Plain Descriptions, Translated
+S Dubai Business Activity: Five Examples Explained
+D How do you turn "I sell and repair things online" into a licensed activity? Five typical business ideas and the activity questions behind each of them.
+E Your idea fits into one sentence. The licence may need three lines.
+A To choose a Dubai business activity, describe what you sell, to whom and where the work happens, then find the official activity for each part. Selling, repairing, consulting and importing are different activities. Regulated fields such as health, food, education and security need approval from their own authority.
+K Selling and servicing are separate activities | The place of work changes the answer | Too many activities can raise questions at the bank
+Q How many activities can one licence have? => Several, normally within the same group. The limit and the fee depend on the authority.
+Q What if my activity is not on the list? => Look for the nearest one and ask the authority. New ideas often fit an existing wording.
+Q Does the activity affect my bank account? => Yes. Banks compare your activity with your transactions. General wording with unclear income leads to questions.
+Q Can I change it later? => Yes, through an amendment. It takes a fee, sometimes an approval, and you cannot start until it is added.
+X Invest in Dubai: business setup <https://www.investindubai.gov.ae/business-setup>
+X UAE Government portal: business <https://u.ae/en/information-and-services/business>
+## 1. "I sell phone accessories on Instagram"
+This is trade through a website or social media, and not marketing. Ask whether you hold stock. With stock you need a storage solution; with a supplier who ships for you, you need a contract that shows it. If the goods come from abroad, the import code comes next.
+
+## 2. "I design interiors and also manage the work"
+Design is a professional service. Managing contractors on a site moves towards fit-out or contracting, which has its own rules on engineers, permits and insurance. Many designers license the design and appoint a contractor.
+
+## 3. "I cook at home and deliver"
+Food is regulated wherever it is made. The kitchen has to be approved, handlers need health cards and the delivery is checked too. A shared licensed kitchen is a common first step.
+
+## 4. "I advise companies about software and resell licences"
+Two parts: consultancy and trading in software. The first earns fees, the second earns margin. If only the consultancy is on the licence, a big resale invoice will look strange to the bank.
+
+## 5. "I train people in fitness and sell supplements"
+Training needs approval from the sports side. Supplements touch health product registration. They can live in one business, but plan two approvals and two timelines.
+
+## Your own sentence
+Fill the gaps: *We sell ___ to ___. The work happens at ___. The goods come from ___. The customer pays by ___.*
+
+Then underline each verb. Every verb is a possible activity.
+
+## A last check
+Read the official description, and not only the title. Two activities with nearly the same name can have different approvals and premises. Keep a screenshot of the description you relied on.
+
+We compare your sentence with the official list before a name is reserved. Start with [company formation](company-formation) or, for an existing licence, [DET services](det-services).
