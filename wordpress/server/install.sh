@@ -132,7 +132,7 @@ CRON="$BASE/backup/crontab-before"
 if crontab -l > "$CRON.now" 2>/dev/null || [ ! -s "$CRON.now" ]; then
 	if ! grep -q "alanfal-wp/deploy.sh" "$CRON.now"; then
 		cp "$CRON.now" "$CRON"
-		{ cat "$CRON"; echo "*/2 * * * * /bin/bash $BASE/deploy.sh >> $BASE/deploy.log 2>&1"; } > "$CRON.new"
+		{ cat "$CRON"; echo "*/5 * * * * /bin/bash $BASE/deploy.sh >> $BASE/deploy.log 2>&1"; } > "$CRON.new"
 		crontab "$CRON.new" || echo "The automatic job could not be added. Add it in cPanel > Cron Jobs: /bin/bash $BASE/deploy.sh"
 		# every job that was there before must still be there
 		crontab -l > "$CRON.now" 2>/dev/null || true

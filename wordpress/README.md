@@ -15,11 +15,11 @@ Pehle subdomain ya staging par lagayein, `alanfaldoc.com` par baad mein.
 ## Live server aur VS Code se deploy
 
 `server/install.sh` cPanel > Terminal mein ek dafa chalta hai: purani site ka backup, WordPress, database, content, phir domain ko WordPress par le jata hai.
-Us ke baad server har 2 minute mein GitHub dekhta hai:
+Us ke baad server har 5 minute mein GitHub dekhta hai:
 
 1. VS Code mein `wordpress/alanfal-doc` (theme) ya `wordpress/alanfal-core` (plugin) ki file badlein.
 2. Commit, phir `main` branch par Push (Source Control panel).
-3. Taqreeban 2 minute mein live. Kharab code live nahi hota: pehle check hota hai, aur site na chale to pichla version khud wapas aa jata hai.
+3. 5-6 minute mein live. Kharab code live nahi hota: pehle check hota hai, aur site na chale to pichla version khud wapas aa jata hai.
 
 | Kya | Kahan |
 | --- | --- |

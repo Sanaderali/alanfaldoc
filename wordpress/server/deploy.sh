@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs every 2 minutes (cron): when GitHub has a new commit, checks it and copies the theme and the core plugin to the live website.
+# Runs every 5 minutes (cron): when GitHub has a new commit, checks it and copies the theme and the core plugin to the live website.
 # If the website stops working after a deploy, the previous version is put back.
 set -uo pipefail
 main() {
