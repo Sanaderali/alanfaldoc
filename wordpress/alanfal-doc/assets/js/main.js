@@ -327,13 +327,13 @@
 		seen = new IntersectionObserver( function ( list ) {
 			var n = 0;
 			list.forEach( function ( x ) {
-				/* also what was jumped over (End key, anchor link) */
-				if ( x.isIntersecting || x.boundingClientRect.top < 0 ) {
+				/* the area reaches far up, so what was jumped over (End key, anchor link) counts as seen */
+				if ( x.isIntersecting ) {
 					x.target.style.setProperty( '--d', Math.min( n++, 5 ) * 0.08 + 's' );
 					show( x.target );
 				}
 			} );
-		}, { rootMargin: '0px 0px -6% 0px' } );
+		}, { rootMargin: '99999px 0px -6% 0px' } );
 		items = all( 'main :is(.sec-head,.group-title,.grid>*,.track,.pic-cards,.split>*,.method,.duo-head,.duo>*,.steps>li,.form-split>*,.acc,.event-row,.stats li),.connect-card,.footer-box' ).filter( function ( el ) {
 			return ! el.parentNode.closest( '.track,.acc,.side,.method' );
 		} );
