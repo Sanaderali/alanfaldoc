@@ -116,6 +116,9 @@ function aad_settings_page() {
 	settings_fields( 'aad_settings' );
 	foreach ( aad_setting_groups() as $title => $fields ) {
 		echo '<div class="aad-card"><h2>' . esc_html( $title ) . '</h2>';
+		if ( isset( $fields['groq_key'] ) ) {
+			echo '<p>' . wp_kses( implode( '<br>', array_map( 'esc_html', aad_lang_status() ) ), array( 'br' => array() ) ) . '</p>';
+		}
 		foreach ( $fields as $k => $f ) {
 			$n = 'aad_settings[' . $k . ']';
 			$v = aad_opt( $k );

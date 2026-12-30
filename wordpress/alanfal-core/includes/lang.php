@@ -66,7 +66,7 @@ function aad_lang_table() {
 add_action(
 	'init',
 	function () {
-		if ( '1' === get_option( 'aad_tr_db' ) ) {
+		if ( '2' === get_option( 'aad_tr_db' ) ) {
 			return;
 		}
 		require_once ABSPATH . 'wp-admin/includes/upgrade.php';
@@ -78,12 +78,14 @@ add_action(
 			en text NOT NULL,
 			tr text NULL,
 			tries tinyint(3) unsigned NOT NULL DEFAULT 0,
+			prio tinyint(3) unsigned NOT NULL DEFAULT 6,
 			PRIMARY KEY  (id),
 			UNIQUE KEY lang_k (lang,k),
-			KEY todo (tries,id)
+			KEY todo (tries,id),
+			KEY turn (prio,tries,id)
 			) ' . $GLOBALS['wpdb']->get_charset_collate() . ';'
 		);
-		update_option( 'aad_tr_db', '1' );
+		update_option( 'aad_tr_db', '2' );
 	}
 );
 
@@ -456,8 +458,8 @@ function aad_lang_make( $html ) {
 	return $html;
 }
 
-/** Remember texts that have no translation yet. */
-function aad_lang_note( $lang, $keys ) {
+/** Remember texts that have no translation yet. $prio: 1 is translated first; 6 = only seen by a visitor so far. */
+function aad_lang_note( $lang, $keys, $prio = 6 ) {
 	global $wpdb;
 	if ( (int) get_transient( 'aad_tr_full' ) ) {
 		return;
@@ -465,9 +467,9 @@ function aad_lang_note( $lang, $keys ) {
 	foreach ( array_chunk( $keys, 100, true ) as $c ) {
 		$v = array();
 		foreach ( $c as $k => $t ) {
-			$v[] = $wpdb->prepare( '(%s,%s,%s)', $lang, $k, $t );
+			$v[] = $wpdb->prepare( '(%s,%s,%s,%d)', $lang, $k, $t, $prio );
 		}
-		$wpdb->query( 'INSERT IGNORE INTO ' . aad_lang_table() . ' (lang,k,en) VALUES ' . implode( ',', $v ) );
+		$wpdb->query( 'INSERT INTO ' . aad_lang_table() . ' (lang,k,en,prio) VALUES ' . implode( ',', $v ) . ' ON DUPLICATE KEY UPDATE prio = LEAST(prio, VALUES(prio))' );
 	}
 	// Never let the list grow without end.
 	if ( (int) $wpdb->get_var( 'SELECT COUNT(*) FROM ' . aad_lang_table() . ' WHERE tr IS NULL' ) > 200000 ) {
@@ -513,6 +515,92 @@ function aad_lang_menu( $class = '' ) {
 	return $h . '</ul></div>';
 }
 
+/**
+ * Reads a few English pages and puts their missing texts in line, so nobody has to open a page in every language first.
+ * Order: main pages and services, countries and regions, articles, service pages by country in Arabic, then the same in the other languages.
+ * A page is read again when it was changed; main pages every day, because they show the newest articles.
+ */
+function aad_lang_scan( $max = 10 ) {
+	global $wpdb;
+	$turn = array(
+		'page'        => 1,
+		'aad_service' => 1,
+		'aad_country' => 2,
+		'aad_region'  => 2,
+		'post'        => 3,
+		'aad_landing' => 5,
+	);
+	$done = get_option( 'aad_tr_scan', array() );
+	$done = is_array( $done ) ? $done : array();
+	$in   = implode( ',', array_fill( 0, count( $turn ), '%s' ) );
+	$all  = $wpdb->get_results( $wpdb->prepare( "SELECT ID, post_type, post_modified_gmt FROM $wpdb->posts WHERE post_status = 'publish' AND post_type IN ($in) ORDER BY FIELD(post_type, $in), ID", array_merge( array_keys( $turn ), array_keys( $turn ) ) ) );
+	$n    = 0;
+	foreach ( (array) $all as $p ) {
+		$sign = $p->post_modified_gmt . ( 'page' === $p->post_type ? gmdate( ' Ymd' ) : '' );
+		if ( isset( $done[ $p->ID ] ) && in_array( $done[ $p->ID ], array( $sign, gmdate( 'Ymd' ) ), true ) ) {
+			continue;
+		}
+		if ( $n >= $max ) {
+			break;
+		}
+		++$n;
+		$res  = wp_remote_get( get_permalink( $p->ID ), array( 'timeout' => 20 ) );
+		$html = 200 === (int) wp_remote_retrieve_response_code( $res ) ? wp_remote_retrieve_body( $res ) : '';
+		if ( false === stripos( $html, '</html>' ) ) {
+			// Tried again tomorrow, so one broken page never holds up the rest.
+			$done[ $p->ID ] = gmdate( 'Ymd' );
+			continue;
+		}
+		$text = array();
+		aad_tx_page(
+			$html,
+			function ( $t ) use ( &$text ) {
+				$text[ aad_tx_key( $t ) ] = $t;
+				return null;
+			}
+		);
+		foreach ( array_diff( array_keys( aad_langs() ), array( 'en' ) ) as $lang ) {
+			$file = aad_lang_file( $lang );
+			$get  = function ( $k ) use ( $file ) {
+				return isset( $file[ $k ] ) ? $file[ $k ] : null;
+			};
+			$miss = array();
+			foreach ( $text as $k => $t ) {
+				if ( null === aad_lang_find( $t, $get, $lang ) ) {
+					$miss[ $k ] = $t;
+				}
+			}
+			if ( $miss ) {
+				aad_lang_note( $lang, $miss, 'aad_landing' === $p->post_type && 'ar' === $lang ? 4 : $turn[ $p->post_type ] );
+			}
+		}
+		$done[ $p->ID ] = $sign;
+	}
+	if ( $n ) {
+		update_option( 'aad_tr_scan', $done, false );
+	}
+	return $n;
+}
+
+/** How far the translation is: one line for each step. */
+function aad_lang_status() {
+	global $wpdb;
+	$name = array(
+		1 => __( 'Main pages and services', 'alanfal-core' ),
+		2 => __( 'Countries and regions', 'alanfal-core' ),
+		3 => __( 'Articles', 'alanfal-core' ),
+		4 => __( 'Services by country, Arabic', 'alanfal-core' ),
+		5 => __( 'Services by country, other languages', 'alanfal-core' ),
+		6 => __( 'Other', 'alanfal-core' ),
+	);
+	$out  = array();
+	foreach ( (array) $wpdb->get_results( 'SELECT prio, COUNT(*) n, SUM(tr IS NOT NULL) d, SUM(tr IS NULL AND tries >= 3) f FROM ' . aad_lang_table() . ' GROUP BY prio ORDER BY prio' ) as $r ) {
+		/* translators: 1: step, 2: done, 3: all */
+		$out[] = sprintf( __( '%1$s: %2$s of %3$s texts', 'alanfal-core' ), isset( $name[ $r->prio ] ) ? $name[ $r->prio ] : $r->prio, number_format_i18n( $r->d ), number_format_i18n( $r->n ) ) . ( $r->f ? ' (' . number_format_i18n( $r->f ) . ' ' . __( 'could not be translated', 'alanfal-core' ) . ')' : '' );
+	}
+	return $out;
+}
+
 /** Translate noted texts with the company's own Groq key. Returns how many were done. */
 function aad_lang_work() {
 	global $wpdb;
@@ -521,14 +609,14 @@ function aad_lang_work() {
 		return 0;
 	}
 	$t    = aad_lang_table();
-	$lang = $wpdb->get_var( "SELECT lang FROM $t WHERE tr IS NULL AND tries < 3 ORDER BY tries, id LIMIT 1" );
+	$lang = $wpdb->get_var( "SELECT lang FROM $t WHERE tr IS NULL AND tries < 3 ORDER BY prio, tries, id LIMIT 1" );
 	if ( ! $lang ) {
 		return 0;
 	}
 	$rows = array();
 	$size = 0;
-	foreach ( (array) $wpdb->get_results( $wpdb->prepare( "SELECT id, k, en FROM $t WHERE lang = %s AND tr IS NULL AND tries < 3 ORDER BY tries, id LIMIT 60", $lang ) ) as $r ) {
-		if ( $rows && $size + strlen( $r->en ) > 3000 ) {
+	foreach ( (array) $wpdb->get_results( $wpdb->prepare( "SELECT id, k, en FROM $t WHERE lang = %s AND tr IS NULL AND tries < 3 ORDER BY prio, tries, id LIMIT 60", $lang ) ) as $r ) {
+		if ( $rows && $size + strlen( $r->en ) > ( in_array( $lang, array( 'ar', 'hi' ), true ) ? 3000 : 4200 ) ) {
 			break;
 		}
 		$rows[] = $r;
@@ -605,13 +693,23 @@ function aad_lang_same( $a, $b ) {
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
 	WP_CLI::add_command(
 		'alanfal translate',
-		function () {
+		function ( $args ) {
+			if ( isset( $args[0] ) && 'status' === $args[0] ) {
+				WP_CLI::log( implode( "\n", aad_lang_status() ) );
+				return;
+			}
+			if ( isset( $args[0] ) && 'scan' === $args[0] ) {
+				WP_CLI::log( aad_lang_scan( isset( $args[1] ) ? (int) $args[1] : 10 ) . ' pages read' );
+				return;
+			}
+			aad_lang_scan();
 			$n = aad_lang_work();
 			if ( $n ) {
-				// Pages with new texts are built again, at most every 6 hours.
+				// Pages with new texts are built again, once a day.
 				if ( ! get_transient( 'aad_tr_purge' ) ) {
-					set_transient( 'aad_tr_purge', 1, 6 * HOUR_IN_SECONDS );
+					set_transient( 'aad_tr_purge', 1, DAY_IN_SECONDS );
 					do_action( 'litespeed_purge_all' ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals -- LiteSpeed Cache.
+					WP_CLI::log( 'cache emptied' );
 				}
 				WP_CLI::log( $n . ' texts translated' );
 			}
