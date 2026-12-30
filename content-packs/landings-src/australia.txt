@@ -1,0 +1,417 @@
+=== company-formation
+D: Setting up in Dubai from Australia: DFAT authentication, no broad tax treaty, ATO residency tests, CEPA benefits since October 2025 and licence options.
+E: Australia and the UAE have a trade deal in force and no comprehensive tax treaty. Both facts shape how an Australian should set up here.
+A: Australians can own most Dubai companies outright. Company papers from Australia are authenticated by DFAT and attested by the UAE Embassy in Canberra; an apostille is not recognised. Because no comprehensive tax treaty exists, clear your residency and company control with an Australian adviser first.
+K: The trade agreement has applied since 1 October 2025 | Central management and control can make the company Australian for tax | An ABN means nothing to a Dubai bank | Ask for "authentication", not "apostille"
+B: Trade agreement=CEPA, in force since 1 October 2025 || Tax treaty=None of a comprehensive kind || Dubai time=6 hours behind Sydney, 7 during daylight saving
+## Where is the company really run?
+A Dubai company whose only director sits in Brisbane and takes every decision there may be treated as an Australian resident company. The Australian Taxation Office looks at central management and control. If you stay in Australia, accept that and plan for it. If you move, move the decisions as well: meetings, contracts and bank approvals should happen here.
+Individuals face residency tests of their own. A two-year contract, a furnished house left waiting in Perth and a family that stays behind do not look like a departure. Leaving can also trigger capital gains questions on assets such as shares.
+## What the trade agreement gives
+Lower or zero duties on many goods with Australian origin, and clearer access for service suppliers. It gives no licence, visa or tax exemption. Exporters should first ask whether they need a Dubai company or simply an importer with the correct papers.
+## Common structures
+- **Mining and engineering services:** mainland company with technical approvals
+- **Meat, dairy, grain and wine exporters:** local distributor or trading licence, with special rules for alcohol
+- **Education and training providers:** licence plus education authority
+- **Solo consultants:** one-person service licence and a desk
+An Australian Pty Ltd as shareholder needs its ASIC certificate, constitution and a resolution, prepared as described under [documents from Australia](/services/document-clearing/australia/).
+Q: Can my family trust own the Dubai company?
+R: Trusts are difficult for UAE registers, because the beneficial owners must be named. A company or a person as owner is usually simpler.
+Q: Do I need to visit Dubai?
+R: Often not for the licence. For residence, biometrics and many bank accounts, yes.
+Q: Can I deduct set-up costs in Australia?
+R: That depends on who pays and why. Keep invoices in the correct company name and ask your accountant.
+Q: What about superannuation?
+R: It stays in Australia under Australian rules. UAE employers do not pay into it; employees here receive end-of-service benefits instead.
+S: det dfatcepa ato
+
+=== moa-drafting-amendments
+D: Memorandum of a Dubai company for Australian owners: Pty Ltd as shareholder, family trusts, manager duties, exit clauses and lodging later changes.
+E: A shelf company with a standard constitution is an Australian habit. In Dubai the memorandum deserves an hour of real thought.
+A: The memorandum names each shareholder, the share capital and the manager, in Arabic with an English version. We prepare it for Australian individuals and Pty Ltd companies and compare it with your shareholders' agreement. Later changes need a signed amendment.
+K: The replaceable rules of Australian law do not apply | The trustee, not the trust, signs | A secretary or director at home has no power here automatically | Write down how a partner leaves
+B: Compared with=Constitution and shareholders' agreement || Languages=Arabic prevails, English alongside || For a Pty Ltd owner=ASIC extract and resolution, authenticated
+## No replaceable rules to fall back on
+In Australia, the Corporations Act fills gaps in a thin constitution. UAE company law also has default rules, but they are different rules, and two mates from Fremantle seldom know them. Majority for selling a share, first right of the other partner, what happens on death: agree on it in the text.
+## Trustee companies
+"Smith Pty Ltd as trustee for the Smith Family Trust" is an everyday owner in Australia. The Dubai register has room for the company, but the words "as trustee for" raise questions about who benefits. Banks ask even more. Decide early whether the trustee structure is worth it here, or whether a clean company or personal holding is better. Your accountant should have the last word, because a change later may trigger tax.
+## Manager and owners far apart
+If the manager lives in Dubai and the owners in Adelaide, set limits. A typical clause lets the manager run daily business but requires written consent for loans, property, new partners and contracts above a figure. Banks follow such limits when they are in the memorandum. An email rule among yourselves is invisible to them.
+Changes such as a new manager or share sale are signed here, online or through a [power of attorney](/services/online-poa-drafting-attestation/australia/).
+Q: Do we have to lodge the memorandum with ASIC?
+R: No. ASIC keeps Australian companies. Your Australian adviser may still need a copy for tax reporting.
+Q: Can shares have different voting rights?
+R: Within limits that depend on company type and jurisdiction. Tell us the aim, and we check where it is possible.
+Q: Can a 17-year-old be a shareholder?
+R: Minors need a guardian and additional approvals. It is easier to wait or use another structure.
+Q: How do we settle a dispute in Dubai?
+R: The memorandum can name courts or arbitration. A lawyer should choose the clause, since costs differ greatly.
+S: det courts
+
+=== trade-license
+D: Trade licence renewal in Dubai for Australian-owned firms: June and December year ends, renewing from another time zone, fines, leases and closure.
+E: Your books close on 30 June, the Dubai company perhaps on 31 December, and the licence on neither. Three dates to put in one diary.
+A: Australian owners renew the Dubai licence with a registered lease, valid passport and manager data and no open fines, normally without travelling. The licence date, the UAE tax year and the Australian tax year are independent. We prepare the renewal early and tell you what is linked.
+K: Decide which financial year the Dubai company uses | Queries from Dubai arrive in your evening | An expired licence stops visas and bank changes | Christmas shutdown in Australia delays signatures
+B: Australian tax year=1 July to 30 June || UAE corporate tax=Return within nine months of the company's year end || Licence=Its own yearly date
+## The advantage of being six hours ahead
+When Dubai opens, it is early afternoon in Melbourne. You can answer the authority's question the same day, something owners in America cannot do. Use it: nominate a person who is reachable between two and six in the afternoon during the renewal week and who can approve payments.
+## What to check in advance
+1. Lease: valid beyond the licence date and in the exact company name.
+2. Passport: a renewed Australian passport has a new number.
+3. Fines: labour, traffic, municipality and tax.
+4. Staff: expired permits must be renewed or cancelled.
+5. Activities: did you start selling goods although the licence covers advice only?
+## The long January
+Accountants, notaries and government offices in Australia slow down from mid-December until the end of January. If your renewal needs an authenticated resolution, for example for a new manager, have it ready by November.
+Companies that are no longer needed should be closed while the licence is still valid. Cancelling later means fines first and closure second. If you want to grow instead, look at [adding activities](/services/det-services/australia/).
+Q: Can I align the Dubai year with 30 June?
+R: The financial year is set in the company documents. A change is possible under conditions, and should be agreed with your tax advisers.
+Q: Can I pay the fees from Australia?
+R: Often by card or transfer. Banks may query a payment to a foreign authority, so inform them beforehand.
+Q: Is a reminder sent to Australia?
+R: Do not count on it. Messages go to the phone and email on file, which should be ones you still read.
+Q: Does late renewal affect my own visa?
+R: It can. An investor or manager visa rests on the company, and an expired licence blocks its renewal.
+S: det tax
+
+=== det-services
+D: Choosing DET activities for Australian businesses in Dubai: trades, fitness, cafes, agribusiness and consulting, plus tickets and titles that change here.
+E: A white card, a trade certificate and a good name open sites in Australia. A Dubai licence works by activity and class.
+A: DET grants mainland licences for defined activities. For Australians we match trades, services or products to the list, check classification and second approvals, reserve a trade name and submit the application or change.
+K: Trades are licensed through a company, not a sole trader ticket | Gym, pool and outdoor training have separate permits | Coffee roasting is not the same as a cafe | Slang in names is checked closely
+B: Authority=DET, Dubai || Often requested=Fit-out, fitness, cafe, agribusiness, consulting || Not transferable=State trade licences
+## Tradies and builders
+An electrician or plumber from Queensland cannot hang out a shingle here. The work is done by companies with a contracting activity and the right class, and technicians are employed with permits. As an owner you need qualified staff, a workshop or office and, for electrical and water work, registration with the utility. If you want to supervise rather than install, project management or consultancy is another activity.
+## Fitness, swimming and the beach
+Personal training in a gym, group classes in a park and swimming lessons look like one job, but involve different permissions: the licence, the sports council, and the owner of the place. Coaches need recognised certificates and first aid. Whoever teaches children is checked more closely.
+## Cafes and roasters
+Australian coffee has a good name in Dubai. A cafe activity covers serving. Roasting, packing beans for sale and supplying other cafes are extra, and roasting needs suitable premises. The kitchen side is on the [municipality page](/services/dubai-municipality-approvals/australia/).
+## Names
+Irony does not translate. A name that is cheeky in Sydney can be refused as offensive or as a reference to alcohol. Offer three options, one of them neutral.
+Q: Can I work as a sole trader?
+R: There are freelance permits and one-person licences for certain professions. They limit staff and type of work.
+Q: Is my RTO registration valid in Dubai?
+R: No. Training is supervised locally. Your registration is useful as a reference.
+Q: Can I sell livestock or meat with a general licence?
+R: No. Animal products need a food trading activity, and live animals have federal requirements.
+Q: Can I add an activity after three months?
+R: Yes, by amendment, if lease and approvals fit.
+S: det dm
+
+=== visa-processing
+D: UAE residence for Australians: degree authentication by DFAT, police checks, fly-in fly-out rosters, visas for company owners and lawful start dates.
+E: Fly-in fly-out is a way of life in Western Australia. In the UAE each roster still needs the correct permit.
+A: Australians can live in Dubai on employment, company-owner or other residence categories. We prepare the application and guide the medical and Emirates ID. Degrees go through a notary public, DFAT and the UAE Embassy in Canberra. Decisions are made by the UAE authorities.
+K: Notary public, not a JP, for UAE documents | An AFP check is a federal document | Rosters abroad need care with the six-month rule | Do not start before the permit
+B: Degree=Notary public or university, DFAT, UAE Embassy in Canberra || Employment=MOHRE work permit || Residence=GDRFA Dubai
+## A JP stamp will not travel
+In Australia a justice of the peace certifies copies for free at the library, and most offices are content. DFAT must be able to verify the signature, and for this you use a notary public, who is normally an experienced lawyer. Some universities verify awards directly. Ask which form DFAT accepts for your graduation year.
+Australian guidance is clear that the UAE is not in the Apostille Convention, so documents must be authenticated and then attested.
+## Fly-in fly-out and regional roles
+Suppose an engineer works four weeks in Abu Dhabi or on a project offshore and four weeks at home in Bunbury. She needs a work permit and residence, not a series of visits. The absences are usually short enough to keep the residence. Tax is another matter: with home and family in Australia, she most likely remains an Australian resident for tax.
+## Working holiday thinking
+There is no working holiday visa for the UAE. Unpaid trials in a bar, coaching for cash or helping at an event count as work. The fine can hit you as well as the company. After approval, continue with the [medical and Emirates ID](/services/emirates-id-medical-fitness/australia/).
+Q: Can my employer hire me while I am still in Sydney?
+R: Yes. The offer, permit and entry permit can be processed before you fly.
+Q: Which police check do I need?
+R: For most foreign uses the Australian Federal Police certificate. Ask the employer about the code or purpose to state.
+Q: Does HELP debt matter?
+R: Not to the UAE. Australia requires overseas debtors to register and report income, so keep that in mind.
+Q: Can my dual-national partner enter on another passport?
+R: Yes, but the whole file should run on one passport. Decide which one before the entry permit.
+S: mohre gdrfa smartraveller mofacanberra
+
+=== emirates-id-medical-fitness
+D: Emirates ID and medical test for Australians in Dubai: appointment, results, Medicare card, driving licence swap, UAE Pass versus myGov and tips.
+E: Think of the Emirates ID as driver licence, Medicare card and myGov login in one piece of plastic.
+A: Australians receive the Emirates ID after an approved residence application, a medical fitness test in the UAE and biometrics. A health check from Australia is not accepted. We arrange the steps, check the spelling and follow the card until delivery.
+K: Blood test and chest X-ray, nothing athletic | An Australian licence can normally be exchanged | A UAE number is needed for login codes | Card data must match the passport exactly
+B: You need=Passport, approved application, UAE mobile number || You get=Digital ID and card || Leads to=Bank, lease, licence, UAE Pass
+## The appointment
+You register, wait for your number, give blood and stand still for an image. Dress simply and leave jewellery at home. The result goes into the government system. If the centre wants a repeat, it is most often because of an unclear X-ray. Old chest infections, surfer's ribs or childhood tuberculosis exposure are easier to explain with previous images.
+## myGov, but different
+UAE Pass is the digital identity that opens government services and signs documents. It is linked to your face, phone and Emirates ID. Register as soon as your ID number is active. Do not use an Australian SIM for it, since codes may not arrive and you will lose the account when you cancel the number.
+## Driving
+Holders of a full Australian licence can generally exchange it with an eye test, without lessons. Provisional licences and motorcycle classes should be checked individually. Drive on the right, literally: many Australians need a week to stop reaching for the wiper instead of the indicator. Visitors may use a hire car with their licence and permit, but as a resident you need the local one.
+Family members follow after the sponsor's card: see [family files](/services/family-visit-visa-documentation/australia/).
+Q: Do I need vaccinations for residence?
+R: Normally not as an adult. Schools ask for children's immunisation statements.
+Q: Can I do the medical during a stopover?
+R: Only if your entry permit is active and biometrics can follow. A few days are safer.
+Q: My name has an apostrophe, like O'Brien. Is it a problem?
+R: Systems often drop it. We make sure it is dropped the same way everywhere.
+Q: What if I move house?
+R: Update your address details with the authorities, bank and insurer. The card itself usually stays valid.
+S: icp dha rta
+
+=== family-visit-visa-documentation
+D: Bringing your family from Australia to Dubai: state birth and marriage certificates, de facto couples, school years, parents' visits and pet transport.
+E: The school year in Australia starts in January, in many Dubai schools in August. Paperwork is only half of a family move.
+A: Residents can sponsor a spouse and children with certificates from the Australian state registry, authenticated by DFAT and attested by the UAE Embassy in Canberra. A de facto relationship does not count as marriage. We check, translate and file.
+K: Registry certificate, not the commemorative one | De facto partners need their own residence or a marriage | Plan the change of school year | Parents usually come on a visit
+B: Certificates from=Births, Deaths and Marriages of the state || Route=DFAT, UAE Embassy in Canberra, UAE MOFA || Income guide=AED 4,000, or AED 3,000 with housing
+## Which certificate?
+Celebrants hand out a pretty document on the wedding day. It proves nothing here. Order the standard certificate from the registry of the state where you married. For children take the full birth certificate, not an extract. If your marriage took place in Bali or Fiji, the paper from that country is needed, with that country's route.
+## De facto families
+Australia treats long-term couples almost like spouses. UAE sponsorship asks for a marriage certificate. Partners who do not wish to marry usually take separate visas, for example two jobs, or a job and a company. The children can be sponsored by one parent, with the documents and consent required at the time.
+## School calendar and grade
+A child who finishes Year 4 in December in Hobart would join in the middle of a school year in Dubai. There are schools with an Australian or southern calendar, but few. Others place the child half a year up or down after an assessment. Ask for reports, NAPLAN results and any support plan before you leave.
+## Pets
+Dogs and cats need microchip, vaccinations, an import permit and an approved flight. Returning to Australia is far harder: quarantine rules demand months of preparation. Think about the way back before you bring the dog.
+Insurance is part of the family file; see [health cover](/services/corporate-medical-insurance-processing/australia/).
+Q: Can my mother live with us permanently?
+R: Parent sponsorship is possible but has higher income conditions and annual renewal. Many families choose long visits.
+Q: Can I sponsor my wife if I am self-employed?
+R: Yes, with residence as partner or investor and proof of income as required.
+Q: What if one parent stays in Australia?
+R: Bring a notarised consent for the child's residence and, after separation, the court orders.
+Q: Are stepchildren included?
+R: Under conditions, with consent of the biological parent and proof of the relationship.
+S: gdrfa ugov smartraveller
+
+=== document-clearing
+D: DFAT authentication for the UAE: the order of stamps for Australian degrees, certificates and company papers, with the embassy in Canberra explained.
+E: DFAT offers two products over the same counter. For the UAE you need the one that is not called apostille.
+A: Australian guidance says apostilles are not recognised in the UAE. The document is authenticated by DFAT, attested by the UAE Embassy in Canberra and confirmed by the UAE Ministry of Foreign Affairs. Copies and private papers first go to a notary public. We check the document before you pay.
+K: Tick "authentication" on the DFAT form | JP certification is not suitable | One stamped bundle may cover several pages, not several topics | Arabic translation in the UAE at the end
+B: Step 1=Notary public or issuing registry || Step 2=DFAT authentication || Step 3=UAE Embassy, Canberra || Step 4=UAE Ministry of Foreign Affairs
+## Documents that DFAT can read directly
+State registries, courts, the Federal Police and some universities have signatures on file. These originals can go to DFAT without a notary. Everything private, such as employment references, resolutions, copies of passports, and many diplomas, needs a notary public. Ask the notary to bind the certificate to the document so that nobody can separate it.
+## Trade documents under the CEPA
+Since the trade agreement came into force, exporters handle proof of origin in the form the agreement allows. That is a customs matter and does not follow the DFAT route for diplomas. Health certificates for meat, dairy and plants come from the agriculture department. If your buyer in Dubai says "embassy attestation" for an invoice, ask for the reason; the UAE uses an electronic system for many commercial papers.
+## Digital attestation in Canberra
+The UAE Embassy describes a digital workflow with quick completion for eligible documents. It requires a UAE Pass login, which newcomers may not have yet. A relative or employer in the UAE can sometimes apply for you.
+Declarations and resolutions to be signed first are covered under [notary services](/services/notary-public-legal-attestations/australia/).
+Q: I live in Perth. Do I have to go to Canberra?
+R: No. DFAT has offices in state capitals and accepts post. The embassy stage is by post, courier or online, as the embassy instructs.
+Q: Is an electronic certificate from the registry accepted?
+R: Ask DFAT whether it can authenticate it in digital form. A paper certificate is safer.
+Q: How old may a birth certificate be?
+R: The facts do not expire, but very old formats can lack a verifiable signature. Order a new one.
+Q: My degree is from New Zealand. Can DFAT handle it?
+R: No. It goes through the New Zealand authorities and the UAE mission responsible there.
+S: smartraveller mofacanberra mofa
+
+=== notary-public-legal-attestations
+D: Notary help for Australians in Dubai: property settlements, statutory declarations, VOI checks, consular witnessing and Arabic documents for the UAE.
+E: "Any authorised witness" on an Australian form is a short phrase with a long list behind it. Abroad, most of that list is missing.
+A: Documents for Dubai are notarised in Arabic by a UAE notary. Papers for Australia, such as declarations, transfers and identity checks, need the witness named in the form. An Australian mission or a notary may be suitable. We read the form, find the right witness and prepare the appointment.
+K: Read the witness list on the form first | Identity checks for property are a separate service | A UAE notary writes in Arabic | Missions charge fees and work by appointment
+B: Australian forms=As the bank, conveyancer or agency instructs || UAE documents=Dubai Courts or private notary || Typical case=Selling or refinancing a house from Dubai
+## Property settlement from abroad
+Your conveyancer in Geelong needs a verification of identity, a client authorisation and perhaps a mortgage discharge. Banks want the identity check in a certain format, sometimes only through a listed provider or an Australian consulate. Forward the letter, not just the form. Settlement dates are difficult to move, and the penalty interest is yours.
+Foreign residents who sell property should also ask about capital gains withholding and the clearance procedure. This is a tax question for home.
+## Statutory declarations
+A Commonwealth statutory declaration can be made before certain persons, and digital options exist for people with Australian identity services. State declarations have their own rules. It is worth asking whether the recipient would accept the digital version before you take half a day off.
+## Papers for use here
+A guarantee for a relative's rent, a settlement with a contractor, authority for a company employee: the Dubai notary wants an Arabic text, clear identity and proof of authority. You may ask questions, and you should. "No worries" is not a legal term in Arabic.
+To authorise someone while you are in Australia, see [power of attorney](/services/online-poa-drafting-attestation/australia/).
+Q: Can my Australian boss in Dubai witness my form?
+R: Only if his profession and registration are on the list for that form. Being Australian is not enough.
+Q: Will a UAE notary certify my Australian passport?
+R: Certification of foreign passports is limited. Australian missions offer services for this.
+Q: Can I sign an enduring power for my parents' care here?
+R: Such forms follow state law and need special witnesses. Ask a solicitor in that state before you sign abroad.
+Q: Do signed UAE papers go back through DFAT?
+R: No. UAE documents for Australia are confirmed here first, then by the route the Australian recipient requires.
+S: courts australiauae
+
+=== online-poa-drafting-attestation
+D: Power of attorney from Australia for Dubai: general, enduring and specific powers, off-plan handovers, vehicles, company set-up and signing by video.
+E: You land in Dubai twice a year, and the developer wants you on a Tuesday. A specific power of attorney closes the gap.
+A: For Dubai matters, use a specific power of attorney in Arabic and English. Sign it by video with a UAE notary if possible, or before a notary public in Australia with DFAT authentication and the UAE Embassy in Canberra. Enduring powers under state law are not made for this.
+K: Specific beats general | Enduring powers belong to state law | The witness in Australia must be a notary public | Say who may receive money
+B: Video=UAE notary, identity verification || Paper=Notary public, DFAT, UAE Embassy in Canberra, MOFA || Common uses=Handover, resale, car sale, company registration
+## A few real-life tasks and the wording they need
+**You left your car behind.** The attorney sells the vehicle with plate and chassis number, settles fines and loan, and receives the price into your account.
+**You bought off the plan.** The attorney attends inspection, lists defects, accepts or refuses handover and registers the unit.
+**You are opening a branch.** The Pty Ltd authorises a named person to sign the application, lease and memorandum for that company only.
+**You were ill or on a remote site.** A colleague may deal with a bank, if the bank agrees to its own form. Ask the bank first.
+## Three mistakes made in Australia
+1. A will-kit form from the post office, signed by two neighbours.
+2. A JP as witness, whose signature DFAT cannot use for this purpose.
+3. An apostille, because the notary issues it for most countries.
+## After signing
+Send us a scan at once. We compare it with the draft before it goes to Canberra, because a typing error costs weeks after that point. Fees and times at the embassy change; ask for them on the day. For company powers, check the [memorandum](/services/moa-drafting-amendments/australia/) as well.
+Q: Can two siblings give one power for an inherited flat?
+R: Yes, if both sign and are identified, and the inheritance has already been recognised here.
+Q: Does the attorney need to be a lawyer?
+R: Only for representation in court. For other tasks any trusted adult will do.
+Q: How long is it valid?
+R: Set an end date. Offices may refuse powers that look old, even without an expiry.
+Q: Can I sign on arrival at the airport?
+R: No, but private notaries offer flexible hours. Send the draft before you board.
+S: courts mofacanberra smartraveller
+
+=== legal-typing-form-drafting
+D: Letters and government forms for Australians in Dubai, typed in Arabic and English: plain wording, correct addresses, tenancy notices and name checks.
+E: Plain English is an Australian virtue. A Dubai form asks for formal phrases. We combine the two.
+A: We type UAE forms and draft no-objection letters, notices, declarations and simple contracts in Arabic and English for Australian residents and businesses. We check the facts against your papers. Legal disputes belong with a licensed lawyer.
+K: State names are written out: WA is also Washington | Say "United Arab Emirates dirham", not "dollars" | Nicknames do not belong in forms | You approve the English before the Arabic is final
+B: Typical orders=NOC, employment letter, tenancy notice, undertaking || Working language=English with you, Arabic with the authority || Not offered=Legal opinions
+## Things that need translating, although both sides speak English
+"Fortnightly pay" is unknown here; salaries are stated per month. "Superannuation" should become "pension contributions in Australia", if it matters at all. "Rego" is vehicle registration, "bond" is the security deposit. A Dubai clerk who sees AUD and "$" in one letter will ask which dollar is meant.
+Your middle name also has a role. The passport has it, the job offer often does not. We choose one version and use it on all forms.
+## No-objection letters
+The letter must come from the person entitled to object: landlord, developer, employer or sponsor. It names the applicant, the exact act and the authority. We prepare the text, and they check, sign and stamp. For a pergola or pool in a villa community, the developer's own form is often needed.
+## Complaints and explanations
+If a fine seems wrong, write facts: date, place, reference, evidence, request. Anger, humour and threats of social media do harm; public accusations can even break the law here. We keep the draft factual and translate it with care.
+Forms for residence services are submitted at a centre or online, see [Amer and Tasheel](/services/amer-tasheel-tadbeer-services/australia/).
+Q: Can you write a rental contract?
+R: Residential and commercial leases use the official form with addenda. We type the addendum that both sides agree on.
+Q: Is an email signature good enough?
+R: Not for authorities. They expect UAE Pass or a hand signature, and a stamp from companies.
+Q: Can you help with an Australian tax form?
+R: No. We can supply a factual letter, for example about your lease or employment, for your accountant.
+Q: What if the Arabic and the English differ?
+R: Arabic normally prevails before UAE offices, so we compare both line by line. You can have a second translator check it.
+S: ugov dld
+
+=== pro-services
+D: PRO services for Australian companies in Dubai: who files what, safety and labour duties, monthly status notes, clear fees and handover from old agents.
+E: You know what a migration agent and a company secretary do. A PRO does a bit of both, with a folder and a car.
+A: Our PRO service files licences, permits, residence applications, renewals and attestations for Australian-owned companies in Dubai. You authorise us in writing, approve costs and receive official receipts. Legal and HR decisions stay with you.
+K: Safety duties do not end with the visa | Midday work breaks apply to outdoor staff in summer | Fees are split into official and service parts | Old agents must hand over logins
+B: Handles=Licence, establishment card, permits, municipality, MOFA || Reports=Short monthly note with deadlines || Reach=Shared hours each Australian afternoon
+## What to expect in a normal month
+Week one: check expiries for the next ninety days. Week two: collect documents and approvals. Week three: file and pay. Week four: deliver cards and permits, and send the note. Urgent matters jump the queue, but the aim is to have few of them.
+## Site-based businesses
+Many Australian firms here work in mining services, construction or events. For them the permit is just one item. Outdoor work is stopped around midday in the summer months under a yearly rule. Workers need suitable housing, transport and injury cover. Site access passes require valid residence and sometimes extra training. We track papers; your safety manager runs the site.
+## Changing provider
+Ask your former agent for: the login owner of each portal, original licence and lease, list of applications in progress, passports or cards held, unpaid vouchers. If he does not answer, the authorities can often restore access to the company itself. Do this before the next renewal, not in the same week.
+Australian law on foreign bribery applies to your agents too. Official receipts protect both of us. Staff visas in detail: [visa page](/services/visa-processing/australia/).
+Q: Can a PRO sign for the manager?
+R: Submit, yes. Sign legal commitments, no, unless a power of attorney says so.
+Q: Can you arrange labour hire?
+R: No. Supplying workers is a licensed activity. We process permits for your own employees.
+Q: Who tells us about new rules?
+R: We pass on changes that affect your files. For legal interpretation use a lawyer.
+Q: Do you visit Abu Dhabi as well?
+R: Some federal steps are the same everywhere, others are local. Tell us where your sites are, and we clarify the scope.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel or Tadbeer? A quick guide for Australians in Dubai with examples: visit extensions, cafe staff, nannies, cancellations and overstays.
+E: If Service NSW is your benchmark, Dubai will not disappoint. You just need the right shopfront.
+A: Go to Amer for visas and residence, Tasheel for company work permits and Tadbeer for household staff. We tell Australian residents which service name applies, check the papers and can submit most applications for you.
+K: Visitors who want to stay longer: Amer | Cafe or gym staff: Tasheel | Live-in help: Tadbeer | An overstay costs money for every day
+B: Amer=People and visas || Tasheel=Employers and permits || Tadbeer=Homes and domestic workers
+## Examples from everyday life
+Your brother has been surfing the couch for a month and wants to stay another. Amer, before his permitted stay runs out.
+You hire a barista who already lives in Dubai with another employer. Tasheel, with a transfer or part-time permit; a trial shift without one is illegal work.
+You want a nanny three afternoons a week. That is not a Tadbeer sponsorship but a booking with a licensed company.
+Your housemate's company closed and his visa was cancelled. He should check the grace period in the official app the same day.
+## What au pairs and backpackers should know
+Neither category exists here. A young Australian who lives with a family, minds the children and gets pocket money needs a lawful status for work. The host family is at risk as well.
+## Make one trip, not three
+Check the service on the official website, note the exact title and list. Have files as PDF on your phone and originals in a folder. Dress neatly; thongs, in either sense, are not ideal. If your form is not ready, prepare it through [legal typing](/services/legal-typing-form-drafting/australia/).
+Q: Are centres open on Saturday?
+R: Many are, with shorter hours. In Ramadan times change.
+Q: Can I extend a visit online?
+R: Often yes, through the official channel or an authorised centre. Apply several days before the end.
+Q: My employee left without notice. Which centre?
+R: Tasheel or the ministry's digital service. Report correctly and in time, since false absence reports have consequences.
+Q: Who issues my health insurance?
+R: None of the three. An insurer does, and the certificate is attached to the residence file.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Medical insurance in Dubai for Australians: Medicare gaps, suspending private cover, employer duties, risky sports, pregnancy and visiting parents.
+E: Medicare stops at the border, and private hospital cover at home does not follow you. What replaces them in Dubai.
+A: Every Dubai resident needs approved health cover. Employers insure staff, sponsors insure dependants. Australia and the UAE have no reciprocal health arrangement that would help you. We compare plans for Australian companies and families and connect the certificate to the visa.
+K: Medicare eligibility changes when you live abroad | Ask your fund about suspension instead of cancelling | Diving and motocross may be excluded | Declare past injuries
+B: Employer=Covers each employee || Sponsor=Covers spouse, children, domestic staff || At home=Fund suspension and loading rules to check
+## Before you leave Australia
+Tell Medicare and your private fund. Some funds allow you to suspend a policy during a long absence, which can protect you from new waiting periods and age-based loading when you come home. If you cancel instead, get written confirmation of what happens later. Collect reports for old knee surgery, skin checks and allergies. Insurers in Dubai ask, and skin cancer history matters.
+## Choosing a plan here
+Bulk billing has a cousin in "direct billing": the clinic charges the insurer and you pay a share. Compare the share, the hospital list, outpatient limits, physiotherapy sessions and cover during visits to Australia. A plan that includes home visits costs more, but emergency cover alone will not pay for a planned operation in Brisbane.
+Active people should read the exclusions. Scuba, kite surfing, desert driving and club rugby are treated differently by every insurer.
+## For employers
+Offer letters should state the plan name, who is covered and from which day. Workers cannot be asked to pay the employer's mandatory part. For staff who fly in and out, check that care is available at both ends. The plan is needed before [residence](/services/visa-processing/australia/) is completed.
+Q: Is ambulance transport covered?
+R: Emergencies are part of normal plans. Read the notification rule, so the claim is not reduced.
+Q: Can I use my Australian prescription for ADHD medicine?
+R: Such medicines are controlled. Apply for the permit before travelling, and see a local specialist for further treatment.
+Q: Are newborns covered automatically?
+R: Usually for a short time through the mother's plan. Register the baby quickly.
+Q: Do parents on holiday need a certificate?
+R: They need travel insurance that accepts their age and conditions. A visit visa may include basic cover only.
+S: dha servicesaustralia
+
+=== dubai-municipality-approvals
+D: Australian food, skincare and cafes in Dubai: TGA listings, halal meat, honey, sunscreen claims, origin papers under CEPA and kitchen approvals.
+E: Clean, green and halal-certified: Australian products have good cards. The registration in Dubai still has to be played.
+A: Australian food, cosmetics and supplements need registration or assessment in Dubai before sale, and cafes need approved premises. A TGA listing or an Australian certificate helps with evidence but does not replace it. We check products and layouts and file the applications.
+K: Sunscreen can be cosmetic or medicine, depending on claims | Meat needs halal and health certificates | Manuka and honey claims are tested | Duty relief is separate from product approval
+B: Skincare and supplements=Montaji route || Meat, dairy, honey=Import control with certificates || Cafes=Layout, inspection, trained food handlers
+## Product notes
+**Sunscreen.** In Australia it is often a therapeutic good with an SPF test. Here the category depends on wording and formula. Keep the test report at hand, and avoid "prevents skin cancer".
+**Emu oil, lanolin, collagen.** Animal ingredients need a declared source. Pig-derived collagen creates a problem that no label can fix quietly.
+**Vegemite-style spreads, muesli, macadamias.** Allergens, vitamins added and yeast extracts from breweries are the points to check.
+**Chilled lamb and beef.** Every consignment needs a health certificate and halal slaughter by an approved body.
+**Wine and beer.** Not a municipality registration of the usual kind. Import and sale are reserved for specially licensed companies.
+## Using the trade agreement properly
+Lower duty requires Australian origin and proof in the right form. A cream blended in Victoria from imported ingredients may fail the origin rule. Work this out before you quote prices to a supermarket. Product approval runs in parallel and takes no notice of the duty rate.
+## The Melbourne-style cafe
+Open kitchen, all-day brunch, timber and plants. The inspector sees raw eggs, exposed wood and soil next to food. All three can be solved in the drawing, but not after opening. Fit-out plans go with the [licence activity](/services/det-services/australia/).
+Q: Can I sell at a weekend market first?
+R: Markets have organisers' permits, and your products must be allowed. Home-cooked food needs a licence of its own.
+Q: Is "cruelty-free" allowed on the label?
+R: Claims must be true and provable. Religious and health claims are checked most strictly.
+Q: Who can be the importer?
+R: A UAE company with the right activity. An Australian exporter cannot register alone.
+Q: Do kangaroo products have a chance?
+R: Meat from unusual species raises species and halal questions. Ask first, ship later.
+S: dm dfatcepa moiat
+
+=== official-government-approvals-clearances
+D: Sector approvals in Dubai for Australian ventures: training colleges, swim schools, clinics, agritech, drones, sport events and marine activities listed.
+E: Swim school, vineyard tour, drone mapping. Some ideas fit easily into Dubai rules, others only in part.
+A: Many Australian businesses need a second approval in Dubai: KHDA for training, the health authority for clinics, the sports council for coaching, maritime and aviation bodies for boats and drones. We identify the authority, collect papers and arrange the sequence.
+K: Water and children mean strict checks | Biosecurity rules exist here too | Coaching certificates should be attested | Event permits have lead times
+B: Training=KHDA || Coaching and sport=Dubai Sports Council || Boats=Dubai's maritime authority || Farming technology=Municipality and federal ministry
+## Water, sport and recreation
+A swim school needs a suitable pool, qualified instructors, lifeguards and a permit for the activity. Charter boats and dive trips need vessel registration, crew licences and insurance. For a triathlon or touch football carnival, police, ambulance, roads and the venue all have a say, and the application is made by a licensed organiser. Start months ahead.
+## Agribusiness and environment
+Greenhouse systems, irrigation, animal feed and seeds touch several authorities. Seeds and soil need plant health papers. Biological products are tested. Water discharge has limits. A pilot at a farm in another emirate is governed by that emirate as well as federal law.
+## Health and allied health
+Registration with AHPRA is respected, and it still has to be verified at source. Physiotherapists, psychologists and dentists apply for a professional licence and work in a licensed facility. Counselling outside this frame is risky.
+## Order of steps
+Describe the project on one page, ask the authority, check the site, then sign the lease. The product side is explained under [municipality approvals](/services/dubai-municipality-approvals/australia/).
+Q: Does a working-with-children check count?
+R: It helps, but local employers and authorities ask for their own police documents and policies.
+Q: Can I film my surf brand on the beach?
+R: Commercial filming needs a permit, also for social media. Drones need another.
+Q: Is a wine-tasting event possible?
+R: Only at licensed venues and through companies allowed to serve alcohol. It is not a permit you add to a normal licence.
+Q: Who approves school camps?
+R: The education authority and the school, plus the site's own permits.
+S: khda dha dm
+
+=== virtual-office-ejari-registration
+D: Virtual office and Ejari for Australian founders in Dubai: what a serviced address covers, desk or workshop, deposits, ATO questions and renewal steps.
+E: Your registered office in Australia may be the accountant's front door. A Dubai licence wants a lease with your company's name on it.
+A: Australian consultants and small firms can usually start with a registered desk; trades, cafes and importers need real premises. We examine whether the lease can be registered in Ejari, supports your licence and visas and fits the way you will work.
+K: Address service and lease are not the same product | Workshops and storage need the right zoning | Deposit terms should be in writing | Real use of the office supports your tax story
+B: Desk=Consulting, design, sourcing, software || Workshop or shop=Trades, cafe, retail, storage || Registration=Ejari, or the free zone's lease system
+## A quick test
+Answer three questions. Will customers visit? Will you store anything larger than a suitcase? Will more than two people work at the same time? Three times no: a desk is fine. One yes: consider a small office. The storage question always wins, as goods in an office tower breach the lease and fire rules.
+## Contract points Australians miss
+- Rent is quoted per year, not per week.
+- VAT and service charges are often added later.
+- Early exit usually costs two or three months, or is excluded.
+- The deposit comes back after an inspection and after Ejari is cancelled.
+- Your name on the door may cost extra.
+## The presence question
+If your adviser says that management must take place in Dubai, a desk that you never use is a weak argument. Meetings held here, a resident manager, local phone and files are better. On the other hand, if you live in Australia and want to stay taxed there, a simple desk is no problem at all. Be honest about which case is yours.
+At renewal, lease and [licence](/services/trade-license/australia/) should be extended together.
+Q: Can I use my villa in Jumeirah as an office?
+R: Only with the permits for a home business and consent of the owner. A normal company needs commercial premises.
+Q: How soon can Ejari be registered?
+R: Often within days once contract, ID, title documents and licence approval are complete.
+Q: Do I get mail from Australia there?
+R: Dubai has no home delivery like Australia Post. Use the P.O. box or courier address of the centre.
+Q: Can a food truck use a desk lease?
+R: It needs a base kitchen or approved parking and further permits, so a desk alone will not do.
+S: dld det ato

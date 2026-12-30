@@ -1,0 +1,408 @@
+=== company-formation
+D: Start a company in Dubai from the Netherlands: KvK extract, B.V. as shareholder, box 2 on emigration, treaty, substance and simple first steps.
+E: Dutch founders like a clear overview: what is needed, what does it cost, who does what. Then they discover the Belastingdienst wants to join the conversation.
+A: Dutch citizens can fully own most Dubai companies. A B.V. can be shareholder with a legalised KvK extract, articles and resolution. If you own at least five percent of a company and emigrate, a protective assessment in box 2 is normally imposed, so speak to a tax adviser first.
+K: The licence takes less planning than the emigration | A protective assessment is not always immediate payment | Netherlands and UAE have a tax treaty | A director in Utrecht can make the Dubai company Dutch-managed
+B: B.V. papers=KvK extract, articles, shareholder decision || Tax point=Substantial interest, box 2 || Time difference=2 hours in summer, 3 in winter
+## Eenmanszaak, B.V. or holding?
+**Eenmanszaak.** It ends or continues in the Netherlands; it cannot move. You form a new company here.
+**B.V. under a personal holding.** Which one should own Dubai? The holding is often logical, but its management and purpose matter.
+**Two partners with two holdings.** Four entities and one Dubai licence: draw the chart before the bank asks for it.
+## Three honest questions
+Will you live here? Will the work be done here? Will decisions be made here? Three times yes gives a simple story. Two times no means that you have a sales address in Dubai and tax in the Netherlands, which may still be good business.
+## What we ask in the first call
+Activity, owners, customers, staff, goods, timing. After that you receive a list with official steps and costs per authority. We do not present a "package from" price that doubles later. Dutch papers: [legalisation page](/services/document-clearing/netherlands/).
+Q: Can I use my BSN?
+R: Only as Dutch tax number on certain forms. The UAE process uses your passport.
+Q: Is an extract from the KvK website sufficient?
+R: Use the certified extract suitable for foreign use. A normal PDF may not be legalised.
+Q: Do I need a notary as with a B.V.?
+R: Not in the same way. The memorandum follows UAE form. Dutch powers may need a Dutch notary.
+Q: Can I run the company part-time?
+R: Yes, but licence, lease and filings are full-time obligations.
+S: det belastingdienst tax
+
+=== moa-drafting-amendments
+D: Dubai MOA for Dutch shareholders: statuten and aandeelhoudersovereenkomst compared, joint authority, share plans, deadlock and signed amendments.
+E: Dutch partners discuss everything openly. Excellent. Now put the result in Arabic.
+A: The memorandum sets ownership, capital, management and profit of the Dubai company. We translate the agreements of Dutch shareholders into a bilingual text accepted here and mark points that need a separate contract. Changes are made by formal amendment.
+K: "Gezamenlijk bevoegd" must be spelled out | STAK certificates have no direct place in the register | A deadlock clause saves friendships | Every change goes to bank and authority
+B: Dutch documents=Statuten, shareholders' agreement, KvK extract || UAE document=Memorandum, Arabic prevailing || Update=Amendment, licence, beneficial owner data
+## STAK and certificates
+A foundation may hold shares and issue depositary receipts to staff or children. The Dubai register will show the foundation, and the authority wants to know who controls it. Prepare articles of the foundation, board and beneficial owners. If the structure cannot be explained in half a page, place it above a Dutch holding.
+## Fifty-fifty
+Two friends, equal shares, equal salary. It works until the first big investment. Add an escalation: one week to discuss, a named adviser, then a rule for buying out. Polder until agreement is a fine tradition; the landlord wants the rent on the first.
+## Mandates
+The KvK shows whether a director signs alone or jointly. In Dubai we put it into sentences and add limits in dirhams. Give the local manager enough to run a normal month, no more. The [power of attorney](/services/online-poa-drafting-attestation/netherlands/) covers signatures from the Netherlands.
+Q: Can we copy the B.V. articles?
+R: No, but send them. They show what matters to you.
+Q: Are non-voting shares possible?
+R: Not in every company form. We check or propose another structure.
+Q: Can the B.V. have the right to appoint the manager?
+R: As shareholder it takes part in that decision. Additional rights must be written clearly.
+Q: Is a digital signature enough?
+R: Through the approved UAE process, yes in many cases. A European tool alone may not be accepted.
+S: det courts
+
+=== trade-license
+D: Renewing a Dubai trade licence from the Netherlands: checklist, lease, tax deadlines, KvK changes, fines and closing down without loose ends.
+E: Put it in the agenda. No, not in December. Two months before the date.
+A: Dutch owners usually renew a Dubai licence without coming over. We check lease, manager, fines, approvals and shareholder data, state the costs and submit after your approval. If the B.V. changed name, address or director, updated papers may be necessary.
+K: Renewal is a yes or no on several records at once | Corporate tax has its own deadline | A change at the KvK does not travel by itself | An unused company still has duties
+B: When=Generally each year || Start=About two months before expiry || Tax return=Nine months after the end of the financial year
+## Checklist
+1. Lease valid beyond the new date
+2. Manager's passport and residence valid
+3. Phone and email in the records are yours
+4. No open fines at authority, municipality, labour ministry
+5. Extra approvals still valid
+6. Shareholder data equal to KvK and passports
+7. Tax registration up to date
+Seven ticks and the renewal is an administrative act. Six ticks and it is a small project.
+## Costs without surprises
+You receive the official fees line by line and our fee separately. Rent and optional services are not hidden in one figure. If you want to save, look at the lease and the number of activities, not at the renewal date.
+## Stopping
+The Dutch way is to deregister at the KvK and move on. Here you cancel permits, lease, tax, and licence, and settle with staff. Keep the final certificate for the Belastingdienst. Another product instead? See [activities](/services/det-services/netherlands/).
+Q: Can I pay with iDEAL?
+R: No. Use a card or transfer that suits the voucher.
+Q: Is a winter shutdown a problem?
+R: Only if nobody answers codes or approvals. Appoint a replacement.
+Q: Do I get a reminder?
+R: Authorities send messages to the registered contact. We keep our own calendar for clients.
+Q: Can the licence be transferred to my B.V. at renewal?
+R: That is a change of shareholder and needs a memorandum amendment. Plan more time.
+S: det tax
+
+=== det-services
+D: DET activities for Dutch companies in Dubai: flowers, agritech, water, logistics, events, dance music and online shops, with permits explained.
+E: Tulips, greenhouses, dredgers and DJs. Dutch exports are varied, and so is the list of activities behind them.
+A: We compare your SBI code and actual work with the Dubai activity list, find out about approvals, reserve the name and submit licence or change. Agriculture, water, events and logistics often need another authority in addition to DET.
+K: SBI codes describe, DET activities permit | Fresh flowers need plant health papers | DJs and festivals need event permits | Consultancy is not installation
+B: Authority=DET || Dutch specialities=Horticulture, water, logistics, creative industry || Useful to bring=Offer, invoice and website
+## Look at the invoice
+An invoice tells more than a business plan. "Design greenhouse", "delivery of climate computer", "assembly", "training of growers", "maintenance contract": five lines, perhaps three activities. If assembly is done by a local contractor, your licence becomes simpler. If you do it yourself, engineers and approvals are needed.
+## Flowers and plants
+The Gulf buys Dutch flowers by air every day. Importers need the activity, cold storage and plant health certificates. A florist's shop is retail. An online bouquet service is retail with delivery. Seeds and fertiliser are regulated separately.
+## Festivals and music
+Booking agency, organiser, DJ school, sound rental: four different businesses. The organiser applies for the event; the artist needs permission to perform. A DJ who plays "just for friends" in a public venue also needs it.
+## Name
+Dutch words with "ij" or "oe" are hard to pronounce here. Test it with someone who does not speak Dutch. Products for shops continue with [municipality approvals](/services/dubai-municipality-approvals/netherlands/).
+Q: Can I sell CBD oil?
+R: No. Cannabis products are subject to very strict drug laws. Do not bring samples.
+Q: Is e-bike rental possible?
+R: Rental, vehicle type and location need approval of the transport authority.
+Q: Can a logistics firm start with a desk?
+R: Freight brokerage perhaps. Storage or transport needs suitable facilities and permits.
+Q: May we use "Holland" or "Dutch" in the name?
+R: Country references can be restricted. We test alternatives with the authority.
+S: det moiat
+
+=== visa-processing
+D: Move to Dubai from the Netherlands: BRP deregistration, DUO diploma legalisation, detachering, remote work, AOW questions and residence steps.
+E: Deregister, cancel, forward, insure, legalise. A Dutch emigration has more verbs than suitcases.
+A: Dutch nationals can obtain UAE residence through employment, own company, remote work or other routes. We prepare permit, entry, medical and Emirates ID. Diplomas are certified by DUO where applicable, legalised by the CDC in The Hague and attested by the UAE Embassy.
+K: Diplomas start at DUO | Deregister from the BRP when you leave for more than eight months in a year | AOW build-up may stop | Posted staff need local permission even on a Dutch payroll
+B: Diploma=DUO, CDC The Hague, UAE Embassy || Permit=MOHRE or relevant authority || Deregistration=Municipality, shortly before departure
+## Planning in weeks
+**Week 1:** job title or licence type, passport check.
+**Weeks 2 to 5:** diploma, certificates.
+**Weeks 4 to 7:** permit, entry.
+**Week 8:** move, medical, card.
+Overlap where possible, but do not terminate your home or job because a recruiter says "it is almost done". A permit has a number.
+## Detachering
+Dutch IT and engineering firms second people to clients. A client in Dubai is not a client in Eindhoven: labour supply is regulated and the person needs a permit connected to a UAE employer or special category. A business visitor may discuss the project, but should not sit in the team for three months.
+## What stops at home
+Health insurance ends or changes, AOW accrual can stop with residence, allowances must be cancelled at once to avoid repayment, and the tax return for the year of migration is a special form. Check voluntary AOW insurance within the deadline. Then go on to [Emirates ID](/services/emirates-id-medical-fitness/netherlands/).
+Q: Can I freelance as a zzp'er here?
+R: With the right permit or company. A KvK number does not permit work in Dubai.
+Q: Is an MBO diploma recognised?
+R: It can support technical and service roles. Translate the level.
+Q: Do I need a VOG?
+R: Some employers ask for one. Request it for the purpose abroad and ask about legalisation.
+Q: Can I keep my Dutch address?
+R: Registration should reflect reality. A letterbox at your parents' house can cause tax and administrative trouble.
+S: mohre gdrfa mofahague
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Dutch residents: tussenvoegsels, initials, medical appointment, driving licence exchange, UAE Pass versus DigiD and privacy points.
+E: Mr Van, Mr De and Mrs Van Der: three Dutch residents who never existed, except in a database.
+A: Dutch residents in Dubai take a medical test and give biometrics for the Emirates ID. We enter the surname including its prefix as printed in the passport's machine line and all given names in full. Tests done in the Netherlands are not accepted.
+K: "van der Berg" belongs entirely in the surname field | Roepnaam and initials are not official names | Two appointments, usually short | DigiD keeps working only if you maintain it
+B: Test=Blood and chest X-ray || Card=Identity, health, bank, lease || Driving=Dutch licence normally exchangeable after eye test
+## Johannes who is called Hans
+Your passport says Johannes Petrus Maria, your colleagues say Hans, your email says J.P.M. In the UAE you are Johannes Petrus Maria on the visa, card, bank and lease. Tell HR in the Netherlands to stop using Hans on official letters. Married names printed as "e/v" in a passport may confuse a system; show the page and let us check the application.
+## At the medical centre
+Efficient, polite, not much conversation. You cannot discuss whether the X-ray is necessary. If you are pregnant, tell them. If you want to know your cholesterol, visit a doctor at another time.
+## Digital life
+UAE Pass is used like DigiD and signature together. Before you give up your Dutch phone number, change verification for DigiD, bank and pension. Some Dutch services are difficult with a foreign address.
+## Bicycle people
+Exchange your driving licence and learn the speed cameras. Cycling is popular on special tracks, less so to the supermarket. Family is next: [family residence](/services/family-visit-visa-documentation/netherlands/).
+Q: How long does the card remain valid?
+R: In line with your residence. Set a reminder two months earlier.
+Q: Can I object to biometrics on privacy grounds?
+R: They are part of the process. Without them the card is not issued, apart from exempt groups.
+Q: Do I need to translate my driving licence?
+R: It may be requested. RTA's current list decides.
+Q: My surname was printed without "van". Is that serious?
+R: Yes, correct it before opening a bank account. Different names cause repeated checks.
+S: icp rta
+
+=== family-visit-visa-documentation
+D: Bring your family from the Netherlands: international extracts, registered partnership, samengesteld gezin, consent, schools and visa steps in Dubai.
+E: Geregistreerd partnerschap: practical in Haarlem, unknown at the sponsorship desk.
+A: Residents sponsor a spouse and children with marriage and birth extracts legalised by the CDC in The Hague and attested by the UAE Embassy. A registered partnership or cohabitation contract does not give spouse status. We check your family situation and prepare files.
+K: Partnership is not marriage here | International extract: ask if it is accepted for your case | Blended families need a map | Leerplicht ends only with proper deregistration
+B: Certificates=Municipality, CDC, UAE Embassy || Sponsor=Income guide AED 4,000 or AED 3,000 plus housing || Child travelling with one parent=Consent form
+## If you are not married
+Converting a registered partnership into marriage is possible in the Netherlands, or you marry before departure. Otherwise each partner needs an own residence, by work or company. Think about it before the sponsor signs the lease for the family home. Same-sex couples also normally use two independent files.
+## Samengesteld gezin
+Yours, mine, ours: draw it. For each child write parents, custody, passport and who agrees. A former partner's consent should be signed and, depending on use, legalised. Without it the school or immigration may stop the process, and Dutch law on child abduction is serious.
+## School
+Report cards, vaccination, the school's deregistration letter. Children who read well in Dutch may read English more slowly at first; ask about support. Several international schools have waiting lists. Dutch language lessons are offered by private or community initiatives, which helps with later return.
+The [insurance](/services/corporate-medical-insurance-processing/netherlands/) for each child must be active in time.
+Q: Can my mother visit for two months?
+R: Possibly, within the days allowed or with a longer visa. Check before booking.
+Q: Is a birth extract from the municipality enough without stamps?
+R: For the residence file normally not. It has to pass CDC and embassy.
+Q: Can my child keep kinderbijslag?
+R: Entitlement usually changes after emigration. Report the move to the SVB.
+Q: What about an au pair?
+R: The Dutch au pair model does not exist in the same form. Employment at home follows UAE rules.
+S: gdrfa mofahague ugov
+
+=== document-clearing
+D: Legalise Dutch documents for Dubai: DUO, court or KvK first, CDC in The Hague, UAE Embassy, no apostille, translations and sensible planning.
+E: Rijnstraat 8, The Hague. No appointment needed at the CDC, but bring the document that has already been to the right first desk.
+A: Dutch documents for the UAE are first certified by DUO, a court or another competent body where needed, then legalised by the Consular Service Centre in The Hague and attested by the UAE Embassy in The Hague. Its digital service can include the UAE foreign ministry step. An apostille is not used.
+K: Court apostille and court legalisation are different requests | Diplomas go to DUO | Some municipal extracts can go directly to the CDC | Check payment and originals for the embassy service
+B: Step 1=DUO, court, KvK or CIBG by document type || Step 2=CDC, Ministry of Foreign Affairs || Step 3=UAE Embassy, The Hague || Step 4=UAE Ministry of Foreign Affairs
+## First desk by document
+**Diploma and grade list:** DUO.
+**Notarial act, sworn translation:** court.
+**KvK extract:** certified extract, legalised according to KvK and court practice.
+**Medical certificate, pharmacy papers:** the health registration body, CIBG.
+**Birth, marriage, BRP extract:** municipality, then usually the CDC.
+**VOG:** as described by the issuing authority.
+If a clerk at the court hears "abroad" he may think of an apostille. Say "legalisatie voor de Verenigde Arabische Emiraten".
+## Translation
+Dutch is not read in Dubai. If your extract is multilingual or English, good. Otherwise ask whether the UAE side wants a sworn English translation from the Netherlands or an Arabic one made here. A sworn Dutch translator's signature is confirmed by the court.
+## Post or person?
+The CDC can handle walk-in requests, while embassy steps follow its digital instructions. Living in Dubai already? Authorise a relative and send originals by registered courier. For new declarations use [notary services](/services/notary-public-legal-attestations/netherlands/).
+Q: Can the Dutch embassy in Abu Dhabi do it?
+R: Dutch documents are normally legalised in the Netherlands. Look at the government's country page before travelling.
+Q: How long is a legalisation valid?
+R: The stamp has no general expiry, but receivers may want recent certificates.
+Q: Can you legalise a copy of my passport?
+R: Through a notary who certifies the copy, then the chain. Ask first if the receiver needs it.
+Q: Is every page stamped?
+R: Not necessarily. Pages must remain attached as issued.
+S: nlww mofahague mofa
+
+=== notary-public-legal-attestations
+D: Dutch notaris or Dubai notary? Mortgage and house powers, wills, legalised signatures, English drafts and undertakings for Dutch residents here.
+E: A Dutch notaris checks whether you understand the deed. A Dubai notary checks whether you signed it. Understanding is your homework.
+A: Dubai documents are notarised in Arabic, usually with English. For Dutch transactions, the notaris in the Netherlands tells you how your signature may be certified abroad, for example by a local notary with further steps or through a Dutch mission if available. We prepare the UAE side.
+K: Request the notaris's instruction in writing | Signature legalisation is not advice | Dutch banks have own forms | Never sign gaps in the text
+B: House sale in the Netherlands=Volmacht in the notaris's text || Paper for Dubai=UAE notary || Will=Check both countries
+## Selling a house in Breda
+The notaris sends a volmacht in Dutch and maybe English. Ask three things: who may certify my signature in Dubai, does it need legalisation, must the original arrive before transfer day? The last answer decides about courier and appointment. The mortgage lender may send another form for repayment, and it wants an equally careful signature.
+## A will for two countries
+Dutch wills are registered centrally, and a notaris will find them. Dubai does not search there. If you own property or an account here, take advice on a separate will limited to UAE assets. Make sure that the new will does not accidentally revoke the old one.
+## Undertakings here
+"I undertake to pay all costs arising from..." sounds harmless. Ask which costs, up to which amount, until when. We add limits if the other side agrees. If not, you at least know what you sign.
+Can't attend? Use a [volmacht for Dubai](/services/online-poa-drafting-attestation/netherlands/).
+Q: Can a UAE notary certify a Dutch document he cannot read?
+R: Often he needs Arabic or English. Bring a bilingual version accepted by your notaris.
+Q: Is online notarisation possible?
+R: For a number of UAE acts yes. For Dutch use ask the notaris whether he accepts it.
+Q: Do I need witnesses?
+R: Usually not for simple signatures. Some documents require them.
+Q: What if the draft contains a mistake?
+R: Do not correct it by hand. Have it retyped before the notary stamps it.
+S: courts nluae
+
+=== online-poa-drafting-attestation
+D: Volmacht for Dubai signed in the Netherlands: levenstestament limits, notaris, court and CDC route, online signing, property and company acts.
+E: A levenstestament is a wise document. In Dubai it is a wise document nobody has asked for.
+A: For acts in Dubai you need a specific power of attorney in Arabic and usually English. It can be signed online with a UAE notary or before a Dutch notaris, then through the court, CDC in The Hague and UAE Embassy. We draft it with named authority, asset, acts and end date.
+K: Specific beats general | Your attorney needs a valid ID and time | Money goes to you, not through him | Paper route: allow weeks
+B: Digital=UAE notary by video || Paper=Notaris, court, CDC, UAE Embassy || Frequent use=Handover, sale, licence, lease
+## A power that fits on one page
+*Who:* you and the attorney, with passport numbers. *What:* apartment 2107, tower and project, contract number. *May:* inspect, report defects, accept, pay from funds provided, receive keys. *May not:* sell, borrow, mortgage. *Until:* 30 September. *Language:* Arabic and English.
+Such a text is quickly understood by developer and notary. Four pages copied from the internet are not.
+## Which route?
+If your passport can be verified online, the digital route is attractive. If the receiving office insists on a paper, or the act is unusual, ask first. The paper route needs notaris, court, CDC and embassy, in that order. An apostille from the court sends you back to the start.
+## Business
+A holding authorises somebody to form a company. Check who may represent it according to the KvK, alone or together. Two directors, two signatures. Read the [memorandum](/services/moa-drafting-amendments/netherlands/) draft before you give power to sign it.
+Q: Can my partner in the Netherlands act for me in Dubai?
+R: He or she must be able to appear here or online as required. A person in Dubai is more practical.
+Q: Is a scan enough for the developer?
+R: For preparation yes. For handover or transfer an acceptable original or verifiable digital act is needed.
+Q: Can I withdraw it by email?
+R: Tell the attorney immediately, but complete a formal revocation as well.
+Q: Does the power cover later changes?
+R: Only if the text includes them. New unit or new act means new power.
+S: courts dld mofahague
+
+=== legal-typing-form-drafting
+D: Letters and forms for Dutch residents in Dubai: direct but polite, postcodes, commas, tenancy notices, NOCs and readable two-language agreements.
+E: Dutch directness saves time. In an Arabic letter it needs one friendly sentence before it.
+A: We fill in UAE forms and write letters, NOCs, undertakings and simple agreements in Arabic and English for Dutch clients. The text is short, exact and polite, and all data is compared with originals. Advice on law or tax comes from licensed professionals.
+K: Decimal comma to decimal point | Postcode after the street, without mystery | Surname prefix stays | One subject per letter
+B: Private=Lease, school, bank, car || Business=Authorisation, employment, supplier || Delivery=Draft first, final after approval
+## Direct and polite
+Dutch version: "This is unacceptable. Fix it before Friday." It is clear and may still slow things down. Better: "Thank you for your visit on Monday. The leak has not been repaired. Please arrange it by Friday, 4 June, as clause 8 of the lease provides." Same message, more cooperation. The Arabic text starts with a customary greeting.
+## Numbers and codes
+2.500,00 becomes 2,500.00. "3e etage" is third floor, and floors in Dubai may count from the ground or have G, P and M levels. IBAN from NL has 18 characters, a UAE IBAN 23. We count.
+## Agreements in simple language
+Short contracts are good, if the essential points are in them. Who, what, when, how much, what if not. For freelance work add ownership of the result. For partnership or property ask a lawyer. If the paper has to be certified, see [notary services](/services/notary-public-legal-attestations/netherlands/).
+Q: Can I write the draft myself?
+R: Please do. We check facts, adapt it to local practice and make the Arabic version.
+Q: Do you translate Dutch certificates?
+R: Certified translation is done by licensed translators. We can tell you which document needs it.
+Q: Is a digital form signed with DigiD valid?
+R: Not here. UAE Pass or handwritten signature is used.
+Q: How do I give notice for my flat?
+R: Follow the lease and the rules on period and form. We prepare the text and state the date.
+S: ugov dld
+
+=== pro-services
+D: PRO services in Dubai for Dutch companies: fixed scope, transparent fees, process overview, staff files and lean support without a local office manager.
+E: What do you do, what does it cost, and can we stop whenever we want? Three fair questions, and we answer them before we start.
+A: We take over government procedures for Dutch-owned companies in Dubai: licences, permits, residence, municipal and attestation matters. Scope, fees and authority are agreed in writing. You see status and receipts and keep the decisions.
+K: Written scope | Official fees at cost, with receipt | Monthly overview | Handover list when it ends
+B: Small firm=Tasks per request || Growing firm=Monthly support || Group=Reporting for audit and compliance
+## What it costs, and why it varies
+Some tasks take an hour, some need three visits. A price per task is fair if the scope is clear. A monthly price is fair if there is regular work. We list what is included. Rejections caused by a new rule or missing paper are discussed, not hidden in an invoice.
+## Process overview
+We keep a simple sheet: task, started, waiting for, expected, done. "Waiting for" has a name behind it. This prevents the sentence "the authority is working on it" from being used for a form that is still on our desk or yours.
+## Lean set-up
+Dutch companies often send one manager and expect him to arrange everything. In the first six months he should meet customers, not wait for visas. Give him a budget and one contact on our side. Later you can decide whether an internal administrator is cheaper. For staff see [visa processing](/services/visa-processing/netherlands/).
+Q: Do you share passport data by email?
+R: We prefer a protected folder and delete copies that are no longer needed.
+Q: Can we audit your receipts?
+R: Yes. Each official payment has a reference that can be checked.
+Q: Who is responsible for missed deadlines?
+R: The agreement states who monitors which date. You receive reminders with time to act.
+Q: Can you advise on Dutch tax?
+R: No. We supply documents to your belastingadviseur.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel, Tadbeer explained for Dutch residents: IND, UWV and household help compared, with online options and a short preparation list.
+E: IND, UWV, gemeente: at home you know which one not to call. Here is the same knowledge for Dubai.
+A: Amer covers residence and visits, Tasheel work permits of companies, Tadbeer domestic workers. Many simple services are available online with UAE Pass. We tell you when a centre is necessary, check the file and submit it if representation is allowed.
+K: Online first, counter second | A cleaner paid in cash is not a private matter here | The employer starts the work permit | Rejection reason in writing
+B: Compare with IND=Amer || Compare with UWV work permits=Tasheel || Compare with PGB or household help=Tadbeer or licensed company
+## The cleaner
+In the Netherlands you may employ household help for up to three days a week under a simple rule. Dubai has no such rule. Use a licensed cleaning company, or sponsor a worker in full with contract, insurance, room and leave. "Everyone in the building does it" does not help at an inspection.
+## Which channel?
+- Renew residence of a child: online or Amer
+- Cancel an employee: Tasheel, then immigration
+- Extend a visit: Amer or app
+- Hire a nanny: Tadbeer
+- Correct a birth date: the authority that holds the record
+## Preparation
+Files as PDF or JPEG, small enough to upload. Photo on white. Lease and salary proof. Passport at least six months valid. A card for payment. A free hour more than you expect. Missing letters can be [written in advance](/services/legal-typing-form-drafting/netherlands/).
+Q: Can I authorise my spouse?
+R: For some submissions yes. The sponsor often has to act personally or digitally.
+Q: Is there a difference between branches?
+R: Services are similar, waiting time is not. Reviews and maps show busy hours.
+Q: Are fees fixed?
+R: Official fees are. Service charges vary by centre and should appear on the receipt.
+Q: What if an online application is stuck?
+R: Note number and date, check for a request for information, then ask the authority or centre.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health cover in Dubai for Dutch people: Zvw ends, employer duty, eigen risico compared, secondment, maternity care and practical plan comparison.
+E: You know the eigen risico by heart. Forget the figure, keep the habit of reading conditions.
+A: Dutch basic insurance normally ends when you no longer live or work in the Netherlands. In Dubai the employer must insure staff and the sponsor dependants. We compare local and international plans, explain exclusions and prepare the certificate for the residence file.
+K: Report departure to your Dutch insurer and the SVB where needed | Seconded staff: insurance position must be checked | A co-payment is charged per visit | Kraamzorg is not a standard benefit
+B: Local contract=Employer's policy || Secondment=Check Wlz and Zvw status || Family=Sponsor or employer by agreement
+## Compare like at home
+Every November Dutch people compare insurers. Use the same energy here: network, annual maximum, share per visit, medicines, pregnancy, mental health, therapy abroad. One difference: acceptance and price can depend on age and health. Declare illnesses completely. A concealed operation is found when a claim is large.
+## Midwives and births
+Home birth with a midwife and a week of kraamzorg is a Dutch tradition. In Dubai birth takes place in hospital, and a private maternity nurse is an extra. Check cover before pregnancy, since waiting periods may exist.
+## Secondment
+If employer and employee remain in Dutch social insurance for a limited period, there may still be a duty to show recognised cover in Dubai. Ask the SVB and the insurer the same question in writing. The answer belongs in the [visa file](/services/visa-processing/netherlands/).
+Q: Can I keep Dutch supplementary insurance?
+R: Usually not without the basic insurance. Ask about a return guarantee.
+Q: Does the plan pay treatment in the Netherlands?
+R: Only if the region or a special approval includes it.
+Q: Is the huisarts system similar?
+R: Some plans have a gatekeeper. Others let you choose a specialist directly.
+Q: What about visiting parents of 75?
+R: Travel cover from the Netherlands may be best. Check duration, age and existing illness.
+S: dha
+
+=== dubai-municipality-approvals
+D: Dutch cheese, stroopwafels, cosmetics, baby food and catering in Dubai: registration, labels, cold chain, premises checks and claims to avoid.
+E: Cheese at four degrees, stroopwafels in a dry box, label in Arabic. Simple rules, if everyone in the chain follows them.
+A: Foods, supplements, cosmetics and cleaning products from the Netherlands need approval or label assessment in Dubai; kitchens, cafes and salons need inspected premises. We check ingredients and claims, list missing certificates and follow applications.
+K: Dairy needs health certificates | Baby food has stricter rules | Vegan does not mean halal in every case | Sustainability claims need evidence
+B: Food=Label assessment, health papers, importer || Cosmetics=Registration with full formula || Cafe=Layout, inspection, training
+## Four Dutch products
+**Gouda.** Milk, rennet type, heat treatment, wax coating, temperature log.
+**Stroopwafels.** Butter or vegetable fat, emulsifier source, allergens, date.
+**Infant formula.** Composition, registration and advertising limits; retailers cannot simply import it.
+**Natural cosmetics.** Alcohol content, essential oils, claims such as "without chemicals", which is not true of anything.
+## Plant-based
+A burger without meat may contain alcohol-based flavour or be produced beside pork. Halal concerns process as well as recipe. If you call it "chicken", the name must be clear. Prepare a letter from the producer on lines and cleaning.
+## Coffee bar
+Dutch coffee brands like small locations. Check drainage, water filter, handwash basin, display cooling, waste. Sandwiches made on site mean food preparation, not just drinks. The term "coffeeshop" is better avoided. Licence questions: [DET services](/services/det-services/netherlands/).
+Q: Is a BRC or IFS certificate useful?
+R: Yes, as proof of controlled production. Product approval is still separate.
+Q: Can I sell honey as medicine for wounds?
+R: That would be a medical product. Food honey must not carry such claims.
+Q: Do flowers for eating need approval?
+R: Edible flowers are food. Pesticides, hygiene and labelling count.
+Q: How much shelf life must remain at arrival?
+R: Minimum remaining life can be required for certain products. Plan transport with it.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Permits in Dubai for Dutch water, agritech, logistics, education, health and event companies: who approves, which proof counts and in what order.
+E: You keep a country dry below sea level. To drain a car park in Dubai you still need a permit.
+A: Water works, vertical farming, drones, logistics, education, health and events need approval from specialised authorities in Dubai or at federal level. We identify the authority, translate Dutch references into usable proof and plan the sequence with licence and contract.
+K: Reference projects must be certified | Food grown indoors is still food | Drones need permission before the demonstration | Ask who will be the legal applicant
+B: Water and drainage=Municipality and utility || Vertical farms=Municipality, environment, food safety || Drones=Aviation authorities || Festivals=DET and security bodies
+## Water and environment
+Dredging, reclamation, drainage and treatment belong to different clients and authorities. An engineering report from Delft is highly regarded; the design is still checked under local requirements. Discharge, noise and marine life may require environmental study.
+## Agritech
+Growing lettuce in containers touches land use, energy, water, chemicals, food permit and labour. Selling the technology is easier than operating the farm. Decide which one you are. For data and sensors ask about telecom approval.
+## Education and care
+Schools, daycare and training need KHDA. "Gastouder" at home is not a permitted equivalent. Physiotherapists, psychologists and midwives need health licences.
+## Events
+A dance event has artists, sound level, fire safety, medical care, alcohol question and age control. Start months in advance and appoint a local organiser with experience. Products for kitchens and shops: [municipality](/services/dubai-municipality-approvals/netherlands/).
+Q: Can we demonstrate a drone at a trade fair?
+R: Only with approval for location, equipment and pilot. Indoor use may have rules too.
+Q: Is a CE mark enough?
+R: It is good evidence. Local conformity may still be required.
+Q: Can a pilot project run under the client's permit?
+R: Sometimes. Have it confirmed in writing and check insurance.
+Q: How do we avoid unnecessary studies?
+R: Ask the authority for the scope before ordering them. A short pre-meeting is worth it.
+S: dm khda dha
+
+=== virtual-office-ejari-registration
+D: Flexi desk, office or warehouse for Dutch companies in Dubai: Ejari, substance, real cost overview, notice periods and what a desk cannot do.
+E: A desk is fine. A desk that nobody uses, for a director who lives in Zwolle, is a conversation with the tax inspector.
+A: Dutch service companies can usually start with a registered flexi desk in Dubai. Traders with stock and larger teams need an office, warehouse or logistics partner. We compare offers, check Ejari, visa numbers and notice, and link the lease with your licence.
+K: Compare two years, not one | Registered in your company's name | Substance is people and decisions | Cancel in time and in writing
+B: One or two people=Desk || Team or client visits=Office || Goods=Warehouse or third-party logistics
+## Real cost overview
+Ask for: rent, VAT, registration, deposit, set-up, internet, meeting rooms, access after hours, extra visas, renewal price, exit cost. Fill it in for three offers. The cheapest on the website is often second or third after year two. Then visit, or let somebody visit, and ring the reception as if you were a client.
+## Substance for the Netherlands
+A treaty residence needs facts. A manager living here, work done here, contracts negotiated here, accounts kept properly. The size of the desk is a small part. If the director stays in Zwolle, discuss it openly with your adviser instead of decorating it.
+## Goods through Rotterdam and Jebel Ali
+You may not need a warehouse. A logistics partner can receive, label and distribute, if customs importer, product registration and responsibility are clear. Calculate price per pallet and per order. Later you can move to your own unit. Keep dates close to the [licence](/services/trade-license/netherlands/).
+Q: Can I share the desk with another Dutch company?
+R: Each company needs its own registration. Sharing the coffee is allowed.
+Q: Is a sublease valid?
+R: Only if the landlord permits it and it can be registered as required.
+Q: Can I cancel monthly?
+R: Some centres offer flexible terms, but the licence needs a valid lease for its period.
+Q: Does the desk provide a phone answered in our name?
+R: Some packages include it. Test it before relying on it.
+S: dld det belastingdienst

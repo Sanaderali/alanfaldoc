@@ -1,0 +1,413 @@
+=== company-formation
+D: Dubai company for Japanese owners: company register extracts, MOFA authentication, tax treaty, exit tax, branch versus subsidiary and decision timelines.
+E: A Japanese head office needs three things before it says yes: a clear purpose, complete papers and no surprises after approval.
+A: Japanese companies and individuals can own most Dubai companies in full. The register certificate, articles and board resolution are notarised or certified, authenticated by Japan's foreign ministry and attested by the UAE Embassy in Tokyo. An apostille is not accepted. We plan the file around your internal approval steps.
+K: The embassy in Tokyo refuses apostilles | Internal approval often takes longer than the licence | Branch, subsidiary and representative role differ in liability | A trade agreement was negotiated in 2026; check whether it is in force
+B: Parent papers=Register certificate, articles, resolution, with English translation || Tax treaty=Japan-UAE convention || Time difference=Dubai is 5 hours behind Tokyo
+## Written proposal first
+In many Japanese companies a ringi document circulates before anyone signs. We can supply what it needs: scope, structure options, list of documents, official fees, risks and a schedule with dependencies. Please ask questions at this stage. A change of shareholder or activity after the resolution costs more than another week of discussion.
+## Three forms
+**Branch.** The parent is directly liable, and customers see its name. Suitable for projects and service.
+**Subsidiary.** Own capital and own liability. Suitable for sales and recruitment.
+**Distributor instead of company.** Sometimes the best first year. The contract must regulate product registration and trademark.
+Individuals who move with substantial securities should ask about Japan's exit tax before giving up residence.
+## Trade agreement
+Japan and the UAE concluded negotiations on an economic partnership agreement in March 2026. Until it has entered into force, calculate with ordinary duties.
+Next: [authentication of Japanese papers](/services/document-clearing/japan/).
+Q: Can the company name be in Japanese?
+R: It is written in English and Arabic letters. Japanese characters can be used in your logo, subject to brand rules.
+Q: Does the president have to travel to Dubai?
+R: Not always. Online signing or a power of attorney may be possible. Banks may want a meeting.
+Q: Is a Japanese-speaking contact available?
+R: Our documents are in English and Arabic. For Japanese, please plan an interpreter or bilingual colleague.
+Q: How much capital is appropriate?
+R: Enough for the plan of the first year. Many activities have no fixed minimum, but banks look at it.
+S: det jetro mofatokyo
+
+=== moa-drafting-amendments
+D: Dubai memorandum for Japanese shareholders: representative director and manager, seals versus signatures, approval limits and Japanese reading copies.
+E: The round seal of the representative director carries the authority of a Japanese company. A Dubai registrar looks for a handwritten signature.
+A: We draft the memorandum in Arabic and English and can work with your Japanese reading translation. It names the shareholder exactly as in the attested register certificate, sets the powers of the Dubai manager and links them to head office approval. Amendments follow the same careful route.
+K: Seal plus signature on papers for the UAE | The manager in Dubai is not a representative director | Approval limits belong in the registered text | Use one English company name forever
+B: Company proof=Certificate of registered matters || Signature proof=Notary certificate, not only the seal certificate || Main text=Arabic
+## English name of the parent
+"Kabushiki Kaisha" may appear as K.K., Co., Ltd., Inc. or Corporation. If the articles show an English name, use it. If not, decide once and keep it on the translation, resolution, memorandum, bank forms and invoices. Two versions create two companies in a database.
+## Powers of a manager on rotation
+A Japanese manager normally stays three to five years. The memorandum should therefore allow a simple change: who appoints, by which resolution, and with what handover. Limits are useful: contracts up to an amount alone; leases, loans, employment of senior staff with written approval. We suggest figures; head office decides.
+## Joint ventures
+With a local partner, discuss the uncomfortable questions politely but early: deadlock, additional capital, use of the brand after separation, sale of shares. Silence is sometimes understood in Tokyo as doubt and in Dubai as consent. A lawyer should prepare the joint venture contract; we align the memorandum with it. To sign from Japan see [power of attorney](/services/online-poa-drafting-attestation/japan/).
+Q: Can we affix the seal in addition?
+R: Yes, it does no harm. The handwritten signature of an authorised person is what offices here look for.
+Q: Who confirms the signature in Japan?
+R: A notary public at a notary office, followed by the authentication chain for the UAE.
+Q: Does a change of president in Japan require an amendment?
+R: Not if the shareholder is the company. Bank and authority may still need new proof of who represents it.
+Q: May we record decisions in Japanese minutes?
+R: For yourselves, yes. For the authority provide an English or Arabic version.
+S: det courts
+
+=== trade-license
+D: Licence renewal in Dubai for Japanese companies: March year end, staff rotation in April, ringi lead time, branch data and orderly closing rules.
+E: In April the manager changes, in March the books close, and at some point in between the Dubai licence wants attention.
+A: Japanese-owned companies renew the Dubai licence with a valid lease, current manager data and no open fines. Because head office approval takes time, we send the document and fee list about ten weeks before expiry. The renewal itself can be done without travelling.
+K: Start before the internal approval, not after it | Handover in April needs a manager update | Golden Week, Obon and New Year delay signatures | Keep originals in Dubai, copies in Japan
+B: Japanese fiscal year=Often April to March || UAE corporate tax return=Nine months after the company's year end || Term=Usually one year
+## A schedule for careful people
+**Ten weeks before:** data check, lease status, list of fees.
+**Eight weeks:** approval in Japan, translation of new papers.
+**Five weeks:** renewal of the lease.
+**Three weeks:** submission and payment.
+**After issue:** copies to bank, insurer, customs, landlord and head office.
+If everyone is punctual, the last weeks are quiet. That is the intention.
+## Change of manager
+The predecessor holds the visa, bank signature, phone number for codes and often the memory of the company. Plan an overlap of at least two weeks. The new manager needs residence before he can take over some functions. A power of attorney for the transition may be useful.
+## Withdrawal from the market
+If head office decides to leave, please do not wait for the expiry date. Staff benefits, visas, lease, tax and customs registration must be ended in order. A proper cancellation certificate allows the parent to close the file in Japan as well. For a change of business instead, see [DET services](/services/det-services/japan/).
+Q: Is the renewal fee the same each year?
+R: Not necessarily. It depends on activity, rent and other items. We state the current figures before approval.
+Q: Can we renew early to match our budget year?
+R: Some early renewal is possible. Whether the date can move depends on the authority.
+Q: What happens if approval in Japan comes late?
+R: Fines may accrue and services may be blocked. Tell us early, so that we can protect visa steps in progress.
+Q: Do we need to send the licence to JETRO?
+R: No. It is useful for your bank and for the parent's records only.
+S: det tax
+
+=== det-services
+D: DET activities for Japanese firms in Dubai: vehicles and parts, machinery service, restaurants, anime goods and quality inspection, with approvals.
+E: Precision helps here: a Dubai activity describes what you do more exactly than "manufacture and sale of the foregoing and all related business".
+A: Japanese articles list many business purposes and end with a general clause. The Dubai licence contains only chosen activities. We select those you need, check approvals for food, vehicles, health or engineering, and file the licence or change.
+K: The final clause of Japanese articles has no counterpart | Used cars and parts have own rules | Sake cannot be sold under a food licence | Character goods require rights
+B: Authority=DET || Typical fields=Machinery, automotive, food, electronics, trading houses || Evidence=Catalogue, contracts, manufacturer letter
+## Trading and service
+Trading houses often want one licence for everything. It is better to list the product groups that will be sold in the first two years. After-sales service, calibration and repair are separate from sale. If engineers from Japan install equipment, their permits must match the activity of the company that employs or invites them.
+## Vehicles
+Right-hand-drive cars from Japan may be re-exported to many markets, but cannot simply be registered for use here. Trade in used vehicles and parts needs the suitable activity, premises and customs status; free zones for cars exist for this purpose.
+## Food and culture
+Ramen, sushi, matcha: restaurant, cafe and retail are different lines. Mirin and sake used in cooking are a point for the [municipality](/services/dubai-municipality-approvals/japan/). Events around anime, games and fashion need permits, and the organiser should hold licence agreements for the characters.
+Q: Can we call the shop "Tokyo"?
+R: City names may be restricted, but some are possible within a longer name. We test alternatives.
+Q: Is a consulting licence enough to negotiate for the parent?
+R: It depends on whether you advise, represent or sell. Contracts and invoices show the difference.
+Q: Can our Dubai company inspect goods for customers?
+R: Inspection and testing are specific activities and can require accreditation.
+Q: How are Japanese product names transliterated?
+R: Phonetically into Arabic. We check the result for unwanted meanings.
+S: det dm
+
+=== visa-processing
+D: UAE residence for Japanese expatriate staff: degree authentication without apostille, rotation planning, spouse, short project visits and exit from Japan.
+E: Personnel announces the transfer in February for April. The university certificate alone can take most of that time.
+A: Japanese staff and owners can receive UAE residence through employment, company ownership or other categories. We prepare permit, residence, medical and Emirates ID. Degrees go through notary where needed, Japan's foreign ministry and the UAE Embassy in Tokyo. The authorities decide.
+K: Order the English degree certificate at once | Short visits for installation can count as work | Assignees keep links to Japanese social insurance only under conditions | Family files follow the employee
+B: Degree=University certificate, authentication by the Japanese foreign ministry, UAE Embassy in Tokyo || Permit=MOHRE || Entry=Japanese passport holders usually receive visit permission
+## A realistic order for an April transfer
+1. December: check job title, degree and passport.
+2. January: authentication in Japan.
+3. February: offer and work permit.
+4. March: entry permit, handover, housing.
+5. April: arrival, medical, identity card.
+6. May or June: spouse and children.
+Many families stay until the end of the Japanese school year in March, others until summer. Both work if the papers are started early.
+## Visitors from headquarters
+Meetings, trade fairs and negotiations are normal for visitors. Commissioning a machine, training the customer's operators for weeks or replacing a colleague is work in the eyes of an inspector. Describe the task to us in one sentence before you book.
+## In Japan
+Resident registration, health insurance, pension and tax representative have to be arranged at departure. Your human resources department or a tax accountant is the right adviser. After arrival see [Emirates ID](/services/emirates-id-medical-fitness/japan/).
+Q: Can a secondee keep his Japanese salary?
+R: Part of it may be paid in Japan by agreement, but the UAE contract and wage protection rules apply to the local employer.
+Q: Is a degree required for every manager?
+R: Not in each case. Title, skill level and authority practice decide.
+Q: Are digital certificates from universities accepted?
+R: Ask the foreign ministry and the embassy first. A paper original is still the safer choice.
+Q: Can a replacement start before the predecessor leaves?
+R: Yes, if the quota allows both. That overlap should be planned.
+S: mohre gdrfa mofatokyo
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Japanese residents in Dubai: medical test versus ningen dock, romaji names, licence translation, UAE Pass and calm preparation.
+E: The annual ningen dock examines everything. The UAE screening examines two things, and both must be done here.
+A: Japanese residents take a blood test and chest X-ray at an approved centre in the UAE, give biometrics and receive the Emirates ID. Results from Japan cannot be submitted instead. We book the appointments, prepare a checklist and compare the romaji spelling in each system.
+K: Bring the original passport to both appointments | Long vowels: Ohno, Ono and Oono are different | Mask, coat and jewellery off for the photo and X-ray | Ask about medicines before travel
+B: Tests=Blood sample, chest X-ray || Biometrics=Fingerprints, photo, signature || Languages at the centre=English and Arabic
+## Romaji
+Your passport decides whether it is SATO or SATOH, YUKO or YUUKO. Company email addresses often use another version. For the application we copy the passport line only. Married couples with one surname are easy; people who show a former name in brackets should tell us, because the bracket may confuse systems.
+## The appointment, step by step
+Show the passport and application, receive a number, give a blood sample, change for the X-ray, leave. Staff work quickly and speak briefly; this is not impolite. If you do not understand a question, ask them to write it down. An old BCG vaccination or a healed scar in the lung can be explained with a doctor's letter in English.
+## Medicines
+Some Japanese cold remedies and painkillers contain substances that are controlled here. Bring only what you need, in original packaging, with an English prescription, and check the official list.
+## Driving
+A Japanese licence can normally be exchanged after an eye test. A legal translation is usually needed. Then follow bank, lease and [family](/services/family-visit-visa-documentation/japan/).
+Q: Can I sign the application with a seal?
+R: No. Use a handwritten signature and keep it the same everywhere.
+Q: Is an interpreter allowed?
+R: A colleague may accompany you in many situations, though not into each room.
+Q: How long do results take?
+R: Often one to a few days, depending on the service chosen.
+Q: Should I cancel my My Number card?
+R: That is a Japanese matter linked to resident registration. Ask your city office before departure.
+S: icp dha rta
+
+=== family-visit-visa-documentation
+D: Family residence in Dubai for Japanese households: koseki as proof, translation and authentication, Japanese schools, mothers' travel and grandparents.
+E: One sheet of the family register proves marriage, birth and parentage. For Dubai it needs a translation that shows this clearly.
+A: Japanese residents sponsor spouse and children with the family register certificate, translated and authenticated for the UAE by the Japanese foreign ministry and the UAE Embassy in Tokyo. We check whether separate marriage and birth certificates are easier in your case, and prepare the residence files.
+K: Koseki tohon rather than residence card | Marriage and birth can be proven by certificates of acceptance too | Translation must name relationships in plain words | Reserve a school place early
+B: Main proof=Family register certificate, recent issue || Route=Notarised translation where needed, foreign ministry, UAE Embassy || Sponsor=Income and housing proof
+## Why the register confuses foreign officers
+It is a document about a family, not about an event. The date of marriage stands under the husband, the birth under the child, and a previous registry in small print. We mark the relevant entries for the translator, so that the English version begins with the statement needed: who is married to whom, and who are the parents.
+If your spouse is not Japanese, the couple may have a marriage certificate from another country as well. Decide which paper is used, and stay with it.
+## School and daily life
+A Japanese school exists in Dubai, and international schools accept children after an assessment. Ask about language support. The school year at Japanese schools starts in April, at most others in late August. Vaccination entries in the mother and child handbook need a translation.
+## Grandparents
+Visits of some weeks are usually possible without a complicated file. For older visitors, arrange [insurance](/services/corporate-medical-insurance-processing/japan/) that includes existing illnesses, and carry prescriptions in English.
+Q: Can my wife work after she has my sponsorship?
+R: Yes, with a work permit from an employer. Ask your company in Japan too, since allowances may depend on it.
+Q: Is a baby born in Dubai registered in Japan?
+R: Yes, by notification to the Japanese consulate within the deadline. Then passport and UAE residence follow.
+Q: Do children get their own card?
+R: Yes, each resident family member receives an Emirates ID.
+Q: What about a child over eighteen at university in Tokyo?
+R: Residence may be possible under conditions on age, study and presence. We check whether it is useful at all.
+S: gdrfa mofatokyo ugov
+
+=== document-clearing
+D: Japanese documents for Dubai: notary office, Ministry of Foreign Affairs authentication, UAE Embassy in Tokyo. Apostille not accepted, translation tips.
+E: The embassy in Tokyo writes it clearly: originals authenticated by Japan's foreign ministry, and no apostille.
+A: A Japanese document for Dubai needs authentication by the Japanese Ministry of Foreign Affairs, after a notary procedure if it is private, then attestation by the UAE Embassy in Tokyo and the UAE foreign ministry. Because Japan offers apostilles too, choose the other form in the application.
+K: Authentication of the official seal, not apostille | Public and private documents follow different first steps | The embassy requires the original | Once authenticated, do not separate the pages
+B: Public papers=Foreign ministry directly || Private papers=Notary, legal affairs bureau, foreign ministry || Then=UAE Embassy in Tokyo, UAE Ministry of Foreign Affairs
+## Public document or private document?
+**Public:** family register, certificate of registered matters, certificates of state universities in many cases, police certificate. The issue date should be recent, as offices often set a limit of three months.
+**Private:** diplomas and letters of private universities and companies, resolutions, translations. You make a declaration before a notary, whose seal is then certified by the legal affairs bureau. In some prefectures notary offices provide these steps together.
+A translation is a private document, even if the original is public. This surprises many people and changes the route.
+## Wording on the form
+Write "United Arab Emirates" as the place of submission, and "embassy legalisation" as the purpose. If a clerk kindly offers the quicker apostille, please decline.
+## Digital service
+The UAE Embassy describes a digital attestation where originals still have to be submitted in Tokyo, and most requests take a few working days. Documents issued outside Japan must be attested in their own country.
+For resolutions and declarations see [notary services](/services/notary-public-legal-attestations/japan/).
+Q: Can I submit papers from Osaka?
+R: The foreign ministry has a point of contact there and accepts post. Check opening rules of the embassy separately.
+Q: Do we need Arabic translation in Japan?
+R: Usually English in Japan and Arabic later in Dubai, by a licensed translator.
+Q: Is the police certificate opened by us?
+R: No. It is often issued in a sealed envelope. Ask who may open it, or it may become invalid.
+Q: Can invoices go through the embassy too?
+R: Trade documents have an electronic system. Ask the chamber of commerce and your customs broker.
+S: mofajapan mofatokyo mofa
+
+=== notary-public-legal-attestations
+D: Notary appointments in Dubai for Japanese clients: signature certificate instead of inkan, consular papers, interpreters and calm review of Arabic text.
+E: An inkan certificate from the city office proves your seal. After moving to Dubai you no longer have one, and Japanese banks still ask.
+A: For papers used in Japan, Japanese residents abroad generally obtain a signature certificate or residence certificate from the Japanese consulate. For papers used in Dubai, a UAE notary confirms the signature on an Arabic or bilingual text. We identify which applies and prepare the UAE document.
+K: Signature certificate replaces the seal certificate abroad | The consulate has its own appointment and document list | A UAE notary does not confirm Japanese facts | Ask for the draft one week in advance
+B: For Japan=Consulate general in Dubai or embassy || For Dubai=Dubai Courts or private notary || Language=Arabic with English; interpreter if needed
+## Selling property or inheriting in Japan
+The judicial scrivener in Japan sends a form and asks for a signature certificate attached to it. Sign only in front of the consular officer, not before. For inheritance, all heirs must sign the division agreement, and one heir in Dubai can hold up the family. Send us the scrivener's letter if you are not sure which stamp is meant.
+## Signing for your company in Dubai
+Guarantees, dealer agreements, settlement papers and powers to staff are frequent. In the appointment the notary asks who you are and by what authority you sign. The licence, memorandum and, if necessary, the attested parent resolution answer this. A name card is polite, but proves nothing.
+## Understanding before signing
+It is completely acceptable to ask for more time. Request the English version, translate difficult points into Japanese and write down questions. If the counterparty says that everybody signs this, please ask anyway.
+If someone acts for you: [power of attorney](/services/online-poa-drafting-attestation/japan/).
+Q: Can a UAE notary certify my Japanese passport copy?
+R: Practice is limited. For Japanese recipients the consulate is the better address.
+Q: Is a hanko accepted in Dubai as a company stamp?
+R: Dubai companies use a stamp showing the licensed name. A personal seal has no function.
+Q: Do I need witnesses?
+R: Only in certain documents. We tell you before the appointment.
+Q: Can the notary come to our office?
+R: Some private notaries offer visits, against a fee and within the rules.
+S: courts japanuae
+
+=== online-poa-drafting-attestation
+D: Power of attorney from Japan for Dubai: ininjo versus POA, notary office declaration, embassy attestation, company set-up and property handovers.
+E: A short ininjo with a seal is enough to collect a parcel in Japan. It is not enough to collect the keys of a flat in Dubai.
+A: A Dubai power of attorney lists every permitted act in Arabic, normally with English. From Japan you can sign it by video before a UAE notary if verification works, or before a Japanese notary, followed by the foreign ministry and the UAE Embassy in Tokyo. We draft the text and check each stage.
+K: Signature, not only a seal | No blank fields, never | Company powers need a resolution behind them | Allow three to five weeks for paper
+B: Online=UAE notary, passport, camera || Paper=Notary, legal affairs bureau, foreign ministry, UAE Embassy || Typical use=Formation, handover, resale, court
+## Blank powers
+In Japan it happens that a client is asked to seal a form with blank spaces, to be completed later in trust. Please never do this for Dubai. The UAE notary would refuse it, and on paper it is dangerous. Name of attorney, acts, property or company, amount, date: all of it must be there before you sign.
+## Head office authorises a local person
+The board resolves to form a company and to authorise Mr or Ms X. The representative director signs the power and seals it. The register certificate shows his position. The three documents must agree on company name, address and spelling. We compare them before translation, and a second time after.
+## Property owners
+For handover or sale write down the project, tower and unit number, the lowest acceptable price and your account. Ask for a report with photographs. If the attorney is an estate agent, keep decision and commission apart. For companies, compare with the [memorandum](/services/moa-drafting-amendments/japan/).
+Q: Can one power be used at several authorities?
+R: Yes, if each authority and act is named. Separate powers are easier to control.
+Q: What time suits a video appointment?
+R: Morning in Dubai is early afternoon in Japan, which is good for both sides.
+Q: Is the attorney allowed to speak English only?
+R: Yes, though Arabic documents must be explained or translated for him.
+Q: How is the power returned?
+R: Agree on it in writing. After revocation, ask for the originals and inform the offices.
+S: courts mofatokyo dld
+
+=== legal-typing-form-drafting
+D: Form filling for Japanese residents in Dubai: era dates, address order, man and oku amounts, polite letters made direct and careful bilingual review.
+E: Reiwa 9, 3 months, 5 days. For a UAE form this becomes 5 March 2027, and nobody has to calculate.
+A: We prepare UAE forms, NOCs, undertakings, notices and simple agreements in Arabic and English for Japanese residents and companies. Dates, addresses and amounts are converted and checked. Certified translation and legal advice are provided by licensed professionals.
+K: Imperial years are converted | Address runs from room to country | 1,000万円 is 10 million yen, not one million | The request stands in the first sentence
+B: Input=Japanese or English documents, passport || Output=Arabic and English text || Review=You receive a marked draft before signature
+## Conversion table in words
+Heisei 30 is 2018, Reiwa 1 is 2019. "3-5-12 Minami-Aoyama, Minato-ku" keeps its numbers in this order, but room and building come first and Tokyo, Japan last. Amounts in man and oku are written out in figures, currency code and words. Phone numbers lose the first zero after +81.
+## From polite to clear
+A Japanese business letter begins with the season and approaches the subject slowly. We keep respect and shorten the path. Instead of "we would be grateful if you could possibly consider", the letter says "We request an extension until 30 June. The reason is …". In Arabic a formal greeting is added, so the tone remains polite.
+If you want to refuse something, the letter must say no. "It would be difficult" is understood here as the beginning of a negotiation.
+## Company forms
+Vendor registration, bank forms and landlords' questionnaires ask for owners up to the natural person. For a listed Japanese group, attach the annual report and state that no person owns above the threshold. Forms for authorities can then be submitted through [the right centre](/services/amer-tasheel-tadbeer-services/japan/).
+Q: Can you type directly from Japanese?
+R: With an English version or your explanation, yes. Official translation requires a licensed translator.
+Q: Are furigana or katakana names needed?
+R: No. Latin and Arabic letters are used.
+Q: Can the draft show changes?
+R: Yes, we can mark differences between versions, which helps your internal review.
+Q: Which paper size?
+R: A4. Print single-sided when stamps will be placed on the document.
+S: ugov mofa
+
+=== pro-services
+D: PRO support for Japanese companies in Dubai: detailed schedules, reporting for head office, expatriate rotation and strict handling of official fees.
+E: Hokoku, renraku, sodan: report, inform, consult. A good PRO service works by the same three words.
+A: We handle licence, permits, residence, renewals and attestations for Japanese-owned companies in Dubai. You receive a schedule, regular reports, official receipts and early questions when something is unclear. Signature and decision remain with your authorised manager.
+K: Problems are reported before the deadline | Each fee has a receipt | Rotation plan for managers and engineers | Written procedures survive a change of staff
+B: Scope=DET, MOHRE, GDRFA, ICP, municipality, MOFA || Report=English, at agreed intervals || Overlap=Afternoon in Japan, morning in Dubai
+## What a report contains
+Number of files in progress, status, next action, responsible person, expected date, risk. If an authority asks for an additional document, you learn the reason and the effect on the date. A delay that is announced early can be managed; a perfect report that comes late cannot.
+## Rotation of staff
+We keep a list by person with visa expiry, planned end of assignment and successor. When the announcement of transfers is made in Japan, the UAE steps are already described: cancellation, final settlement, new permit, family. Company housing and car contracts belong on the same list, because they are linked to the Emirates ID.
+## Rules on payments
+Japanese law on unfair competition covers bribery of foreign officials. All official fees are paid through official channels. Gifts, even small seasonal ones, are not part of our work with authorities. If an unusual request is made to you, please inform your compliance department and us.
+Individual files are explained on the [visa page](/services/visa-processing/japan/).
+Q: Can you prepare documents in our template?
+R: Yes, for reports. Forms of the authorities have their fixed format.
+Q: Can you attend weekly meetings?
+R: Online meetings can be arranged in the Dubai morning. Please send the agenda in English.
+Q: What if a staff member made a mistake in the past?
+R: Tell us openly. Corrections are usually possible, and less costly before an inspection.
+Q: Is confidentiality agreed?
+R: Yes, on request with your standard agreement, after review.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Guide to Amer, Tasheel and Tadbeer centres for Japanese residents in Dubai: what to say at the counter, documents, household help and waiting times.
+E: Take a number, wait for the display, hand over the folder. It feels a little like the ward office, only faster and louder.
+A: Amer centres process residence and visit matters, Tasheel centres company labour matters, Tadbeer centres household staff. For Japanese residents we name the correct service in English and Arabic, prepare the folder and submit applications where permitted.
+K: One matter per ticket | Say the service name first | Household help must be legally employed | Keep the receipt until the matter is closed
+B: Amer=Residence, extension, family || Tasheel=Offers, permits, cancellation || Tadbeer=Housekeeper, nanny, driver
+## Useful sentences
+"I would like to renew residence for my wife." "Which document is missing?" "Please write the reason for rejection." "When will I receive the message?" Staff appreciate short sentences. If something is not possible, they say so directly. This is not anger.
+## Household help
+Many Japanese families hire a housekeeper for the first time in Dubai. Full-time employment runs through Tadbeer with contract, insurance, rest day and leave. For two mornings a week, a licensed cleaning company is simpler. Paying a neighbour's helper privately is a violation, even if the neighbour agrees.
+## Company staff
+A secretary hired locally, an engineer from Osaka and a part-time student need different permits. Tasheel processes them after the company file is in order. Do not let anyone start "for training" before the permit is issued.
+## Folder
+Passport, Emirates ID, lease, photograph with white background, licence for company matters, previous application. Forms can be [prepared beforehand](/services/legal-typing-form-drafting/japan/), so that you only check and sign.
+Q: Is a reservation possible?
+R: For some services through the official app. Otherwise come early in the morning.
+Q: May I hand in my colleague's documents?
+R: With authorisation and complete copies often yes. Fingerprints must be given in person.
+Q: Do centres close in Ramadan?
+R: They open for fewer hours. Check the times on the day before.
+Q: Is cash accepted?
+R: Cards are usual. Bring a second card.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health insurance for Japanese staff in Dubai: national insurance after departure, overseas travel policies, cashless clinics and care for families.
+E: In Japan the insurance card and thirty percent of the bill are enough everywhere. In Dubai the name of the network decides.
+A: Dubai obliges employers to insure staff and sponsors to insure family. Japanese health insurance and overseas travel policies do not normally fulfil this rule on their own. We compare recognised local plans, check cashless clinics and connect the certificate with the residence file.
+K: Overseas travel insurance is a supplement | Ask which clinics have Japanese-speaking staff | Reimbursement in Japan needs itemised receipts | Check-ups may not be included
+B: Required=Recognised local cover || Possible addition=Company's overseas policy || Records=Bilingual medical reports
+## Two policies working together
+Many Japanese companies buy an overseas policy for expatriates with high limits and assistance by phone in Japanese. It is valuable. For residence, however, a local certificate is needed. Decide which policy pays first, which clinic bills whom, and what employees show at reception. One page in Japanese for the family saves many calls.
+If staff remain in the Japanese health insurance society, treatment abroad may be reimbursed at Japanese rates. Keep prescriptions, invoices and the doctor's statement in the required form.
+## What families ask
+Is there a paediatrician at the weekend? Can the birth take place here, and what does the plan pay? Are vaccinations of the Japanese schedule available? We collect the answers for two or three plans. Vaccination schedules differ, so speak with a doctor before departure.
+## Prevention
+The yearly ningen dock is rarely included. Some hospitals offer packages at a fixed price. Employers can agree on a contribution. See also [visa steps](/services/visa-processing/japan/).
+Q: Can we use Japanese prescriptions?
+R: A local doctor usually has to prescribe again. Bring the generic name and dosage in English.
+Q: Is dental care covered?
+R: Often in a limited way. Have larger treatment done before departure if your dentist advises it.
+Q: What if an employee becomes seriously ill?
+R: Contact insurer and assistance at once. Repatriation needs approval, so keep the hotline number at hand.
+Q: Does the spouse need a separate policy?
+R: She or he needs cover as a dependant, under your plan or individually.
+S: dha
+
+=== dubai-municipality-approvals
+D: Japanese cosmetics, food and restaurants in Dubai: quasi-drugs, mirin and sake, seafood certificates, matcha claims and label conversion to Arabic.
+E: "Quasi-drug" is a familiar category in Japan. Dubai does not know it, so each product must find a new home.
+A: Japanese cosmetics, foods and supplements need registration or assessment in Dubai before sale; restaurants need approved premises. We sort products by local category, check ingredients such as alcohol and pork extracts, prepare documents and follow the applications.
+K: Quasi-drugs become cosmetics or medicine | Mirin, sake and some soy sauces contain alcohol | Pork extract hides in soup and snacks | Production dates in Japanese order must be changed
+B: Cosmetics=Montaji route || Food=Registration, label, import control || Restaurant=Layout, inspection, supplier approval
+## Sorting products
+**Whitening serum, medicated shampoo, acne cream.** Decide by claim and active ingredient. Sometimes a changed text is enough for a cosmetic; sometimes the product is a medicine.
+**Instant noodles and rice crackers.** Read the soup powder: pork extract, lard, wine, alcohol as preservative.
+**Fish and seafood.** Health certificate, temperature record, approved importer.
+**Matcha and functional foods.** "Lowers cholesterol" is not a food claim here.
+**Bento and fresh sweets.** Short shelf life meets import time, so local production may be better.
+## A sushi restaurant
+Raw fish requires documented freezing or safe origin, separate surfaces and strict temperatures. Rice vinegar with alcohol traces and mirin glaze need alternatives. A counter where the chef works in front of guests is possible with hygiene barriers in the drawing. The inspector talks to the person in charge, who must understand English or have support.
+## Labels
+27.03.05 can be three different days. Write 5 March 2027 and add Arabic text for name, ingredients, allergens, origin and storage. For the business licence see [DET services](/services/det-services/japan/).
+Q: Is a JAS or JIS mark accepted?
+R: As supporting evidence. It does not replace registration or UAE marks.
+Q: Can we get halal certification in Japan?
+R: There are certifiers. Make sure the body is recognised in the UAE for your product.
+Q: Who holds the registration?
+R: The UAE company that applies. Regulate the matter in your distribution contract.
+Q: Are samples for a trade fair free of rules?
+R: No. Temporary import and tasting have conditions. Ask the organiser early.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Approvals in Dubai for Japanese companies: medical devices, robots, automotive, infrastructure, schools and events, with technical files explained here.
+E: A robot that serves tea, a device that measures blood pressure, a toll system: each meets another authority in Dubai.
+A: Medical devices, vehicles, robots, telecom equipment, construction and education need UAE approvals beyond the licence. We identify the authority for your product or project, structure the technical file and arrange the order of tests, registration and import.
+K: Classify the product before translating the manual | Approval belongs to a model and a holder | Pilot projects need permits as well | Safety standards must be named by number
+B: Devices with radio=TDRA || Medical devices=Federal health authorities, DHA for facilities || Roads and vehicles=RTA || Buildings=Municipality and Civil Defence
+## Technical file
+Japanese manufacturers have excellent documents, often only in Japanese and in very fine detail. Authorities need a short set: product description, intended use, standards, test reports, declaration, label, manual. We propose a contents list. Your technical department translates the decisive pages first and the rest later.
+## Pilot and demonstration projects
+Dubai is open to trials of new technology. A trial on a public road, in a hospital or in a government building still requires a written scope, insurance, data protection and a responsible local party. A handshake at an exhibition is a beginning, not a permit.
+## Construction and infrastructure
+Contractor classification looks at engineers and past projects. Completion certificates from Japan must be authenticated and translated. For joint projects with a local contractor, make sure who holds which approval.
+## Education and culture
+Language lessons, martial arts, calligraphy workshops for groups: permits by the education, sports or cultural authority may be needed. For food and cosmetics see [municipality approvals](/services/dubai-municipality-approvals/japan/).
+Q: Is a PSE or TELEC mark valid?
+R: Not as a UAE approval. The test reports behind it can be helpful.
+Q: Can our distributor obtain all approvals?
+R: Often yes, and then he controls them. Agree on transfer and access in the contract.
+Q: How long should head office plan?
+R: Several months for technical products. We mark steps with uncertain duration in the schedule.
+Q: Is a Japanese doctor's licence recognised?
+R: Qualifications are verified, and further conditions apply by specialty. Apply before the contract is signed.
+S: tdra dha rta
+
+=== virtual-office-ejari-registration
+D: First office in Dubai for Japanese companies: registered desk, private room, showroom, Ejari, contract review and suitable size for visiting managers.
+E: Head office asks for photographs, a floor plan and three quotations. Good. Add one question: can the lease be registered?
+A: A Japanese company needs a registered lease for its Dubai licence. A flexi desk may suit a liaison role or a small team; customers' visits, demonstration units and more staff call for an office or showroom. We review the contract, visa effect and registration.
+K: Compare three offers by the same criteria | A quiet meeting room matters for calls to Japan | Annual rent is often paid in advance | Restoration duties should be clear
+B: Liaison or sales team=Desk or small suite || Demonstration and service=Showroom or workshop || Registration=Ejari or free zone lease
+## Criteria for your comparison sheet
+1. Registration in the company's name: yes or no
+2. Number of visas supported
+3. Total cost in the first and second year
+4. Notice period and early termination
+5. Meeting rooms per month
+6. Distance to customers and to the Japanese school, if families come
+7. Provider's licence and right to sublet
+With these seven lines the internal approval is usually easier.
+## Early calls to Tokyo
+At 9 a.m. in Japan it is 4 a.m. in Dubai. Most teams therefore meet at 10 a.m. Dubai time, 3 p.m. in Tokyo. An open co-working hall is a poor place for confidential calls. Two hours a day of booked room can exceed the price of a small private office.
+## Leaving the office
+Commercial leases may demand that you restore the space to its original condition. Photograph it on the first day. Cancel Ejari, utilities and telecom in writing. For the yearly rhythm see [licence renewal](/services/trade-license/japan/).
+Q: Is a residential flat acceptable as a liaison office?
+R: No, not for a company licence. It needs accepted commercial premises.
+Q: Is key money usual?
+R: Not as in Japan. Deposit, agent's fee and registration are common.
+Q: Can the lease be in the parent's name?
+R: The licence requires the tenant to be the licensed branch or company. We check the exact wording.
+Q: Do we need earthquake or fire documents?
+R: Fire safety is relevant, especially for showrooms and storage. The building should have valid certificates.
+S: dld det

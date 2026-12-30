@@ -1,0 +1,417 @@
+=== company-formation
+D: Dubai company formation for Spanish owners: escritura and Registro Mercantil papers, exit tax, treaty, autónomo status and choice of licence type.
+E: No notario, no Registro Mercantil appointment, no autónomo quota. Sounds simple, until Hacienda asks where you really live.
+A: Spanish citizens can own most Dubai companies fully. An S.L. can be shareholder with papers from the Registro Mercantil and a certified resolution, legalised through the foreign ministry and the UAE Embassy in Madrid. Tax residence and exit tax need Spanish advice before the move.
+K: A treaty exists between Spain and the UAE, with conditions | Family and economic centre can keep you resident in Spain | Exit tax may affect substantial shareholdings | Close or adapt the autónomo registration properly
+B: Company shareholder=Registry certificate, articles, resolution || Personal shareholder=Passport, address, activity || Time difference=2 hours in summer, 3 in winter
+## Three people, three plans
+**Lucía, freelance designer.** She sells to clients in four countries and lives here with a remote or company residence. She needs a small licence, clear invoices and an end date for her Spanish activity.
+**An S.L. from Valencia that exports tiles.** It needs a sales company, a warehouse partner and product approvals. The owners stay in Spain; profits are taxed according to each company's facts.
+**An investor from Marbella.** He wants to hold flats in a company. First compare this with buying in his own name.
+## Hacienda
+Spain counts days, but also asks where the main economic interests are and where spouse and minor children live. A UAE licence does not answer these questions. Large shareholdings can be taxed on exit under certain conditions. Forms for foreign assets, such as Modelo 720, may continue while you are resident. An asesor fiscal should draw the timeline before the first contract.
+How Spanish papers become usable is shown on the [document page](/services/document-clearing/spain/).
+Q: Does a Dubai company need a gestoría?
+R: There is no identical profession. Accounting, tax and government work are done by accountants, tax agents and PRO services.
+Q: Can I keep my S.L. and open here too?
+R: Yes. Define what each company does and how they charge each other.
+Q: Is a virtual meeting enough to start?
+R: For planning and many signatures yes. Banks may request personal contact.
+Q: Is the NIF used in Dubai?
+R: As a foreign tax number on bank forms, yes. The UAE company gets its own registration.
+S: det aeat tax
+
+=== moa-drafting-amendments
+D: Dubai memorandum for Spanish socios: estatutos compared, administrador solidario or mancomunado, gananciales, exits and changes signed from Spain.
+E: Solidario or mancomunado? In Spain two words settle who signs. In Dubai you need two sentences.
+A: We prepare the Dubai memorandum in Arabic and English, reflecting what Spanish partners have agreed on capital, management, profit and exit. Terms from an escritura or pacto de socios are rewritten for UAE use. Later changes are drafted as amendments.
+K: Joint or single signature must be explained in full | Marital property can touch the shares | A pacto de socios binds only those who signed it | Two surnames, always the same way
+B: Similar in Spain=Escritura de constitución and estatutos || Leading text=Arabic || S.L. as partner=Registry certificate and certified minutes
+## Signing powers in words
+*Administradores solidarios:* each acts alone. *Mancomunados:* they act together. *Consejo:* the board decides. For Dubai we write: "Either manager may sign alone for licence, visas and leases. Loans, sale of assets and new shareholders need both." A bank officer understands this without a course in Spanish company law.
+## Gananciales
+If you are married under community of gains, shares bought with common money may belong to both economically. The Dubai register shows only the named owner. This can matter in a divorce or inheritance. Ask your notario or lawyer, and decide whether your spouse should appear or give a written acknowledgement.
+## Exit between friends
+Write three things while everybody is still friends: how a share is valued, who has first choice, how payment is spread. Add what happens if a partner stops working. A mediator in Seville charges more than an extra paragraph today.
+For signature at a distance use a [poder](/services/online-poa-drafting-attestation/spain/).
+Q: Must the memorandum be signed before a notario?
+R: Not a Spanish one. The UAE procedure applies, online or in person.
+Q: Can we contribute equipment as capital?
+R: Possible in some cases with valuation. Cash contributions are easier.
+Q: Is the registro in Dubai public?
+R: Less than in Spain. Partners usually exchange licence and memorandum directly.
+Q: How do we remove an administrador?
+R: The Dubai manager is changed by resolution and amendment, then licence, visa and bank are updated.
+S: det courts
+
+=== trade-license
+D: Renew a Dubai licence from Spain: August and puentes, S.L. changes, tax calendar, lease check, late fines and voluntary closure explained simply.
+E: Between a puente, a fiesta and the month of August, a Spanish calendar has fewer working days than you think. So start early.
+A: Spanish owners can normally renew from Spain. The file needs a valid lease, updated passports and manager, cleared fines and any special approvals. We check it about two months in advance, explain the fees and submit after your confirmation.
+K: The date does not move for August | UAE corporate tax and licence are separate | Tell Dubai about a new administrador in the S.L. | Closing takes several steps
+B: Validity=Mostly one year || Corporate tax return=Within nine months after year end || Hours=Dubai's morning begins before yours
+## Your part and ours
+**Yours:** say what has changed. New passport? New partner? Different product? Moved from Madrid to Málaga? Employee gone? Approve the fee list and answer the code on your phone.
+**Ours:** check the records, compare names, order the steps, submit, send receipt and new licence.
+Most delays start with the sentence "nothing has changed", followed by a passport from last spring.
+## Dates that meet
+Spanish quarterly returns, UAE VAT if registered, the corporate tax return, the renewal and the lease. Put them on one page and give it to both accountants. If your company is small, Small Business Relief up to AED 3 million revenue may be available for periods ending by 31 December 2029, but it must be chosen in the return.
+## Goodbye, properly
+A closed beach concept or a finished project should be cancelled, not forgotten. Staff first, then lease and accounts, tax, licence, bank. If another activity is planned, compare the [amendment](/services/det-services/spain/).
+Q: Can my gestor in Spain pay the fees?
+R: Yes, if his card or transfer works for the voucher. The approval should come from you.
+Q: Do I need an apostilled certificate for renewal?
+R: No. If parent company data changed, legalised papers may be requested.
+Q: What does being late cost?
+R: Penalties depend on the authority and delay. We look up the current amount in the system.
+Q: Is there an inspection each year?
+R: Not for every office. Food, health and industry are visited more often.
+S: det tax
+
+=== det-services
+D: DET licences for Spanish businesses in Dubai: tapas bars, tiles, fashion, football academies, language schools and renewable energy, with approvals.
+E: A tapas bar without jamón or sherry is a philosophical question. DET only asks which activity you want.
+A: We translate a Spanish epígrafe or business idea into Dubai activities, find out which approvals are required, check the name and submit the licence. Restaurants, sports, education, energy and beauty need particular care.
+K: An IAE epígrafe is not a permission here | Football academies need sports approval | Pork and alcohol follow special rules | Solar installation is a technical activity
+B: Authority=DET || Common ideas=Restaurants, ceramics, sports, design, energy || First document=One page describing services and customers
+## Ideas from Spain, answers from Dubai
+**Restaurant and bar.** Restaurant licence, kitchen approval. Alcohol only with special permission in suitable venues.
+**Ceramics.** Trading and showroom. Laying the tiles is contracting.
+**Football or padel academy.** Sports authority, coaches' permits, safeguarding of children, pitch contract. Names of clubs only with licence.
+**Spanish lessons.** Education activity if groups are taught; programme and premises are checked.
+**Solar and water technology.** Engineering, installation, utility approval.
+**Flamenco evenings.** Event permit, and for the dancers permission to perform.
+## The name
+"Casa", "La", "El" plus a common word are often taken. Accents and ñ disappear: España becomes Espana, año becomes something you do not want on a sign. Check the Latin and Arabic version before you order it.
+For food, see also the [municipality page](/services/dubai-municipality-approvals/spain/).
+Q: Can one company run a restaurant and an academy?
+R: Legally sometimes, practically rarely sensible. Risk, location and approvals differ.
+Q: Is a "chiringuito" licence available?
+R: Beach kiosks need the landlord or operator, municipality and food permission. Season contracts exist.
+Q: Can I give private padel lessons?
+R: Not informally for money. You need a permit and an agreement with the facility.
+Q: May an energy engineer sign projects?
+R: Only through a registered company and after professional approval.
+S: det dm khda
+
+=== visa-processing
+D: UAE residence for Spanish citizens: título homologation confusion, legalised degrees, hospitality jobs, remote workers, police certificate and moving steps.
+E: Homologación, equivalencia, legalización: Spaniards use all three words for diplomas. Dubai needs mainly the last one.
+A: Spanish nationals can live in the UAE through a job, own company, remote work or other categories. We prepare the permit and residence file and explain the legalisation of degrees through the ministry in Madrid and the UAE Embassy. The decision lies with the UAE authorities.
+K: Legalisation confirms the paper, not its academic level | Hospitality trials need permission | Both surnames go into every form | Social security in Spain does not follow automatically
+B: University degree=Education ministry, foreign ministry, UAE Embassy in Madrid || Employee=Work permit by employer || Freelancer=Permit or company, depending on work
+## Degrees
+Your título is large, colourful and may hang on your mother's wall. Take it down. You need either the original or an accepted certified copy. The education authority confirms the signature, the foreign ministry legalises, the embassy attests. If you have only the resguardo because the title is not printed, ask employer and embassy whether it is sufficient.
+## Hotel and restaurant work
+Hotels recruit in Spain in groups. Compare the written offer: basic salary, accommodation, meals, tips, hours, ticket, health cover. The registered contract counts. No serious employer asks you to pay for your work permit.
+## Leaving Spain
+Register at the consulate, inform the tax office, decide about convenio especial with social security, and end or keep the health card according to your rights. Keep empadronamiento changes in your file, because they show dates.
+Then comes the [medical and ID](/services/emirates-id-medical-fitness/spain/).
+Q: Can I collect paro in Dubai?
+R: Generally not as a resident abroad. Ask SEPE about suspension or keeping the entitlement.
+Q: Is a criminal record certificate needed?
+R: For certain jobs and authorities. Request it for foreign use and have it legalised if asked.
+Q: Can I bring my partner without marriage?
+R: A pareja de hecho does not lead to spouse sponsorship. Consider two separate residences.
+Q: Is my FP certificate useful?
+R: Yes, for technical and hospitality roles. Translate the level and specialty clearly.
+S: mohre gdrfa mofamadrid
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Spaniards in Dubai: two surnames, DNI habits, medical test, driving licence exchange, UAE Pass and correcting mistakes quickly.
+E: García López, María del Carmen. In Dubai she risks becoming Ms Del.
+A: Spanish residents complete the UAE medical test and biometrics and receive the Emirates ID. A Spanish analysis or DNI does not replace it. We set the order of names as in the passport, arrange appointments and check the first draft for errors.
+K: Both surnames belong to the surname field | María del Carmen is one given name | ñ becomes N, or as printed in the passport line | Correct errors before the card is printed
+B: Medical=Blood and chest X-ray at an approved centre || Card=784 number, chip, photo || Driving=Spanish licence normally exchangeable with an eye test
+## The two-surname plan
+Agree on one rule and repeat it: given name as in the passport; surname field with both surnames; no middle name. Ask your employer, insurer, bank and airline to follow it. If a system cuts your second surname, write this down, so that you can explain it later. Children with surnames from both parents will not match either parent exactly. A birth certificate explains why.
+## The morning of the test
+Water is fine, breakfast normally too. Wear a shirt that is easy to change. Declare pregnancy or previous lung illness. The centre sends the result electronically. If they call you again, go quickly; often it is only a repeat sample.
+## Using it
+The card is needed almost as often as a DNI: bank, lease, pharmacy, delivery, building access. Do not leave it as a deposit at a counter without good reason. UAE Pass gives you digital signature and access.
+Family next? See [family residence](/services/family-visit-visa-documentation/spain/).
+Q: Can I use my Spanish certificado digital?
+R: Not for UAE services. Keep it for Spain, since you will still need it there.
+Q: Does my Spanish licence with points stay with me?
+R: Dubai issues its own licence and has its own points. Ask how the Spanish document is handled at exchange.
+Q: Do I have to carry the card always?
+R: Yes, residents should be able to show it. The official app helps.
+Q: What if my photo is rejected?
+R: White background, no glasses, neutral face. A new photo usually solves it.
+S: icp rta dha
+
+=== family-visit-visa-documentation
+D: Family residence in Dubai for Spanish households: literal certificates, libro de familia, pareja de hecho, divorced parents, schools and abuelos.
+E: The blue libro de familia has travelled with you through three moves. In Dubai it may stay in the suitcase.
+A: A resident sponsors spouse and children with literal certificates from the Registro Civil, legalised in Spain and by the UAE Embassy in Madrid. The libro de familia and an unmarried partnership are not enough. We review certificates, consent and names and prepare each person's file.
+K: Ask for the certificación literal | Digital certificates must be acceptable for legalisation | Divorced parents need clear consent | Bring vaccination records in English
+B: Spouse=Marriage certificate || Children=Birth certificate naming both parents || Sponsor's income=AED 4,000, or AED 3,000 plus accommodation, as common guide
+## Which certificate?
+The Registro Civil issues extracts, multilingual extracts and literal copies. The literal copy includes marginal notes such as divorce or change of surname order. It is longer and answers more questions. If it comes with an electronic code, check with the ministry how it can be legalised. Regional languages may appear on forms from Catalonia, Galicia, Valencia or the Basque Country; request a bilingual version if possible.
+## Two homes
+Shared custody is common in Spain. Moving a child to Dubai changes the daily life of the other parent, so agreement or judgment is necessary. Do it before you pay school registration. State holidays, flights, video calls and who decides about health.
+## Abuelos
+Spanish grandparents often look after children for weeks. A visit is possible within the permitted days. Longer stay means a suitable visa and [health cover](/services/corporate-medical-insurance-processing/spain/) for age and illness. Travel in August is hot; they will thank you for November.
+Q: Can a same-sex spouse be sponsored?
+R: Family sponsorship does not normally cover it. Each adult should have an independent residence.
+Q: Are our children's Spanish passports sufficient proof?
+R: They prove identity. Parentage is shown by the birth certificate.
+Q: Do I need to register children at the Spanish consulate?
+R: It is advisable when you become resident abroad and for births here.
+Q: Can my sister live with us as au pair?
+R: Not on family sponsorship. She needs her own lawful status, and work needs a permit.
+S: gdrfa mofamadrid ugov
+
+=== document-clearing
+D: Spanish papers for Dubai: which ministry comes first, legalisation in Madrid, UAE Embassy, Registro Mercantil, medical papers and translation order.
+E: Spain has a ministry for each document. The trick is to visit them in the right order, or let someone else do so.
+A: A Spanish document is first recognised by the authority responsible for its issuer, then legalised by the Ministry of Foreign Affairs in Madrid and attested by the UAE Embassy in Madrid. The UAE foreign ministry follows. An apostille does not lead to acceptance in Dubai.
+K: Issuing ministry, foreign ministry, embassy | Ask for legalización, not Apostilla de La Haya | Medical certificates take the same road | Translate after you know who will read it
+B: Justice papers=Justice authorities || Degrees=Education authorities || Medical=Medical council and health authority || All=Foreign ministry, UAE Embassy in Madrid, UAE foreign ministry
+## Which first door?
+**Birth, marriage, criminal record:** justice side.
+**University and FP titles:** education or universities, depending on institution and region.
+**Notarial acts:** the college of notaries confirms the notario's signature, then justice where required.
+**Company certificates:** Registro Mercantil, with recognition of the registrar's signature.
+**Medical letters and prescriptions:** doctor's council, then health ministry.
+**Chamber papers and invoices:** chamber of commerce and electronic UAE systems for trade.
+This order seems pedantic, but each door only knows the signatures of the one before.
+## Translation
+A traductor jurado can translate into English or Arabic for use abroad. If the receiver in Dubai wants a translation by a UAE-licensed translator, the Spanish one is paid twice. Ask the school, employer or court. We put the question in writing for you.
+## From Dubai
+You can send papers to a relative or agency in Madrid. The consulate in the UAE cannot take over all steps. New statements signed here are explained under [notary services](/services/notary-public-legal-attestations/spain/).
+Q: Do Catalan or Basque documents need a Spanish version?
+R: A bilingual or Spanish version avoids questions at ministry and embassy.
+Q: Can electronic apostilles be converted?
+R: No. Request legalisation for a country outside the Convention with a suitable original.
+Q: How recent should certificates be?
+R: Often not older than three to six months. The receiver decides.
+Q: Are originals returned?
+R: Usually yes, with stamps or labels attached. Never remove them.
+S: exteriores mofamadrid mofa
+
+=== notary-public-legal-attestations
+D: Notario in Spain or notary in Dubai? House sales, inheritance, poderes, consular acts and Arabic undertakings for Spanish residents explained.
+E: The Spanish notario reads aloud, explains and dries the ink. The Dubai notary checks that you are you.
+A: A UAE notary certifies documents for Dubai in Arabic, normally with English. Acts for Spain, such as a poder for a house sale or an inheritance, may be made at the Spanish consulate, which exercises notarial functions, or by another form accepted by your notario. We prepare the UAE part.
+K: Ask the notario in Spain for the exact text | Consular notarial appointments fill up | A Dubai signature certificate is not an escritura | Read the Arabic with its English partner
+B: For Spain=Consular notarial act or accepted alternative || For Dubai=UAE notary || For both=Two documents are often safer than one
+## A flat in Alicante, an owner in Dubai Marina
+The buyer pays a deposit and the arras contract has a date. The notario needs a poder that allows sale, receipt of price, cancellation of the mortgage and tax declarations as a non-resident. If you wait for the consulate until the last week, you may lose the deposit. Ask on the day of the first offer.
+## Inheritance
+The declaration of heirs, acceptance and tax have Spanish deadlines, tax usually within six months. An heir in Dubai must act in time or extend. For your assets here, think of a will under a system that works for non-Muslims, with advice from lawyers in both countries.
+## Local papers
+Consent for a trip, an undertaking to the landlord, agreement with an employee, guarantee for a car. We draft them short and exact. If a clause surprises you, stop. The notary certifies that you signed, not that it was a good idea.
+For authority to a third person, use a [power for Dubai](/services/online-poa-drafting-attestation/spain/).
+Q: Can the consulate notarise something for a Dubai company?
+R: Local company matters need UAE form. The consulate serves Spanish legal purposes.
+Q: Is a certified copy by the UAE notary valid in Spain?
+R: Ask the Spanish office. It may demand legalisation and sworn translation.
+Q: What identification is needed?
+R: Passport and, for residents, Emirates ID. Company signatories add proof of authority.
+Q: May the document be in Spanish?
+R: For Dubai use Arabic is required. Spanish may be an extra reading version.
+S: courts spainuae
+
+=== online-poa-drafting-attestation
+D: Poder for Dubai from Spain: especial and precise, notario plus ministry route, embassy, online signature, property resale and business use.
+E: "Poder general, por si acaso" is a Spanish classic. In Dubai "just in case" is not a list of acts.
+A: To act for you in Dubai, somebody needs a specific power in Arabic, commonly with English. Sign online before a UAE notary, or before a Spanish notario followed by the college of notaries, ministries and the UAE Embassy in Madrid. We draft it for the office that will use it.
+K: Special power, short period | Price and bank account inside the text | One attorney for keys, another for money if you prefer | Revocation has to be delivered
+B: Online=UAE notary and passport check || Spanish paper=Notario, college of notaries, foreign ministry, UAE Embassy || Reader=Land department, bank, DET, court
+## For property owners
+Many Spanish buyers know the system from their own coast: an agent has the keys and a poder. Here, separate three duties. Key service and inspection need no power to sell. Renting needs a power for leases and Ejari. Selling needs price, transfer and payment. If one person holds all three, ask for monthly reports.
+## For companies
+An S.L. appoints its area manager to open a branch. The certificate of the board decision and the poder must use the same words for his authority. Limit it to named authorities and require written approval above a set amount. The founding text itself should be approved by headquarters, see [memorandum](/services/moa-drafting-amendments/spain/).
+## Step by step
+1. Tell us the purpose in one sentence.
+2. Receive questions on asset, limits and dates.
+3. Correct the English draft.
+4. Sign online or in Spain.
+5. The attorney checks with the office that the text is accepted.
+6. Revoke it when finished.
+Q: Is the power valid after my death?
+R: Do not assume so. Assets of a deceased person follow the succession process.
+Q: Can I name my gestor?
+R: Yes, if he is willing and able to act in Dubai. Distance makes it less practical.
+Q: Does a video signature work with a Spanish passport?
+R: In principle yes. The notary's system must be able to verify identity.
+Q: How many originals should I sign?
+R: Usually one or two. More originals are harder to collect after revocation.
+S: courts dld mofamadrid
+
+=== legal-typing-form-drafting
+D: Arabic and English typing for Spanish residents: two surnames in forms, euro formats, community fees letters, notices and simple agreements.
+E: "Muy señor mío" has a certain beauty. "Request for repair, unit 1204" has a better chance.
+A: We type forms, letters, NOCs, undertakings and simple agreements for Spanish residents and companies in Dubai, in Arabic and English. We compare names with the passport and figures with the source. Lawyers give legal advice; licensed translators certify translations.
+K: Decimal comma becomes a point | First and second surname stay together | NIE and NIF are not passport numbers | Ask for something specific and give a date
+B: Everyday requests=NOC, repair, notice, employment letter || Business requests=Offers, authorisations, supplier letters || Format=Two columns where useful
+## From Spanish to form
+- "C/ Mayor 15, 3º izda." becomes 15 Mayor Street, 3rd floor left.
+- 1.250,50 euros becomes EUR 1,250.50.
+- "Casado en régimen de separación de bienes" becomes married; add the regime only if asked.
+- "Hijo de Juan y Carmen" is used if parents' names are required.
+- 05/03/27 is written as 5 March 2027.
+## Community and landlord
+In Spain you raise a problem at the junta de propietarios. In a Dubai tower you write to the owners' association manager or landlord. Identify the unit, describe the defect, attach three photos and state a reasonable date. A long history of the last two years is better in an annex.
+## Simple agreements
+Car sale between friends, use of a parking place, loan, freelance job. We collect facts and ask what happens if somebody does not pay. If your answer is "that will not happen", we write it down anyway. For signature with a notary look [here](/services/notary-public-legal-attestations/spain/).
+Q: Do you accept photos of handwritten notes?
+R: Yes, if readable. We send back a typed summary to confirm.
+Q: Can you prepare a letter to Hacienda?
+R: Your asesor should write it. We can provide UAE facts such as dates and licence numbers.
+Q: Do I sign with one or two surnames?
+R: Use your normal signature as in the passport. The typed name below shows both.
+Q: Can you make the text sound more severe?
+R: More precise, yes. Threats without legal basis harm you.
+S: ugov dld
+
+=== pro-services
+D: PRO service for Spanish companies in Dubai: the gestor role, restaurant and contractor files, compliance, holiday cover and monthly reporting.
+E: Every Spanish company has a gestor who "knows how it is done". This is his colleague in Dubai, with a different map.
+A: Our PRO team deals with licence, employment, residence, municipality and attestation work for Spanish companies in Dubai. We act by written mandate, attach official receipts and report in English. Accounting, tax and law stay with the respective professionals.
+K: A gestoría does tax and payroll as well; a PRO does not automatically | Deadlines are watched in August too | Each payment has a reference | One approver per topic
+B: We handle=Applications, follow-up, renewals, stamps || Others handle=Accounts, tax return, litigation || Best overlap=Your morning, our midday
+## Dividing the work
+**Gestor in Spain:** S.L., Spanish payroll, taxes, consolidated accounts.
+**Accountant in Dubai:** bookkeeping, VAT and corporate tax.
+**PRO:** licence, permits, visas, municipality, attestations.
+**Lawyer:** contracts and disputes.
+**You:** decisions.
+When a letter arrives and nobody knows whose it is, send it to us. We tell you whom it concerns.
+## Contractors and restaurants
+A contractor has workers, accommodation, site permits and vehicle papers. A restaurant has hygiene training, food permit, terrace, music. Both have staff that changes. We record joiners and leavers weekly, because a former employee on your file costs money and responsibility.
+## Compliance
+Criminal compliance programmes of Spanish groups ask for due diligence on agents. We provide licence, contract, price list and declaration on corruption. An "expediting fee" without receipt does not exist in our list. For staff steps read [visa processing](/services/visa-processing/spain/).
+Q: Can you visit our site monthly?
+R: Yes, by agreement, to collect papers and check expiries. Safety supervision is a different service.
+Q: Do you speak Spanish?
+R: Please plan for English or Arabic. Short notes in Spanish can be translated for understanding.
+Q: Can we cancel after a project?
+R: Yes, under the agreed notice. You receive a list of open matters.
+Q: Who signs for the company at the ministry?
+R: The authorised signatory, or a person with a suitable power. We state it for each step.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel and Tadbeer for Spaniards: no cita previa panic, clear documents, domestic staff rules, visit extensions and company permits.
+E: Cita previa: two words that make every Spaniard tired. Good news, many centres here still give you a number on the spot.
+A: Amer is for residence and visits, Tasheel for companies and employees, Tadbeer for domestic workers. We match your request to the correct place, check documents and file for you where allowed. You attend only when your presence is required.
+K: A number on the spot, but bring everything | The app may save the trip | Household staff cannot be paid "en B" | Keep the application number
+B: Similar to extranjería=Amer || Similar to employer filings with SEPE and social security=Tasheel || Similar to registering an empleada de hogar=Tadbeer
+## Household staff
+In Spain you register an empleada de hogar for the hours she works. In Dubai choose between two models: your own full-time sponsored worker, or a licensed company that sends her for hours or days. The second suits most couples and small flats. If you hire directly, you take over residence, insurance, accommodation or allowance, leave and ticket.
+## Companies
+New waiter for the season? The offer is issued in the official system, he accepts, the permit is approved, then status and medical follow. A probation period is possible, but begins after legal employment starts. "Come on Friday and we'll see" is not a permit type.
+## Visitors
+Your brother has fallen in love with the city and wants another month. Check nationality, entry type and days before the last weekend. Extension, new visa or departure: each has a cost and a rule.
+Letters or forms can be [prepared](/services/legal-typing-form-drafting/spain/) before you go.
+Q: How long is a visit to the centre?
+R: Sometimes twenty minutes, sometimes a morning. Complete papers are the best accelerator.
+Q: Can I complain if the service is poor?
+R: Yes, official channels exist. Note the time, number and name of the centre.
+Q: Is Spanish spoken?
+R: Rarely. English is fine.
+Q: Can my employer send my file without me?
+R: Many steps yes. Fingerprints, medical and some signatures are personal.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health insurance in Dubai for Spanish residents: seguridad social, mutuas, convenio especial, plans for restaurants, families and summer in Spain.
+E: You are proud of the Spanish health system, and rightly so. From the day you live in Dubai, it is mostly a holiday memory.
+A: Cover is compulsory in Dubai and paid by employers for employees and by sponsors for relatives. Spanish public care depends on residence and social security status, and private Spanish policies normally do not meet Dubai's requirement. We compare local plans and prepare proof.
+K: Check rights as a Spaniard living abroad before each summer | Convenio especial is about pension, not Dubai clinics | Compare the co-payment for frequent visits | Children need cover from birth
+B: Staff=Employer || Family=Sponsor || August in Spain=Travel or international cover, or public rights if confirmed
+## Reading an offer
+Ask for the table of benefits, not the leaflet. Mark: network, annual limit, consultation share, medicine limit, maternity, physiotherapy, dental, mental health, emergency abroad. Then imagine a normal year with your family: six colds, one sprain, glasses, two vaccinations. Calculate it for two plans. The cheaper one often wins or loses at the pharmacy.
+## Employees in hospitality
+People on their feet for ten hours need physiotherapy, and people in kitchens need burn treatment. A clinic with late hours is worth more than a famous hospital across the city. Explain the plan on day one with a photo of the card.
+## Between two systems
+Spaniards registered abroad may have certain rights during temporary stays in Spain. Ask the social security office and get it in writing. Do not present an old health card and hope. For newcomers coordinate the start with the [visa](/services/visa-processing/spain/).
+Q: Does Sanitas or Adeslas cover Dubai?
+R: A travel or international product may. A resident file needs a plan recognised here.
+Q: Can my parents buy a policy at 78?
+R: Visitor plans have age limits and exclusions. Compare them before buying the ticket.
+Q: Is contraception covered?
+R: Usually only in certain cases or plans. Ask for the written benefit.
+Q: What about psychologists?
+R: Cover differs widely. Look for sessions per year and need for referral.
+S: dha segsocial
+
+=== dubai-municipality-approvals
+D: Spanish food, wine vinegar, olive oil, cosmetics and restaurants in Dubai: jamón rules, labels, Montaji and kitchens planned for approval.
+E: Olive oil: welcome. Jamón ibérico: complicated. Sherry vinegar: let us talk.
+A: Spanish foods, cosmetics and restaurants need approval, registration or inspection in Dubai. Pork and alcohol are restricted to specially approved channels, and even traces must be declared. We check product lists, labels and kitchen plans and coordinate files.
+K: Pork needs its own permit, storage and sales area | Wine vinegar and flavours need a composition check | "Bio" and "eco" need proof | Paella burners need fire approval
+B: Oil, olives, conserves=Label and import papers || Meat=Halal or special pork channel || Cosmetics=Montaji || Restaurant=Plan, inspection, training
+## The Spanish pantry
+**Olive oil:** origin, category, acidity claims, best-before date. Health promises only as permitted.
+**Olives and pickles:** additives, stuffing. Anchovy yes, bacon no.
+**Cheese:** milk type, rennet, treatment, temperature.
+**Chorizo:** beef or chicken versions for ordinary shops; pork only through authorised sellers.
+**Turrón and polvorones:** nuts, and often lard. The word manteca hides it well.
+**Saffron and paprika:** purity tests.
+## The restaurant
+Decide whether you want a venue licensed for pork or alcohol, or a menu without both. It changes location, storage, equipment and rent. An open flame for paella needs hood, gas approval and trained people. A terrace adds another permit.
+## Cosmetics from Barcelona
+Sun creams and pharmacy skincare are popular. They need formula, certificates, and moderate claims. "Heals sunburn" is medicine. The licence is chosen on the [DET page](/services/det-services/spain/).
+Q: Can I give out jamón at a private event?
+R: Do not import it informally. Use an authorised supplier and venue.
+Q: Is a sanitary registration number enough?
+R: No. It supports the origin, but Dubai looks at product, label and importer.
+Q: Can wine be used if the alcohol cooks off?
+R: Do not rely on that argument. Ask for a recipe without it.
+Q: Do we need Arabic menus?
+R: Rules on information and language apply. Allergens and special ingredients must be clear for guests.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Special permits in Dubai for Spanish projects: sports academies, construction, renewable energy, clinics, events and rail, with documents and order.
+E: Spain sells trains, stadium lawns and dental chairs. In Dubai each has a separate inspector.
+A: Construction, energy, transport, sport, health and events need approval from the competent UAE body besides the licence. We identify it, prepare legalised references from Spain and set a sequence that fits tender or opening date.
+K: References must show your own role | Child protection is checked in academies | Grid connection needs utility approval | Tender dates and attestation times rarely match
+B: Energy=Utility and municipality || Rail and roads=RTA || Sport=Sports authority || Dental and medical=DHA
+## Tenders
+A public client asks for constitution papers, balance sheets, references and powers, all legalised. The tender closes in three weeks, the chain takes five. Keep a permanent set: company certificate, articles, power, three project certificates. Renew it twice a year. A company in a temporary joint venture, UTE, must prove its share and responsibility.
+## Energy and water
+Solar on a roof concerns structure, fire, electricity and connection. Desalination and treatment concern environment and health. Certificates from Spanish laboratories are useful where standards correspond. Name the standard number, not only the logo.
+## Academies and clubs
+A famous club's name does not replace qualified coaches, first aid, background checks, insurance and a contract with the pitch. Holiday camps are a separate permit in many cases.
+## Dentists and clinics
+Degree, specialty, experience and good standing are verified. Premises follow health design rules. Consumer goods are on the [municipality page](/services/dubai-municipality-approvals/spain/).
+Q: Can a Spanish colegiado work immediately?
+R: No. Verification and local licensing come first.
+Q: Are UNE standards accepted?
+R: Where they correspond to EN or ISO, they may help. The authority names what it requires.
+Q: Can we apply before forming the company?
+R: Often a preliminary answer is possible. The final approval needs an applicant with legal status.
+Q: Who approves a marathon or cycling event?
+R: Sports, police, transport and venue authorities together. Plan many months.
+S: rta dha dm
+
+=== virtual-office-ejari-registration
+D: Desk, local or oficina in Dubai for Spanish firms: Ejari meaning, traspaso myths, deposits, visa slots and good clauses before you sign.
+E: "Se traspasa" on a shop window is a business model in Spain. In Dubai, ask the landlord before you ask the price.
+A: The Dubai licence needs a registered lease that suits the activity. Consultants, developers and agents may use a flexi desk; shops, restaurants and academies need approved space. We check the contract, permitted use, Ejari and the effect on visas.
+K: A traspaso is not a right to the lease | Fianza rules differ from Spain | Look for hidden fit-out duties | Ejari is registration, not ownership
+B: Desk=For advisory, IT, sales || Local=For retail or food, use approved || Agreement=Usually annual, registered in Ejari
+## Taking over a restaurant
+The present owner offers kitchen, decoration, staff and "licence included" for one price. Separate it: equipment has a value; the lease needs the landlord's consent; staff need new permits; the licence and approvals belong to his company. If you buy the company itself, you also buy its past. Ask for clearance of debts, fines and service charges.
+## Good clauses
+- Rent-free period for works, with start date
+- Permission for sign and terrace in writing
+- Return of rent if approval is refused for reasons of the building
+- Who repairs air conditioning
+- Notice and increase rules
+- Return date of the deposit
+## For small service firms
+The desk should be registered in the company's name and give the number of visas you really need. Spanish habits such as domiciliación social at your adviser's office do not carry over. Put the date next to the [licence renewal](/services/trade-license/spain/).
+Q: Can I pay rent monthly?
+R: Some landlords and centres accept it. Fewer instalments are traditional.
+Q: Is agent commission normal?
+R: Yes. Agree on amount and receipt beforehand and check that he is registered.
+Q: Do I need Ejari for a pop-up?
+R: Short event spaces may follow a different permit. Ask the organiser and authority.
+Q: Can I sublet unused desks?
+R: Only with the landlord's consent and within your activity.
+S: dld det

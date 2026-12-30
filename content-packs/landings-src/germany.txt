@@ -1,0 +1,413 @@
+=== company-formation
+D: Company formation in Dubai for Germans: no tax treaty since 2022, exit tax on GmbH shares, legalised register extracts and the right licence type.
+E: Many online guides still promise a tax treaty between Germany and the UAE. It ended on 31 December 2021, and that changes the order of your plan.
+A: German citizens and companies can own a Dubai company, usually in full. The licence is the simple part. Since the double taxation agreement expired at the end of 2021, residence, exit tax and place of management need advice in Germany before you deregister or transfer shares.
+K: The former tax treaty is no longer in force | Shares of one percent or more can trigger exit tax | A German-run Dubai company may be taxed in Germany | An apostille does not work for the UAE
+B: Tax treaty=Expired 31 December 2021, talks on a new one continue || GmbH as shareholder=Commercial register extract, articles, resolution || Time difference=Dubai is 2 hours ahead in summer, 3 in winter
+## What an expired treaty means in practice
+Without a treaty there is no agreed rule on which country gives way. Germany applies its own law: anyone with a home available there can be fully taxable, whatever the Emirates ID says. A company managed from a study in Stuttgart can have its place of management in Stuttgart. German rules on low-taxed foreign companies may add income to the shareholder's own.
+In September 2026 both governments said they expect to conclude negotiations on a new treaty early. Until it is signed, ratified and in force, plan without it.
+## Exit tax first, flight later
+If you hold at least one percent of a corporation, such as your own GmbH, moving away can be treated like a sale of those shares. The tax can be large although no money was received. Have the value and the instalment options calculated before you deregister at the residents' office. The order cannot be reversed afterwards.
+## Set-ups that fit German companies
+- **Mechanical engineering firm:** branch or subsidiary for sales and service, with technicians' permits
+- **Consultant or software freelancer:** single-owner service licence
+- **Trading company:** mainland for local customers, free zone for transit goods
+- **Family holding:** only after a joint opinion from both countries
+Q: Is a GmbH the same as a Dubai LLC?
+R: They are related in idea, but not in rules. Notary form, capital, management and register differ.
+Q: How much share capital is needed?
+R: Many activities have no fixed minimum like the 25,000 euros of a GmbH. The capital should still fit the business.
+Q: May I keep my flat in Munich?
+R: You may, but available living space is one of the strongest arguments for German tax residence.
+Q: Does the Dubai company need an auditor?
+R: Depending on authority, size and tax position. Orderly accounts are needed in every case.
+S: det bzst tax
+
+=== moa-drafting-amendments
+D: Dubai memorandum for German shareholders: differences from a GmbH contract, managing director powers, notary practice, translation and share transfers.
+E: In Germany a notary reads the whole contract aloud. In Dubai you should have read it yourself before the appointment.
+A: The memorandum of a Dubai company sets shareholders, capital, profit and management, with Arabic as the leading version. We adapt the wishes of German owners to the UAE format and point out differences from the GmbH. Amendments are signed and registered in Dubai.
+K: Geschäftsführer and manager are not identical roles | No commercial register with public good faith as in Germany | Prokura is unknown here | Share transfers need the Dubai form
+B: German counterpart=Gesellschaftsvertrag || Leading language=Arabic, with English; German as reading copy || Corporate owner=Legalised register extract and shareholder resolution
+## Four terms that do not carry over
+**Prokura.** A German Prokurist signs with a scope fixed by law. Dubai has no such figure. The person needs a written power or a manager's position.
+**Paragraph 181.** Exempting a managing director from the ban on self-dealing is standard text at home. Here, conflicts of interest must be handled by explicit wording and UAE law.
+**Stammkapital.** Payment and proof of capital follow the Dubai authority, not a German bank confirmation.
+**Handelsregister.** Anyone can read a German register. UAE data is less public, so business partners ask for licence, memorandum and signatures.
+## Shares and exit
+German contracts love detailed clauses: pre-emption, compensation at discounted earnings value, non-compete. Some work here, others belong in a separate contract, and some would not be enforced. We mark each. If a GmbH holds the shares and is later sold in Germany, the ownership data in Dubai has to be updated too, because beneficial owners change.
+## Signing without travelling
+A video notary session can be possible. Otherwise a German notary certifies the [power of attorney](/services/online-poa-drafting-attestation/germany/), followed by legalisation.
+Q: Will a German notarial deed replace the Dubai signature?
+R: No. It can prove authority or a resolution, but the memorandum is registered in the UAE form.
+Q: Can we agree on German law?
+R: Not for the company itself. For side contracts it is conceivable. Ask a lawyer how it would be enforced.
+Q: Is a certified German translation needed?
+R: Not for the authority. A reading version is useful for your tax adviser and shareholders at home.
+Q: Who may see the memorandum?
+R: Authorities, banks and those you give it to. It is not freely downloadable like in Germany.
+S: det courts
+
+=== trade-license
+D: Dubai licence renewal for German owners: deadlines without reminders, bridging German bookkeeping and UAE tax, manager changes and orderly closure.
+E: German owners are punctual. The usual trouble is not forgetting the date but underestimating what has to be valid on it.
+A: The Dubai licence is renewed, usually once a year, with a valid lease, current identity data and no open fines. German owners can handle this from home. We check all linked papers about two months before and submit the renewal.
+K: The licence is a chain: lease, manager, fines, approvals | UAE corporate tax registration is a separate duty | Keep ten-year archives at home in mind | Do not let an unused company expire quietly
+B: Term=Mostly one year || UAE tax return=Nine months after the financial year || Small businesses=Relief up to AED 3 million revenue, on election, for periods to end of 2029
+## The chain behind the date
+Think of a technical inspection: one defect, no sticker. If the lease ends three weeks before the licence, the renewal waits. If the manager's residence expired, it waits as well. If a special approval, such as from the health authority, has lapsed, the licence cannot run without it. We go through the chain in the reverse order, starting with whatever takes longest.
+## Two sets of books, one truth
+Your German adviser wants invoices, payroll, bank statements and a contract for every payment between related companies. The UAE tax office expects accounts under its own rules. Differences in transfer prices between a GmbH and its Dubai company attract attention in both countries, especially without a treaty. Keep a short written reason for each internal price. The renewal is a good yearly date to file it.
+## Company no longer needed?
+Letting it expire is not a closure. Employees' visas, lease, tax number and bank have to be ended in order, then you receive the cancellation. The German tax office may ask for precisely this document. For new activities instead, see [DET services](/services/det-services/germany/).
+Q: Is there a reminder letter?
+R: Not by post. Notices go to the registered phone and email. We keep a list with dates in addition.
+Q: Can my tax adviser in Hamburg renew the licence?
+R: The submission needs authorised access here. Your adviser can supply data and approve costs.
+Q: Is a loss-making company renewed as normal?
+R: Yes. Profit is irrelevant to the licence, but the tax return is still due if you are registered.
+Q: May we shorten the lease to save money?
+R: The lease must satisfy the authority. A smaller office is possible, a shorter term often not.
+S: det tax bzst
+
+=== det-services
+D: DET activities for German companies in Dubai: machinery and service, master craftsmen, engineering, property, e-commerce and fitting trade names.
+E: Trade registration in Germany costs a few euros and covers "trade in goods of all kinds". Dubai wants to know which goods.
+A: We match German business descriptions to the Dubai activity list, check whether installation, engineering or health services need further approval, and file licences, name reservations and changes with the Department of Economy and Tourism.
+K: Selling a machine and installing it are two activities | A master craftsman certificate supports, but does not replace, registration | GmbH is not part of a Dubai name | Test the brand in Arabic letters
+B: Authority=DET || Frequent topics=Machinery, medical devices, engineering, kitchens, vehicles || Second approval=Depends on product and trade
+## Sale, assembly, maintenance
+A plant builder from Westphalia sells a packaging line, assembles it and offers maintenance for five years. Only the sale is trade. Assembly may be technical contracting, maintenance a service activity, and remote software support another one. If the licence covers sales only, invoices for assembly are at risk and so are the technicians' permits. We list what is actually in the contract with the customer.
+## Regulated fields
+- **Medical devices:** registration with the federal health authorities before import
+- **Electrical and plumbing work:** qualified staff and utility registration
+- **Engineering offices:** degrees, experience and class
+- **Property brokers:** local training and broker card
+- **Vehicle trade and tuning:** premises and traffic authority rules
+## From sole trader to licence
+The German Gewerbeschein and the category of a freelancer in the tax sense have no counterpart. Freelance permits here exist for listed professions only. Designers, developers and consultants usually find a match; craftsmen usually need a company.
+Goods such as cosmetics or food also need [product approval](/services/dubai-municipality-approvals/germany/).
+Q: Can I use "Deutsche" or "German" in the name?
+R: References to countries are restricted and may require proof. A neutral brand is quicker.
+Q: Do we need an exclusive agent?
+R: No longer as a general rule for a licensed company. Existing agency agreements should be checked by a lawyer before you go direct.
+Q: Is an EU trademark enough?
+R: No. Register the mark in the UAE, preferably before the first trade fair.
+Q: How is an activity removed?
+R: Through a licence amendment, once related permits and staff titles are settled.
+S: det moiat
+
+=== visa-processing
+D: UAE residence for Germans: deregistration, legalised degrees, posted technicians, police certificate and what changes for pension and health insurance.
+E: Between "Abmeldung" in Germany and the residence stamp in Dubai lies a gap. Plan it, instead of discovering it at the health insurer.
+A: Germans can receive UAE residence as employees, owners or in other categories. We prepare permit, residence, medical and ID. Diplomas need pre-certification in the federal state, final certification and legalisation by a UAE mission. The authorities decide on every application.
+K: Do not deregister before the tax plan is ready | Posted technicians need a permit from day one | The police certificate must be requested for use abroad | Voluntary pension payments are worth a question
+B: Degree=State authority, BfAA, UAE mission || Employment=MOHRE permit || Posting=Special permit types for short assignments
+## Posted staff: an ordinary service call
+A service technician flies out for ten days to commission a machine. In the EU he would need an A1 certificate. In Dubai he needs permission to work, even for ten days and even if the salary stays in Germany. Some companies apply for a mission permit, others keep a few technicians with residence. Fines for unauthorised work hit the client's site too, and then the relationship suffers.
+German social insurance may continue during a posting under certain conditions. There is no EU coordination with the UAE, so ask your health insurer and the pension institution beforehand.
+## Diploma and vocational certificates
+University diplomas are certified by the university or the ministry of the state in which it lies. Vocational certificates from chambers have their own route. Job titles matter: a master craftsman or state-certified technician has a high qualification, but a system that only asks for "bachelor" does not see it. Describe the level in the translation.
+## Dates
+Passport valid, resignation dates agreed, home notice period observed, health cover without interruption, entry permit in hand. Only then book the movers. After arrival continue with [Emirates ID](/services/emirates-id-medical-fitness/germany/).
+Q: Can I work from Dubai for my German employer?
+R: Only with the right residence and your employer's written consent. Payroll tax, insurance and permanent establishment have to be checked.
+Q: Is unemployment benefit payable in the UAE?
+R: The export rules of the EU do not apply here. Clarify claims before you deregister.
+Q: Does a second passport help?
+R: Not for UAE residence. Use the same passport from entry permit to ID card.
+Q: How long may I be away?
+R: Residence generally lapses after more than six months outside the UAE, with exceptions.
+S: mohre gdrfa bfaa
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Germans: umlauts and ß in Arabic and English, medical test facts, data privacy, driving licence exchange and first steps after arrival.
+E: Jörg Weiß, Joerg Weiss or Jorg Weis? Three spellings are three persons in a database. We settle this before the card is printed.
+A: German residents take the medical fitness test in the UAE, give fingerprints and receive the Emirates ID. An examination by a German doctor does not replace it. We use the machine-readable passport line for names, arrange appointments and correct errors early.
+K: Umlauts follow the passport line: OE, UE, SS | Blood test and X-ray in an approved centre | Data protection works differently from the EU | A German licence is normally exchangeable
+B: Card number=Starts with 784 || Medical=Infectious diseases, not performance || Name source=Machine-readable zone of the passport
+## Names
+At the bottom of the passport "MÜLLER" becomes "MUELLER" and "GROSS" may stand for "Groß". Airlines, banks and authorities read this line. Doctor's titles entered in German passports are not part of the name either, though systems sometimes try to make "DR" a first name. We check the application, the visa and later the bank form against the same line.
+## The test, and the question of data
+A small blood sample, an X-ray of the lungs, done. The centre reports the result to the authority. You cannot object to this transfer as you might with the GDPR, because it is a condition for residence. If an old scar appears on the X-ray, a report from your doctor in English saves time.
+## After the card
+The driving licence is exchanged after an eye test; the old grey or pink paper licence should be replaced by the card format before you leave Germany. Then come bank, phone, lease and the digital UAE Pass. Your German online ID function is of no use here. For spouse and children see [family sponsorship](/services/family-visit-visa-documentation/germany/).
+Q: Do I need a vaccination certificate?
+R: Usually not for adults. Keep the yellow booklet anyway; schools and doctors ask for it.
+Q: Are the blood results sent to me?
+R: You receive the statement of fitness, not a laboratory report as from your family doctor.
+Q: What if the card shows a wrong birth date?
+R: Report it at once. Later corrections also affect bank and insurance.
+Q: Can I refuse the X-ray in pregnancy?
+R: Tell the staff before the examination. There is a procedure for pregnant applicants.
+S: icp dha rta
+
+=== family-visit-visa-documentation
+D: Family move from Germany to Dubai: international certificates, name law, registered partnerships, custody, school registration and compulsory schooling.
+E: The register office offers international and German-language certificates. For Dubai, the easy-looking one is not automatically the right one.
+A: Residents sponsor a spouse and children with marriage and birth certificates that have been pre-certified in Germany, finally certified and legalised by a UAE mission. We clarify the version, the names and custody before you pay for stamps, then prepare the residence files.
+K: Ask which certificate version the UAE mission accepts | Different surnames need an explanation | Sole custody must be documented | Deregister children from school in the correct order
+B: Issued by=Register office of the event || Next=State-level certification, BfAA, UAE mission || Sponsor=Income and housing proof
+## Which version?
+The multilingual form under international conventions is practical in Europe. For legalisation the UAE mission may prefer the standard certificate with a translation. Ask first, order second. Certificates should be recent, since the state office has to know the registrar's signature.
+## Names and family forms
+German law allows spouses to keep different surnames and children to carry either. A short table with all names and certificates helps the officer. Life partnerships and same-sex marriages are not recognised for sponsorship; each adult then needs a separate residence. Unmarried parents bring the acknowledgment of paternity and the custody declaration and ask for the current rules on children's files.
+## Custody, school, child benefit
+If the parents live apart, moving a child needs the consent of the other parent or a court decision. Schools in Dubai want reports, vaccination records and, if needed, an assessment. There are German schools in the UAE, and waiting lists are real. In Germany, school duty, child benefit and health insurance have to be ended or transferred. The insurance here is on our [health cover page](/services/corporate-medical-insurance-processing/germany/).
+Q: Can my husband work on a family visa?
+R: He needs a work permit from his employer, but he can often keep your sponsorship.
+Q: How much income is required?
+R: The usual figure is AED 4,000 a month, or AED 3,000 with accommodation, for spouse and children. Higher conditions apply to parents.
+Q: Does our daughter lose her place in the German school system?
+R: You can register her again on return. Collect reports with grades and content of lessons.
+Q: Can my parents stay for three months?
+R: German visitors may stay a limited number of days within a period. Check the current count and choose a visa if they need longer.
+S: gdrfa bfaa ugov
+
+=== document-clearing
+D: Legalisation of German documents for Dubai: state pre-certification, BfAA final certification, UAE Embassy in Berlin or consulate, MOFA. No apostille.
+E: Berlin, Bavaria, Brandenburg: a German document can see more of the country than you do before it reaches Dubai.
+A: German documents for the UAE need legalisation, not an apostille. A state authority or court certifies the signature, the Federal Office for Foreign Affairs (BfAA) gives the final certification if required, and a UAE mission in Germany legalises. The UAE foreign ministry confirms it at the end.
+K: State first, federal office second, UAE mission third | The responsible state office depends on document type | Commercial papers can go through the chamber of commerce | Order translations after checking the mission's rules
+B: Pre-certification=Regional government, regional court or ministry || Final certification=Bundesamt für Auswärtige Angelegenheiten || Legalisation=UAE Embassy in Berlin or a UAE consulate general
+## Who is responsible for what
+**Civil status papers** go to the regional government or a similar authority of the federal state.
+**Notarial deeds and court papers** go to the president of the regional court.
+**University degrees** go to the ministry or office named by the state.
+**Commercial register extracts** are certified through the court.
+**Police certificates** are requested for a foreign authority and can include the federal certification if you ask when ordering.
+Since 2023 the final certification has been handled by the federal office instead of the former administration office in Cologne. Old guides still give the wrong address.
+## Trade papers
+Certificates of origin and invoices are certified by the chamber of industry and commerce. For these, the UAE uses an electronic system for many shipments, and the classical route through the embassy may no longer be needed. Ask the chamber which rule applies to your consignment.
+## Time and originals
+Send only what is needed, by insured post, with a return envelope and a page naming the UAE as destination. Do not separate pages connected by seal and string. Reckon with several weeks. Papers that first require a signature are described under [notary services](/services/notary-public-legal-attestations/germany/).
+Q: Our notary has already obtained an apostille. Can it be used?
+R: Generally not for the UAE. The deed has to return to the court for certification intended for legalisation.
+Q: Is a certified copy sufficient for a degree?
+R: Often yes, if a competent body made it. The UAE employer and the mission decide.
+Q: Can I bring everything to the embassy myself?
+R: Check opening hours, responsibility for your state and payment. A specialised service can take over.
+Q: Which language must the document have?
+R: Missions and translators deal with German, English and Arabic differently. We ask about your document type.
+S: bfaa mofaberlin mofa
+
+=== notary-public-legal-attestations
+D: Notary appointments in Dubai for Germans: land register matters, consulate certifications, inheritance papers and Arabic undertakings explained clearly.
+E: A German notary advises, drafts and warns. A Dubai notary mostly checks identity and signature. Do the thinking beforehand.
+A: Documents for Dubai are notarised in Arabic by a UAE notary. German matters such as land register applications, inheritance and company filings need the form German law prescribes, often through the German consulate general in Dubai. We tell the two apart and prepare the texts.
+K: German real estate papers need German form | Certification of a signature is not a notarial deed | The consulate works by appointment | Bring drafts from the notary in Germany
+B: For Germany=Consulate general, or as your notary instructs || For Dubai=Dubai Courts or licensed private notary || Difference=Signature certificate or full notarial record
+## Two German forms that are often confused
+**Certification of a signature** confirms that you signed. It is enough, for example, for many register filings or renouncing an inheritance.
+**Notarial recording** means the content is read out and advice given. Buying property, a marriage contract or transferring GmbH shares requires it. A UAE notary does not provide this in the German sense, and consulates offer only part of it. Your notary at home can often propose a power of attorney or approval after the event.
+Deadlines matter: an heir who wants to renounce has only a limited time, longer if abroad. Make the appointment first and sort the papers later.
+## Dubai papers
+Typical examples are undertakings to a landlord, consent for travel, settlement with an employee and guarantees. The Arabic text counts. We send the draft with an English version, and you mark open questions. The notary refuses texts with blank fields.
+Whoever cannot attend needs a [power of attorney](/services/online-poa-drafting-attestation/germany/).
+Q: Will a German savings bank accept a signature certified in Dubai?
+R: Ask the branch in writing. Some insist on the consulate, others accept a notary with translation.
+Q: Can I exclude my Dubai flat from my German will?
+R: Assets here should be dealt with deliberately, for example by a registered will in the UAE. Take advice in both countries.
+Q: Do I need an interpreter?
+R: If you do not understand the language of the document, the notary may require one. English is often sufficient with a bilingual text.
+Q: Is the consulate cheaper?
+R: Its fees follow German rules. What counts first is whether the form is right.
+S: courts germanyuae
+
+=== online-poa-drafting-attestation
+D: Power of attorney from Germany for Dubai: limits of a Generalvollmacht and Vorsorgevollmacht, notary certificate, legalisation and property use in Dubai.
+E: German families keep a Vorsorgevollmacht in the drawer. For an apartment in Dubai, it stays there.
+A: For Dubai you need a specific power of attorney in Arabic and English. It is signed by video with a UAE notary, or certified by a German notary, then by the regional court and the federal office, and legalised by a UAE mission. We draft it around the exact act.
+K: A Vorsorgevollmacht covers care, not Dubai transfers | Certified signature, not just a signature | List every act and authority | Legalisation, no apostille
+B: Video=UAE notary with identity check || Paper=German notary, regional court, BfAA, UAE mission, MOFA || Uses=Handover, sale, rent, licence, court
+## Why the general power fails
+A German Generalvollmacht says: "in all matters, as far as legally permitted". That is powerful in Germany. A clerk at the Dubai Land Department looks for "sell", "mortgage", "receive the price" and a unit number. If these words are missing, there is no discussion. For banks and courts, the lists are different again. Therefore one document per purpose is better than one for life.
+## A sensible safety net
+- State the minimum price and the account for payment
+- Limit the period to the planned transaction
+- Forbid sub-delegation or name the substitute
+- Ask for copies on the day of signing
+- Agree on who keeps the original
+## Property bought from a show in Frankfurt
+Buyers of off-plan units receive the call for handover with short notice. If the video route does not work, the paper route takes weeks. Prepare the power three months before the planned completion, with name and number of the project exactly as in the sales contract. For business, combine it with the [memorandum](/services/moa-drafting-amendments/germany/).
+Q: Can the German consulate in Dubai certify my power for Dubai?
+R: It is meant for documents to be used in Germany. For Dubai offices the UAE notary is the normal route.
+Q: Does the power end with my death?
+R: Under UAE practice you must assume so. German powers beyond death do not help at a Dubai counter.
+Q: Is my son in Cologne allowed to act for me in Dubai?
+R: Yes, if he travels here with his passport and the document names him.
+Q: Can I sign with a qualified electronic signature?
+R: It is recognised in the EU. The Dubai notary uses his own system.
+S: courts dld mofaberlin
+
+=== legal-typing-form-drafting
+D: Forms and letters for Germans in Dubai: decimal commas, dates with dots, Arabic drafts, official tone and frequent form errors avoided from the start.
+E: 1.500,00 in Germany is 1,500.00 in Dubai. Swap the dot and the comma, and a rent becomes a tip.
+A: We fill in forms and draft letters, undertakings, notices and simple contracts in Arabic and English for German residents and companies in Dubai. Data is compared with your originals. Legal advice is given by licensed lawyers, not by us.
+K: Decimal comma and thousands dot are switched | Dates get a month in words | "ß", "ä", "ö", "ü" follow the passport line | Legal paragraphs from German law are removed
+B: Service=Forms, letters, NOCs, simple agreements || Check=Figures, names, dates, Arabic against English || Excluded=Legal advice, court pleadings
+## Translating the German way of writing
+German official letters are precise and long. Dubai offices like them precise and short. The subject line names the file number, the first sentence contains the request, the annexes are numbered. References to sections of the Civil Code, warnings of legal action and phrases like "within 14 days of receipt" have little effect here. We keep facts and drop decoration.
+## Numbers
+Rent in a contract: AED 95,000.00, in words "ninety-five thousand dirhams". Dimensions of a flat: 88.5 square metres or 952 square feet. IBAN numbers with 23 characters in the UAE and 22 in Germany; count them. A wrong digit sends your deposit on a holiday.
+## Contracts typed from your terms
+Handover records, loans among friends, agreements with a tradesman, office sublets with approval. If you would normally consult a lawyer in Germany about the sum, do it here as well. For signatures before a notary see [this page](/services/notary-public-legal-attestations/germany/).
+Q: Can I submit a form in German?
+R: No. Arabic, usually with English. German annexes need a legal translation where the content matters.
+Q: Do UAE authorities accept a registered letter?
+R: For landlords' notices, certain forms of delivery are prescribed. We explain which one fits before the period begins.
+Q: Do I need a company stamp?
+R: Yes, it is widely expected in the UAE, unlike in Germany. The licensed company has it made here.
+Q: Who is liable for a wrong entry?
+R: The applicant signs for the content. This is why we show you the final version first.
+S: ugov dld
+
+=== pro-services
+D: PRO service for German companies in Dubai: works like Behördengänge outsourced, with receipts, process lists, substitute rules and safe data handling.
+E: A sentence German managers like to hear: "Here is the list, with dates, responsible persons and status."
+A: We take over dealings with authorities for German-owned companies in Dubai: licence, permits, residence, municipality, attestation. Each step is documented with receipt and status. The power to decide and sign remains with your management.
+K: A documented process instead of personal contacts | Official fees and service fees separate | A substitute for each holder of a login | Personal data only where it is needed
+B: Authorities=DET, MOHRE, GDRFA, ICP, municipality, MOFA || Reporting=English, by email or shared list || Overlap with Germany=Almost the full working day
+## Structure at the beginning
+We create a register: licence number, expiry, linked approvals, lease, each employee with visa, card and insurance date. Then we define who may approve what. A technician's renewal below a fixed cost needs only the local manager. A change to the licence needs the managing director. This saves arguments later about who agreed to a fee.
+## Data protection between two worlds
+A German parent company is bound by the GDPR when it sends employee data to Dubai. Passport copies in a chat group are convenient and hard to justify. We suggest a protected folder, clear deletion dates and the minimum of data for each step. The UAE has its own data protection law as well.
+## What we do not promise
+Neither fixed decision dates of an authority nor "contacts". Someone who offers both is selling risk. What can be planned: complete files, early submission and quick answers to queries. How an employee's file runs is on the [visa page](/services/visa-processing/germany/).
+Q: Can we get a monthly invoice with VAT?
+R: Service fees are invoiced as required by UAE VAT rules. Government fees are listed separately with receipts.
+Q: Does the works council in Germany have a say?
+R: For posted employees perhaps. That is a matter for your HR department and German law.
+Q: Can you coordinate with our lawyer?
+R: Yes. The lawyer decides on wording, we take care of forms and appointments.
+Q: How quickly can you take over?
+R: After authorisation and access to the portals. The first review shows which deadlines come first.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel, Tadbeer for Germans: which centre replaces the immigration office, employment agency or household check, with documents and pitfalls.
+E: Residents' office, immigration office, employment agency: Germany has a door for each concern. So does Dubai, under three names.
+A: Amer takes care of residence and entry permits, Tasheel of labour matters for companies, and Tadbeer of domestic staff. We assign the concern of German residents to the right centre, prepare the papers and submit them where permitted.
+K: There is no obligation to register your address as in Germany, but data must be current | Household staff need a formal contract | Queues are shortest early in the day | Ask for the application number
+B: Amer=Similar to the immigration office || Tasheel=Similar to the employer's permit counter || Tadbeer=Licensed placement for domestic work
+## By situation
+**You extend your wife's residence:** Amer or the online service.
+**Your GmbH's Dubai branch hires a warehouse worker:** Tasheel, once the quota is open.
+**You would like a cleaner on Thursdays:** a licensed cleaning company, no centre needed.
+**You want a full-time housekeeper:** Tadbeer. The German mini-job idea, with a small lump sum and simple registration, does not exist.
+**An employee has resigned:** Tasheel for the labour part, then immigration, then insurance.
+## What a well-prepared file looks like
+One folder per person. Passport and ID copies on one side, lease, photo with white background, certificates with all stamps visible. File names in English without umlauts, or the upload may fail. Keep the originals with you, because spot checks happen.
+## If something is refused
+Ask for the reason as text, not verbally. "Missing attestation" and "not eligible" lead to different solutions. The first is a matter for [document legalisation](/services/document-clearing/germany/); the second needs a new plan.
+Q: Are the centres state offices?
+R: They work on behalf of the authorities. The decision is made by the authority.
+Q: Is a fixed appointment possible?
+R: For some services yes. Otherwise a number is drawn.
+Q: May my assistant go with my papers?
+R: For submissions often, with authorisation. Not for fingerprints or personal signatures.
+Q: Is tipping staff usual?
+R: No. Pay the official amount only and keep the receipt.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health insurance in Dubai for Germans: leaving statutory or private cover, Anwartschaft, employer duty, posting abroad and gaps when you return home.
+E: Leaving German health insurance is quick. Coming back into it can be the hard part, so think about the return first.
+A: Dubai requires health cover for every resident, paid by the employer for staff and by the sponsor for family. German statutory cover normally ends when you move your home abroad. We compare plans here; your German insurer should confirm in writing how you can return.
+K: Ask about an entitlement policy before cancelling private cover | Statutory insurance does not pay for residents in Dubai | Posted staff may stay insured, but still need local proof | Compare maternity and dental limits
+B: Employee in Dubai=Employer's policy || Posted employee=Check German cover and Dubai rules || Private patient=Ask for Anwartschaft
+## Three starting points
+**Statutory member.** Membership generally ends with the move. After returning, a job subject to insurance usually brings you back; for the self-employed or older people it may be harder. Prior insurance periods count, so keep the certificates.
+**Private patient.** An entitlement policy, the Anwartschaft, can freeze age and health status for a small contribution. Without it a new health check awaits you.
+**Posted employee.** The employer may owe benefits abroad and can be reimbursed only in part. In addition the Dubai rules want recognised local cover for residence.
+## Reading Dubai plans
+Look for: network, share per visit, outpatient limit, medicines, maternity, treatment in Germany. The last point is often limited to emergencies. If you want your own doctor in Hanover to treat you in summer, choose the area of cover to match and compare the surcharge with a travel policy.
+Companies should synchronise the start of cover with [residence](/services/visa-processing/germany/); a gap of a few days already causes trouble.
+Q: Is the European health card valid in Dubai?
+R: No. It works in the EU and a few other countries only.
+Q: What about long-term care insurance?
+R: Continued voluntary insurance may be possible for a period. Apply within the deadline after leaving.
+Q: Are spa cures or homeopathy covered?
+R: Rarely. Check the list of alternative treatments in the plan.
+Q: Must domestic staff be insured?
+R: Yes. The sponsor is responsible for their cover.
+S: dha
+
+=== dubai-municipality-approvals
+D: German cosmetics, food and medical goods in Dubai: Montaji files, alcohol in products, organic seals, bakery kitchens and correct Arabic labels.
+E: CPNP number, organic seal, test verdict "very good": three German proofs of quality, and the Dubai file still starts from zero.
+A: Cosmetics, food supplements, cleaning agents and food from Germany need registration or assessment with Dubai Municipality or a federal authority. Kitchens and salons need approved premises. We check ingredients and wording, order certificates and follow the applications.
+K: EU notification is not a registration here | Herbal liqueurs and drops with alcohol are critical | Sausage and gelatine need origin and halal proof | Medical wording changes the category
+B: Cosmetics=Montaji, with formula and certificates || Food=Label assessment, food import rules || Premises=Drawing, inspection, trained staff
+## Natural cosmetics and pharmacy brands
+German pharmacies sell creams that heal, soothe and protect "with medical effect". In Dubai such words push the cream into medicine, with another authority and longer times. Many plant extracts contain alcohol as a solvent; amount and purpose must be stated. Prepare: full formula in percent, safety assessment, GMP certificate, analysis, free sale certificate, legalised where asked.
+## Food
+- **Bread mixes and pretzels:** unproblematic, apart from lard
+- **Gummy bears:** gelatine source decides
+- **Beer-flavoured and alcohol-free beer:** labelling and wording are examined strictly
+- **Chocolate with brandy:** not a normal food here
+- **Meat goods:** veterinary certificate and recognised halal slaughter; pork only through approved channels
+Best-before dates as "06.2027" are understood, but the full form with day is preferred for many products.
+## A German bakery in Dubai
+Flour dust, deep ovens and early hours concern fire protection, ventilation and neighbours. Unit, power and extraction should be checked before the lease is signed. The activity is set with [DET](/services/det-services/germany/).
+Q: Does the EU organic seal help?
+R: As evidence, yes. The use of "organic" on the local label has its own conditions.
+Q: May the label be a sticker?
+R: Often, if it is approved, durable and hides nothing required.
+Q: How long is a registration valid?
+R: For a limited period, depending on category. The renewal date belongs in your calendar.
+Q: Who submits it?
+R: A company licensed in the UAE. The manufacturer in Germany supplies the documents.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Special approvals in Dubai for German firms: medical technology, security, vehicles, schools, construction and events, with testing and proof of quality.
+E: "TÜV-tested" opens doors in talks. The approval itself runs through a Dubai or federal authority, with its own file.
+A: German companies often work in regulated fields: medical technology, machinery, building products, vehicles, security. We determine which UAE authority must approve product, service or premises, collect reports and certificates and coordinate the order with the licence.
+K: Test reports help, seals alone do not | Approval is tied to model, version and holder | Security technology has a separate regulator | Write down who owns the approval
+B: Health=DHA and federal bodies || Building and fire=Municipality, Civil Defence || Security systems=SIRA in Dubai || Vehicles=RTA and federal standards
+## Product approvals
+Devices need technical file, conformity documents, manual and label in the required languages. The holder of the registration is normally the UAE importer. If you change importer, you may have to begin again, so the sales contract should regulate transfer and access. A small change in the software or housing can require a new entry.
+## Fire protection and construction products
+Doors, cables, facade panels and alarm systems are examined by civil defence. A German approval according to DIN or EN is a good technical basis; often the test must come from a recognised laboratory and be listed here. Clarify it before the tender, not after the award.
+## Security and events
+Cameras, access control and guards are regulated by the security industry agency in Dubai. Christmas markets, concerts and trade fair parties need permits, usually through the venue. Donation boxes are allowed only for authorised charities.
+Everyday goods and kitchens are covered under [municipality approvals](/services/dubai-municipality-approvals/germany/).
+Q: Can one approval cover all emirates?
+R: Federal approvals can. Permits from Dubai bodies apply to Dubai.
+Q: Do doctors from Germany have to take an exam?
+R: It depends on specialty and experience. Verification of documents at source is always part of it.
+Q: How much time should I plan?
+R: Simple permits take weeks, medical or technical approvals often months. Missing reports are the most frequent brake.
+Q: Is an expert opinion in German accepted?
+R: As an annex with translation. Decisive parts should be available in English or Arabic.
+S: dha dm moiat rta
+
+=== virtual-office-ejari-registration
+D: Virtual office and Ejari in Dubai for Germans: address versus real presence, tax risk without a treaty, contract checks and choosing office size.
+E: A letterbox company is a bad word in Germany. In Dubai you can avoid even the appearance of one, without renting half a floor.
+A: The licence of a Dubai company requires a lease that is registered. A flexi desk is often sufficient for one or two people. For German owners, however, the desk is no proof that the company is managed in Dubai. We check the lease, registration and visa effect.
+K: Registered desk yes, bare mail address no | Management must really take place where you say it does | Check the notice period on the first day | Company name in lease and licence must match
+B: Legal basis=Lease registered in Ejari or by the free zone || Suited to=Consulting, software, sales || Not suited to=Storage, workshop, customer traffic
+## What a tax auditor will ask
+Who decided? Where? Who was in the office on 12 March? Without a treaty, German authorities rely on their own rules on place of management. Useful evidence: a manager resident in Dubai, meetings with minutes, local phone and email, contracts signed here, costs that fit the business. A desk at an address with three hundred other companies does not hurt, but proves little.
+We provide lease, Ejari and access data. The evaluation belongs to your tax adviser.
+## Contract check in ten minutes
+1. Tenant: your company with its full name, not you.
+2. Use: office, matching the activity.
+3. Term: at least as long as the licence year.
+4. Costs: rent, VAT, registration, deposit, extras.
+5. End: notice period, form, return of deposit.
+6. Provider: valid licence and the right to sublet.
+## Growing
+Can you add a second desk or a private office at the same address? Then the licence address stays, and you save an amendment. Renewal of lease and licence belong together: [licence renewal](/services/trade-license/germany/).
+Q: Can I give my home address in Dubai?
+R: For your private residence yes, for a normal company licence no.
+Q: Does the desk guarantee a visa?
+R: It can support a small number of visas. The authority determines the quota.
+Q: Do I pay land transfer tax or similar?
+R: No, not for renting. Registration fees and, for commercial leases, VAT may apply.
+Q: Can a German GmbH sign the lease before the licence exists?
+R: Usually the lease is prepared in the name of the company being formed, based on the initial approval.
+S: dld det bzst

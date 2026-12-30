@@ -1,0 +1,393 @@
+=== company-formation
+D: Open a Dubai company from Kuwait: GCC citizen ownership, expatriates with an Article 18 residence, tax for large groups, documents and banking.
+E: Kuwait is full of people with one job and one business idea. Dubai can license the idea; the job contract may have an opinion on it.
+A: Kuwaiti citizens can own Dubai companies with GCC rights. Expatriates resident in Kuwait apply under their own nationality and should check Kuwaiti rules on private-sector residence and holding shares. Kuwaiti company documents pass through its foreign ministry and the UAE Embassy.
+K: A civil ID for a resident is not proof of GCC citizenship | Government employees may need permission for business | The dinar is worth about 12 dirhams, so check amounts | Large groups have a 15 percent minimum tax in Kuwait
+B: Kuwaiti citizen=GCC treatment || Resident of Kuwait=Own nationality's rules || Clock=Dubai is 1 hour ahead
+## Start with your status in Kuwait
+**Citizen in the private sector:** usually straightforward.
+**Citizen in a ministry:** ask about permission for commercial activity.
+**Expatriate employee:** look at your residence article and contract. Rules on residents holding shares or a second activity in Kuwait have been tightened. A Dubai company is under UAE law, but your employer and residence are in Kuwait.
+**Company:** state the owners up to the family members who control it.
+## Why Dubai and for what?
+Good reasons are customers in the Emirates, a regional warehouse, investment in property or staff that is easier to recruit here. A weak reason is "everyone has one". If you cannot name the first three customers, begin with market visits.
+## Tax in two lines
+UAE corporate tax is 9 percent above AED 375,000 of taxable income. Multinational groups above the international revenue threshold should also examine Kuwait's 15 percent top-up tax. A treaty between both countries was ratified in 2024; ask your adviser about its effect for your year.
+Q: Can I keep my shop in Kuwait and open the same here?
+R: Yes, as separate businesses. Check the brand name in the UAE before you order signs.
+Q: Must I visit a bank in person?
+R: Many banks want to meet the signatory. Prepare Kuwaiti statements and explain the source of money.
+Q: Can my Kuwaiti company be the only shareholder?
+R: Often yes, with attested papers and a resolution.
+Q: Is a local sponsor still needed?
+R: For most commercial activities no. Particular fields may still have participation or agency rules.
+S: det ugov tax mofakuwait
+
+=== moa-drafting-amendments
+D: Memorandum of association for Kuwaiti partners in Dubai: dinars and dirhams, diwaniya deals in writing, partner loans, exits and signed amendments.
+E: The deal was made in the diwaniya between the second and third tea. Now somebody has to write down what was actually agreed.
+A: We turn the agreement of Kuwaiti partners into a Dubai memorandum in Arabic, with English alongside. It fixes shares, capital in dirhams, profit, management and exit. Later changes are drafted as amendments and carried through licence and bank records.
+K: Percentages must add up to one hundred | Capital is stated in dirhams | Partner loans need their own paper | Witnesses in the diwaniya are not a register
+B: Text=Arabic binding, English beside it || Proof from Kuwait=Commercial licence, articles, authorised signatory paper || Amendments=Signed by all required partners
+## Five questions after the tea
+Who pays how much, and in which currency? Who decides on hiring? Is the friend who found the shop a partner or a paid agent? What if one partner wants to stop after a year? Who keeps the Instagram account? The fifth question sounds funny, but the account may be the most valuable thing the brand owns.
+## Dinars
+Three partners each promise 10,000. The Kuwaiti means dinars, the Dubai partner dirhams; one is worth about twelve of the other. In the memorandum we use dirhams, with the exact amounts received. Additional money beyond the capital is recorded as a loan with repayment terms, otherwise nobody knows later whether it was a gift.
+## Change of partners
+A transfer needs price, date, release from guarantees and notice to bank and landlord. The partner who leaves should ask for written confirmation that his name is off the licence. Until then he is still visible to authorities and creditors. If you sign from Kuwait City, use a precise [power of attorney](/services/online-poa-drafting-attestation/kuwait/).
+Q: Can shares be 33 percent each with one left over?
+R: The total must be complete. We calculate share numbers so that all of them are allocated.
+Q: May the manager be an employee and not a partner?
+R: Yes. Then limits and reporting are more important.
+Q: Can a partner be under 21?
+R: Age and guardianship rules apply. Ask before the name is entered.
+Q: Do we need a separate shareholders' agreement?
+R: For investors, brands or unequal work it is sensible. A lawyer should prepare it.
+S: det courts
+
+=== trade-license
+D: Dubai licence renewal for Kuwaiti owners: remote approval, summer travel, lease and brand permits, tax return dates and stopping a side business.
+E: From June to September half of Kuwait is travelling. The Dubai licence does not check where you are.
+A: Kuwaiti owners can usually renew their Dubai licence remotely. We check lease, manager, fines and permits about two months before the date, send the list by message and submit after your approval. Renewal in July should be prepared in May.
+K: Set the reminder before the summer | Side businesses are forgotten most easily | Approve fees in writing | Tax filing is not part of the licence renewal
+B: Kuwait's week=Sunday to Thursday || Dubai's common days=Monday to Thursday, Friday morning || Tax return=Nine months after the financial year
+## The side business
+You have a career in Kuwait and a small brand in Dubai. Sales are fine, paperwork is nobody's job. Three things then happen at once: the licence expires, the payment gateway asks for a new copy, and the online shop stops accepting cards. Put one person in charge, even if it is you, with dates in the phone.
+## Before you approve
+Look at the draft: trade name, activity, address, partners, manager, phone. Did you move from a home address to a desk? Have you begun to sell something new? A renewal is a good moment to correct this. An old email of a former partner should not receive official codes any more.
+## Stopping
+If the brand did not succeed, close it cleanly: sell stock, cancel permits, registration, lease and licence, keep records. It costs less than two forgotten years. If you want to try another line instead, see [activities](/services/det-services/kuwait/).
+Q: Can I pay by K-Net?
+R: Do not count on it. Use an international card or transfer according to the voucher.
+Q: Does Sahel show my Dubai licence?
+R: No. Sahel is for Kuwaiti services. Dubai has its own apps and codes.
+Q: Can we renew without a manager?
+R: The licence needs a valid manager. Replace the person first.
+Q: Are old fines visible before renewal?
+R: Most are. We check early, so that objections are possible in time.
+S: det tax
+
+=== det-services
+D: DET activities for Kuwaiti brands in Dubai: abayas, perfumes, coffee, fitness, restaurants and online shops, with trade name and permit advice.
+E: Kuwait turns an idea into a brand with a logo by Thursday. DET would like to know on Monday what the brand sells.
+A: We choose activities for Kuwaiti retail, food, fashion, fitness and online brands, test the trade name and identify other permits. The Dubai licence should cover what you sell in the shop, on delivery apps and at pop-up events.
+K: One brand can need several activities | Cloud kitchens are kitchens, not offices | Influencer sales are commercial activity | Register the trademark before the launch party
+B: Authority=DET || Popular from Kuwait=Restaurants, coffee, fashion, perfume, gyms || Second check=Municipality, sports or media body
+## Restaurant brand
+Dine-in, takeaway, catering, a central kitchen and franchising are different subjects. If you want to give the concept to partners later, protect recipes, name and design first and decide which company owns them. The Kuwaiti company may remain owner and license the brand to Dubai.
+## Abayas and fashion
+Selling finished abayas is retail. Tailoring in the shop adds a workshop and staff permits. Private home exhibitions, common in Kuwait, are not automatically permitted here. Hotels and malls work with event permits.
+## Gym, padel, wellness
+A sports activity needs approval of the sports authority, qualified coaches and safe premises. Supplements sold at reception need product registration. Personal trainers need permits even if they "only help a friend".
+## Social media sales
+Orders by direct message and payment by link are still trade. Someone who advertises others for money needs the media permits. For food and beauty products continue with the [municipality](/services/dubai-municipality-approvals/kuwait/).
+Q: Can I open under the same name as in Kuwait?
+R: If it is available as trade name and trademark. Check both, they are not the same register.
+Q: Is a home licence enough for my brand?
+R: Perhaps for a limited product range and under conditions. Not for a restaurant or stock.
+Q: Can the licence show ten activities?
+R: There are limits and groupings. More lines can mean more approvals and cost.
+Q: Do I need Arabic on the shop sign?
+R: Yes, signs follow municipal and language rules. The design should be approved before production.
+S: det dm
+
+=== visa-processing
+D: From Kuwait to a job in Dubai: Kuwaiti citizens, Article 18 and dependent residents, release steps, degree attestation and starting legally here.
+E: "I am on my father's visa in Kuwait" is a sentence with consequences. In Dubai you need one of your own.
+A: Kuwaiti nationals can work in the UAE without a residence visa, but with registered employment. Residents of Kuwait who hold another nationality need UAE permit, entry permission, medical and Emirates ID. We check the exit from Kuwait and the papers for the new employer.
+K: Residence in Kuwait lapses after long absence under its own rules | Born in Kuwait does not mean Kuwaiti papers | Degree route follows the university's country | Do not resign before the offer is official
+B: Citizens=GCC employment registration, pension at home || Residents=Work permit and residence || Kuwaiti scheme=PIFSS contributions
+## Grew up in Kuwait, passport from elsewhere
+Many young professionals were born in Kuwait and hold Indian, Egyptian, Lebanese or other passports. They have Kuwaiti school certificates, a degree from abroad and no recent papers from the "home" country. For Dubai this means: school papers through Kuwait, degree through the university's country, police certificate probably from Kuwait. Begin with this list instead of one general "attestation".
+## Kuwaiti citizens
+Your employer registers you as a GCC employee. Contributions to the Public Institution for Social Security continue through the Gulf extension system. Ask how allowances for work in the private sector are affected when the employer is outside Kuwait.
+## Resign, transfer, move
+Written offer first, official permit next, resignation date after that. Settle bank loans and end the residence in Kuwait as the employer and authorities require. The next step in Dubai is [medical and ID](/services/emirates-id-medical-fitness/kuwait/).
+Q: Can I transfer Article 22 to the UAE?
+R: No. Residence articles belong to Kuwait. The UAE issues its own status.
+Q: Will a Kuwaiti salary certificate help?
+R: For banks and negotiation yes. For the permit, identity, role and qualification count.
+Q: Is GCC residents' visit entry enough to begin?
+R: It allows a visit, not employment.
+Q: Do I need a Kuwaiti police certificate?
+R: Employers or certain professions may ask. Obtain it before you leave, since it is easier then.
+S: mohre gdrfa gpssa mofakuwait
+
+=== emirates-id-medical-fitness
+D: Emirates ID after moving from Kuwait: civil ID differences, medical test for residents, four-part names, UAE Pass and phone numbers in both countries.
+E: In Kuwait the civil ID number is your second name. In Dubai nobody recognises it, and you start again at 784.
+A: The Emirates ID replaces neither the Kuwaiti civil ID nor the passport. Foreign residents obtain it after the UAE medical and biometrics; Kuwaiti citizens use the GCC route if they need the card. We prepare names, appointments and the order of steps.
+K: PACI data is not shared with the UAE | Four-part Arabic names must fit the passport | Bring the previous passport if visas are inside | Keep the Kuwaiti number until banks are informed
+B: Kuwait=Civil ID, Kuwait Mobile ID || UAE=Emirates ID, UAE Pass || Medical=Required for foreign residents
+## Names in four parts
+Kuwaiti documents often show your name, father, grandfather and family. Passport holders from India or Lebanon may have been fitted into this pattern on the civil ID, even though their passport shows only two names. For Dubai we ignore the civil ID version and follow the passport. Otherwise a grandfather's name appears on the visa that exists in no other document.
+## Medical
+The test examines infections with blood sample and X-ray. If you did a residence medical in Kuwait three months ago, you still repeat it. Tell the staff about pregnancy or previous lung disease.
+## Codes and phones
+UAE Pass, bank and delivery apps want a UAE number. Kuwaiti banks, meanwhile, still send codes to the Kuwaiti number. Use a phone with two lines during the first months. Never read a code to a caller who claims to "update your Emirates ID".
+Spouse and children follow with [family residence](/services/family-visit-visa-documentation/kuwait/).
+Q: Can citizens enter with the civil ID only?
+R: GCC citizens can generally travel with national ID. Check current rules and the airline's demand.
+Q: How long is the card valid?
+R: It follows your residence or registration period. Renewal needs a new application.
+Q: Do I give up my civil ID?
+R: A citizen keeps it. A foreigner's card ends with the residence in Kuwait.
+Q: Is the card needed to rent a flat?
+R: For Ejari and utilities usually yes, or proof that it is in process. We advise on the order.
+S: icp ugov
+
+=== family-visit-visa-documentation
+D: Family move from Kuwait to Dubai: marriage contracts, children born in Kuwait, school change, domestic helpers and visits by relatives explained.
+E: Three children, two school systems, one nanny and a grandmother who refuses to fly. Let us begin with the certificates.
+A: Kuwaiti citizens' relatives who are GCC nationals need no residence. An expatriate sponsor, or a citizen with a foreign spouse, needs a residence file for each foreign family member. Certificates issued in Kuwait are attested by its foreign ministry and the UAE Embassy there.
+K: Unlaminated originals only | Birth certificates from Kuwait are attested in Kuwait | School transfer needs its own stamps | The nanny is an employee, not family
+B: Certificates from Kuwait=Kuwaiti ministry, UAE Embassy || Residence for=Foreign spouse and children || Usual income guide=AED 4,000, or AED 3,000 with accommodation
+## The plastic problem
+Parents protected birth certificates in plastic in the 1990s with the best intentions. The UAE Embassy in Kuwait does not accept laminated documents. Do not try to peel it off. Order a replacement from the health ministry or responsible office. This is the first thing to look at, because it takes time.
+## Marriage
+A Kuwaiti marriage contract is in Arabic and clear. A marriage of two foreigners at their embassy in Kuwait is more complicated: which state recorded it? The route begins with that state's authority. Bring divorce or death papers from earlier marriages.
+## Changing schools
+Leaving certificate, last two reports, passport, photo and vaccination card. Kuwait's education ministry may have to approve certificates from private schools. The school year is similar, so August arrivals work well if registration was done in spring.
+For the nanny use the [domestic worker route](/services/amer-tasheel-tadbeer-services/kuwait/).
+Q: Can I sponsor my son who studies in Dubai?
+R: Students can have residence through a university or parent, under conditions. Compare both.
+Q: My husband remains in Kuwait. Can I sponsor the children?
+R: Mothers can sponsor under certain conditions, with documents and consent. We check your income and status.
+Q: Is a Kuwaiti dependent visa useful for entry?
+R: It may help with a GCC residents' visit permit, if conditions are met. It gives no residence.
+Q: Can my mother visit by land?
+R: Travel through third countries has its own transit rules. Check them for her nationality.
+S: gdrfa mofakuwait ugov
+
+=== document-clearing
+D: Attest Kuwaiti documents for Dubai: foreign ministry, UAE Embassy in Kuwait, no laminated or third-country papers, eDAS for invoices and MOFA.
+E: The embassy's rules in Kuwait are short: issued in Kuwait, stamped by Kuwait, not laminated.
+A: Kuwaiti documents are certified by Kuwait's Ministry of Foreign Affairs and attested by the UAE Embassy in Kuwait, with a digital service. Papers issued in other countries are not accepted there. Commercial invoices and certificates of origin use the UAE's electronic system. We sort your file accordingly.
+K: Third-country papers are refused | Lamination makes a document unusable | Invoices travel by eDAS, not by hand | Check names on the civil ID version
+B: Personal paper=Issuing office, foreign ministry, UAE Embassy, UAE foreign ministry || Company paper=Chamber or ministry first || Trade invoice=Electronic attestation
+## Three envelopes
+**Envelope one, from Kuwait:** birth, marriage, police, school, salary and company papers.
+**Envelope two, from other countries:** degrees and certificates from India, Egypt, Britain, America. They return to their origin, even if you have lived in Salmiya for thirty years.
+**Envelope three, trade:** invoices and certificates of origin. These follow deadlines tied to import and an electronic declaration.
+Most rejections come from a paper in the wrong envelope.
+## University degrees with a Kuwaiti equivalence
+Citizens often have an equivalence certificate from the higher education authority. It proves recognition in Kuwait. A UAE employer or licensing body may still ask for the degree itself with its own chain. Ask the receiver which of the two is needed.
+## After the embassy
+The UAE foreign ministry's confirmation is the last official step. Arabic papers then go directly to the office. English ones may need a legal translation. New declarations are signed as described under [notary services](/services/notary-public-legal-attestations/kuwait/).
+Q: Can a photocopy be attested?
+R: Only if a competent office certified it as a true copy and the embassy accepts this type.
+Q: Are Sahel certificates accepted?
+R: Digital papers need a signature or code that the ministry can verify. Ask it before printing.
+Q: How much time is needed?
+R: The local chain can be quick. Correcting names or replacing a laminated certificate takes longer.
+Q: Is there an apostille option?
+R: Not for the UAE. Use the ministry and embassy route.
+S: mofakuwait mofa
+
+=== notary-public-legal-attestations
+D: Dubai notary help for clients from Kuwait: partner settlements, cheque and debt papers, consent letters and forms for Kuwaiti ministries abroad.
+E: Partners who began as friends should end on paper. A settlement before the notary is cheaper than two lawyers and one ruined diwaniya.
+A: Dubai notaries certify settlements, undertakings, consents and company papers in Arabic. Documents for Kuwait need UAE and Kuwaiti attestation afterwards, or can be signed at the Kuwaiti consulate if it offers the service. We clarify the form and prepare the text.
+K: A settlement should list what is finished and what is not | Kuwaiti offices may require their own form | Debts are written in one currency | Both sides need valid ID
+B: For Dubai=Notary at Dubai Courts or a licensed private notary || For Kuwait=Attestation or consulate || Useful for=Settlement, consent, undertaking
+## What a good settlement contains
+Names, relationship, company, date of separation. Then amounts paid and still open, due dates, bank account. Then stock, phone numbers, social media accounts, brand, deposits, cars. Then the sentence that both have no further claims, except those listed. We ask about each item, because people remember the forgotten deposit exactly one day after signing.
+## Documents for ministries in Kuwait
+Citizens living here need declarations for housing care, social allowances, education or inheritance. The office often gives a printed form with fixed wording. A free text, however well written, comes back. Send us the form or the clerk's message and ask whether signature at the Kuwaiti consulate is preferred.
+## Consent for travel and passports
+One parent's consent should name child, passport, destination, period and accompanying person. For a permanent move, more than a travel consent is necessary.
+If you sign through someone else, prepare a [power of attorney](/services/online-poa-drafting-attestation/kuwait/) first.
+Q: Can the notary force the other side to come?
+R: No. If somebody refuses, a lawyer has to advise on formal notice or court.
+Q: Is a paper signed in a café valid?
+R: It may be valid between you, but proof and enforcement are weaker. Amounts of importance deserve a notary.
+Q: Can I use my civil ID?
+R: Bring the passport. Foreign ID cards alone may not be accepted.
+Q: Is Kuwaiti dialect a problem in the text?
+R: The document uses standard Arabic. We ask what you mean and choose the legal term.
+S: courts mofakuwait
+
+=== online-poa-drafting-attestation
+D: Dubai power of attorney for owners in Kuwait: apartments, rental, resale, cars and lawsuits, online signing or attested papers and money safeguards.
+E: Kuwaitis have owned homes in Dubai for decades. The best tenant is the one you do not have to fly in for.
+A: From Kuwait you can sign a power of attorney online with a UAE notary, or with a Kuwaiti notary followed by foreign ministry and UAE Embassy. The document states property, acts and limits in Arabic. We write separate texts for renting, selling and court.
+K: Renting out and selling are different risks | Rent goes to your account | Summer owners should renew powers in spring | Revoke when a manager is replaced
+B: Rental=Leases, Ejari, maintenance, notices || Sale=Price, contract, transfer, receipt of money || Court=Claim, settlement, enforcement
+## A text for the rental manager
+He may find tenants, sign leases within a price range, register Ejari, give notice, approve repairs up to a set amount and deal with the utility and the building. He may not sell, mortgage, take cash or sublet to his own company. Rent is transferred directly. He sends a statement twice a year. This is one page, and it prevents most quarrels.
+## A text for sale
+Unit number, minimum price, type of buyer payment, who receives the manager's cheque, and which account. Limit it to six months. Check whether a mortgage or service charge is open. If the property has several heirs or siblings as owners, each must sign or authorise.
+## Before the document leaves Kuwait
+Compare passport numbers with the title deed. If you bought with an old passport, the land department may want the data updated first. The attorney's name must also match. For company shares use the wording from the [memorandum page](/services/moa-drafting-amendments/kuwait/).
+Q: Is an agency from Kuwait's justice ministry accepted?
+R: It can be after attestation, provided it mentions the act and the property in Dubai.
+Q: Can my daughter in Dubai act for me?
+R: Yes, if she is an adult with valid ID. Being a daughter alone does not give her authority.
+Q: Can I sign on the phone while travelling in London?
+R: Online notary rules decide on location and identification. We check before booking.
+Q: Does the agent's fee belong in the document?
+R: Better in a separate management contract.
+S: courts dld mofakuwait
+
+=== legal-typing-form-drafting
+D: Arabic and English typing for clients from Kuwait: dinar conversions, block and street addresses, brand letters, tenancy notes and careful form entry.
+E: KWD 350.000 is a good evening bag. AED 350,000 is a car. Three zeros need a careful typist.
+A: We prepare application forms, official letters, undertakings and short contracts for people and brands from Kuwait. Amounts, block addresses and names are checked against originals, and Arabic and English carry the same meaning. We do not give legal advice.
+K: Three decimals in dinars, two in dirhams | Block, street, house become a normal address line | Brand name and licence name are different things | One request per letter
+B: Forms=Residence, labour, municipality, tenancy || Letters=Supplier, landlord, bank, school || Languages=Arabic and English
+## Address in Kuwaiti style
+"Mishref, Block 3, Street 7, House 21" has a logic every driver in Kuwait understands. UAE forms ask for city, area, building, flat and P.O. box. We translate the pattern and keep the original for papers which go back to Kuwait. PACI numbers of buildings are not used here.
+## Letters for young brands
+You sell under a beautiful brand name, but contracts are made with the licensed company. A letter to a mall that carries only the logo raises doubt. We add the licence name, number, address and authorised person. The logo can stay.
+Useful templates we adapt: pop-up request, supplier claim, influencer agreement in simple words, return policy, confirmation for the payment provider.
+## Quiet corrections
+Autocorrect changes "Fahad" to "Fahd" and the client is another person. We compare each name letter by letter with the passport and ask about doubts. The finished file can go to the [service centre](/services/amer-tasheel-tadbeer-services/kuwait/).
+Q: Can you convert the sum at today's rate?
+R: We can state a rate you both agreed on, with source and date. The decision is yours.
+Q: Can a contract be only in English?
+R: Between companies perhaps. In court and at authorities Arabic is needed, so a bilingual version saves time.
+Q: Is WhatsApp approval enough for you?
+R: For a draft yes. For submission we want a clear confirmation of the final version.
+Q: Do you prepare court claims?
+R: No, lawyers do. We can type a neutral list of dates and documents for them.
+S: ugov dld
+
+=== pro-services
+D: PRO service in Dubai for Kuwaiti brands and family offices: launch calendar, staff files, mall requirements, renewals and transparent fee control.
+E: Opening night is on Thursday with four hundred guests. On Wednesday someone asks for the baristas' health cards.
+A: We manage the government paperwork behind Dubai branches of Kuwaiti brands and family businesses: licence, permits, residence, health cards, municipality, renewals. A shared calendar starts from your opening date and counts backwards.
+K: Announce the opening after the permits, not before | Mall manuals add requirements beyond the authority | The same mandoob cannot do two countries at once | Owners approve fees by category
+B: Scope=DET, municipality, MOHRE, GDRFA, health cards || Reporting=Weekly before opening, monthly later || Clients=Restaurants, retail, family offices
+## Counting backwards from opening night
+Twelve weeks: name, lease, licence, first permits. Eight weeks: drawing approved, staff offers. Five weeks: fit-out inspection, visas in process. Three weeks: products registered, training, health cards. One week: final inspection, insurance, sign. If one of these slips, the influencer list has to wait. We say this in week five, not on Wednesday.
+## Family offices
+Here the work is quieter: property papers, vehicles, household staff, residence of relatives, renewals for three small companies. The risk is mixing company and private expenses. We keep separate lists, so that an accountant can separate them as well.
+## Who may approve?
+A brand often has a founder, an investor and an operations manager. Decide who can approve AED 500 and who AED 50,000. Without this rule, a voucher expires while three people like the same message. See [staff visas](/services/visa-processing/kuwait/) for the longest item.
+Q: Can you speed up an inspection?
+R: We can apply early and complete. We cannot buy a place in the queue.
+Q: Do you handle delivery app registration?
+R: The apps have their own onboarding. We provide the licence and permit documents they ask for.
+Q: Can you work with our interior designer?
+R: Yes. Exchange drawings before construction, not after.
+Q: Do you report in Arabic?
+R: Reports can be in Arabic or English. Tell us which one your partners read.
+S: mohre det dm gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Which Dubai centre do you need? Amer, Tasheel and Tadbeer for Kuwaiti families, expatriates and shop owners, with helpers and visits explained.
+E: Three centres, one question: is it about where someone lives, where someone works, or who works in your home?
+A: Residence and visits go to Amer, company employees to Tasheel, household employees to Tadbeer. People from Kuwait often have a mix, for example a citizen husband, a foreign wife and a helper. We split the mix, prepare documents and submit what can be submitted for you.
+K: Split the family before you queue | A Kuwaiti Article 20 helper has no work right here | Company stamps and permits at Tasheel | Mobile apps cover many simple cases
+B: Lives here=Amer || Works for a company=Tasheel || Works in a home=Tadbeer
+## A mixed household as an example
+**Husband, Kuwaiti:** no residence visa. Employment registered by his company.
+**Wife, Jordanian:** residence file through Amer channels, with attested marriage contract.
+**Children, Kuwaiti:** no residence file, but school registration.
+**Helper, Sri Lankan:** new UAE contract, medical, insurance, residence through Tadbeer.
+**Driver, Indian:** same route, plus question of driving licence.
+Five people, one afternoon of planning, and no wasted queue.
+## Helpers who come from Kuwait
+Her residence and employer in Kuwait must be ended correctly, or she may have problems at travel. She must agree to the move. Rules of her home country on overseas employment can apply again. Wages, weekly rest and return ticket are written in the new contract.
+## For shop owners
+Trial shifts, a cousin at the cash desk and students on weekends all need permission. Tasheel has several permit types; pick the right one instead of the quickest. Missing texts can be [typed in advance](/services/legal-typing-form-drafting/kuwait/).
+Q: Can my wife apply herself?
+R: The sponsor usually starts the file. Later appointments for biometrics are hers.
+Q: Does a helper need her own room?
+R: Suitable accommodation is part of the employer's duties. Details are in the contract and rules.
+Q: Can I return a helper after a week?
+R: Agencies have trial and guarantee terms. Read them before payment.
+Q: Is everything available in Arabic?
+R: Yes, Arabic is an official language at all of these places.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health cover in Dubai for Kuwaiti companies and families: Afya is no local plan, staff policies, travel, chronic illness, premiums and paperwork.
+E: Retired citizens know Afya, residents know the annual health fee. In Dubai a third system waits, and it starts with the employer.
+A: Every Dubai resident needs a recognised health policy. The employer covers employees, the sponsor covers dependants. Kuwaiti health insurance fees and schemes do not count for Dubai residence. We request offers, explain limits and prepare certificates.
+K: Compare benefits, not only premiums in dinars | Restaurant staff need plans they can really use | Declare chronic illnesses | Visitors should carry separate cover
+B: Restaurant or retail team=Employer policy, basic to medium || Management=Wider network || Family=Sponsor's policy
+## A plan for forty shop employees
+Three facts decide the price: ages, salary bands and claims. Two facts decide satisfaction: distance to the clinic and the share per visit. Baristas and sales staff change jobs often. Therefore additions and cancellations have to be reported quickly, or you pay for people who left in March. Ask the insurer for a monthly member list.
+## Family between Kuwait and Dubai
+If you spend weekends in Dubai but live in Kuwait, you need travel cover, not a resident plan. If your children go to school here, they need residence-related cover, unless citizenship changes the requirement, and in any case protection for everyday illness.
+## Chronic conditions
+Diabetes and high blood pressure are common in the Gulf. State them honestly and ask about annual medicine limits. A cheaper plan that ends in August is expensive. Bring the last laboratory values and a list of medicines. Policy dates should fit the [residence steps](/services/visa-processing/kuwait/).
+Q: Can the Kuwaiti parent company buy the policy?
+R: It can pay, but the policy must be recognised here and list the Dubai employer.
+Q: Is dental treatment included?
+R: Often as an extra with a limit. Cosmetic treatment is normally excluded.
+Q: What about a trial month without insurance?
+R: No. Employees need cover as required from the start of their residence and work.
+Q: Can we change insurer during the year?
+R: Usually at renewal. Leaving earlier has conditions on refunds and claims.
+S: dha
+
+=== dubai-municipality-approvals
+D: Kuwaiti restaurants and beauty brands in Dubai: kitchen drawings, cloud kitchens, sauces, bakhoor and cosmetics files, labels and first inspection.
+E: The burger sauce is a secret in Kuwait. Dubai Municipality promises nothing, but it does want the ingredients.
+A: Restaurants, cloud kitchens, perfumes, cosmetics and packaged foods need municipal approval or registration in Dubai. We check the drawing before fit-out, prepare product files with full composition and organise training and inspection papers.
+K: Drawing first, tiles later | Secret recipes still need ingredient and allergen data | Delivery-only kitchens are inspected as well | Beauty claims must stay cosmetic
+B: Restaurant=Layout, equipment, training, inspection || Perfume and cosmetics=Product registration || Bottled sauces=Label, shelf-life study, registration
+## The kitchen that looked good online
+Designers love open shelves, wooden counters and dark walls. Inspectors love washable surfaces, separate sinks, lids, light and distance between raw and cooked food. Both can be satisfied if they meet on paper. Ask for: handwash basin, vegetable sink, meat area, extraction, grease trap, dry store, staff changing area, waste route.
+## Sauces for retail
+As long as the sauce is served in the restaurant, it is part of the meal. In a bottle on a shelf it becomes a packaged product with name, ingredients, allergens, dates, storage and producer. The shelf life must be proven, not estimated by the chef.
+## Creams, lashes, scents
+Kuwaiti beauty brands often buy from a manufacturer in Korea, Italy or Turkey. The file needs papers from that manufacturer, not from the influencer who sells it. "Removes scars" and "slimming" cause trouble.
+Activities are chosen on the [DET page](/services/det-services/kuwait/).
+Q: Can we use one central kitchen for Kuwait and Dubai?
+R: Import of prepared food from Kuwait requires approvals, transport control and labels. A local kitchen is usually simpler.
+Q: Is a food truck easier than a shop?
+R: It has a smaller kitchen and additional permits for vehicle and location. Not easier, different.
+Q: Must calories be on the menu?
+R: Rules on nutrition information can apply. Check the current requirement for your type of outlet.
+Q: How many people need hygiene training?
+R: All food handlers at a suitable level and a person in charge per shift.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Regulated plans in Dubai for Kuwaiti investors: clinics, nurseries, gyms, real estate brokerage, drones, events and finance, with the right authority.
+E: An investor from Kuwait City has the money, the location and the name. The missing part is usually a letter from an authority.
+A: Clinics, nurseries, gyms, brokerage, events, finance and some technologies need sector approval in Dubai. We establish which one applies, what experience and staff it requires, and in which order lease, approval and licence should follow.
+K: Approval risk belongs in the lease contract | Kuwaiti licences show experience only | Named professionals carry the approval | Advertising may need permission of its own
+B: Clinic, pharmacy=DHA || Nursery, training=KHDA || Property brokerage=Dubai Land Department || Gym=Sports authority
+## Buy, partner or build?
+Taking over an existing clinic or nursery looks quicker. Check whether the approval moves to a new owner, whether the medical director stays, which claims and fines exist and why the seller is selling. Building new takes longer and has fewer secrets. A partnership with an operator is a third way if you only want to invest.
+## Lease clause
+Insert: if the authority does not approve the premises for this use by a certain date, the tenant may withdraw and the deposit is returned. Landlords do not love this sentence. Some accept it with a time limit. Without it, a refused approval leaves you with an expensive empty unit.
+## Finance and investment
+Collecting money from friends for a fund, giving investment advice or offering tokens is regulated, also inside a private group. Ask before the first transfer. For virtual assets VARA is responsible in Dubai, outside its financial free zone.
+Food and beauty projects: [municipality](/services/dubai-municipality-approvals/kuwait/).
+Q: Can a Kuwaiti doctor work in our clinic?
+R: After verification of qualification, experience and the authority's licence. Citizenship alone does not decide.
+Q: Can we sell property in Kuwaiti exhibitions from Dubai?
+R: Dubai's broker rules and Kuwait's exhibition rules can both apply. Clear both sides first.
+Q: Does an investor need experience?
+R: Often the operator or manager does. The owner needs clean documentation.
+Q: How do we avoid double work?
+R: One document list for all authorities, sorted by the longest lead time. We prepare it at the start.
+S: dha khda dld vara
+
+=== virtual-office-ejari-registration
+D: Dubai address for Kuwaiti online brands and investors: flexi desk, storage, shop, Ejari checks and what payment providers and banks want to see.
+E: Your brand lives on a phone screen. The payment provider still asks: where is your office?
+A: An online brand from Kuwait can begin with a registered flexi desk if stock is kept by a logistics partner. Restaurants, salons and shops need approved premises. We check that the lease is registered, matches the licence and satisfies bank or payment provider as far as possible.
+K: A desk is an address, not a stockroom | Payment providers compare licence, lease and website | Weekend visits do not need a big office | Deposits belong in the contract
+B: Online brand=Desk plus fulfilment partner || Investor=Serviced desk with mail || Retail=Unit with approved use
+## What the payment provider compares
+Name on the website, name on the licence, address on the lease, phone number, return policy, bank account. If the website shows a Kuwaiti number and the licence a Dubai desk, the application waits. Put the Dubai company in the footer and conditions of sale, and explain where goods are shipped from.
+## Stock
+Thirty boxes under a co-working desk annoy everyone and violate the contract. A fulfilment centre stores, packs and delivers per item. Check insurance, minimum fee, returns and what happens to registered products that need special storage, for example perfume.
+## Investor's desk
+You own four flats and need a small company for administration. A quiet serviced desk with reliable mail is enough. Check whether the company really is necessary, because private ownership may do without it.
+Before renewing the address look at the [licence calendar](/services/trade-license/kuwait/).
+Q: Can I use my Dubai holiday flat?
+R: Not for a normal commercial licence. Residential use and company address are separate.
+Q: How many brands may share a desk?
+R: One company can own several brands, if name and activity are properly registered. Several companies need several contracts.
+Q: Does the business centre register Ejari?
+R: Many do. Ask when, in whose name and whether the fee is included.
+Q: Can I upgrade from desk to shop?
+R: Yes, with a new lease, licence amendment and approvals. Keep the desk until the change is issued.
+S: dld det

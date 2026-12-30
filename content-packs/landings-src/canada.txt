@@ -1,0 +1,404 @@
+=== company-formation
+D: Starting a Dubai company from Canada: Global Affairs Canada authentication, CRA residency and foreign affiliate forms, licence choice and bank preparation.
+E: Leaving Canada for tax purposes and opening a company in Dubai are two separate projects. Run them in the right order.
+A: Canadians can own most Dubai companies in full, as individuals or through a Canadian corporation. Corporate papers from Canada need authentication for a country outside the Apostille Convention, then the UAE Embassy in Ottawa. Your tax residency and foreign reporting in Canada should be reviewed before the shares are issued.
+K: A Dubai licence does not make you a non-resident of Canada | Foreign affiliates and foreign property have their own CRA forms | A Canadian apostille is not enough for the UAE | Start with the province that issued the paper
+B: Personal owner=Passport and business outline || Canadian corporation as owner=Articles, status certificate, resolution || Tax treaty=Canada-UAE convention in force || Trade deal=CEPA signed in October 2026, not yet in force
+## Two decisions before the licence
+The first is who owns the shares: you, or your Canadian corporation. If the corporation owns them, profits may stay within a group, but the Dubai company becomes its foreign affiliate and is reported on Form T1134. If you own them and remain resident in Canada, foreign property with a cost above C$100,000 in total brings Form T1135 into play.
+The second is where you will live. Canada looks at your ties: home, spouse, dependants, then health card, licence and bank accounts. When you do cease residency, departure tax can treat certain assets as sold on that day. Shares of a successful Canadian company are the usual concern. Get this calculated by a cross-border accountant.
+## Which set-up suits which plan
+- **IT or engineering consultant in Calgary:** a service licence with one visa
+- **Food exporter in Ontario:** a trading licence or a local distributor first, licence later
+- **Construction or energy supplier:** mainland company with technical approvals
+- **Family relocating with savings:** ask first whether you need a company at all
+## The corporate papers
+Federal corporations receive certificates from Corporations Canada, provincial ones from their registry. The resolution is signed before a Canadian notary. All of it then goes through the route on our [document page for Canada](/services/document-clearing/canada/).
+Q: Can I run the Dubai company while living in Toronto?
+R: Legally, yes. But a company managed from Canada can be treated as resident there for tax, so the arrangement needs advice.
+Q: Do I need a Canadian lawyer?
+R: Not for the Dubai licence. A lawyer or notary in Canada is useful for certifying the corporate documents.
+Q: Does the new trade agreement change my set-up?
+R: Not yet. It was signed in October 2026 and still has to enter into force. After that, check tariffs and services for your sector.
+Q: Which bank papers from Canada help?
+R: Statements, notices of assessment, contracts and proof of where the capital came from.
+S: det cra gac
+
+=== moa-drafting-amendments
+D: Dubai memorandum for Canadian shareholders: unanimous shareholder agreements, holding companies, family trusts, Quebec documents and later changes.
+E: Canadian owners often bring a holding company, a spouse as shareholder and a unanimous shareholder agreement. Each needs a place in the Dubai documents.
+A: We draft the Dubai memorandum in Arabic and English for Canadian individuals and corporations. A unanimous shareholder agreement from Canada does not bind the Dubai register, so the key limits on managers must be written into the memorandum itself.
+K: Put manager limits into the registered text | A family trust as shareholder needs early clarification | Quebec papers in French need translation | Use the corporation's full legal name, numbers included
+B: Usual owners=Individuals, holding companies, spouses || Main text=Arabic || Canadian companion=Unanimous shareholder agreement, side contract only
+## Numbered companies and other Canadian habits
+"1234567 Ontario Inc." is a normal company name at home. In Dubai it looks like a typing error, and the officer may ask for proof. We attach the articles of amendment if the company also uses a trade name, and copy the legal name exactly, including the period after "Inc".
+Family trusts raise a harder question. A trust is not a company with a registry extract, and the UAE asks for the real beneficial owners. Trustees, settlor and beneficiaries may all have to be disclosed. In many cases a corporation as shareholder is simpler.
+## What the unanimous shareholder agreement does not do here
+In Canada such an agreement can move powers from directors to shareholders. A Dubai bank clerk will never see it. If the manager must not borrow, sell the licence or sign leases above a limit without consent, the memorandum has to say so. The rest, such as shotgun clauses, can remain in a contract drawn up by a lawyer for this purpose.
+## Changing shareholders
+Adding a spouse after the move, bringing in a Dubai partner or transferring shares from you to a holding corporation all need a signed amendment. The last one may also be a taxable disposition in Canada. If you cannot attend, prepare a [power of attorney](/services/online-poa-drafting-attestation/canada/).
+Q: Is a corporate resolution with an electronic signature accepted?
+R: For attestation a notary normally has to confirm the signature. Ask the notary to certify it in a form the authentication office can check.
+Q: Can the memorandum be in French?
+R: Arabic is required, usually with English. We can arrange a French reading copy for partners in Quebec.
+Q: Does a "director" exist in a Dubai LLC?
+R: The usual role is manager. Larger companies may have a board. Your title in Canada does not carry over.
+Q: What if one shareholder lives in Vancouver and one in Dubai?
+R: They can sign separately, online or through an attorney, as long as both sign the same final text.
+S: det courts
+
+=== trade-license
+D: Renewing a Dubai licence for Canadian owners: renewal and closure while in Canada, linked tax dates, lapsed leases, and what snowbirds should plan.
+E: Many Canadian owners divide the year between two countries. The licence date does not care which one you are in.
+A: Canadian-owned companies renew the Dubai licence with a valid lease, current passport and manager data and settled fines. It can usually be done from Canada. We check the file about two months early and line it up with your UAE tax return and Canadian reporting dates.
+K: Vancouver and Dubai share almost no office hours | A five-year Canadian passport changes sooner than you think | Closing a company takes planning on both sides | Tell your accountant the Dubai year end
+B: Renewal cycle=Usually one year || UAE tax return=Nine months after the financial year || Canadian reporting=Foreign forms follow their own deadlines
+## For owners who come and go
+If you spend the winter in Dubai and the summer in Ontario, choose the renewal season with intent. A licence that expires in January is renewed while you are here to sign, open mail and visit the bank. One that expires in July is not. The date can sometimes be moved by renewing for a different term or together with a lease change; ask before you extend the office contract.
+## Checks that prevent a last-minute rush
+- Passport: Canadian adults hold five- or ten-year passports. A new number must be updated with licence, immigration and bank.
+- Lease: it should run beyond the new licence period.
+- Residence: more than six months outside the UAE can end it, and with it the manager's status.
+- Activity: compare last year's invoices with the licence.
+- Taxes: is the company registered for corporate tax, and was the return filed?
+## If the business did not work out
+Ending the licence in Dubai does not end Canadian reporting by itself. Your accountant wants a cancellation certificate, final accounts and proof of what happened to remaining money. We prepare the UAE side: visas, lease, tax deregistration and licence cancellation in this order. New activities instead of closure are covered under [DET services](/services/det-services/canada/).
+Q: How long before expiry may I renew?
+R: Usually from some weeks before the date. Preparing two months ahead leaves room for lease and signatures.
+Q: Can my Dubai office manager renew without me?
+R: If he is authorised for the authority's system, the submission yes. Changes to shareholders need the shareholders.
+Q: Do Canadian public holidays matter?
+R: Only for papers coming from Canada. Around Christmas and in the first week of July, offices there are slow.
+Q: Is there a tax on renewing?
+R: No income tax, but there are licence, market and other fees. We list them separately from our service fee.
+S: det tax cra
+
+=== det-services
+D: DET licence activities for Canadian businesses in Dubai: engineering, food, education, wellness and tech, with regulated titles and trade name advice.
+E: "P.Eng.", "RMT" and "realtor" are protected words in Canada. In Dubai other registers decide who may use such titles.
+A: We translate a Canadian business into the activity list of the Department of Economy and Tourism, check professional registration, reserve the name and submit licences or amendments. Regulated Canadian professions need a UAE registration as well.
+K: Provincial registration has no effect in Dubai | Cannabis-related activity is excluded | Bilingual brand names need an Arabic version | Choose activities by invoices, not by ambitions
+B: Issuing authority=DET for the mainland || Frequent fields=Engineering, consulting, food trade, training, wellness || Watch out for=Protected professional titles
+## Professions
+**Engineers and architects.** An engineering consultancy is licensed only with qualified engineers registered by the local authority. The iron ring impresses people, but the file needs degree, experience and attestations.
+**Massage and physiotherapy.** Registered massage therapists treat patients in Canada. Here, treatment belongs under the health authority, while spas run under another activity with staff permits.
+**Immigration consultants.** Canadian regulation covers advice on Canadian immigration. Offering it from Dubai still needs a local licence, and the rules on advertising are strict.
+**Trainers and tutors.** A course with certificate usually brings in the education authority.
+## Trading and online business
+Maple syrup, frozen seafood, pulses, wood products and winter clothing are ordinary trade, but each belongs to a product group. A food line also needs [municipality registration](/services/dubai-municipality-approvals/canada/). Sellers who use a Canadian webshop and store goods in Dubai need a local activity for this stock.
+## Names
+Words such as "Canada", "Maple Leaf" with an emblem or a province's name can be refused or need a reason. French names are possible, but accents disappear in many systems. We check transliteration, because some French words sound odd or rude in Arabic.
+Q: Can I open a dispensary or CBD shop?
+R: No. Cannabis products are illegal in the UAE, whatever their status in Canada. Do not carry any, not even leftovers in a bag.
+Q: Can one licence hold consulting and food trading?
+R: Not always. Professional and commercial activities can fall under different rules. We check the combination first.
+Q: Do I need an office for a consulting activity?
+R: You need an accepted address. A registered desk is often sufficient at the beginning.
+Q: Is my provincial business number useful?
+R: Only as evidence of your history, for example when a bank asks about earlier income.
+S: det dha khda
+
+=== visa-processing
+D: UAE residence for Canadians: provincial and federal authentication of degrees, RCMP checks, permanent resident status, status change and next steps.
+E: Canadians enter the UAE easily. The effort lies in the diploma, and it has to be done while you are still in Canada.
+A: Canadian citizens can obtain UAE residence through a job, their own company or another recognised category. We prepare the application and guide status change, medical and Emirates ID. Diplomas need Canadian authentication and the UAE Embassy in Ottawa. The authorities decide each case.
+K: Get diplomas and family papers done before departure | An RCMP check with fingerprints takes time | Canadian permanent residents should count days abroad | Declare all given names in the same order
+B: Degree route=Notary or registrar, authentication, UAE Embassy in Ottawa || Work permit=MOHRE through the employer || Residence=GDRFA Dubai
+## Diploma: know who issued it
+The UAE Embassy in Ottawa states that it only attests educational documents issued in Canada. If you did your bachelor's in Manila and your master's in Montreal, you therefore have two routes in two countries. Employers and MOHRE may also check the qualification electronically with the university. Give the name of the institution as it was in your graduation year, because several colleges have become universities since.
+## Police certificate
+A name-based check from a local police service is quick but is often not what an employer wants. The certified RCMP check uses fingerprints, which can also be taken by agencies abroad. As a federal document it goes to Global Affairs Canada. Check validity with the employer before you order.
+## People who are not citizens
+Permanent residents of Canada follow the visa rules of their own passport when they enter the UAE. They also have to meet the residency obligation of 730 days within five years to keep their status in Canada. A job in Dubai can use up these days fast. Ask a licensed Canadian adviser.
+Next is [medical and Emirates ID](/services/emirates-id-medical-fitness/canada/).
+Q: Can I job-hunt in Dubai as a visitor?
+R: You can attend interviews. You may not start work, paid or unpaid, before the permit is approved.
+Q: Does my employer pay for the visa?
+R: For employees, the employer is responsible for permit and residence costs. Be careful if someone asks you to pay for a job.
+Q: Can I keep my Canadian licence and bank account?
+R: You may, but such ties can matter when Canada looks at your tax residency.
+Q: What happens to my UAE visa if I go back for a year?
+R: Residence generally lapses after six months abroad, with some exceptions. Ask before you leave.
+S: mohre gdrfa gac mofaottawa
+
+=== emirates-id-medical-fitness
+D: Emirates ID and visa medical for Canadians in Dubai: what the health card does not replace, medication rules, licence exchange and card uses in daily life.
+E: Your provincial health card gets you nothing at a Dubai screening centre. A passport and an appointment do.
+A: Canadian residents of Dubai complete a blood test and chest X-ray at an approved centre, give biometrics and receive the Emirates ID. Medical records from Canada are not accepted as a replacement. We prepare the application, book and follow the result.
+K: The test looks for infectious diseases, not fitness | Cannabis use before travel can still have consequences | A Canadian driving licence can normally be exchanged | Quebec names need care: legal birth name on all papers
+B: Steps=Entry permit or status change, medical, biometrics, card || Bring=Passport, application, UAE phone || Not required=Provincial health card
+## Before you go to the centre
+Eat normally, drink water and wear something without metal at the chest. If you had tuberculosis or a positive skin test in Canada, bring the report and the old image. Pregnant applicants tell the staff before the X-ray.
+Cannabis deserves a plain word. It is legal in Canada and a criminal matter in the UAE. The residence medical is not designed as a drug test, but police and some employers do test, and traces last for weeks.
+## Names, especially from Quebec
+In Quebec women keep their birth name in law, while friends and even banks may know them under the husband's. The Emirates ID follows the passport. Make sure that lease, school and insurance use the same name. Accents such as é or ç are dropped in the Latin line of the card; that is normal and no error.
+## With the card in hand
+You can exchange a full Canadian licence for a Dubai one with an eye test and the listed papers; graduated licences such as G2 or N deserve a check first. After that come bank, phone contract and Ejari. Families continue with [sponsorship](/services/family-visit-visa-documentation/canada/).
+Q: Can I use an e-copy of my passport?
+R: For uploading yes. At the centre you should have the original.
+Q: Are tests repeated at each renewal?
+R: Adults normally repeat the screening at renewal. Categories and intervals can change.
+Q: How do I bring my prescription medicine?
+R: Check the UAE list of controlled medicines, carry the prescription and original packaging and apply for a permit where needed.
+Q: Will Ottawa be informed that I have an Emirates ID?
+R: Tax authorities exchange certain financial account data. Assume that foreign accounts are visible and report them correctly.
+S: icp dha rta
+
+=== family-visit-visa-documentation
+D: Sponsoring a Canadian family in Dubai: long-form birth certificates, Quebec civil status papers, common-law partners, custody letters and school files.
+E: A common-law relationship is a family in Canada. In a Dubai residence file, it is not. Know this before you book the movers.
+A: A resident of Dubai can sponsor a spouse and children with authenticated Canadian marriage and birth certificates, income proof and housing. Common-law partners are not sponsored as spouses. We check each certificate, arrange translation and prepare the application.
+K: Order the long-form birth certificate with parents' names | A church or souvenir marriage certificate is not enough | Common-law partners need their own basis or a marriage | Travel consent letters matter for children
+B: Certificates from=Provincial vital statistics, or Directeur de l'état civil in Quebec || Then=Canadian authentication, UAE Embassy in Ottawa || Sponsor=Resident with income and registered home
+## The right certificate from each province
+Wallet-size birth cards look handy and show too little. Ask the province for the long form, sometimes called a certified copy of registration. In Quebec, request the copy of the act, not only the certificate, and expect it in French. A marriage certificate handed over at the ceremony is a memory; the province issues the official one some weeks later.
+If you married in Mexico or Cuba, as many Canadians do, that country's document counts, with its own route to the UAE.
+## Common-law couples
+Several years together, two children and a shared mortgage do not produce a marriage certificate. Partners can each take their own residence through work, a company or another category, or they marry and have the certificate attested. Children are linked by birth certificates and, where required, by consent of both parents. We look at this before you choose schools.
+## Children crossing borders
+Canada recommends a signed consent letter when a child travels with one parent. Dubai may want a notarised version for the residence file too. Bring school reports, immunisation records in the provincial format and any assessment for learning support, since places in this area fill early.
+Grandparents who escape the winter usually need only a visit and good [insurance](/services/corporate-medical-insurance-processing/canada/).
+Q: What income do I need?
+R: The common guideline for spouse and children is AED 4,000 a month, or AED 3,000 plus accommodation. The current rule applies on the day of filing.
+Q: Can I sponsor my 22-year-old son?
+R: Adult sons are possible within limits, for example age and study. Daughters have wider rules. Send us age and status.
+Q: Are same-sex marriages from Canada recognised?
+R: Not for family sponsorship. Each partner normally needs an independent residence.
+Q: Our child was adopted in Canada. What now?
+R: Send the order early. Adoption files are examined individually and can take longer.
+S: gdrfa mofaottawa gac
+
+=== document-clearing
+D: Canadian documents for Dubai since the 2024 apostille change: why you need authentication and the UAE Embassy in Ottawa, and which office comes first.
+E: Since January 2024 Canada issues apostilles. Good news for Spain or Japan, and a trap for documents going to Dubai.
+A: The UAE is outside the Apostille Convention. Canadian documents therefore need notarisation where required, authentication by the competent Canadian office, attestation by the UAE Embassy in Ottawa and the UAE Ministry of Foreign Affairs. Name the United Arab Emirates as destination in every request.
+K: Write "United Arab Emirates" in the destination field | The embassy refers to Global Affairs Canada, so confirm before using a provincial office | Send papers back to yourself, not directly to the embassy | Laminated papers are a problem
+B: Step 1=Notary, registrar or issuing office || Step 2=Global Affairs Canada or the competent province || Step 3=UAE Embassy, 125 Boteler Street, Ottawa || Step 4=UAE Ministry of Foreign Affairs, Arabic translation
+## Federal or provincial office?
+Since 2024 several provinces, among them Ontario, Quebec, British Columbia, Alberta and Saskatchewan, authenticate papers issued or notarised on their territory. Global Affairs Canada handles federal papers and the other provinces and territories. The UAE Embassy, however, writes that legal documents must be authenticated by Global Affairs Canada before they reach it. Because these two rules can collide, ask the embassy about your document type first and keep the answer. A second mailing across the country costs two weeks.
+## Notarising the right way
+For a diploma, a notary certifies a true copy after seeing the original. For a corporate resolution, the notary witnesses the signature. The authentication office compares signature and seal with its register, so a notary who recently moved province or changed the seal causes a delay. Quebec notaries and lawyers in the common-law provinces work differently; the certificate just has to be complete.
+## Digital attestation
+The UAE Embassy in Ottawa describes a digital service that covers the embassy and the ministry in one application, with originals submitted in Ottawa. Whether the receiving office in Dubai accepts the digital result should be asked beforehand.
+Private letters that still need a signature begin with our [notary page](/services/notary-public-legal-attestations/canada/).
+Q: My agent already obtained an apostille. Is it lost?
+R: Ask the issuing office whether it can replace it with an authentication for the UAE. The embassy cannot simply accept the apostille.
+Q: Do French documents need English?
+R: The embassy and translators work with English and Arabic most easily. Ask whether a certified translation has to be authenticated as well.
+Q: Can commercial invoices go the same way?
+R: No. The embassy treats invoices and certificates of origin separately, and electronic systems apply to trade papers.
+Q: Can you do it all from Dubai?
+R: We check drafts and handle the UAE stages. The Canadian steps take place in Canada by you, a relative or a courier service.
+S: gac mofaottawa mofa
+
+=== notary-public-legal-attestations
+D: Notary matters for Canadians in Dubai: closing a house sale at home, commissioners of oaths, consular services and signing Arabic documents correctly.
+E: In Canada a commissioner, a notary and a lawyer can each stamp a different paper. In Dubai there is one formal route for local documents.
+A: For Dubai, Canadians sign before a UAE notary with an Arabic or bilingual text. For Canada, follow the instructions of your lawyer or bank there; the Canadian consulate, a remote signing or a UAE notary may be possible. We sort out which one is accepted and prepare the text.
+K: Ask your Canadian lawyer for written signing instructions | A commissioner for oaths does not exist here | Property closings have fixed days, so book early | Arabic text first, then signature
+B: For Dubai=Dubai Courts or private notary || For Canada=As the receiving lawyer or bank requires || Typical deadlines=Closing dates and mortgage renewals
+## Selling a condo in Mississauga from Dubai
+The buyer's lawyer wants the transfer, a statutory declaration and an ID check. The closing date is fixed. Three weeks before, ask your lawyer two things: will video signing do, and if not, whose stamp do you accept? Send us the answer with the documents. We then know whether to book a consular appointment, a UAE notary or neither.
+Remember that a non-resident who sells Canadian property needs a clearance certificate process with the Canada Revenue Agency. A forgotten certificate can block part of the price.
+## Declarations and consent
+Travel consent for a child, a pension life certificate and a declaration for an insurer look alike but have different requirements. A life certificate may be signed by several professions; a consent letter should name flights and dates. We only suggest a notary where one is needed.
+## Signing Dubai papers
+The notary identifies you by passport or Emirates ID and expects an Arabic text. A bilingual version lets you compare. If you sign for a company, bring licence, memorandum and, for a Canadian parent, the attested resolution. Never sign because an agent says it is "just the form".
+If someone else is to sign for you, continue with the [power of attorney page](/services/online-poa-drafting-attestation/canada/).
+Q: Can a lawyer from Ontario living in Dubai witness my papers?
+R: It depends on the rules of the province and the recipient. Ask your Canadian lawyer first.
+Q: Do Quebec notarial acts work in Dubai?
+R: A Quebec notarial act is a strong document at home. In Dubai it still needs translation and the full attestation route.
+Q: Can both spouses sign online?
+R: Each one must be identified separately. Two people on one screen may be asked to join from different sessions.
+Q: What does a Dubai notary not do?
+R: He does not advise on Canadian law and does not check whether your closing papers are complete.
+S: courts canadauae
+
+=== online-poa-drafting-attestation
+D: Power of attorney for Dubai from Canada: enduring and continuing powers explained, property and company use, video notary or Ottawa route, with limits.
+E: Your continuing power of attorney for property protects you in Ontario. A Dubai trustee office will hand it straight back.
+A: For Dubai you need a separate power of attorney in Arabic or two languages that lists the exact acts. It is signed by video before a UAE notary, or in Canada before a notary, then authenticated and attested by the UAE Embassy in Ottawa. We prepare text and route.
+K: Continuing or enduring powers serve incapacity at home | Name unit, project and authority | Set a price floor for a sale | Keep one original in safe hands
+B: By video=UAE notary, if identity can be verified || On paper=Notary, Canadian authentication, UAE Embassy in Ottawa, MOFA || Attorney shows=Passport or Emirates ID
+## What Dubai offices want to read
+A handover power says: inspect unit 807, sign the snag list, receive keys and register utilities. A sale power says: sell unit 807 for no less than AED 1,450,000, sign the contract and transfer, receive the price by cheque in the owner's name. The figures are examples; the precision is the point.
+Canadian forms often begin with "I revoke all previous powers". In a Dubai context this sentence may cancel a power you still need for the company. We ask before we include it.
+## Video or paper?
+Video is quicker, if the notary can verify you and the type of document is permitted. Consider the time: 9 a.m. in Dubai is the middle of the night in Toronto, so late-day appointments are rare and worth reserving. Paper takes several weeks but is accepted in more unusual cases, for instance by certain banks.
+## Afterwards
+When the task is finished, revoke the power and tell the office, developer or bank that holds a copy. If your company is concerned, have the manager's authority in the [memorandum](/services/moa-drafting-amendments/canada/) checked in the same step.
+Q: May my attorney be my daughter in Dubai?
+R: Yes, if she is an adult with valid ID. Mention whether she may appoint a lawyer.
+Q: Is one power enough for property and company?
+R: Two are better. Offices keep copies, and the Land Department does not need to know your company details.
+Q: Do I need two witnesses as in my province?
+R: The UAE form follows its own rules. For a paper signed in Canada, the notary's certificate is what counts for attestation.
+Q: How do I check that it was used properly?
+R: Ask for copies of each signed document, and have payments made only to your own account.
+S: courts dld mofaottawa
+
+=== legal-typing-form-drafting
+D: Typing and form help for Canadians in Dubai: date and postal formats, French accents, NOC wording, tenancy letters and bilingual drafts checked twice.
+E: Canada itself cannot agree on one date format. UAE forms can: day, month, year.
+A: We complete UAE application forms and draft letters, declarations and simple agreements in Arabic and English for Canadian residents and firms. French originals are handled with a translator. Legal advice and litigation remain with licensed lawyers.
+K: Year-month-day dates from Canada are reordered | Postal codes are replaced by building and Makani numbers | Accents are left out in the Latin text | Every number is checked against the original
+B: Languages=Arabic and English, French originals via translator || Common letters=NOC, salary letter, tenancy notice, consent || Approval=You confirm the English text first
+## Where Canadian data does not fit
+- 2027-05-06 is typed as 6 May 2027.
+- "Unit 1502-88 Harbour Street" is the flat, then the building number. UAE staff read it backwards, so we write "Flat 1502, building 88".
+- A social insurance number belongs in no UAE form. Leave it out.
+- Province codes such as NL, PE or NU are spelled out.
+- Saint-Jean-sur-Richelieu is shortened by many systems. We use the version in the passport.
+## Letters to landlords
+Rent questions lead to a lot of paper in Dubai. Changes to rent or notice at renewal have fixed periods, commonly 90 days before the lease ends, and proof of delivery matters. A friendly message in chat is not enough if there is a dispute later. We draft a short notice that names lease, unit and date, and explain how it can be served. The rental dispute centre and lawyers deal with real conflicts.
+## Agreements between people who trust each other
+Lending a friend dirhams for the deposit, sharing an office or splitting a commission: write one page. Who, how much, until when, and what if not. We type it in two languages, and you decide whether it should go to a [notary](/services/notary-public-legal-attestations/canada/).
+Q: Can you type from a photo of my document?
+R: For a draft, yes, if it is sharp. Before submission we compare with a scan or the original.
+Q: Do you prepare Canadian immigration forms?
+R: No. Those belong to licensed Canadian representatives.
+Q: Is my French contract valid in Dubai?
+R: Between the parties it may be. A court or authority will want a legal translation into Arabic.
+Q: How long is a draft kept?
+R: Tell us what you prefer. Personal documents should not stay in old message threads.
+S: ugov dld
+
+=== pro-services
+D: Dubai PRO support for Canadian companies: permits, renewals and attestations with clear approvals, anti-corruption safeguards and remote reporting lines.
+E: A Canadian head office wants one thing from Dubai: no surprises. That takes a list, a rhythm and a named person.
+A: We handle government formalities in Dubai for Canadian-owned companies: licence, establishment card, work permits, residence, municipality and foreign ministry stamps. You get official receipts, a status list and early notice of expiries, all in English.
+K: Government fees are passed on with receipts | Written approval before unusual costs | One list for licence, lease, visas and permits | Employment rules are UAE rules, not provincial ones
+B: Contacts for you=DET, MOHRE, GDRFA, ICP, municipality, MOFA || Shared hours with Toronto=Late afternoon in Dubai || Compliance topic=Corruption of Foreign Public Officials Act
+## What a Canadian controller will ask
+"Why are there three charges for one visa?" Because different bodies are involved: labour ministry, immigration, medical centre and identity authority. We label every charge by body and employee, so it can be booked without a phone call. Canada's law against bribing foreign officials also applies to agents who act for you, which is one more reason to insist on official receipts only.
+## Remote teams
+A company in Halifax with five engineers in Dubai needs answers to simple questions: who may travel this month, whose passport is at an office, whose residence expires in spring? The list we keep shows this per person. Before summer holidays we look at it with you, because an application in progress can restrict travel.
+## Differences that surprise HR
+Statutory holidays depend on the moon in part and are confirmed late. End-of-service gratuity replaces some things you know as severance. Parental leave is shorter than in Canada. Probation and notice follow UAE law even if the offer was written in Winnipeg. We draft documents within these rules; for a dismissal, talk to an employment lawyer. Work permits are explained on the [visa page](/services/visa-processing/canada/).
+Q: Can you work with our Canadian payroll provider?
+R: Yes, by supplying permit and salary data. Payment in the UAE must follow the local wage protection rules.
+Q: Do you keep original passports?
+R: Only while a specific step requires it, with a receipt. Employees keep their own passports.
+Q: We have one employee. Is a PRO worth it?
+R: Perhaps only per task. A yearly package makes sense when renewals and staff changes add up.
+Q: Which documents do you need to begin?
+R: Licence, establishment card, lease, memorandum, list of staff and a letter authorising us.
+S: det mohre gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Which Dubai service centre do Canadians need? Amer, Tasheel and Tadbeer compared with Service Canada, IRCC and a caregiver programme, step by step.
+E: There is no Service Canada office that does it all. Dubai splits the work between three kinds of centre.
+A: Amer centres handle residence and visit matters, Tasheel centres labour services for companies, and Tadbeer centres domestic workers. We tell Canadian residents and employers which one applies, prepare the file and submit it where we are allowed to.
+K: Residence and family: Amer | Company staff: Tasheel | Nanny or driver: Tadbeer | Keep the reference number from every visit
+B: Amer=Closest to IRCC || Tasheel=Closest to an employer portal for work permits || Tadbeer=Closest to a licensed caregiver agency
+## A family's first year, centre by centre
+In month one the sponsor's own residence is processed, mostly by the employer. In month two the family arrives: entry permits and residence through Amer or online. In month four you decide on a live-in nanny. That is Tadbeer, with contract, medical and insurance. In month ten you hire an assistant for your company: Tasheel. In month twelve a grandparent wants to stay longer, and you are back at Amer.
+## Nannies: not the Canadian caregiver model
+The nanny does not work toward permanent residence here. The visa is tied to the household or the agency. Rest days, wage payment and return ticket are regulated, and you may not lend the nanny to your neighbours. Families who only need help twice a week are better served by a licensed company.
+## At the counter
+Service is quick when the request is precise. Say "renewal of residence for a dependant" instead of telling the entire story. Bring the Emirates ID, passport, lease and a phone with UAE number. If staff ask for a "typing", they mean the application form, which can be prepared [in advance](/services/legal-typing-form-drafting/canada/).
+Q: Can I book Amer online?
+R: Many services run through the official website or app. For complicated cases a visit is quicker.
+Q: Do the centres take Canadian cards?
+R: International cards usually work. Keep a second one ready, since banks at home sometimes block the payment.
+Q: The centre refused my file. Is that a rejection?
+R: Not necessarily. Often a document is missing. Ask for the exact reason and whether an official decision exists.
+Q: Can my nanny travel to Canada with us?
+R: She needs her own Canadian visa and valid UAE residence for the return. Start months ahead.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health cover in Dubai for Canadians: losing provincial insurance, waiting periods on return, employer duties, prescriptions and plans for retirees visiting.
+E: At home you show a card and pay nothing. In Dubai the plan decides, and the plan has pages of conditions.
+A: Provincial health insurance generally ends when you leave the province for longer than its limit. Dubai requires cover for every resident: employers for staff, sponsors for family. We compare local plans for Canadian employers and families and link them to the residence files.
+K: Tell the province when you move | Returning can mean a waiting period | Dental and drugs are extras here as well | Read the limits for maternity and mental health
+B: Employees=Insured by the employer || Family=Insured by the sponsor or as an employer benefit || Back home=Provincial rules on absence and return
+## From single payer to private network
+A Canadian looks first at the premium. More useful is the list of clinics. Is there a paediatrician nearby? Does the plan pay the hospital directly? What is your share for a visit, a blood test, a brand-name medicine? Two plans at the same price can differ widely in these three points.
+Waiting times are short and specialists can be seen directly. In return, insurers want approval for scans and procedures. Let the clinic obtain it before the appointment, not during it.
+## Leaving and returning
+Provinces allow temporary absence, often around half a year, with exceptions. After that coverage stops. When you return, some provinces apply a waiting period of up to three months. Private cover for this gap is inexpensive compared with a hospital bill. If a pregnancy or surgery is planned, tell us the timing, because a new plan in Dubai may have its own waiting rules.
+## Canadian employers
+Extended health benefits from Canada supplement provincial insurance and are not built for residence in Dubai. Staff here need a local plan. State in the offer whether dependants are included and up to which level. Parents who visit for the winter should buy travel cover that accepts [their health history](/services/family-visit-visa-documentation/canada/).
+Q: Can I keep OHIP while living in Dubai?
+R: Not as a resident abroad, apart from defined temporary absences. Check with the ministry of your province.
+Q: Is my Canadian prescription filled here?
+R: A pharmacy will often want a local prescription. Bring a doctor's letter with generic drug names.
+Q: Are EpiPens and insulin available?
+R: Common products are available, though brand and price vary. Carry a supply for the first weeks.
+Q: Does the plan pay treatment on holiday in Canada?
+R: Only if the area of cover includes it. North America is frequently excluded or costs extra.
+S: dha
+
+=== dubai-municipality-approvals
+D: Getting Canadian food, supplements and cosmetics approved in Dubai: NPN numbers, maple products, seafood, bilingual labels and restaurant layouts here.
+E: A natural product number from Health Canada is a good start. Dubai asks its own questions, and the label needs a third language.
+A: Food, supplements, cosmetics and household goods from Canada must be registered or assessed in Dubai before sale. Restaurants and salons need approved premises. We check ingredients and labels, collect Canadian certificates and follow the applications.
+K: An NPN does not replace registration here | English and French labels still need Arabic | Seafood and meat travel with health certificates | Ice cider and syrup with rum are not ordinary food
+B: Food=Registration, label check, import control || Supplements and cosmetics=Montaji route || Premises=Plan approval and inspection
+## Product by product
+**Maple syrup and spreads** are simple goods if origin, net weight and storage are clear. Flavoured versions with whisky or rum are alcohol products and need another conversation.
+**Lobster, salmon and frozen fish** need a health certificate for each consignment and an unbroken cold chain. The buyer's cold store must be approved.
+**Beef and poultry** require halal certificates from a body accepted in the UAE.
+**Protein powders and herbal remedies** are examined ingredient by ingredient. Something sold in every Canadian pharmacy can count as medicine here. Hemp seeds and oils are not worth the attempt.
+## Labels
+Canadian packs show two languages and metric units, which is half the battle. Arabic must cover name, ingredients, origin, dates and storage. Best-before dates in the form "2027 MA 05" are unreadable outside Canada; MA stands for both March and May to most people. Print the month in full.
+## Cafes and kitchens
+A bakery or coffee concept from Canada must fit into the approved use of the unit. The inspector looks at sinks, extraction, grease trap, flooring and flow from raw to cooked. Do not order millwork before the drawing is stamped. The licence activity comes from [DET](/services/det-services/canada/).
+Q: Is a Canadian free sale certificate enough?
+R: It is one of several papers, and usually it must be authenticated for the UAE.
+Q: Is organic certification from Canada recognised?
+R: It supports the claim, but "organic" is controlled here. We check whether additional registration is needed.
+Q: Can I import a small trial shipment?
+R: Yes, but it follows the same product rules. Samples not for sale have a simpler path.
+Q: Will the trade agreement lower duty on food?
+R: Possibly, once in force and if the origin rules are met. It will not remove product registration.
+S: dm moiat healthcanada
+
+=== official-government-approvals-clearances
+D: Approvals for Canadian investors in Dubai: schools with provincial curricula, clinics, engineering, fintech, drones and events, in the correct sequence.
+E: A provincial curriculum, a clinic or a fintech app: three Canadian exports that Dubai welcomes, and none starts with a plain licence.
+A: Schools, clinics, engineering offices, financial and aviation services need approval from a sector authority on top of the DET licence. We find out who is responsible for your Canadian project, prepare the evidence and coordinate the steps.
+K: The regulator's first opinion comes before the lease | Provincial licences prove experience only | Lead staff need attested qualifications | Fundraising needs an authorised body
+B: Education=KHDA || Health=DHA || Building and engineering=Dubai Municipality || Finance=Federal regulators or DIFC
+## Education
+Schools abroad that teach a provincial curriculum need permission from the province to grant its diploma, and permission from KHDA to operate in Dubai. The two look at different things: one at teachers and exams, the other at site, ownership, fees and inspection. Tutoring centres and coding camps are smaller but are also educational activities.
+## Health
+Nurses, dentists, doctors and physiotherapists apply for eligibility with verified qualifications and, depending on the profession, an exam. Certificates of good standing from the provincial college have a short life. Order them when the rest of the file is complete.
+## Engineering and construction
+Classification depends on engineers on the payroll and proven projects. Drawings by an engineer in Edmonton must be submitted by a consultant licensed in Dubai.
+## Finance, crypto, aviation
+A money services registration with FINTRAC has no effect here. Payments, investments and virtual assets have their own regulators and capital rules. Drone surveys, common in mining and agriculture at home, need registration, an operator permit and approved airspace.
+Product questions continue on the [municipality page](/services/dubai-municipality-approvals/canada/).
+Q: How do I prove that a provincial college licensed me?
+R: With a current certificate, authenticated for the UAE, and often a direct confirmation from the college.
+Q: Can we hold a fundraising dinner for a hospital in Canada?
+R: Not without an authorised charity in the UAE. Collecting money privately is an offence.
+Q: Is an initial approval a licence?
+R: No. It allows you to prepare. Business starts after final inspection and issue of the licence.
+Q: Can several approvals run in parallel?
+R: Some can. Others need the previous reference number, so we draw up the order first.
+S: khda dha dm
+
+=== virtual-office-ejari-registration
+D: Desk, office or free zone package for Canadian start-ups in Dubai: Ejari, visas per space, cheques, notice rules and proof of real presence.
+E: You can register an Ontario corporation at your kitchen table. A Dubai company needs a registered lease, even for one laptop.
+A: A Dubai licence is tied to a lease that the authority accepts. For Canadian consultants and online businesses a desk with Ejari or a free zone package often does the job. We read the contract, register it and match it to visas, bank and licence.
+K: A mail-forwarding address does not support a licence | Post-dated cheques are normal for rent | Notice periods are long | Presence on the ground helps with tax questions in Canada
+B: Smallest option=Shared desk with registered lease || Next step=Serviced office || Rent payment=Often in advance, by cheque or transfer
+## What it costs apart from the rent
+Ask for the total of the first year: rent, VAT, registration, deposit, reception fee, internet, printing, access card and renewal charge. Some low offers become expensive through the last three. Cheques deserve attention: a bounced cheque in the UAE leads quickly to enforcement. If you have no local cheque book yet, look for a provider who takes transfers.
+## Space and visas
+Authorities look at the space when they set the number of visas. One founder with a contractor in Montreal needs a single visa. If you plan to bring three staff within the year, choose a provider that can enlarge the contract without a new address, since each change of address is an amendment to the licence.
+## Evidence of real presence
+If you claim to have left Canada, or your Dubai company claims to be managed here, papers alone are weak proof. A desk you use, a home lease, utility bills, flight records and meetings in Dubai support your story. We can supply lease and registration records. What they mean for the Canada Revenue Agency is for your tax adviser. The yearly cycle is explained under [licence renewal](/services/trade-license/canada/).
+Q: Can I sublet a desk from a friend's company?
+R: Only if his lease and the authority permit it and your company receives its own registered contract.
+Q: Is a co-working membership enough?
+R: Not by itself. It must include a lease or facility agreement accepted for licensing.
+Q: What if I give notice too late?
+R: The contract may renew automatically. Put the notice date into the calendar on the day you sign.
+Q: Can the office be in another emirate?
+R: A Dubai mainland licence needs a Dubai address. Free zones require premises in the zone.
+S: dld det cra

@@ -1,0 +1,415 @@
+=== company-formation
+D: Dubai company for Swiss owners: commercial register extract, AG or GmbH as parent, treaty, commodity trading, family wealth and bank expectations.
+E: Swiss companies rarely need Dubai to look serious. They need it to be close to a market, and every document should say the same.
+A: Swiss citizens and companies can own most Dubai companies in full. A register extract, articles and resolution pass through cantonal and federal legalisation and the UAE Embassy in Bern. Switzerland and the UAE have a tax treaty; residence and place of management must match the facts.
+K: Cantonal stamp, federal stamp, embassy | An existing trade link does not replace a licence | Banks ask detailed questions about source of wealth | Decide which company employs the people
+B: Parent papers=Register extract, articles, board resolution || Federal agreement=GCC-EFTA free trade agreement, in force since 2014 || Time difference=2 hours in summer, 3 in winter
+## Four Swiss starting points
+**Watch or jewellery brand:** retail or distributor support, precious metal rules, brand protection.
+**Commodity trader from Geneva or Zug:** a second desk in the Asian time zone, with strict bank and sanctions checks.
+**Engineering company:** service and project branch, staff permits.
+**Family office:** holding, investments and governance; licensing depends on whether you manage only your own wealth.
+Each uses the phrase "company in Dubai" and means something else. We start with contracts and cash flow.
+## Tax and residence
+If a board in Zug takes every decision, the Dubai company may be regarded as managed there. If the owner keeps a permanent home in Lugano, cantonal tax residence can continue. Ask your Treuhänder for a written opinion before moving functions. UAE corporate tax applies at 9 percent above AED 375,000 of taxable income, with special free zone rules.
+## Papers
+How the stamps work is on our [legalisation page](/services/document-clearing/switzerland/).
+Q: Is a numbered account relevant?
+R: No. Banks here want transparent owners and tax information as in Switzerland.
+Q: Can an Einzelfirma be shareholder?
+R: The owner as a person can. A sole proprietorship is not a separate legal person.
+Q: Do we need Swiss francs in the UAE?
+R: Capital is stated in dirhams. A bank may offer other currency accounts.
+Q: Is a branch simpler for an AG?
+R: It uses the parent's name and record, but also its liability. We compare both.
+S: det estv tax mofabern
+
+=== moa-drafting-amendments
+D: Memorandum for Swiss shareholders in Dubai: signature kollektiv zu zweien, board and manager, share registers, languages and tidy amendments.
+E: "Kollektivunterschrift zu zweien" is a national institution. Your Dubai manager at the bank counter is alone.
+A: We draft the memorandum of a Dubai company in Arabic and English for Swiss shareholders, defining capital, management and signing rules. The authority shown in the commercial register must match the resolution and power. Amendments document changes in owners, capital or managers.
+K: Joint signature works on paper, less well with one online login | Use the exact register name | German, French and Italian names of one company are one company | Beneficial owners are disclosed
+B: Swiss evidence=Register extract with signatories || Local text=Arabic prevails || Typical limit=Daily acts alone, important acts jointly
+## Two signatures in daily life
+The principle of four eyes is sound. In practice, a single person has the login for labour services, receives codes and signs leases. So divide acts. Alone: renewal, visas, orders to a limit. Jointly: bank mandates, loans, leases above a year, property, legal settlement. The bank must be able to apply the same rule, so ask it before the text is final.
+## Company names
+An AG may be registered as AG, SA and Ltd at the same time. The Dubai documents should use one version, with the register number (CHE) beside it. Otherwise the Geneva invoice and the Zurich resolution appear to come from different firms.
+## Family and succession
+Swiss marriage property, inheritance contracts and foundations can influence who decides over shares. The Dubai register does not know these agreements. Give a short summary to your lawyer here and make sure that a successor can prove his right without beginning at zero.
+Signing by proxy: [power of attorney](/services/online-poa-drafting-attestation/switzerland/).
+Q: Do we need an auditor or Revisionsstelle?
+R: The requirement depends on company, authority and tax status. The memorandum may name one.
+Q: Can the board of the AG act by circular resolution?
+R: If Swiss law and your articles allow it. The signature must then be certified for Dubai.
+Q: Can shares be held in trust?
+R: Nominee arrangements conflict with disclosure. Take legal advice and state the real controllers.
+Q: How quickly is an amendment registered?
+R: Often faster than the Swiss papers needed for it. Order those first.
+S: det courts
+
+=== trade-license
+D: Trade licence renewal in Dubai for Swiss owners: exact calendar, lease, fines, register changes, corporate tax and formal closing of a company.
+E: A Swiss train is late after three minutes. A Dubai licence is late after one day.
+A: The licence of a Swiss-owned Dubai company is usually renewed yearly with valid lease, manager data, approvals and paid fines. We prepare a dated plan about two months before expiry and handle the submission after your approval. Travelling is seldom needed.
+K: Dates in a written plan | A new board member in Zurich can matter for the branch | Cantonal holidays differ, so ask who is available | Archive receipt, licence and lease together
+B: Plan starts=Eight to ten weeks before expiry || Tax filing=Nine months after the financial year || Result=New digital licence and updated copies
+## The plan
+**Day minus 60:** data check and list of open points.
+**Minus 50:** decision on activities, office, staff.
+**Minus 40:** lease renewed.
+**Minus 25:** approvals and fines settled.
+**Minus 15:** submission and payment.
+**Day 0:** should not be noticed by anybody.
+If a point is delayed, you receive a note with consequence and alternative, not merely the word "pending".
+## Changes at home
+Move of the registered office from Basel to Baar, new board, merger, change of legal form: the commercial register publishes it, your Swiss bank knows it, Dubai does not. A branch in particular must follow. A legalised extract takes time in two offices and an embassy, so send news when it happens.
+## Closing
+Dormant subsidiaries are cleaned up in annual reviews. Allow for employees, lease, tax deregistration, bank and final certificate. The process is orderly, not instant. For a new business line see [DET services](/services/det-services/switzerland/).
+Q: Can the Treuhänder be our contact?
+R: Yes. Tell us what he may approve and up to which amount.
+Q: Can we pay by QR-bill?
+R: Not to UAE authorities. A voucher with card or transfer is used.
+Q: Will a loss of capital block the renewal?
+R: Not automatically. Other legal and tax duties may arise. Ask the accountant.
+Q: Is a paper original available?
+R: Licences are digital and verifiable. A certified print can be arranged where a recipient insists.
+S: det tax
+
+=== det-services
+D: DET activities for Swiss businesses in Dubai: watches, precious metals, medtech, private schools, hospitality training and commodity trading rules.
+E: Watches, gold, chocolate, medicine: the Swiss clichés are also four of the more regulated lines on a Dubai licence.
+A: We select Dubai activities for Swiss companies by looking at products, services and customers. Precious metals, medical products, education and finance have extra obligations. We check approvals and the trade name and prepare the application or amendment.
+K: Dealers in precious metals have anti-money-laundering duties | A watch repair is not a watch sale | Investment advice is never "management consulting" | "Swiss" and the cross are protected
+B: Authority=DET || Second authorities=Economy, health, education or finance regulators || Swiss proof=Authorisation letter, brand papers, product certificates
+## Watches, stones and metal
+A boutique sells, a workshop repairs, a dealer buys pre-owned pieces. Buying from private persons needs identification and records. Trade in gold and stones includes hallmarking, customs and reporting duties for certain cash transactions. Insurance and security affect the choice of premises.
+## Advice, or investment advice?
+A Swiss consultant helps with strategy: consulting. He recommends funds and receives commission: regulated finance. He manages money of three families: regulated as well, unless a narrow exception applies. The word on the invoice does not decide; the service does.
+## Medtech and pharma
+A sales office without stock is different from importer, warehouse and registration holder. For laboratories and clinics health authorities are involved.
+## Swissness
+Swiss law protects "Swiss made", and Dubai may restrict country names in trade names. Use of the cross as a logo is risky. We propose neutral names, with origin stated on the product where permitted. For regulated goods see [approvals](/services/official-government-approvals-clearances/switzerland/).
+Q: Can one licence cover watches and chocolate?
+R: The law may allow separate activities. In practice storage, food and security rules argue against it.
+Q: Is a hospitality school a consulting business?
+R: Not if it teaches students. Education approval is required.
+Q: Can we trade oil from a desk?
+R: The licence may permit it, depending on zone and activity. Banks look at the real transactions.
+Q: Do we need a compliance officer?
+R: In certain regulated or high-risk activities yes. We raise the question before the licence is chosen.
+S: det dm
+
+=== visa-processing
+D: UAE residence for Swiss nationals: cantonal degree legalisation, Abmeldung, second pillar questions, secondment and permits for cross-border teams.
+E: Deregister in the commune, inform the military, ask about the second pillar, legalise the diploma. Then you may think about the beach.
+A: Swiss citizens can obtain UAE residence via job, own company or other categories. We prepare work permission, entry, medical and ID. Diplomas are certified by the competent cantonal or federal office, legalised by the Federal Chancellery and attested by the UAE Embassy in Bern. Authorities decide.
+K: Degrees and apprenticeship certificates have different first stamps | Pension capital has withdrawal rules | Men liable for service should clarify leave abroad | A G or B permit from Switzerland does not make you Swiss here
+B: Diploma=Competent office, Federal Chancellery, UAE Embassy || Job=Employer applies || Secondment=Swiss social insurance to be checked
+## Leaving in the right order
+1. Tax and company advice
+2. Employment contract and permit
+3. Commune: deregistration and confirmation
+4. AHV: voluntary insurance possible? Deadline?
+5. Pension fund: vested benefits, withdrawal or transfer
+6. Military and civil protection: foreign leave where required
+7. Health insurer: end or suspend
+Points four and five deserve an adviser. Decisions are not easily reversed.
+## International teams
+Swiss companies employ French, German, Italian and Portuguese citizens. For Dubai each person follows his own passport and diploma country. A German engineer who has worked in Winterthur for ten years legalises his German degree in Germany. HR should sort the list by country of degree, not by office.
+## Apprenticeship
+The federal certificate of competence is a strong qualification, but unknown to many officers. Translate it with level and occupation. After arrival follows the [medical and ID step](/services/emirates-id-medical-fitness/switzerland/).
+Q: Can I commute weekly?
+R: Technically yes. Check tax, insurance, residence days and your family.
+Q: Is my Swiss contract enough?
+R: Work here needs the UAE contract or permitted secondment form. Both can exist side by side if coordinated.
+Q: How are bonuses treated?
+R: By contract and law of the paying employer. Have dates and currency defined.
+Q: Does a residence give a right to citizenship?
+R: No. It gives residence for its purpose and period.
+S: mohre gdrfa mofabern
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Swiss residents: Heimatort versus birthplace, umlauts, medical test, insurance card, driving licence and tidy record keeping.
+E: Where were you born? In Aarau. And why does your passport say Appenzell? Only the Swiss can explain it, so bring a sentence ready-made.
+A: Swiss residents undergo the UAE medical and biometrics for the Emirates ID. The passport shows the place of origin, which is not the place of birth, so forms need care. We compare passport, birth record and application and arrange both appointments.
+K: Place of origin is not birthplace | Umlauts are written as in the machine-readable line | One name order for card, bank and insurer | Test results from a Swiss doctor are not taken
+B: Forms ask=Birthplace, nationality, passport number || Test=Blood sample and X-ray || Licence=Swiss driving licence normally exchangeable after eye test
+## Heimatort
+The Swiss passport names the commune of citizenship. A clerk may copy it as birthplace. Your birth certificate and visa will then disagree. We enter the actual place of birth as evidenced and add an explanation where the system or officer asks. Keep the family's papers consistent: your spouse may have another Heimatort, the children one more.
+## Names in three languages
+Jean-François from Fribourg, Köbi whose passport says Jakob, Gianluca with two surnames. The passport's line decides. Hyphenated couple names used in Switzerland, such as Meier-Huber, are not always part of the official name. If the passport does not show it, do not use it here.
+## Test and results
+You receive an appointment, a number and your turn. The result is transmitted. If you prefer a separate room or female staff, ask at reception. Medicine containing controlled substances needs attention before travelling.
+Family files follow under [family residence](/services/family-visit-visa-documentation/switzerland/).
+Q: Does the card include health data?
+R: It is mainly an identity document. Insurers and clinics can link your cover to it.
+Q: Can I exchange my licence at once?
+R: After the residence data is available and an eye test is done. Bring the original licence.
+Q: Do I need to return my Swiss identity card?
+R: No, citizens keep it.
+Q: What happens if I am abroad when the ID expires?
+R: Residence and entry may be affected. Renew before the trip.
+S: icp rta
+
+=== family-visit-visa-documentation
+D: Swiss families in Dubai: civil status documents in several languages, legalisation, custody, private schools, children's insurance and visiting parents.
+E: The Familienausweis fits in a drawer. The visa file wants separate certificates, with stamps from three offices.
+A: Swiss residents sponsor spouse and children with marriage and birth certificates from the civil registry, legalised by the canton and Federal Chancellery as required and attested by the UAE Embassy in Bern. We check which form is suitable, plus custody, names and housing.
+K: Choose the form with parents' names | Multilingual does not mean ready for Dubai | Registered partnerships are not recognised for spouse residence | Reserve school before the lease
+B: Issued by=Civil registry office || Confirmed by=Canton, Federal Chancellery, UAE Embassy || Sponsor=Income and suitable accommodation
+## Which certificate?
+Civil registries issue international forms and family certificates. For sponsorship you need clear proof of marriage and of each child's parents. If a birth took place abroad and was only entered in Switzerland, two papers may exist. The one from the place of birth has its own legalisation country. Ask which one the authority prefers before ordering both.
+## Living apart, moving together
+Joint custody is the rule in Switzerland. A move abroad normally requires the other parent's agreement or a decision. Put it in writing with school, holidays, maintenance and travel. Legalise it if it will be used in the visa file.
+## Schools
+Boarding school in Switzerland, day school here? If a child remains in Switzerland, UAE residence may not make sense, or may lapse through absence. For children in Dubai look at curriculum, German or French as language, and return plans. Swiss schools abroad exist in some countries; check current options here.
+Parents visiting for the winter need suitable [health cover](/services/corporate-medical-insurance-processing/switzerland/).
+Q: Can my partner in a registered partnership come?
+R: With an own residence, for example through employment. Not as sponsored spouse.
+Q: Is my income in francs accepted?
+R: Salary from a UAE source is standard for employees. Owners prove income in other ways.
+Q: Do we need a big flat?
+R: It must suit the family size and be registered. The usual income guide is AED 4,000, or AED 3,000 plus housing.
+Q: Are documents in Romansh a problem?
+R: Ask for a version in another national language or English.
+S: gdrfa mofabern ugov
+
+=== document-clearing
+D: Legalisation of Swiss documents for Dubai: cantonal chancellery, Federal Chancellery, UAE Embassy in Bern, chamber papers and why apostille fails.
+E: Twenty-six cantons, one Confederation, one embassy. The route is short, once you know at which canton to begin.
+A: A Swiss document for the UAE is authenticated by the canton, or directly by the Federal Chancellery if it is a federal paper, then by the Federal Chancellery and the UAE Embassy in Bern. The UAE foreign ministry follows. An apostille is not accepted as a replacement.
+K: Say "Beglaubigung, not Apostille" | The canton of issue is responsible, not your home canton | Private papers begin with a notary | Commercial invoices go through chamber and electronic systems
+B: Cantonal document=State chancellery of the canton || Federal document=Federal Chancellery || Final Swiss side=UAE Embassy in Bern || UAE side=Ministry of Foreign Affairs
+## Canton by canton
+Opening times, fees, post service and appointment rules differ. Zurich, Geneva, Vaud and Ticino work in different languages and use different forms. The chancellery confirms signatures of officials and notaries it has on file. If a new civil registrar signed your certificate, the signature may not yet be known. Call before you send an original by post.
+## Four papers, four beginnings
+**Birth certificate:** canton of the registry office.
+**University degree:** canton of the university, or as the university explains.
+**Commercial register extract:** canton of the register; choose a certified extract, not the free web page.
+**Federal criminal record:** federal route.
+## Language
+Documents are in German, French, Italian or English. The embassy or the receiver may need an English version. For Arabic we suggest a licensed translator in Dubai, so that courts and ministries accept it. If a statement still has to be signed, see [notary](/services/notary-public-legal-attestations/switzerland/).
+Q: The online shop of the canton offers apostille only. What now?
+R: Contact them and state that the destination is outside the Apostille Convention. Request ordinary authentication.
+Q: Can I give everything to the embassy at once?
+R: Only when the Swiss stamps are complete. The embassy does not replace canton and Federal Chancellery.
+Q: Do hospital reports qualify?
+R: As private papers they need a recognised certification first. Ask the canton or notary.
+Q: Can a courier do the whole route?
+R: Specialised services can. Give precise instructions and a list of originals.
+S: bk mofabern mofa
+
+=== notary-public-legal-attestations
+D: Notarial help between Switzerland and Dubai: cantonal notary systems, property and inheritance papers, consular limits and Arabic declarations.
+E: In Zurich an official notary, in Geneva a private one, in Dubai either. The title is the same; the job is not.
+A: Dubai documents are certified by a UAE notary in Arabic, commonly with English. Papers for Switzerland, for example for land, company shares or inheritance, must follow the form named by the Swiss notary or office. We obtain clarity on the form and prepare the Dubai document.
+K: Cantonal rules influence the form | Certification of signature and public deed are different | Swiss missions have limited notarial services | Written instruction saves a second appointment
+B: Swiss side=Notary, land registry, authority or bank || Dubai side=Dubai Courts or private notary || Bridge=UAE foreign ministry and Swiss mission, if required
+## Three questions for the Swiss notary
+1. Is certification of my signature enough, or is a public deed needed?
+2. Who in the UAE may certify, and which further stamps do you require?
+3. In which language and wording?
+With these answers we can book correctly. Without them, clients collect stamps like hiking badges, and one is still missing.
+## Heirs in two countries
+A certificate of inheritance from a Swiss authority proves heirs in Switzerland. For a Dubai account it has to be legalised, translated and used in the local procedure. That takes months. For larger assets here plan a separate will and inform the executor where to find it.
+## Declarations for Dubai
+Undertakings to schools, landlords, authorities; guarantee for a company; agreement with an employee. The Arabic text is read by the notary, the English one by you. Both should say the same, and we go through them with you before the date.
+Is somebody else signing? See [authority for Dubai](/services/online-poa-drafting-attestation/switzerland/).
+Q: Can a Swiss e-signature be used?
+R: In Switzerland within its rules. The Dubai notary uses his own identification.
+Q: Does the UAE notary keep the original?
+R: Records are kept in the system. You receive the certified document for use.
+Q: Can he explain the legal risks?
+R: He may point to formalities, but independent advice comes from a lawyer.
+Q: Is French accepted in the text?
+R: Not as main language in Dubai. It may be attached for understanding.
+S: courts swissuae
+
+=== online-poa-drafting-attestation
+D: Power of attorney from Switzerland for Dubai: Vorsorgeauftrag limits, private bank mandates, property, notary and Bern route or online signing.
+E: Your bank mandate in Zurich fills twelve pages. The Dubai Land Department would like one page and all the verbs.
+A: For Dubai a power must state each act, asset and authority in Arabic, normally with English. You can sign with a UAE notary online, or with a Swiss notary followed by cantonal authentication, the Federal Chancellery and the UAE Embassy in Bern. We draft and compare it with the purpose.
+K: A Vorsorgeauftrag does not work at a Dubai counter | Bank authority needs the bank's own form | Two managers may have to sign for a company | Give an end date
+B: Personal=Property, vehicle, court, family || Corporate=Formation, licence, representation || Route=Online UAE notary, or notary, canton, Bern and embassy
+## Property held by a family
+Three siblings from Lucerne own a flat. One wants to sell, one to let, one is hiking in Nepal. Each owner signs, or authorises someone. The power should state the ownership share, minimum price and distribution to three accounts. "Family representative" is no legal title at the land department.
+## Wealth managers and family offices
+The adviser may collect documents and speak with developers. Authority to transfer money, vote shares or sign loans should be separate and limited. Keep a register of all powers: number, date, holder, scope, revocation. Review it annually with the bank mandates.
+## For an AG
+Attach the register extract showing who may sign, and the resolution. If signature is collective, two authorised persons sign the power. Prepare the content together with the [memorandum](/services/moa-drafting-amendments/switzerland/).
+Q: Is a power valid for ten years?
+R: You can write a long term, but offices may ask for a recent document. Shorter is safer.
+Q: Can I exclude certain buyers?
+R: Yes. State conditions in the power or, if confidential, in a separate instruction.
+Q: How does the attorney prove that it was not revoked?
+R: He may have to confirm it. If you revoke, inform the offices so that he cannot.
+Q: Is an adviser's stamp required?
+R: No. Your signature and the correct certification matter.
+S: courts dld mofabern
+
+=== legal-typing-form-drafting
+D: Forms and letters in Dubai for Swiss clients: apostrophes in amounts, four languages, precise wording, tenancy matters and bilingual checking.
+E: CHF 12'500.– is perfectly clear between Basel and Lugano. In Dubai the apostrophe looks like an insect on the paper.
+A: We prepare UAE forms, NOCs, undertakings, notices and short agreements for Swiss residents and firms, in Arabic and English. Amounts, places and names are converted and checked line by line. Certified translation and legal advice come from licensed persons.
+K: 12'500.– becomes 12,500.00 | Place of birth, not Heimatort | Telephone +41 without the zero | Polite does not have to be vague
+B: Before=Your notes, passport, contract || During=Draft with marked questions || After=Final Arabic and English version
+## Small Swiss details
+- "8001 Zürich" becomes Zurich 8001, Switzerland.
+- "ß" is not used in Switzerland, "ss" is right anyway.
+- "Bürger von" is citizenship of a commune, not birthplace.
+- "13. Monatslohn" is a thirteenth salary; UAE contracts do not assume it.
+- "z.Hd." becomes "Attention".
+- Dates get the month in words.
+## A letter about a defect
+State when you noticed it, where, which clause applies, what should be done and by which date. Add photographs with dates. Swiss tenants are used to detailed handover protocols; continue this habit here, because it is worth its weight in deposit.
+## Internal rules for firms
+A Dubai office of a Swiss company needs an authority list, expense rules and simple HR letters. We can type and translate the practical parts. Labour law questions go to a lawyer. Use at a counter is explained under [service centres](/services/amer-tasheel-tadbeer-services/switzerland/).
+Q: Which language may I use with you?
+R: English is best. Notes in German or French may need translation before we rely on them.
+Q: Do you give me the Arabic explained?
+R: Yes, the English side by side, and answers on terms you mark.
+Q: Can the document be initialled by two people?
+R: Yes. We insert signature blocks for both.
+Q: Can I cancel a notice after sending it?
+R: Only with the other side's consent in many cases. Check before sending.
+S: ugov dld
+
+=== pro-services
+D: PRO services for Swiss companies in Dubai: documented procedures, discretion, deputy rules, renewals and support for branches and family offices.
+E: Discretion, punctuality, a receipt for four francs. We understand the requirements.
+A: Our PRO service manages government formalities for Swiss-owned companies and family offices in Dubai. Work follows a written mandate, documents are handled confidentially, and each official fee is evidenced. You receive a status list and early notice of risks.
+K: Named contact plus deputy | Access rights reviewed when people change | Confidential does not mean undocumented | No promise about an authority's decision
+B: Services=Licence, staff, residence, property papers, attestation || Report=As agreed, usually monthly || Data=Protected exchange and deletion on request
+## For companies
+Each procedure has a card: purpose, documents, responsible person, authority, fee, usual duration, last result. If our colleague is ill or yours leaves, the next person can continue. This sounds bureaucratic. It takes ten minutes per card and has a long life.
+## For family offices
+Private residence, household staff, vehicles, yacht, school, visiting relatives, property. Many small matters, few people who should know about them. We separate them by family member and restrict access. Household employees also have rights to their documents and privacy.
+## Limits of discretion
+Beneficial owners, source of funds and employees' data must be given to authorities and banks where the law demands it. We do not hide owners or shorten answers. If a question is unusual, we show it to you and suggest a lawyer.
+A look at staff files: [residence process](/services/visa-processing/switzerland/).
+Q: Do you sign a non-disclosure agreement?
+R: Yes, after reading it. Legal duties of disclosure remain.
+Q: Can you work with our Swiss lawyer?
+R: Yes, by email in English and with one agreed document list.
+Q: Is there weekend service?
+R: For planned urgent matters by agreement. Authorities have their own hours.
+Q: How do you calculate your fee?
+R: By task or monthly scope, agreed in advance and separate from government fees.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel and Tadbeer for Swiss residents: commune, migration office and household employment compared, with documents and visiting hours.
+E: At home the commune knows you, your dog and your recycling. In Dubai you introduce yourself again, at three different places.
+A: Amer deals with residence and visit files, Tasheel with company workers, Tadbeer with domestic staff. We direct Swiss clients to the right channel, check the documents and submit where our authority suffices. Several services can be completed in an app.
+K: No registration with a commune, but keep address data current | Household staff: registered employment | Hours change in Ramadan | Bring originals even after uploading
+B: Migration office matters=Amer || Labour market matters=Tasheel || Household employment=Tadbeer
+## A family settling in
+Week one: medical and biometrics of the sponsor. Week two: Ejari and utilities. Week three: residence files of spouse and children through Amer or online. Week four: household help through Tadbeer or a licensed company. Week five: driving licence. Doing it in another order costs more visits, as each step feeds the next.
+## Household employment
+Swiss families know simplified settlement for a cleaner by the hour. Here a licensed service sends staff by the hour and carries the employment duties. If you sponsor directly, you are employer with contract, pay, insurance, rest and accommodation. For care of an elderly person ask for licensed nursing.
+## Company counter
+The first employee needs establishment registration and quota; later ones are quicker. Pay salaries through the approved system. A leaving employee is cancelled formally, even when everyone is friendly.
+Texts can be [prepared in advance](/services/legal-typing-form-drafting/switzerland/).
+Q: Is the dog registered at Amer?
+R: No. Pets fall under municipal and import rules, with vaccination and microchip.
+Q: May I send my assistant?
+R: With authority and for suitable steps yes. Biometrics are personal.
+Q: Is the tram punctual?
+R: Usually. The queue is less predictable, so bring a book.
+Q: Can I see all my applications in one place?
+R: Different authorities have different apps. Keep your own list of numbers.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health insurance for Swiss people in Dubai: end of KVG cover, supplementary plans, private hospitals, employers' duties and treatment in Switzerland.
+E: Grundversicherung, Zusatz, Franchise, Selbstbehalt. You have trained for this all your life.
+A: Swiss compulsory health insurance generally ends after you move your residence out of Switzerland. Dubai requires recognised cover from the employer or sponsor. We compare local and international plans, check supplementary insurance questions and prepare certificates for residence.
+K: Ask about suspending supplementary cover before cancelling | Worldwide plan does not always mean recognised locally | Direct billing depends on network | Accident cover is often part of the plan, check
+B: Employee=Company plan || Family=Sponsor or company || Treatment in Switzerland=Only with suitable region and approval
+## Keep the door open
+Basic insurance must accept you again when you return to live in Switzerland. Supplementary insurers may not, or only with exclusions. Some offer a suspension against a small premium. For people over fifty or with a medical history this deserves a call before departure, not after.
+## Local, international or both?
+**Local plan:** direct billing in the UAE, limited region, meets the residence rule if recognised.
+**International plan:** larger limits and choice, sometimes reimbursement first, local recognition to be checked.
+**Combination:** a basic local plan plus an international one. Clarify which pays first.
+Compare premium including your share over a normal year and one bad year.
+## For employers
+Swiss UVG accident insurance does not simply continue for a local contract. Define cover for accidents at work, illness, repatriation and pay during sickness. Put the start on the same day as the [permit](/services/visa-processing/switzerland/).
+Q: Can I go to a private hospital immediately?
+R: If it is in the network or you pay. Some plans need approval for non-urgent treatment.
+Q: Is complementary medicine included?
+R: Seldom to the Swiss extent. Look for named therapies.
+Q: Does Rega fly me home?
+R: Patronage has conditions and capacity limits. It is not a substitute for insurance.
+Q: What about dental treatment for children?
+R: It needs a dental benefit. Compare limits for orthodontics.
+S: dha
+
+=== dubai-municipality-approvals
+D: Swiss chocolate, cheese, cosmetics and supplements in Dubai: liqueur fillings, Alpine herbs, registration files, labels and heat in transport.
+E: Chocolate melts at thirty-four degrees. In July the approval is only half of your problem.
+A: Swiss foods, cosmetics, supplements and household products need registration or assessment in Dubai before sale, and cafes or production kitchens need approval. We check fillings, herbs, claims and labels, and list the certificates your factory must provide.
+K: Kirsch and liqueur fillings exclude ordinary sale | Herbal products may be medicine | Raw milk cheese needs special attention | Temperature control is part of quality
+B: Chocolate and biscuits=Ingredients, label, cool transport || Cosmetics=Montaji file || Supplements=Composition and claim review || Cafe=Premises and staff approval
+## Chocolate
+Milk, nuts, soya lecithin: easy, if declared. Alcohol in truffles, flavours on alcohol base, gelatine in fillings: not easy. Seasonal boxes contain many varieties, and each filling has a composition. Send the list before Christmas production. Transport at controlled temperature, storage below the limit, and a retailer who does not put it beside the window.
+## Skincare from a clinic
+"Cell therapy", "regenerates DNA", "Swiss medical cream": attractive words and three reasons for refusal. Keep to appearance and care. Provide formula, GMP, safety report, free sale certificate. Ampoules that look like injections cause questions even if they are applied to the skin.
+## Herbs and vitamins
+Dosage decides. A vitamin sold freely in Switzerland can exceed a local limit. Cough drops, sleep teas and arnica gels may fall into three different categories.
+Licence for sale or import: [activities](/services/det-services/switzerland/).
+Q: Does "Swiss made" on the label need proof?
+R: Yes. Origin claims must be true and supported by documents.
+Q: Can fondue be served in a restaurant?
+R: The recipe normally contains wine and kirsch. Use an alcohol-free recipe or an authorised venue.
+Q: Is a mountain on the label a problem?
+R: Not as such. Texts, origin and symbols are more important.
+Q: Can we register before choosing an importer?
+R: The applicant is normally a UAE company. Choose or form it first.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Approvals in Dubai for Swiss medtech, finance, precious metals, schools, laboratories and engineering, with regulator overview and preparation tips.
+E: Finma, Swissmedic, SIX: you are used to regulators with short names and long questionnaires. Dubai has its own collection.
+A: Finance, medtech, laboratories, education, security and engineering need UAE sector approval in addition to a licence. We help to identify the regulator, define the regulated act, organise evidence from Switzerland and plan the sequence.
+K: Swiss authorisation supports credibility only | Mainland, financial free zone and federal rules differ | Product and company are approved separately | Prepare fit and proper papers early
+B: Medical=DHA and federal health bodies || Schools=KHDA || Virtual assets=VARA || Engineering=Municipality and professional bodies
+## Finance: define the act
+Holding your own investments, advising others, arranging deals, managing portfolios, operating a platform, safeguarding assets. Six acts, different permissions. Decide the location with a lawyer: mainland, DIFC or another zone. A Zurich firm visiting clients here should check whether its marketing is already regulated.
+## Medtech and laboratories
+Device class, authorised representative, registration, storage, service, adverse event reporting. A laboratory adds staff licences, waste, accreditation and data. For clinical trials ethics and separate approvals are needed. Quality manuals from ISO 13485 save much writing.
+## Engineering and lifts
+Machines, cable systems and lifts are examined for safety and maintenance. Clients want references with value, year and contact. Have three certified project letters ready for tenders.
+## People
+Key persons provide CV, degrees, good-standing letters and declarations. Collect them at once; they are asked for repeatedly. Consumer goods are on the [municipality page](/services/dubai-municipality-approvals/switzerland/).
+Q: Can we rely on EFTA trade rules for approval?
+R: They concern trade between the parties. Sector approvals remain.
+Q: Is a private school with a Swiss curriculum possible?
+R: Education authorities review curriculum, building, fees and management. Expect a long project.
+Q: Can we advertise before approval?
+R: In regulated fields do not, unless the regulator has confirmed it.
+Q: Do regulators accept German documents?
+R: Plan English or Arabic. Translate decisive documents professionally.
+S: vara dha khda moiat
+
+=== virtual-office-ejari-registration
+D: Office options in Dubai for Swiss firms: representative desk, vault, showroom or family office, Ejari, clauses, substance and quality checks.
+E: A letterbox in Zug has a reputation. Do not import it to Dubai.
+A: A Swiss firm needs a registered lease for its Dubai licence. A flexi desk can suit advisory or sales work; precious goods, clinics and client offices need suitable premises. We check registration, permitted use, visa effect and clauses, and keep proof for your file.
+K: Match office to function | Confidential work needs walls | Security requirements for valuables | Substance needs people, records and decisions
+B: Advisory=Desk or private office || Watches and jewellery=Secure retail or workshop || Family office=Closed office with meeting room
+## A quality check for providers
+Is the operator licensed? Who owns the building? How long does his own lease run? How many companies are registered at this address? Who opens the post? What happens to your documents after termination? Can you see a specimen of the registration? A good provider answers in five minutes. A bad one offers a discount.
+## Confidentiality
+Client files and phone calls in an open space are unsuitable for finance, health and family matters. A small locked room costs more than a desk and less than a data breach. Check who has keys and whether cameras point at your screen.
+## Substance file
+Lease, employment contracts, minutes, travel days, local invoices, telephone records, accounting. Add to it regularly. If the canton, the federal tax office or a bank asks, you do not reconstruct the past from memory. For annual dates combine it with the [licence](/services/trade-license/switzerland/).
+Q: Is a deposit bank account as in Switzerland usual?
+R: No blocked tenant account in the same form. The landlord or operator normally holds the deposit.
+Q: Can we install a safe?
+R: With landlord's consent, load check and insurance conditions.
+Q: Is Ejari public?
+R: It is an official registration, not a public advertisement. Authorities use it as evidence.
+Q: Can we take over a colleague's office?
+R: Only with a new or transferred lease approved by the landlord and registered.
+S: dld det

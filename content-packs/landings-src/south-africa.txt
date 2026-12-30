@@ -1,0 +1,403 @@
+=== company-formation
+D: Dubai company formation for South Africans: CIPC papers, exchange control allowances, SARS residence, licence choice and first bank questions.
+E: The licence may cost you a week. Getting your rands out of South Africa correctly may cost you three, so begin there.
+A: South Africans can own most Dubai companies in full. Money sent abroad must fit exchange control allowances and tax clearance, and a Pty Ltd as shareholder needs approval analysis plus attested CIPC documents. We form the company; your bank, SARS adviser and authorised dealer handle the South African side.
+K: The discretionary allowance is R2 million a year since 2026 | Larger transfers need a SARS compliance PIN | A loop back into South Africa has its own rules | Living in Dubai does not end tax residence by itself
+B: Personal funds=Single discretionary allowance, foreign investment allowance || Pty Ltd shareholder=CIPC registration, MOI, resolution, attested || Time difference=Dubai is 2 hours ahead
+## Money first
+Adults resident in South Africa can use the single discretionary allowance, doubled to R2 million per calendar year in 2026, and up to R10 million foreign investment allowance with tax clearance. A company investing abroad follows other rules through its bank. Do not route capital through a friend's account because it is quicker. The Dubai bank will ask where it came from, and so will SARS.
+## Emigrating, expanding or hedging?
+**Expanding:** the Pty Ltd continues, Dubai serves new markets.
+**Emigrating:** you move, cease tax residence formally and may face an exit charge on certain assets.
+**Hedging:** you want a second base without moving. Possible, but the company may still be managed and taxed from Johannesburg.
+Name your version honestly. The documents and advice are different.
+## Set-up
+Activity, name, legal form, lease, memorandum, licence, then bank and tax registration. We give you the official fees for your case. Next step: [South African documents](/services/document-clearing/south-africa/).
+Q: Can I run my Dubai company from Cape Town?
+R: Yes, but discuss place of effective management with a tax adviser.
+Q: Is B-BBEE status relevant?
+R: Not for UAE licensing. It remains important for contracts in South Africa.
+Q: Do banks accept South African founders?
+R: Yes, after checks. Bring statements, tax number, company history and contracts.
+Q: Can I transfer my Pty Ltd to Dubai?
+R: Usually you form a new company or make the Pty Ltd a shareholder. A redomiciliation needs special legal work.
+S: det sars tax mofapretoria
+
+=== moa-drafting-amendments
+D: Memorandum for South African shareholders in Dubai: MOI compared, trusts as owners, buy-sell terms, managers and amendments from afar by proxy.
+E: The family trust owns the house, the bakkie and the business. In Dubai the first question will be: who is behind it?
+A: The Dubai memorandum records shareholders, capital, manager and profit rules in Arabic, with English. We compare it with a South African MOI and shareholders' agreement and flag trusts, minority rights and exit terms. Changes are drafted and registered as amendments.
+K: MOI and MOA sound alike and differ in detail | Trusts need full disclosure of trustees and beneficiaries | Load-shedding is not an excuse for a missed signature slot | Personal guarantees live longer than partnerships
+B: South African papers=CIPC documents, MOI, resolution, letters of authority for trusts || UAE paper=Bilingual memorandum || Change=Amendment and new licence data
+## A trust as shareholder
+Letters of authority from the Master, trust deed, all trustees' resolution, beneficiaries, tax number. Every trustee signs, or shows authority. Some authorities and banks do not like trusts as direct shareholders. An alternative is a company between trust and Dubai business. Compare cost and tax in both countries first.
+## Buy and sell
+South African partners often have a buy-and-sell agreement backed by life insurance. Does it cover the Dubai shares? In which currency? Who may receive the shares if one dies? Update the policy and refer to the right company. The memorandum should not contradict it.
+## Managing from two places
+One partner lives in Dubai Hills, one in Durban. Give the local one authority for daily matters and require both for loans, guarantees, new partners and sale. A monthly report avoids the feeling that "Dubai" is a black box.
+For signature by proxy see [power of attorney](/services/online-poa-drafting-attestation/south-africa/).
+Q: Is an ordinary resolution enough to change the memorandum?
+R: It may authorise the signatory. The amendment itself follows the UAE process.
+Q: Can we have 26 percent blocking rights as at home?
+R: Voting rules must be drafted for the UAE company type. Percentages do not carry over automatically.
+Q: Is a commissioner of oaths sufficient for the resolution?
+R: For Dubai a notary public and further attestation are normally needed.
+Q: Can we issue shares to staff?
+R: Consider a contractual bonus or holding structure. Each registered shareholder changes the file.
+S: det courts
+
+=== trade-license
+D: Renew a Dubai trade licence from South Africa: rand budgeting, forex approvals, lease, December shutdown, tax dates and responsible closure.
+E: From mid-December South Africa is at the beach. If your licence expires on 6 January, sort it out in November.
+A: South African owners can usually renew a Dubai licence from home. Lease, manager, approvals and fines are checked about two months before expiry. We send dirham amounts early, so that you can arrange foreign currency within your allowance and avoid paying at the worst moment.
+K: Budget in dirhams, the rand moves | A forex transfer needs time | Update passports before renewal, as Home Affairs may be slow | An inactive company still costs
+B: Yearly items=Licence, lease, permits, insurance || Separate=UAE tax return within nine months of year end || December=Plan signatures before the 15th
+## Rand and dirham
+The dirham is pegged to the dollar, the rand is not. A renewal budgeted in January can be ten percent dearer in September. If Dubai has no income yet, keep one year's fixed costs in the UAE account. If it has income, do not pay local fees from Johannesburg for convenience; it complicates books and exchange control.
+## Passports
+A manager with four months left on his passport can hold up a visa and with it other steps. Renewal through a mission abroad may take a long time. Put passport dates above all others on the list.
+## Closing instead of drifting
+Many owners return home and stop paying. Fines, bank and landlord do not stop with them. A formal closure with staff cancellation, tax and lease clears your name for a later start. If the market has changed and not your courage, look at [another activity](/services/det-services/south-africa/).
+Q: Can my accountant in Pretoria renew it?
+R: He can send information and approve costs. Submission needs access here.
+Q: Can I pay by EFT?
+R: Local vouchers need accepted methods. An international transfer to an authorised service provider may work with enough time.
+Q: Do power cuts in South Africa matter?
+R: Only for your access to codes and email. Have a second contact.
+Q: Is there a holiday discount?
+R: Authorities sometimes offer initiatives. Never plan your budget on them.
+S: det tax
+
+=== det-services
+D: DET activities for South African businesses in Dubai: mining services, security, wine, safari travel, food brands, coaching and software, with permits.
+E: Mining software, biltong, security guards, safaris. A South African pitch day would keep five Dubai authorities busy.
+A: We match South African SIC codes and services to Dubai activities, check approvals for food, security, travel, training or finance and reserve a trade name. The licence should fit what you invoice, not what the sales deck dreams of.
+K: Security services are strictly regulated | Travel packages need a tourism licence | Alcohol trade is reserved for specially licensed companies | Life coaching can touch health or education rules
+B: Issuer=DET || South African strengths=Mining tech, software, food, hospitality, security || Proof=Invoices, contracts, certificates
+## Check the edges
+**Security.** Guarding, cameras, cash transport and risk consulting are separate. PSIRA registration does not work here; SIRA decides in Dubai.
+**Safari travel.** Selling tours to South Africa from Dubai is tourism. Taking payment as "marketing consultant" is not the right label.
+**Wine.** Import and sale need special licences. A consultant who only advises hotels still needs a suitable activity.
+**Fitness and coaching.** Personal training is sport, counselling may be health, courses may be education.
+**Mining services.** Advice, equipment sale, laboratory and recruitment: four activities.
+## Keep it narrow
+Start with the lines that earn money in the first year. Every added line can bring conditions on office, staff or approval. When a second business becomes real, amend the licence. For packaged food read [municipality rules](/services/dubai-municipality-approvals/south-africa/).
+Q: Can I use my South African brand name?
+R: If name and trademark are free. A CIPC registration gives no protection in the UAE.
+Q: Can one licence serve the rest of Africa?
+R: You may contract with African clients, but each country has its own rules for work there.
+Q: Is recruitment of nurses from South Africa allowed?
+R: Recruitment is regulated and candidates should not be charged unlawfully. Take advice before you begin.
+Q: Is a gun or hunting business possible?
+R: Weapons are subject to very strict controls. Do not assume that a normal trade licence covers them.
+S: det dm
+
+=== visa-processing
+D: UAE residence for South Africans: SAQA and DIRCO, police clearance, teachers and nurses, offers, entry visas and leaving employment properly.
+E: A recruiter in Sandton promised you a start on the first. The police clearance has other ideas.
+A: South African citizens can work and live in the UAE with permit and residence. Degrees and certificates are verified, authenticated by DIRCO and attested by the UAE Embassy in Pretoria. We check offer, documents, entry and next steps. The authorities decide on each application.
+K: Police clearance is valid for a limited time | Teachers and nurses need sector approval | Never pay for a job offer | Notify SARS when tax residence ends
+B: Degree=Institution or authority verification, DIRCO, UAE Embassy || Clearance=SAPS, then DIRCO || Employer=Applies for work permission
+## Teachers
+Degree, PGCE, SACE letter, experience, police clearance. The school applies with the education authority. Course names such as "BEd Senior Phase" need explanation. If your degree was earned by distance learning, tell the school before, because requirements can differ.
+## Nurses and paramedics
+SANC or HPCSA registration, good standing, verification at source, sometimes an examination. Start with the health authority's requirements, not with the visa. A hospital may support you, but the credentials are yours.
+## An honest offer
+Letterhead with UAE licence, salary parts, housing, probation, hours, ticket, insurance. The official offer is issued through the ministry's process. Requests for "visa money" by private transfer are a warning. We can check the form of an offer, though not guarantee the employer.
+## Tax and allowance
+South Africa taxes residents on worldwide income, with an exemption up to R1.25 million for qualifying foreign employment. Whether you remain resident depends on tests and treaty. After approval go to [medical and ID](/services/emirates-id-medical-fitness/south-africa/).
+Q: Do South Africans need a visa before travelling?
+R: Check the current entry rule for your passport and purpose. For employment use the employer's entry permit.
+Q: Is matric enough?
+R: For some service and sales roles yes. Skilled titles need a matching qualification.
+Q: How long does SAPS clearance take?
+R: It varies considerably. Apply early, but consider its validity.
+Q: Can I bring my dog?
+R: Yes, under import rules with vaccination, microchip and permit. It is a separate process.
+S: mohre gdrfa dirco
+
+=== emirates-id-medical-fitness
+D: Emirates ID for South Africans: smart ID versus 784 number, test and TB history, surnames, driving licence exchange and first month in Dubai.
+E: The green ID book and the smart ID stay in the drawer. For the UAE file everything starts from the passport.
+A: South African residents complete a UAE medical, biometrics and Emirates ID application. A test from a clinic in South Africa is not accepted. If you had tuberculosis, bring records. We check names, book appointments and explain requests from the authority.
+K: Declare past TB and bring evidence | Passport names, not nicknames | Married surname only if the passport shows it | Licence exchange depends on RTA's current list
+B: Medical=Blood and chest X-ray || Card=Residence identity || Driving=South African licence listed for exchange in current reports; confirm with RTA
+## TB and X-rays
+Tuberculosis is common in South Africa, and a scar can remain after a complete cure. The X-ray sees it. Carry discharge letter, treatment dates and an earlier image. The authority decides under its rules, and further tests may follow. Do not resign from a job at home before you know that this point is clear, if it applies to you.
+## Names
+Siphokazi Nomvula Dlamini, Pieter Johannes van der Merwe, Fatima Ismail: long names are shortened by impatient software. We enter the full passport version. If you changed your surname after marriage but kept an old passport, decide before the visa whether to renew it.
+## First month
+Card, bank, phone, home, car. Seat belts, speed cameras and zero tolerance for alcohol at the wheel are serious here. Driving is on the right, so give your wipers a week of confusion.
+Bring family afterwards: [family visa](/services/family-visit-visa-documentation/south-africa/).
+Q: Does the test include HIV?
+R: Screening covers certain infectious diseases, including HIV, under the residence rules. Speak confidentially with a qualified adviser before applying if this concerns you.
+Q: Can I use the temporary South African ID?
+R: The passport is the basis. Bring original and valid documents.
+Q: Do I need an international driving permit?
+R: For visits it may be required. Residents need a UAE licence.
+Q: Is there load-shedding at the centre?
+R: No, but systems can be slow. Early appointments help.
+S: icp dha rta
+
+=== family-visit-visa-documentation
+D: Bring your family from South Africa to Dubai: unabridged certificates, consent affidavits, customary marriage, schools and Home Affairs delays.
+E: The abridged certificate is the one you find in the drawer. The unabridged one is the one everybody asks for.
+A: Residents sponsor spouse and children with unabridged marriage and birth certificates from Home Affairs, authenticated by DIRCO and attested by the UAE Embassy in Pretoria. We check names, consent and marriage type, then prepare the files. Start with Home Affairs, as replacements may take long.
+K: Unabridged only | Customary marriages need registration proof | Single parents carry consent or court papers | Order everything for all children at once
+B: From Home Affairs=Unabridged certificates || Then=DIRCO, UAE Embassy Pretoria, UAE foreign ministry || Sponsor=Income guide AED 4,000, or AED 3,000 plus housing
+## Marriage in three forms
+**Civil marriage:** certificate from Home Affairs.
+**Customary marriage:** must be registered to produce an official certificate. Lobola letters show the story, but do not replace it.
+**Religious marriage:** if not registered civilly, clarify which proof can be recognised.
+**Civil union or life partnership:** normally no basis for spouse sponsorship; plan two residences.
+## Travelling with children
+South Africa checks parental consent and birth certificates in many situations. Carry them even if both parents are together, and a certified affidavit if one is absent. For the UAE file, sole custody or the other parent's agreement must be clear.
+## School year
+The South African year ends in December; many Dubai schools begin in late August or April. A child in Grade 7 in January can land in a class that began in August. Ask for an assessment and place by age. CAPS or IEB results are explained with a school letter. Do not forget [medical cover](/services/corporate-medical-insurance-processing/south-africa/).
+Q: The birth certificate shows no father. Can I sponsor?
+R: Special requirements apply. Bring court or custody papers and ask before you attest anything.
+Q: Can my mother visit for three months?
+R: She needs the right visa and medical cover. Check rules for South African visitors at that time.
+Q: Can my domestic worker come with us?
+R: Only as an employee under UAE domestic worker rules, not as family.
+Q: What if Home Affairs has a spelling error?
+R: Correct it there first. Attesting an error makes it official, not right.
+S: gdrfa dirco ugov
+
+=== document-clearing
+D: Attest South African documents for Dubai: DIRCO authentication, UAE Embassy in Pretoria, High Court notaries, SAQA and the apostille mistake.
+E: No DIRCO, no embassy. This is the shortest summary of South African attestation.
+A: South African documents for Dubai must receive a DIRCO certificate of authentication before the UAE Embassy in Pretoria attests them. The UAE foreign ministry completes the route. Private or notarised papers go through the High Court first. An apostille is not the correct certificate for the UAE.
+K: Tell DIRCO the document is for the UAE | Originals from the issuing department | Notary, High Court, DIRCO for private papers | Never separate ribbon, seal and certificate
+B: Civil certificates and SAPS=DIRCO directly, if signature is on file || Degrees=Verification as required, then DIRCO || Notarised papers=High Court, then DIRCO || Then=UAE Embassy, Pretoria
+## Before you stand in line
+DIRCO checks whether the signature belongs to an official in its records. A certificate from a small office or signed by a new official may need further confirmation. Appointments, collection times and limits change, so check before you drive from Bloemfontein.
+## Degrees
+Universities issue originals once. A SAQA or higher education verification may be required, depending on qualification and receiver. Private colleges and TVET certificates follow the quality council's process. Ask the Dubai employer in writing for its exact wording: "attested degree" can hide two extra stamps.
+## Handing it to an agent
+Agencies near Pretoria offer full service. Request a list of every stage, courier tracking, the total and what happens if the certificate is rejected. Do not send your only passport with it unless the embassy truly requires it.
+Statements to be signed are on our [notary page](/services/notary-public-legal-attestations/south-africa/).
+Q: I received an apostille from the High Court. Can the embassy use it?
+R: Expect not. For the UAE request the authentication certificate from DIRCO.
+Q: Does a commissioner of oaths copy work?
+R: It is useful inside South Africa. For Dubai a notary and the full chain are usually needed.
+Q: Can the consulate in Dubai help?
+R: It helps citizens with certain services. DIRCO authentication for South African originals is done in South Africa.
+Q: How long will it take?
+R: Days for a prepared civil certificate, weeks if documents must be ordered or verified.
+S: dirco mofapretoria mofa
+
+=== notary-public-legal-attestations
+D: Notary work between South Africa and Dubai: affidavits, bond and transfer papers, antenuptial contracts, estate forms and Arabic undertakings.
+E: Your conveyancer in Centurion sends eleven pages, each to be signed "before a notary, in black ink, initials on every page". Follow it to the letter.
+A: For Dubai, a UAE notary certifies Arabic or bilingual papers. For South Africa, transfer attorneys and banks prescribe who may witness signatures abroad, for example a notary with further authentication or a South African mission. We check the instruction and prepare UAE documents.
+K: The conveyancer's note is law for that appointment | Black ink, full names, every initial | An affidavit needs the right commissioner | ANC and matrimonial regime matter in property papers
+B: Property in South Africa=Instructions of the conveyancer || Estate of a deceased=Executor and Master's forms || Dubai papers=UAE notary in Arabic
+## Property sale at a distance
+Power to pass transfer, bond cancellation, FICA papers, tax forms for non-residents. Each may need another type of certification. Ask the attorney to mark them: A for ordinary signature, B for commissioner or consular officer, C for notary and authentication. Then you make one plan rather than three appointments.
+## Estates
+South African wills need correct signatures and witnesses. Executors with assets in Dubai have to bring letters of executorship into the local process. If you own property here, ask about a registered will for UAE assets and about guardianship of children, which matters to young families most.
+## Dubai side
+An undertaking to pay arrears, a settlement with a partner, permission for a child to travel. The Arabic text rules. If the English says "may" and the Arabic "must", you must. We compare such words.
+For a representative: [power of attorney](/services/online-poa-drafting-attestation/south-africa/).
+Q: Can the South African consulate commission my affidavit?
+R: Ask it about service, appointment and fee. Bring the unsigned document.
+Q: Is a digital notary certificate accepted by a deeds office?
+R: Let the conveyancer confirm it before you sign online.
+Q: Can my spouse witness my signature?
+R: Avoid it. A witness should be independent.
+Q: Do you explain an antenuptial contract?
+R: Your attorney explains the effect. We make sure your marital status is described the same way in UAE papers.
+S: courts sauae
+
+=== online-poa-drafting-attestation
+D: Power of attorney from South Africa for Dubai: general versus special, High Court and DIRCO route, online notary, property, bank and family use.
+E: "Know all men whom it may concern" is a grand opening. The Dubai clerk concerns himself with unit 804.
+A: A Dubai power of attorney lists the exact acts in Arabic, usually with English. Sign online through a UAE notary, or before a South African notary with High Court authentication, DIRCO, UAE Embassy and UAE foreign ministry. We prepare wording, limits and a checklist for the route.
+K: Special power for a special job | Long route: allow four to eight weeks | Protect sale proceeds | Exchange control applies when money returns
+B: Online=UAE notary with identity verification || Paper=Notary, High Court, DIRCO, UAE Embassy, UAE foreign ministry || Attorney=Lawyer, relative or trusted service
+## Which acts?
+- Take handover and report defects
+- Sign lease, renew, evict through lawful process
+- Sell at a minimum price and transfer title
+- Represent in a named case
+- Form a named company
+- Deal with a vehicle and its loan
+Tick only what is necessary. A power to do all six in the hands of one person deserves a second night's sleep.
+## Money
+Sale proceeds go to your own account. If you are tax resident in South Africa, speak to your bank and adviser about reporting and repatriation. The attorney's fee is paid by separate invoice, not deducted in cash.
+## If the notary system refuses
+Weak camera, old passport photo, different name: online identification can fail. Then choose the paper route or a visit. Do not ask a cousin in Dubai to sign "on your behalf" without authority; that is forgery, however helpful.
+For a company, match it with the [memorandum](/services/moa-drafting-amendments/south-africa/).
+Q: Can my attorney in Cape Town draft it?
+R: Yes. We check the Dubai terms before it is notarised.
+Q: Is a durable power known here?
+R: Do not rely on it after loss of capacity or death. Take advice for such cases.
+Q: May I appoint a company?
+R: Sometimes, if it is licensed for the service and names the acting persons.
+Q: How do I revoke it from Durban?
+R: By a notarised revocation through a valid route and notice to each office and the attorney.
+S: courts dld mofapretoria
+
+=== legal-typing-form-drafting
+D: Letters, NOCs and forms in Dubai for South Africans: rand notation, "now now" deadlines, tenancy notices, affidavits and clear bilingual wording.
+E: "I'll send it just now." A Dubai deadline would like a date and an hour.
+A: We type UAE forms and draft letters, NOCs, undertakings and simple agreements in Arabic and English for South African residents and businesses. Deadlines, sums and identities are written so that nobody has to guess. Lawyers advise on rights and disputes.
+K: Replace "just now" by a date | R2m means two million rand, so write it out | Erf and stand numbers are explained | Keep the sentence short
+B: Popular=Lease notice, salary letter, NOC, loan note || Needed=Passport or ID copy, contract, facts || Not included=Legal advice, sworn translation
+## Local words
+"Bond" is a mortgage. "Erf 1234, Sandown" is a plot number. "Matric" is a secondary school certificate. "Garnishee order" is a wage deduction by court order. "Robot" is a traffic light, and in Dubai it may also be a robot. For Arabic we use the function, not the literal word.
+## Notice to a landlord
+Name, unit, lease date, Ejari number, clause, date you will leave, request for joint inspection, bank details for the deposit. Send it in the agreed manner and before the period begins. "We've been great tenants" can be the last sentence, not the first.
+## Loans between friends
+Amount, currency, exchange rate, instalments, bank account, consequence, signatures. If the friend refuses paper, you have learned something for free. For larger sums ask a lawyer, and have the note [notarised](/services/notary-public-legal-attestations/south-africa/) where advisable.
+Q: Can you prepare an Afrikaans version?
+R: Official papers are Arabic and English. An Afrikaans copy would be only for your understanding.
+Q: Do you draft affidavits for South African courts?
+R: Use the text from your South African attorney. We can help with UAE facts and appointments.
+Q: Is a typed signature valid?
+R: Usually not. Sign by hand or by approved digital means.
+Q: Can you type my child's school letter?
+R: Yes, if you give us the facts and the school's request.
+S: ugov dld
+
+=== pro-services
+D: PRO service in Dubai for South African companies: one contact, honest timelines, staff mobilisation, receipts and support during December closure.
+E: You know Home Affairs, so your expectations of queues are realistic. We would like to surprise you, but we promise only what we control.
+A: We handle government steps for South African-owned companies in Dubai: licences, work permits, residence, municipality and attestations. You get one contact, a list of dates, official receipts and an explanation when an authority asks for more. Decisions remain yours.
+K: Control what we can, explain what we cannot | Mobilisation lists for project staff | Rand reports possible beside dirhams | December cover arranged in November
+B: Small company=Per task || Project company=Mobilisation support || Group=Regular reporting and audit trail
+## Mobilising a crew
+A mining or engineering firm wins a contract and needs fourteen people on site in seven weeks. Group them by document status: complete, missing degree, missing clearance, medical question. Apply for the complete ones first. The site can start with nine legal people, not with fourteen hopeful ones.
+Check induction, safety cards, accommodation, transport and insurance at the same time. A visa without a bed does not help.
+## Trust and proof
+Too many people have paid an "agent" and received excuses. Ask any provider for licence, contract, application number and receipt. With the number you can check status yourself. We consider this normal, not an insult.
+## Group rules
+King IV governance, anti-corruption duties and exchange control approvals may require records. We provide an itemised history by month and employee. For individual steps see [visa processing](/services/visa-processing/south-africa/).
+Q: Can you help employees with DIRCO?
+R: We explain the route and check scans. The work in Pretoria is done by the person, family or an agency.
+Q: Do you find staff housing?
+R: Not as brokers. We can tell you what papers approved accommodation needs.
+Q: Do you charge if an application is refused?
+R: Our work and official fees may still be payable. The agreement states this before we begin.
+Q: Can we meet online after hours?
+R: Dubai is two hours ahead, so your morning is best.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel, Tadbeer for South Africans: Home Affairs and Labour compared, nanny rules, visit extensions, company staff and what to carry.
+E: No plastic chairs outside at five in the morning. That alone makes an Amer centre worth a visit.
+A: Amer centres and apps handle residence and visits, Tasheel handles workers of companies, Tadbeer handles domestic workers. We tell South African residents which service applies, prepare the papers and submit where we are allowed to represent them.
+K: Residence is not a stamp you fix later | Your nanny needs her own legal contract | Weekend work also needs permission | Photos and PDFs should be readable
+B: Home Affairs type matters=Amer || Department of Labour type matters=Tasheel || Domestic worker matters=Tadbeer
+## The nanny from home
+Thandi has looked after your children for eight years and would love to come. It can be possible, if nationality, age, contract, medical and entry rules are met through the official channel. She must have her own bank access, phone, passport, time off and return ticket. Ask her what she wants, without the children in the room. UIF at home is a separate question.
+## Visitors overstaying by mistake
+"Ninety days" and "three months" are not the same, and not every South African visa gives either. Look at the document, count from entry, set two alarms. If you overstay, deal with it at once, since daily fines and travel issues can grow.
+## Side hustles
+Baking, tutoring, hair, photography. Good ideas, and each needs a permit when done for money. Ask before your Instagram page becomes evidence.
+A form or letter missing? [Typing service](/services/legal-typing-form-drafting/south-africa/).
+Q: Are the centres safe to use for payment?
+R: Yes, licensed centres give receipts. Do not hand cash to people outside.
+Q: Can I drop off documents and leave?
+R: Often you wait for scanning and confirmation. Some offer courier for later steps.
+Q: Do they speak English?
+R: Yes. Speak clearly and avoid slang.
+Q: Can my employer cancel me without a signature?
+R: There are procedures for different cases. Contact MOHRE if you disagree with facts or pay.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Dubai medical insurance for South Africans: medical aid versus insurance, gap cover, late joiner rules, employer duty and chronic medicine.
+E: A South African medical aid is built for South African hospitals. At a Dubai clinic it is, most of the time, not a valid card.
+A: Dubai residents need recognised insurance, paid by employers for staff and sponsors for dependants. A South African medical aid does not normally satisfy this. Before cancelling it, ask about late joiner penalties and waiting periods for your return. We compare UAE plans and prepare certificates.
+K: Medical aid and insurance follow different principles | Pre-existing illness must be declared | Ask what "chronic" means in the plan | Keep membership certificates from home
+B: Employee=Employer pays || Spouse and children=Sponsor pays || Return to South Africa=Waiting periods or late joiner penalties may apply
+## Before you cancel
+Medical schemes in South Africa may add a penalty for people who join later in life after years without cover. Proof of previous membership reduces questions. Ask for a certificate with dates for each family member. If you will return within a year or two, calculate whether a lower option at home makes sense.
+## Prescribed minimum benefits are not here
+A scheme must pay certain conditions at home. A Dubai plan pays what its table and local rules say. For HIV, diabetes, asthma, depression or cancer history, request a written answer on cover, limits, medicine and waiting time. Speak with a doctor about supply for the first weeks and check controlled medicines.
+## Small teams
+A company with six staff has less negotiating power, but can still ask for a sensible network and clear co-payment. Give every person the emergency number. Match start dates with [residence](/services/visa-processing/south-africa/).
+Q: Is gap cover useful in Dubai?
+R: It normally belongs to a South African medical scheme and does not work alone here.
+Q: Are GPs similar?
+R: Family doctors exist, but many people go directly to specialists if the plan allows.
+Q: Does it cover a holiday in Kruger?
+R: Only if the region includes South Africa. Otherwise buy travel cover.
+Q: Can visiting parents get cover?
+R: Yes, with limits for age and illness. Compare before they fly.
+S: dha
+
+=== dubai-municipality-approvals
+D: South African food and cosmetics in Dubai: biltong, rooibos, braai sauces, natural skincare, halal papers, kitchens and Arabic labels that pass.
+E: Biltong travels badly: warm, unlabelled and at the bottom of an uncle's suitcase. There is a better route.
+A: South African meat, tea, sauces, cosmetics and restaurants need the right registration, health and label approvals in Dubai. We check recipe, halal certificate, claims and premises plan, and prepare applications through a licensed UAE company.
+K: Biltong needs approved plant, halal and veterinary papers | Rooibos is tea, not treatment | Braai smoke needs extraction | Wine and amarula are outside normal food trade
+B: Meat snacks=Approved establishment, halal, health certificate, label || Tea and sauces=Ingredients and label || Skincare=Montaji || Restaurant=Layout and inspection
+## Products
+**Biltong and droëwors.** Meat type, slaughter, drying, water activity, shelf life. Personal luggage and commercial import are different worlds. Producing it here from approved halal beef can be simpler.
+**Rooibos and honeybush.** Easy, as long as you do not promise to cure eczema, colic or stress.
+**Chutney and sauces.** Vinegar type, colourings, Worcestershire ingredients, allergens.
+**Marula, baobab and aloe oils.** Cosmetic with composition and safety papers. Community and organic claims need evidence.
+## Restaurant and braai
+An open fire needs approval, hood, filters and fire plan. In many buildings charcoal is refused; gas or electric grills are alternatives. Burger concepts need trained staff and temperature control. Game meat requires special checks.
+## Expo stand
+Tasting needs event food permission. "Only small cubes" are still food. Plan hygiene, water, waste and labels. The licence is chosen with [DET](/services/det-services/south-africa/).
+Q: Is every South African halal certificate accepted?
+R: The certifier must be recognised for the product and purpose. Check before production.
+Q: Can we use our FSSC 22000 certificate?
+R: It supports the file. Product and import approval remain necessary.
+Q: May the label say "Proudly South African"?
+R: If you are entitled to the mark and required information is not covered.
+Q: Can I sell homemade rusks?
+R: Not without a permitted kitchen and licence. A licensed production kitchen may be a start.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Sector approvals in Dubai for South African security, health, mining, education, drone and film companies: evidence, timing and responsible bodies.
+E: PSIRA, HPCSA, SACE, SACAA: you have collected letters all your career. Dubai asks for a few new ones.
+A: Security, health, education, aviation, film and mining-related activities are regulated in the UAE. We identify the authority, use your South African registrations as evidence, arrange DIRCO and embassy attestation and place approvals in a workable order with licence and staff.
+K: South African registration is evidence of standing | Approval may attach to named people | Equipment can need a permit of its own | Film and drones require location permission
+B: Security=SIRA || Health=DHA || Teaching=KHDA || Drones=Aviation authorities
+## Security companies
+Owners, managers, guards, vehicles, uniforms, cameras and control rooms are examined. Armed services, investigation and monitoring are not a natural extension of a guarding licence. Clean records are needed for key people. Training from South Africa may help, local certification still applies.
+## Clinics and therapists
+Physiotherapists, psychologists, dentists and GPs verify degree, internship, registration and experience. Gaps in practice must be explained. A clinic adds premises, medical director, waste contract and advertising approval.
+## Film crews
+Commercials and series are shot here for the desert and the skyline. Crew permits, location permits, drones, animals, vehicles and imported equipment each belong on the call sheet. Use a licensed local production company.
+## Mining and explosives
+Consulting is one thing; samples, chemicals, drilling and explosives are another. Tell us the materials and quantities in the first message. Food and consumer products are under [municipality](/services/dubai-municipality-approvals/south-africa/).
+Q: Can a drone pilot with a South African licence fly here?
+R: Not automatically. Operator, pilot, drone and location need permission.
+Q: Is a tutor for one child regulated?
+R: Private teaching for pay needs permission. Check the current permit for private tutors.
+Q: Are good-standing letters valid for long?
+R: Usually a few months. Time them with the application.
+Q: Who applies in a joint project?
+R: The party that performs the regulated act, unless the authority names another applicant.
+S: dha khda moiat
+
+=== virtual-office-ejari-registration
+D: Office in Dubai for South African start-ups and firms: flexi desk, Ejari, deposits, power and internet, visa allocation and fair exit clauses.
+E: No generator, no inverter, no water tank on the checklist. Use the free space for the notice period.
+A: A Dubai licence requires a registered lease. Many South African consultants and software firms begin with a flexi desk; clinics, food, security and project companies need approved premises. We compare offers, check Ejari and visas and prepare the lease for the licence.
+K: Reliable power is normal; fair contracts still need reading | Pay the licensed company, not a person | Deposit and exit terms in dirhams | Address, licence and bank data must agree
+B: Solo consultant=Flexi desk || Growing team=Private office || Regulated work=Premises approved for the activity
+## What replaces your old checklist
+**Out:** diesel, batteries, backup water, a second internet line.
+**In:** permitted use, registration date, cheque schedule, chiller fees, parking, building pass, visa number, end-of-lease works.
+Prices can look high in rand. Compare full cost with income in dirhams, or you will choose a place only because it hurts least today.
+## Remote founders
+Some owners remain in Stellenbosch and visit quarterly. A serviced desk works for the licence if it is genuine. For tax and bank you still explain who manages the company, where and how. A desk photographed once is not management.
+## Leaving
+Ask at the beginning how you leave. Notice, form, penalties, deposit, mail for three months, cancellation of registration. A provider who dislikes this question at signing will dislike it more at the end. Combine the lease with your [renewal calendar](/services/trade-license/south-africa/).
+Q: Can I use a friend's flat in JLT as company address?
+R: No. Residential space is not a licensed business address in normal cases.
+Q: Is monthly payment available?
+R: Often in business centres. Check whether the registered term is still long enough for the licence.
+Q: Do I need a surety from my Pty Ltd?
+R: A landlord may ask for guarantees. Limit amount and time, and consider exchange control.
+Q: Can the desk be shared with my wife's company?
+R: Each company needs its own registered agreement.
+S: dld det

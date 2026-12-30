@@ -1,0 +1,406 @@
+=== company-formation
+D: Company formation in Dubai for French founders, Kbis and holding companies, exit tax, treaty with the UAE, micro-enterprise status and licence choices.
+E: From SASU to Dubai licence: what French founders should settle with their accountant in France before they reserve a name here.
+A: French citizens can own most Dubai companies in full. A French company as shareholder needs a legalised Kbis extract, statutes and a decision of its management. France and the UAE have a tax treaty, but it protects only those who really meet its conditions on residence.
+K: A tax treaty exists; residence still has to be proven | Exit tax can apply to large shareholdings | A micro-entreprise cannot be moved, only closed or kept in France | The Kbis must be a recent original
+B: Tax treaty=France-UAE convention in force || Corporate shareholder=Kbis, statutes, decision, legalised || Time difference=Dubai is 2 hours ahead in summer, 3 in winter
+## Leaving France, really
+France looks at home, main place of stay, professional activity and centre of economic interests. If spouse and children remain in Lyon, one of these is hard to deny. The treaty has tie-breaker rules, but you need evidence, such as a UAE tax residency certificate, lease and travel records. People who own substantial shareholdings should have the exit tax examined before the move, with deferral and reporting duties.
+## Consultants, sellers, holding owners
+**The consultant** with three clients in France asks whether French VAT and withholding still play a role. Often they do, depending on the service.
+**The online seller** with stock in a French warehouse keeps obligations in France, even if the company sits in Dubai.
+**The owner of a holding** should not place it here only for the rate. Without people and decisions in Dubai the structure can be challenged as artificial.
+We form the Dubai company; these questions belong to an avocat fiscaliste, ideally before the first invoice.
+## What we need to start
+A passport, a clear description of the activity, three names, and for a French company the papers above. How they are legalised since the reform of 2025 is explained under [French documents](/services/document-clearing/france/).
+Q: Is a SASU comparable to a Dubai one-person company?
+R: Both have a single shareholder. Social charges, management and filings are completely different.
+Q: Can I keep my auto-entreprise?
+R: Only if you still meet the French conditions. Two activities in two countries need a clean split of clients and income.
+Q: Will French banks finance the project?
+R: Rarely for a new Dubai company. Banks here also want history. Plan your own funds for the first year.
+Q: Is my French lawyer needed in Dubai?
+R: For French law, yes. For the licence no, but coordination between both avoids contradictions.
+S: det impots tax
+
+=== moa-drafting-amendments
+D: Dubai memorandum for French associates: gérant and manager, usufruct, matrimonial regimes, pacte d'associés, bilingual text and later share transfers.
+E: Gérant, associé, parts sociales: the French words have near relatives in Dubai, not twins.
+A: The memorandum of a Dubai company takes the role of the French statutes, with Arabic as the leading text. We draft it for French associates, check matrimonial and holding questions that affect ownership, and align it with a pacte d'associés. Changes are made by signed amendment.
+K: The manager's powers must be spelled out | A pacte d'associés is invisible to Dubai offices | Usufruct and bare ownership rarely fit the register | Tell us your matrimonial regime
+B: Counterpart=Statuts de société || Language=Arabic and English, French reading copy || Corporate associate=Kbis and decision, legalised
+## Usufruct, community property, SCI
+French families divide shares into bare ownership and usufruct to prepare succession. Dubai registers know full ownership; the split must be solved in another way. Likewise, spouses married under community of property may own shares jointly under French law, although only one name is in the memorandum. In a divorce this becomes expensive. A sentence from your notaire on the regime helps to decide who should sign.
+An SCI, the French property company, is not a model for owning a flat here. Buying personally or through an accepted company is more usual.
+## Powers of the manager
+In a French SARL the gérant can bind the company widely toward third parties. A Dubai bank reads what is written. List what he may do alone: licence, visas, leases, account up to a certain amount. List what needs all associates: credit, sale of the business, new shareholders.
+## Signing and changing
+The associates sign online, in Dubai or through an attorney. If one is a company, the person named in the Kbis must match the signatory. A new président at the French parent means new proof here. See also the [power of attorney](/services/online-poa-drafting-attestation/france/).
+Q: Can we use "lu et approuvé" by hand?
+R: It does no harm, but has no special effect here. The notary or authority decides on the form.
+Q: Is a preferred share for investors possible?
+R: Not in every company type. Investors often use a holding in a suitable jurisdiction.
+Q: How is the price for a share set?
+R: By your agreement. We recommend a formula or an expert clause, so nobody starts at zero in a quarrel.
+Q: Must changes be published as in France?
+R: There is no legal gazette notice for a simple amendment in most cases, but registers and bank must be updated.
+S: det courts
+
+=== trade-license
+D: Renewing a Dubai trade licence from France: August shutdown, missing Kbis updates, UAE tax return, lease renewal and voluntary closure step by step.
+E: In August Paris is empty, and in Dubai the licence expires anyway. A calendar for owners who take their holidays seriously.
+A: French-owned companies renew the Dubai licence with a valid lease, updated passport and manager data and paid fines. Most of it can be done from France. We begin about two months early, so that summer holidays or a missing signature do not lead to penalties.
+K: Move July and August deadlines forward | A new French passport changes the file | Branches must follow changes at the parent | Closing is a procedure, not an absence
+B: Cycle=Generally annual || UAE corporate tax return=Nine months after year end || Not a substitute=French annual accounts filed at the greffe
+## Calendar with two cultures
+From late June to early September decision-makers in Dubai travel too, and France stops around 15 August. During Ramadan working hours are shorter. The best months to collect signatures are therefore October, November and spring. If your licence falls in August, have lease, passport and signatures ready before the school holidays.
+## Branch of a French company
+A branch reflects its parent. New registered office in Bordeaux, a transformation from SARL to SAS, a different président: each appears in the Kbis and must reach Dubai. If this is noticed only at renewal, a legalised extract is needed at short notice. Send us each new Kbis when it is issued.
+## Money and proof
+Fees are listed by authority. For the accountant in France, keep the payment voucher and the renewed licence together; a card slip alone is not an invoice. If the company had little revenue, check whether Small Business Relief can be chosen. It is available for tax periods ending by 31 December 2029, up to AED 3 million of revenue, and must be elected.
+Changing activity during renewal is described under [DET services](/services/det-services/france/).
+Q: May I pause the company for a year?
+R: There is no simple "mise en sommeil" as in France. The licence is renewed or the company is closed.
+Q: Does the renewal require a bank statement?
+R: Usually not. Banks, on the other hand, ask for the new licence.
+Q: Can fines be reduced?
+R: Sometimes an authority offers reductions or instalments. We check the options, without a promise.
+Q: Is an employee able to sign for me?
+R: For the submission perhaps, with system access. Not for changes of shareholders.
+S: det tax
+
+=== det-services
+D: DET activities for French businesses in Dubai: pastry, fashion, beauty, architecture and online coaching, plus trade names with accents and permits.
+E: Pâtisserie, coiffure, conseil: three words, three licences, and none covers the other two.
+A: We choose the Dubai activities that match your French business, check approvals for food, beauty, health or engineering, reserve a trade name and file new licences or changes with the Department of Economy and Tourism.
+K: APE codes do not translate one to one | A hairdressing diploma supports staff permits | Online coaching and formations can fall under education rules | Influence marketing needs its own permit
+B: Authority=DET || Popular fields=Restaurants, beauty, fashion, events, consulting || Paper that helps=Diplomas, brand registration, client contracts
+## From code APE to activity list
+An APE code is for statistics. The activity on a Dubai licence is a permission. "70.22Z business consultancy" may become management consultancy, but not marketing execution, recruitment or financial advice. We ask what appears on your invoices, what your website promises and what you plan within twelve months.
+## Fields that need care
+**Beauty.** Salon, home service, semi-permanent make-up and medical aesthetics are four levels, with growing requirements. Injections belong only in licensed clinics.
+**Fashion.** Selling ready-made clothes, tailoring and designing are separate. Pop-up stores need the landlord and a temporary permit.
+**Formations en ligne.** Selling a course on dropshipping or trading from Dubai looks simple. Training, financial promotion and advertising rules all may apply.
+**Architecture.** The French title needs local registration and a licensed office.
+**Content creators.** Paid posts need the right licence and an advertiser permit.
+## Names
+Accents are left out. "L'Atelier" may already exist ten times, so add a distinctive word. Words that refer to wine or bars are refused outside the hospitality sector.
+Food businesses continue with [municipality approvals](/services/dubai-municipality-approvals/france/).
+Q: Can I have a "micro" licence with low cost?
+R: There are small packages and freelance permits. What they allow differs; do not choose by price only.
+Q: Is INPI registration enough for my brand?
+R: No. It protects in France. Apply for protection in the UAE.
+Q: Can my salon employ freelancers?
+R: Staff need permits that match your company. Independent status as in France does not solve this.
+Q: Can I sell wine online?
+R: No. Alcohol is sold only by specially licensed companies.
+S: det dm
+
+=== visa-processing
+D: UAE residence for French nationals: legalised diplomas, V.I.E. assignments, job offers, remote work, unemployment rights and correct departure steps.
+E: Contract signed, flat given up, farewell party planned. Now check whether your diploma can prove itself in Dubai.
+A: French citizens can obtain residence through employment, an own company, remote work or other categories. We prepare the permit, change of status, medical and ID. Diplomas must be legalised in France and by the UAE Embassy in Paris. The authorities take the final decision.
+K: A diploma scan is not enough for skilled roles | V.I.E. status needs a local arrangement | A trial day is work | Tell France Travail, CAF and the tax office about the move
+B: Diploma=Certified copy, legalisation in France, UAE Embassy || Employee=MOHRE permit and contract || Independent=Own company or suitable permit
+## Diploma questions
+France has national diplomas, school titles and certificates registered in the national directory. A "Bac+5" from a private school may not be a state master's degree. The employer should know this before choosing the job title. The certified copy is made by an authorised body, then legalised for the UAE. Employers and MOHRE can also check digitally with the school, so give the current name after mergers.
+## V.I.E. and secondment
+A young volunteer in international business has a contract with the French organisation, works in a host company and needs a lawful status in Dubai. The host company must have room in its quota. For secondments, social security through a certificate or the CFE has to be arranged. Nothing here is automatic.
+## Leaving in order
+Give notice, file the tax return for the year of departure, inform the health insurer, take the children's records. Keep every confirmation: later they prove when you left. After arrival the [medical and Emirates ID](/services/emirates-id-medical-fitness/france/) follow.
+Q: Can I continue to receive unemployment benefit in Dubai?
+R: As a rule not while living outside the area where it is paid. Ask about suspension and later resumption.
+Q: Can I work remotely for my French company?
+R: There is a residence for remote workers with income conditions. Employer, social charges and tax must be clarified first.
+Q: Is a criminal record extract needed?
+R: Some employers ask for it. The French bulletin no. 3 is requested online; ask whether legalisation is required.
+Q: Can my employer keep my passport?
+R: No. It may be handed over briefly for a procedure, but it is yours.
+S: mohre gdrfa mofaparis
+
+=== emirates-id-medical-fitness
+D: Emirates ID for French residents in Dubai: birth name and nom d'usage, blood test, Carte Vitale myths, licence exchange and secure use of UAE Pass.
+E: Madame Durand, née Petit, holds one passport and two names. Which one will be on the Emirates ID?
+A: French residents complete a medical screening at an approved centre in the UAE, give biometrics and receive the Emirates ID. Tests from a French laboratory are not accepted. The name follows the passport, so birth name and nom d'usage must be clear before the application is typed.
+K: The birth name counts; the nom d'usage is an addition | Two short appointments, no hospital stay | The Carte Vitale has no function here | Protect your UAE Pass codes
+B: Name=As in the passport's machine-readable line || Tests=Blood and chest X-ray || Card use=Identity, bank, lease, health insurance
+## Which surname?
+A French passport may show the birth name and below it the name used after marriage. Systems have one field. If the ticket shows Durand, the contract Petit and the lease Durand-Petit, the bank asks for explanations. We use the machine-readable line everywhere and attach the marriage certificate where someone knows you under the other name. Compound first names, Jean-Pierre or Marie Claire, need the same discipline: hyphen or space, but always the same.
+## The visit
+In the medical centre: registration, blood sample, X-ray. Your vaccination certificate stays in the bag. If you take medication such as tranquillisers or strong painkillers, sort out the import permit before you travel, as several are controlled here. At the biometrics appointment: ten fingers, a photo and a signature.
+## Then
+Activate UAE Pass on your phone. Never pass on a code to a caller who claims to be from the police or bank; such calls are frauds. Exchange the driving licence with an eye test. Paper licences in the old pink format should be renewed before departure. Next in line are [spouse and children](/services/family-visit-visa-documentation/france/).
+Q: Do children need the card?
+R: Yes, all residents have one. Children usually have fewer steps than adults.
+Q: Can I travel to France before the card arrives?
+R: Once residence is approved it can be possible with digital proof. Check with airline and authority before booking.
+Q: Is a tattoo or piercing a problem?
+R: Not for the test. Remove metal for the X-ray.
+Q: How do I prove tax residence in the UAE?
+R: With a separate certificate from the tax authority. The Emirates ID alone is not sufficient.
+S: icp dha rta
+
+=== family-visit-visa-documentation
+D: French families moving to Dubai: copie intégrale, livret de famille, PACS, shared custody, lycées, and visits from grandparents, prepared step by step.
+E: The livret de famille holds your whole family in one booklet. In Dubai every person needs a separate, legalised page.
+A: A resident can sponsor spouse and children with full copies of marriage and birth records, legalised in France and by the UAE Embassy in Paris. The livret de famille and a PACS are not sufficient. We check records, translation and custody questions and prepare the files.
+K: Order the copie intégrale, not an extract | A PACS is not a marriage here | Shared custody needs the other parent's consent | Reserve school places before the visa
+B: Records from=Town hall of the event || Then=Legalisation by a French notaire, UAE Embassy in Paris || Sponsor=Income guide AED 4,000, or AED 3,000 with housing
+## PACS couples
+Many French couples live in a PACS and see no reason to marry. For Dubai there is one: a partner without a marriage certificate cannot be sponsored as a spouse. Options are a civil marriage before the move, two independent residences, or a company in which the partner is employed or a shareholder. For same-sex couples, marriage does not open the route either, and separate residences are normal.
+## Alternating custody
+One week with each parent is common in France, and moving to Dubai ends it. A court or a written agreement has to deal with residence, holidays and flights. The residence authority wants to see consent or a judgment; a school does as well. An agreement by text message is not enough.
+## School
+The French schools in Dubai fill quickly, and priority may go to certain groups. For the file: certificat de radiation, school reports, vaccination record, identity papers. A child with support measures should bring the complete file in English.
+Grandparents usually visit without a complicated file, but [medical cover](/services/corporate-medical-insurance-processing/france/) is a point to take seriously.
+Q: How old may the copy of the record be?
+R: Recent copies are preferred. Many offices like them not older than three to six months.
+Q: Our marriage was in Morocco. What do we use?
+R: If it is recorded in French civil status, the French record may be used. Otherwise the Moroccan document with its own route. Ask before paying.
+Q: Can I sponsor my mother?
+R: Parents have stricter conditions on income, housing and insurance. A long visit is often easier.
+Q: Is the allocation familiale still paid?
+R: As a rule not after moving abroad. Inform the CAF to avoid repayment claims.
+S: gdrfa mofaparis ugov
+
+=== document-clearing
+D: Legalising French documents for Dubai after the 2025 reform: role of the notaires, UAE Embassy in Paris, Kbis originals, diplomas and translations.
+E: On 1 September 2025 the French legalisation system changed. If your guide mentions the old counter at the ministry, close it.
+A: French public documents for foreign use are now legalised by notaires, a task they took over from the foreign ministry on 1 September 2025. For the UAE the UAE Embassy in Paris then attests the document, and the UAE foreign ministry confirms it. An apostille alone does not serve.
+K: Ask the notaire's service for legalisation, not apostille | Civil status records and Kbis: original extract, no copy | A lawyer's or doctor's paper needs a professional body first | Laminated papers are refused by many offices
+B: Step 1=Issuing body, or certified copy where allowed || Step 2=Legalisation through the notaires || Step 3=UAE Embassy, Paris || Step 4=UAE Ministry of Foreign Affairs, Arabic translation
+## Which papers can be copied?
+A diploma may be presented as a certified copy. Civil status records and a Kbis extract may not: use a fresh original with signature. A Kbis downloaded with a verification code should be checked in advance, since the signature has to be recognisable for legalisation.
+## Private papers
+A letter from your employer or a decision of the associates is private. The signature is first certified by a town hall, chamber or notaire. For a lawyer's document, the bar confirms the signature; for medical certificates, the medical council plays this role. A translation is made by a sworn translator, whose signature must also be certified if the UAE side requires it.
+## Order and time
+Many files fail because a translation was attached too early or too late. Ask who will read the paper in Dubai: a school may accept English, a court wants Arabic made here. Allow several weeks and avoid the end of July. For signatures in Dubai itself, see [notary services](/services/notary-public-legal-attestations/france/).
+Q: Can the French consulate in Dubai legalise my French diploma?
+R: The route for French papers begins in France. The consulate serves other purposes; check its list first.
+Q: I have papers from a French overseas department. Same route?
+R: In principle French rules apply. Ask the competent service about responsibility.
+Q: Are certificates of origin handled like this?
+R: No. Chambers of commerce and electronic systems deal with trade documents.
+Q: Does a digital legalisation exist?
+R: Electronic procedures are being introduced. What counts is that the UAE Embassy and the final office can verify the result.
+S: diplomatiefr mofaparis mofa
+
+=== notary-public-legal-attestations
+D: Notaire or notary public? French clients in Dubai: property sales in France, procurations, consular limits, inheritance and Arabic notarised papers.
+E: A notaire in France is an adviser, tax collector and archive. The notary at a Dubai counter is none of these.
+A: Dubai documents are signed before a UAE notary, in Arabic or bilingual. French property, inheritance and donation files are led by your notaire in France, who sends a power or appointment method. We prepare the Dubai side and check which signature form he will accept.
+K: The notaire at home decides on the form | French consulates no longer perform all notarial acts | Remote signing by video is offered by many notaires | A UAE notary does not keep your will
+B: French file=Notaire in France || Dubai file=Dubai Courts or private notary || Useful question=Procuration by video, or certified paper?
+## Selling an apartment in Nice from Dubai
+The notaire needs a procuration, identity papers, marital status and tax details. He may offer a remote session with secure identification. If he wants a certified paper instead, ask him to state in writing who may certify it. French consulates have reduced notarial services over the years, so do not rely on a tip from a forum of 2017.
+## Inheritance with assets in both countries
+A French acte de notoriété names the heirs. For a bank account or flat in Dubai it has to be legalised and translated, and a court procedure may follow. In the opposite direction, a UAE decision has to be made usable for France. People with children from two relationships should not leave this to chance; a UAE-registered will can be considered with advice in both countries.
+## Signing in Dubai
+Read the Arabic draft with its English column. The notary asks whether you agree. Answer no, if something is unclear; a second appointment costs less than a wrong undertaking. Frequent subjects are rent, partners, employees and travel by minors.
+Do you need someone to act for you? Continue with the [procuration for Dubai](/services/online-poa-drafting-attestation/france/).
+Q: Can you certify a copy conforme for a French office?
+R: French administrations often accept simple copies. If certified copies are required, we find out from whom.
+Q: Does a UAE notary know French law?
+R: No, and he does not have to. He checks identity, signature and local rules.
+Q: Can my spouse sign for me because we are married?
+R: No. Without a power each person signs only for himself or herself.
+Q: How long does an appointment take?
+R: The signature itself is short. Preparing a correct draft takes longer, so begin a few days earlier.
+S: courts franceuae
+
+=== online-poa-drafting-attestation
+D: Procuration for Dubai from France: exact powers for property, company or vehicle, video notary, legalisation after 2025 and mistakes with templates.
+E: A procuration found online ends with "bon pour pouvoir". In Dubai the clerk stops reading long before that line.
+A: For use in Dubai a power of attorney has to describe the act in detail, in Arabic with English. Sign it with a UAE notary by video, or in France with certified signature, legalisation through the notaires and attestation by the UAE Embassy in Paris. We write it and check the route.
+K: "Bon pour pouvoir" is a French custom, not a requirement here | One paper per purpose | Identity numbers of both persons | Fix the bank account for any payment
+B: Online=UAE notary with identity check || On paper=Notaire, UAE Embassy in Paris, UAE MOFA || Not suitable=Mandat de protection future
+## Off-plan flat bought at a Paris exhibition
+Handover comes two or three years later. The attorney must be able to inspect, reserve rights for defects, sign, receive keys, register and activate water and electricity. If you want to let the flat, add lease, Ejari and rent collection to your account. If you do not want him to sell, write "without the right to sell". Silence may be read against you or simply cause a refusal.
+## A company formed at a distance
+The attorney signs the application, memorandum and lease for a named company. Many founders give this power to an employee of a service provider. Limit it to three months and to the formation; the bank account needs a separate decision, and most banks want to see you.
+## Protection
+The French mandate for future protection regulates what happens if you lose capacity. It is not a tool for Dubai. For assets here talk to a lawyer about a suitable solution.
+The company text is explained under [memorandum for French associates](/services/moa-drafting-amendments/france/).
+Q: Can two buyers give one power?
+R: Yes, if they own the unit together and grant the same acts. Each one is identified.
+Q: Does the attorney have to accept in writing?
+R: Some offices like to see it. We add an acceptance line if the authority asks for it.
+Q: Can I revoke the power from France?
+R: Yes, in proper form, and by informing attorney and offices. Without notice, someone may still rely on it.
+Q: Is a sale possible the day after signature?
+R: With an online document perhaps quickly, if the offices can verify it. The paper route takes weeks.
+S: courts dld mofaparis
+
+=== legal-typing-form-drafting
+D: Typing service for French speakers in Dubai: forms, NOC letters, notices and simple contracts in Arabic and English, with figures and names checked.
+E: The formule de politesse at the end of a French letter is a work of art. A Dubai form has no field for it.
+A: We complete UAE forms and write short letters, declarations, NOCs and simple agreements in Arabic and English for French residents and firms. You receive the English text for approval. French documents are translated by a licensed translator where the authority requires it.
+K: Say what you want in the first line | Spaces in figures are replaced: 12 000 becomes 12,000 | Department numbers are not postal districts | "Sous réserve" clauses must be explained
+B: Languages=Arabic, English; French originals through a translator || Usual requests=NOC, employment certificate, notice, undertaking || Limit=No legal advice
+## French data in UAE forms
+- Birthplace "75012 Paris" becomes Paris, France.
+- "Nationalité: F" is spelled out: French.
+- A figure like 4 500,50 is written 4,500.50.
+- "Né(e) le 02/11" is 2 November.
+- SIREN and SIRET are company numbers, not tax numbers in the UAE sense.
+- For married women, birth name and used name are separated.
+## Tone
+In France a letter to the prefecture explains the background and hopes for kindness. Here the file officer has two minutes. "Request: correction of the name in application no. … Reason: spelling differs from passport. Attached: passport copy." That is polite enough. The Arabic text adds the usual respectful opening.
+## Notices to landlord or employer
+Registered letters with acknowledgement of receipt are a French reflex. In Dubai the lease and the law define how a notice must be served, and an email may or may not suffice. We draft the text, check the date and mention the way of delivery. For a dispute see a lawyer.
+Applications at the counter: [Amer and Tasheel](/services/amer-tasheel-tadbeer-services/france/).
+Q: Do you accept drafts in French?
+R: You may send notes in French to explain the case. The final documents are in Arabic and English.
+Q: Can you write a contract for my cleaner?
+R: Domestic staff need the official contract through the authorised channel. A private letter does not replace it.
+Q: Is a signature on every page required?
+R: Initials on every page are common in France and useful here for longer agreements, though not always demanded.
+Q: What does "stamp" mean on a form?
+R: The company stamp, ordered after the licence is issued. Private persons simply sign.
+S: ugov dld
+
+=== pro-services
+D: PRO services for French companies in Dubai: administrative follow-up, Sapin II compliance, holiday cover, employee files and clear invoices for Paris.
+E: "Phobie administrative" is no excuse in Dubai either. You can, however, hand the administration to someone who likes it.
+A: Our PRO team handles licence, permits, residence, municipal and ministry formalities for French-owned companies. We work with written authority and official receipts, and send a status note your head office can read. Decisions and signatures stay with your managers.
+K: Written mandate with defined limits | Receipts for every official payment | Cover during August and year-end | No gifts to officials, no matter how small
+B: Contacts=DET, MOHRE, GDRFA, ICP, municipality, MOFA || Compliance=Sapin II and local anti-bribery law || Working time=Overlap with Paris most of the day
+## A third party in the sense of Sapin II
+Larger French groups must assess intermediaries. A PRO who meets officials every day is such an intermediary. We can provide licence, ownership information, a signed code of conduct and fee tables. Payments go to official accounts with vouchers. If your compliance form has forty questions, send it early, not on the day a visa expires.
+## What the HR manager in Lille wants to know
+How long is the probation? What is the end-of-service benefit? Do 35 hours apply? The answers follow UAE law: usually up to 48 hours a week, 30 calendar days of annual leave after a year, and a gratuity on departure according to length of service. Contracts written for France are not transferable. We prepare the official offer; for difficult cases we recommend an employment lawyer.
+## Continuity
+When your office manager leaves, logins, stamps and originals must stay. We keep a handover list with signatures. In August one named person in France should be able to approve costs. Details for each employee: [visa processing](/services/visa-processing/france/).
+Q: Can you attend an inspection?
+R: We can support with papers. The responsible manager should be present or reachable.
+Q: Do you negotiate fines?
+R: We file objections or instalment requests where the system provides for them. Results are up to the authority.
+Q: Will you use WhatsApp?
+R: For quick questions yes, for passports preferably a protected folder.
+Q: Do I need a monthly contract?
+R: Only if there is regular work. Single tasks can be ordered separately.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Dubai service centres explained to French residents: Amer for visas, Tasheel for staff, Tadbeer for nannies, with a simple path for each request.
+E: At a French prefecture you need an appointment weeks ahead. At an Amer centre you may need twenty minutes and the right paper.
+A: Amer processes visas and residence, Tasheel labour services for employers, Tadbeer domestic workers. We tell French residents which centre or app is right, prepare documents and submit them on your behalf where possible.
+K: A nounou at home needs a legal status | CESU-style declaration does not exist | Entry stamps start the clock for visitors | Every correction is easiest on the same day
+B: Amer=Role of the prefecture's foreigners' office || Tasheel=Employer formalities || Tadbeer=Household employment
+## The nounou question
+Two French families like to share a nanny: Monday to Wednesday here, Thursday and Friday there. In Dubai the worker is tied to a sponsor or an agency. Sharing is possible only through a licensed company that sends her by the day or hour. Direct employment goes through Tadbeer with contract, insurance, leave and ticket. The penalty for irregular employment is far higher than the savings.
+## Requests by life event
+- A baby is born: birth certificate, French registration, passport, then residence through Amer.
+- Your mother wishes to stay longer: extension, before her days run out.
+- Your restaurant employs two cooks: Tasheel, with offers in the official system.
+- Your visa was cancelled: count the grace period and choose, new job, own company or departure.
+## Language at the counter
+English is enough. French is rarely spoken, and Google translations of legal terms cause odd results: "séjour" is residence, not stay; "embauche" is employment, not hiring for a day. Use the English name of the service. If a letter is required, have it [typed beforehand](/services/legal-typing-form-drafting/france/).
+Q: Do I need a photo?
+R: Usually a recent one with a white background, also as a file.
+Q: Can my husband hand in my file?
+R: As sponsor he applies for the family anyway. For your own work permit the employer acts.
+Q: Is there a fast-track?
+R: Some centres offer extra services. The decision of the authority is a separate matter.
+Q: What if the centre charged too much?
+R: Ask for the itemised receipt. Official prices are published, and complaints are possible.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health insurance in Dubai for French expats: Sécurité sociale, CFE top-ups, mutuelle habits, employer duties, maternity and treatment in France.
+E: 70 percent from the Sécu, the rest from the mutuelle: forget this arithmetic for Dubai, and learn a new one.
+A: Residents of Dubai must be insured locally: employees by the employer, family by the sponsor. French social security normally ends with the move abroad. Membership of the CFE is optional and does not by itself replace the cover Dubai requires. We compare plans and prepare the certificates.
+K: CFE is an addition, not a visa document | Ask about maternity before pregnancy | Generic medicine names help at the pharmacy | Check cover during holidays in France
+B: Obligation=Local policy for residence || Optional=CFE and international complement || Employer=Pays for employees
+## Three layers
+**Local policy.** It is needed for residence, pays clinics in its network and has a personal share per visit.
+**CFE.** This French fund for people abroad keeps a link with the French system and can avoid waiting on return. It reimburses by French rates, which are low compared with a private clinic in Dubai.
+**Complement.** An international insurer fills the gap, also for care in France.
+Families who will return within two or three years often weigh up all three. Others are happy with a good local plan. Compare the total for the year, not each premium alone.
+## Maternity
+French parents expect monthly appointments, three ultrasounds and physiotherapy afterwards. Dubai plans limit amounts, hospitals and sometimes the waiting period. Ask for the figure for a normal birth and for a caesarean. The baby must be added to a policy soon after birth.
+## Employers
+A French parent company cannot simply extend its group mutuelle. The local file needs a recognised policy from the first day of [residence](/services/visa-processing/france/). Explain the plan to new staff in one page: network, share, family, hotline.
+Q: Does the Carte Vitale work during a visit to France?
+R: Entitlements usually end when you live abroad, unless special rules or the CFE apply. Update your status, do not just use the card.
+Q: Is my pill or antidepressant available?
+R: Many medicines are, under other brand names. Some are controlled. Check before travelling and carry a prescription.
+Q: Are thermal cures or osteopathy covered?
+R: Cures generally not; osteopathy depends on the plan.
+Q: What about my parents visiting in winter?
+R: A travel policy with adequate limits for their age and conditions is advisable.
+S: dha cfe
+
+=== dubai-municipality-approvals
+D: French perfume, skincare, cheese and pastry in Dubai: product registration, alcohol and gelatine issues, kitchen drawings and labels in Arabic.
+E: Perfume contains alcohol, mousse contains gelatine, sauce contains wine. French quality needs a careful look at the recipe.
+A: French cosmetics, perfume, food and supplements need registration or label assessment in Dubai before sale, and pastry shops, restaurants and salons need approved premises. We examine formulas and drawings, gather certificates and follow the approvals.
+K: Alcohol in perfume is declared and assessed, not simply forbidden | Pork gelatine and wine sauces need another recipe | Raw milk cheese has its own conditions | Medical spa words change the authority
+B: Perfume and skincare=Montaji file with formula and certificates || Food=Registration, health certificates || Kitchen=Drawing, inspection, person in charge
+## The recipe check
+**Pastry:** gelatine, rum flavour, vanilla extract with alcohol, lard in puff pastry. Alternatives exist: halal beef gelatine, pectin, agar.
+**Sauces and pâtés:** wine, cognac, pork fat. A product line for the UAE is usually better than exceptions.
+**Cheese:** animal rennet, raw milk and shelf life. Health certificate for each shipment.
+**Skincare:** collagen source, plant extracts, claims such as "anti-inflammatory".
+**Perfume:** composition, allergens, alcohol content, transport rules for flammable goods.
+## From Paris label to Dubai label
+French law requires French text, Dubai requires Arabic, usually beside English. An elegant minimalist box has no space for all of it. Plan the back label before you order 20,000 boxes. "À consommer de préférence avant fin 06/2027" must become a clear date.
+## Opening a boulangerie
+Ovens decide the location: power, extraction, weight, fire rules. The counter must protect food from customers. If you serve breakfast, the kitchen grows. Submit the drawing before the fit-out company begins. The matching activity is found with [DET](/services/det-services/france/).
+Q: Is an AOP or Label Rouge accepted?
+R: As proof of origin and quality, yes. It does not replace registration.
+Q: Can I sell macarons from home?
+R: Not without a permitted kitchen or home licence for this activity and the food approvals.
+Q: Do testers in the shop need registration?
+R: The product must be registered; testers should be marked as such.
+Q: Who keeps the registration if my distributor leaves?
+R: The registered company. Settle transfer in the contract from the first day.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Regulated projects in Dubai for French investors: nurseries, clinics, art, property agencies, events and security, and which UAE body to ask first.
+E: A crèche, a gallery, a cabinet dentaire: each is a business in France and a separate approval file in Dubai.
+A: We determine which authority must approve a French investor's activity in Dubai, compile qualifications and plans, and coordinate the order with the licence. French approvals and professional orders are useful evidence, not a substitute.
+K: Ask the authority before signing a lease | Orders in France must confirm good standing | Art and heritage exports have rules in France too | Fundraising for associations is restricted
+B: Nurseries and training=KHDA || Clinics=DHA || Property agencies=Dubai Land Department || Events and performances=DET and venue
+## Early childhood
+A micro-crèche in a flat, as in France, does not fit Dubai's rules. Nurseries need suitable ground-floor premises, outdoor space, staff ratios, safety plans and an approved head. An association of parents who hire a teacher together would be an unlicensed school.
+## Health professions
+Doctors, dentists, midwives and physiotherapists prove diploma, registration and experience. The certificate from the Ordre has a short validity. Osteopaths and sophrologists should check first whether their profession exists as a category here and under which title.
+## Culture
+Galleries need a trade licence; exhibitions, DJ nights and theatre need event permits, and works or texts can be reviewed. When art comes from France, export certificates may be required for older works. For photography in public places there are permits too.
+## Associations
+The simple association of 1901 has no equivalent. Clubs, charities and collections need recognition by the authority in charge. A school fair for a good cause works with an authorised charity as partner.
+Products and kitchens are covered under [municipality approvals](/services/dubai-municipality-approvals/france/).
+Q: Can I run a real estate agency with my carte T?
+R: No. You need local training, registration and a broker card.
+Q: May French psychologists consult online for clients in Dubai?
+R: Health services for people here are regulated. Ask the authority before offering them.
+Q: Who approves a fashion show?
+R: The venue and organiser apply for the event permit. Music rights and security may be added.
+Q: Is an approval transferable when I sell?
+R: Usually the buyer needs his own approval or a formal transfer. Make this a condition in the sale contract.
+S: khda dha dld
+
+=== virtual-office-ejari-registration
+D: Domiciliation or real lease? Dubai office options for French founders: flexi desk, Ejari, visas, contract traps and evidence of substance for France.
+E: Domiciliation at a Paris address costs a few euros a month. In Dubai this product, on its own, does not carry a licence.
+A: A Dubai company needs a registered lease. For French consultants, agencies and online businesses a flexi desk with Ejari or a free zone desk often fits. We verify registration, visa effect, notice and total cost before you sign.
+K: Domiciliation and lease are different things | Ask for a sample Ejari | Annual rent, not monthly thinking | Substance matters if France asks questions
+B: Entry solution=Flexi desk with registered contract || Middle way=Serviced office || Needed for retail or food=Real unit with approved use
+## A comparison French founders understand
+**Domiciliation** gives an address and mail. **Coworking** gives a chair. **A flexi desk contract** gives a legal link to premises that the authority recognises. Some centres sell the first under the name of the third. The proof is the registration in your company's name.
+## The French view
+If a tax inspector in France suspects that your company is in fact managed from Montpellier, he will not ask for a photo of the tower. He asks who negotiates, who signs, where the team works, where servers and files are. A small desk with a resident manager and real activity is credible. A prestigious address with nobody there is not. We keep lease, registration and access records ready; the assessment belongs to your adviser.
+## Costs that appear later
+Deposit, VAT, registration, chair hours beyond the quota, meeting rooms, courier, key cards, renewal at a higher rate. Ask for one page with all of them. Check the notice period, since many contracts renew unless you cancel two or three months before the end.
+Lease and licence should end close together: see [renewal](/services/trade-license/france/).
+Q: Can I sublet a room in a friend's gallery?
+R: Only with a permitted sublease and an activity that suits the space. Ask the authority first.
+Q: Does the desk need my presence every day?
+R: No fixed rule, but an unused address weakens your file with banks and authorities.
+Q: Can several SASU owners share an office in Dubai?
+R: Each Dubai company needs its own registered contract. Business centres are built for that.
+Q: Do residential leases have Ejari too?
+R: Yes. Your home lease is registered separately and is needed for family residence.
+S: dld det impots

@@ -1,0 +1,398 @@
+=== company-formation
+D: Company in Dubai for Korean founders: CEPA benefits since May 2026, overseas investment report, corporate register papers, K-brand set-up and banks.
+E: Since 1 May 2026 Korea and the UAE have a trade agreement in force. It lowers duties. It does not fill in your licence application.
+A: Korean citizens and companies can own most Dubai companies in full. Before money leaves Korea, an overseas direct investment report to a designated foreign exchange bank is normally due. Corporate papers are notarised, confirmed by the Korean foreign ministry and attested by the UAE Embassy.
+K: Report the investment before the transfer | CEPA helps with goods that meet origin rules | Decide who owns the brand and product registration | A quick licence does not mean a quick bank account
+B: Trade agreement=Korea-UAE CEPA, in force since 1 May 2026 || Company papers=Register extract, articles, minutes || Time difference=Dubai is 5 hours behind Seoul
+## Money leaves Korea with a report
+If a Korean resident or company buys shares in a foreign company, the designated bank wants a report first and proof afterwards: licence, share certificate, annual status. Founders who send the capital as "living expenses" create a problem that appears years later at sale or tax audit. Talk to your bank in Korea before choosing the account for the capital.
+## What CEPA changes
+The agreement removes duties on about 91 percent of tariff lines, some at once and others over up to ten years. For many products, value added in Korea of at least 40 percent decides origin. Cosmetics and food are among the beneficiaries. You still need importer, registration, labels and proof of origin.
+## Three sensible entries
+- **Test year:** local distributor, trademark in your own name
+- **Own trading company:** you control stock, price and registration
+- **Service branch:** construction, IT, engineering for a specific project
+The first can turn into the second, if the contract allows it. Papers are explained under [Korean documents](/services/document-clearing/south-korea/).
+Q: Can a sole proprietor from Korea open a company here?
+R: Yes, as an individual shareholder. The Korean business registration is supporting evidence.
+Q: Do I need an office lease of two years as in Korea?
+R: One-year leases are common. The licence needs a registered lease.
+Q: Can I transfer capital by crypto?
+R: Do not plan on it. Banks and authorities need traceable, permitted funds.
+Q: Is the company number like a Korean business number?
+R: The licence number identifies the company, and tax registration gives another number.
+S: det kotra tax mofaseoul
+
+=== moa-drafting-amendments
+D: Memorandum for Korean shareholders in Dubai: representative director, investor terms, vesting, registered seals, English spelling and share changes.
+E: Korean investors ask for forty pages. The Dubai register asks for nine clean ones. Both can be right.
+A: We draft the Dubai memorandum in Arabic and English and align it with a Korean investment agreement where one exists. Manager powers, capital and shares must match the resolution of the Korean parent. Amendments are signed again in UAE form.
+K: Investment terms usually stay in a separate agreement | The corporate seal alone is not enough | One romanised company name for all papers | Vesting needs a tool outside the memorandum
+B: Korean papers=Corporate register, articles, shareholders' or board minutes || Dubai text=Arabic with English || Head of company here=Manager
+## Where do investor rights go?
+Convertible preferred shares, refixing, tag-along, veto on budget: these terms are well known in Seoul. A normal Dubai limited liability company is not built for them. Keep the Korean or another suitable holding as the investment vehicle and make Dubai its subsidiary. The memorandum then says little, and the investment agreement controls what the parent does.
+## Co-founders in two countries
+One founder moves to Dubai, two stay in Pangyo. Does the one in Dubai get shares for the risk? What if she returns after eight months? Shares in a register are quickly given and slowly recovered. We suggest a written option or bonus agreement prepared by a lawyer instead of a promise by messenger.
+## Name and seal
+"Hanbit Co., Ltd.", "HanBit Inc." and "Han Bit Corporation" are three names. Look at the English name in the articles and trademark, and choose. Documents for Dubai carry signature and seal of the representative director, with proof of authority. Remote signature: [power of attorney](/services/online-poa-drafting-attestation/south-korea/).
+Q: Can the representative director also be manager in Dubai?
+R: Yes. Consider that he may need to be reachable in the UAE for bank and authorities.
+Q: Is a Korean translation provided?
+R: The binding text is Arabic. Order a Korean reading translation if your board needs one.
+Q: Can shares be pledged to an investor?
+R: Possibly, with specific legal work and registration. Ask a lawyer.
+Q: What if our parent changes its name?
+R: Obtain the new register extract, have it attested and update memorandum, licence and bank.
+S: det courts
+
+=== trade-license
+D: Dubai licence renewal for Korean companies: annual investment report, Chuseok and Seollal timing, lease, manager change and closing the entity well.
+E: Same-day service is normal in Seoul. In Dubai some things are done in an hour, and others need the landlord, who is at lunch.
+A: Korean-owned companies renew the licence with a valid lease, active manager, settled fines and current approvals. We prepare it about eight weeks ahead, because corrections depend on third parties. Copies are then sent for the bank in Korea and the tax adviser.
+K: Do not wait for the last week, although it might work | The designated bank in Korea wants yearly information too | Seollal and Chuseok move every year | A manager who has left must be replaced
+B: Korean side=Overseas investment follow-up reports, accounts || UAE side=Licence, lease, permits, tax return || Lead time=About eight weeks
+## Two folders per year
+**Dubai folder:** licence, Ejari, establishment card, insurance, permits, tax return within nine months of year end.
+**Korea folder:** annual report on the foreign company to the designated bank, financial statements, information for the National Tax Service.
+The licence belongs in both. We send it with a note on what changed since last year, so that nobody has to compare line by line.
+## Speed and what limits it
+If everything is ready, a renewal can move fast. The slow parts are predictable: a landlord who must sign, a bank transfer over a weekend, an approval by another department, a manager whose residence has expired. We begin with these four.
+## Stopping correctly
+Korean groups sometimes leave after a project is finished. Cancel staff, tax, lease and licence in order and keep the closing certificate, because the overseas investment has to be closed at the bank in Korea as well. If the project turns into another business, look at an [activity change](/services/det-services/south-korea/).
+Q: Can we get everything through KakaoTalk?
+R: For messages perhaps, for official documents we use email or a protected folder.
+Q: Does the renewal need the company seal from Korea?
+R: Usually not for a simple renewal. A change of shareholder or manager may need attested papers.
+Q: Is an extension possible if payment is late?
+R: Do not count on it. Fees and penalties follow the system's date.
+Q: Are electronic licences sufficient for a tender?
+R: Yes in most cases, since they can be verified by code. Read the tender conditions.
+S: det tax
+
+=== det-services
+D: DET activities for Korean business in Dubai: K-beauty stores, clinics, restaurants, e-sports, construction and online sales, with extra approvals.
+E: A Korean lifestyle store sells serum, ramyeon, albums and a five-minute skin scan. That is one brand and four regulations.
+A: We break a Korean business model into Dubai activities, check approvals for beauty, food, medical or entertainment content, reserve the name and file the licence. Combining is often possible, but not everything fits in the same unit.
+K: Skin care, treatment and medicine are three levels | Fan events need permits | Live commerce is commerce | Korean company size does not replace local classification
+B: Authority=DET || Typical ideas=Beauty, food, content, gaming, engineering || First question=What does the customer pay for?
+## The lifestyle store, taken apart
+**Serum and masks:** retail of cosmetics, with every product registered.
+**Skin scan:** advice with a device, harmless until someone diagnoses.
+**Facial treatment:** beauty centre with approved rooms and staff.
+**Injection or strong laser:** medical clinic only.
+**Ramyeon and snacks:** food trade and labels; hot water and seating make it a cafe.
+**Albums and light sticks:** retail, with licensed goods only.
+## Content, concerts, gaming
+A fan meeting in a hotel needs an event permit, artist approvals, security and ticket rules. E-sports cafes need premises approval, age rules and licensed games. Broadcasting paid advertising needs media permission. Filming in public places as well.
+## Engineering and construction
+A Korean contractor with stadiums and towers in its portfolio still applies for classification here. Engineers, equipment and completed projects are assessed. See [special approvals](/services/official-government-approvals-clearances/south-korea/).
+Q: Can we use Hangul on our sign?
+R: As a design element often yes, next to Arabic and the registered name. The sign needs approval.
+Q: Is dropshipping from Korea allowed under a trade licence?
+R: The activity can cover online sale. Import, product registration and consumer rules still apply.
+Q: Can an academy teach Korean here?
+R: Language training is an education activity and needs approval of the programme and premises.
+Q: Can one licence cover B2B and a shop?
+R: Often, if activities and location fit. Wholesale stock needs suitable storage.
+S: det dm dha
+
+=== visa-processing
+D: UAE residence for Koreans: degree confirmation, project teams, military service travel permit, romanised names, spouse files and exit steps in Korea.
+E: The team should be in Dubai on Monday, says the project manager. The university certificate is still in a drawer in Daejeon.
+A: Korean employees and founders can obtain UAE residence by employment, company ownership or other categories. Degrees are notarised, confirmed by the Korean foreign ministry and attested by the UAE Embassy in Seoul. We plan permit, entry, medical and ID. Authorities decide.
+K: Visitors may meet, not install | Men subject to military service need a travel permit | Passport spelling decides, including the space in the given name | National Pension questions belong in the plan
+B: Degree=Notary, Korean foreign ministry, UAE Embassy || Work=MOHRE permit || Visit=Korean passports normally receive entry permission, check duration
+## Project teams
+Construction and IT projects often start before contracts are signed. Send managers first for meetings, but do not let engineers open laptops on a client's site as "observers". Prepare three lists: long-term staff with residence, short-term specialists with the matching permit, visitors. The client's security desk will ask for the category.
+## Duties in Korea
+Men who have not completed or been exempted from military service need permission for longer stays abroad from a certain age. Employees sent by a Korean firm should ask about the National Pension and health insurance: suspension, continued payment or local cover. Tax residence is decided by the family's home and time, not by the visa.
+## Names
+GIL DONG, GILDONG and GIL-DONG are treated differently by systems. We take what the passport shows and tell university, employer and airline. After arrival the [Emirates ID](/services/emirates-id-medical-fitness/south-korea/) continues with the same line.
+Q: Is a junior college degree accepted?
+R: It can support a technical role. The title in the application has to match the level.
+Q: Can my company in Korea remain my employer?
+R: Work done here needs a permitted basis here. A remote-work residence or a posting may be possible, depending on facts.
+Q: Is a working holiday available?
+R: Do not plan on one. Use a job offer or another residence category.
+Q: How long before departure should we start?
+R: Six to ten weeks for a normal file, more if the degree or name needs correction.
+S: mohre gdrfa mofaseoul
+
+=== emirates-id-medical-fitness
+D: Emirates ID steps for Koreans in Dubai: health screening differences, surname fields, Pass app versus UAE Pass and Korean licence exchange explained.
+E: At home a health check includes an endoscopy and a printed book of results. Here it is a needle, an X-ray and one word: fit.
+A: Korean residents take the UAE medical at an approved centre, then biometrics for the Emirates ID. Korean health certificates are not accepted instead. We check the romanised name, arrange appointments and explain messages from the authority.
+K: Surname and given name go into the right boxes | Bring originals, phone photos are not enough | A Korean licence can normally be exchanged | UAE Pass opens most online services
+B: Medical=Blood and chest X-ray || Identity=Fingerprints, photo || After that=Bank, lease, driving licence, family
+## KIM, LEE, PARK
+A clinic may have five patients called KIM on one morning. Check date of birth and passport number on each label and receipt. If a form prints "Mr Minsu", they have put the given name first; tell the clerk while the page is open. Women keep their surname after marriage, so husband and wife differ. Officers know this, but a marriage paper in the file answers the question early.
+## Test results
+Previous tuberculosis or a scar on the lung should be mentioned. Carry a report in English. If the centre asks for a second examination, it is not a refusal. Plan spare days before you book a business trip.
+## Driving and daily apps
+Exchange of the driving licence usually requires an eye test and a translation. Traffic is fast and lanes are many; use the first week for quiet roads. Korean banking certificates and authentication apps may stop when you cancel your Korean number, so keep it on a cheap plan.
+Next comes the [family file](/services/family-visit-visa-documentation/south-korea/).
+Q: Is a mobile Emirates ID available?
+R: Yes, through the official app after issue. Keep the physical card as well.
+Q: Can I choose a female nurse?
+R: Tell the reception. Many centres have separate areas.
+Q: Does cosmetic surgery matter for the photo?
+R: Only if your passport photo no longer resembles you. Then renew the passport first.
+Q: Will Korean insurance pay for the test?
+R: No, the visa medical is an administrative cost, usually paid by the employer for staff.
+S: icp dha rta
+
+=== family-visit-visa-documentation
+D: Bring your Korean family to Dubai: family relation and marriage certificates, detailed versions, translation, schools, sons' service and grandparents.
+E: Korea prints family life in five different certificates. For Dubai you normally need two, but in the right version.
+A: Korean residents sponsor spouse and children with the marriage relation certificate and basic or family relation certificate, translated, notarised, confirmed by the Korean foreign ministry and attested by the UAE Embassy in Seoul. We check the version, names and the children's situation.
+K: Choose the detailed version if history matters | Translation needs notarisation | Parents' names must match passports | A child's school year changes from March to August
+B: For spouse=Marriage relation certificate || For children=Family relation and basic certificate || Sponsor=Salary and housing proof
+## General, detailed, specific
+The general version shows the current state. The detailed one shows previous marriages, adoptions or corrections. If a passport or birth record contains an older name, the short version may raise the question it was meant to avoid. If everything is simple, do not disclose more than required. Tell us the situation confidentially and we recommend a version.
+## The school year
+Korean children finish in February; international schools in Dubai start in late August. Arriving in March means joining the last months of a class, arriving in August a new start. Both are possible. There are also schools with other calendars. Assessments in English and maths are common. A Korean Saturday school or online lessons keep a return possible.
+## Sons and grandparents
+Sons with dual nationality or long stays abroad should know their dates for military service. Grandparents can visit; prepare [insurance](/services/corporate-medical-insurance-processing/south-korea/) and a list of medicines in English.
+Q: Is the resident registration extract sufficient?
+R: It shows who lives together. For relationship use the certificates named above.
+Q: Our baby was born in the United States. What do we submit?
+R: The American birth certificate with its own chain, unless the authority accepts the Korean family record.
+Q: Can my husband be sponsored by me?
+R: Yes, wives can sponsor in many cases. Salary, role and documents decide.
+Q: How long are certificates valid?
+R: Offices prefer recent issues, often within three months. Order them shortly before the notarisation.
+S: gdrfa mofaseoul ugov
+
+=== document-clearing
+D: Attest Korean documents for Dubai: translation, notary office, foreign ministry consular confirmation, UAE Embassy in Seoul, and no online apostille.
+E: Korea can issue an apostille online in minutes. For the UAE this quick button is the wrong one.
+A: Korean documents for Dubai are translated and notarised where necessary, confirmed by the Korean Ministry of Foreign Affairs through consular confirmation and attested by the UAE Embassy in Seoul. The UAE foreign ministry finishes the chain. We confirm the embassy's current requirements for your paper.
+K: Choose consular confirmation, not apostille | Government papers and private papers begin differently | The translation is notarised with a translator's declaration | Destination: United Arab Emirates
+B: Government paper=Foreign ministry after translation as required || Private paper=Notary office first || Both=UAE Embassy in Seoul, then UAE Ministry of Foreign Affairs
+## Sort by issuer
+**Government:** family certificates, court register extract of the company, criminal record reply, certificates of public schools.
+**Private:** diplomas of private universities, employment certificates, board minutes, hospital letters.
+Universities issue certificates online with a verification code. Print quality and code must be accepted by notary and ministry. Some offices want to see the electronic original, so do not send only a scanned print.
+## Criminal record
+The Korean police reply has restrictions on submission to third parties. Request the version for a stay abroad and name the country. An employer that asks for "any police certificate" should state which form it accepts.
+## Company papers for CEPA trade
+A certificate of origin for reduced duty has its own format and issuer. It is not a legalised document in this sense. Send trade papers to the customs broker, and personal papers through this route. If a private paper must be signed first, see [notary services](/services/notary-public-legal-attestations/south-korea/).
+Q: I already have an apostille. Is it wasted?
+R: For the UAE probably. It may be useful in another country. Order a new original for consular confirmation.
+Q: Can a relative do it in Seoul?
+R: Yes, usually with a mandate and copy of ID. Agencies offer the service too.
+Q: English or Arabic translation?
+R: English is common in Korea. Arabic can be made in Dubai by a licensed translator.
+Q: Do degrees in both Korean and English need translation?
+R: An official English certificate may be enough. Ask the notary and the receiver.
+S: mofakorea mofaseoul mofa
+
+=== notary-public-legal-attestations
+D: Dubai notary for Koreans: seal certificates, consular signature confirmation, lease deposits and property in Korea, settlement and supplier papers.
+E: The registered seal lives in a drawer in Bundang. The buyer of your flat needs it on Friday. You live in Dubai.
+A: Koreans abroad can have signatures confirmed by the Korean consulate for use in Korea, for example on powers of attorney for property. Documents for Dubai are signed before a UAE notary in Arabic or bilingual form. We separate the two and prepare the UAE papers.
+K: Consular signature confirmation helps where a seal certificate is missing | Korean registry offices are strict on wording | UAE documents need the Arabic text | Do not post your seal and card to anyone
+B: Korean property, bank, court=Consulate or instructions from the Korean lawyer || Dubai matters=UAE notary || Preparation=Draft text in advance
+## Property and jeonse in Korea
+For sale or a jeonse deposit the registry agent sends a form with address, unit and act. Sign it before the consular officer, exactly in the prescribed version. A family member who "just uses the seal" at home creates risk for himself and the buyer. If you sell while living abroad, ask about tax papers for non-residents early.
+## Papers in Dubai
+Supplier agreement ended? Employee paid off? Partner leaving? A notarised settlement shows amounts and final claims. Korean companies like to attach many annexes; the notary wants a complete main text. We put the essentials there and the technical list behind it.
+## Appointment
+Bring passport, Emirates ID, proof for the company and patience for ten minutes of reading. If you read neither Arabic nor English well, bring an interpreter who has no interest in the matter. For actions by others use a [power of attorney](/services/online-poa-drafting-attestation/south-korea/).
+Q: Can the UAE notary confirm my seal?
+R: He confirms your signature and identity. A Korean seal has no register here.
+Q: Do I need to visit the consulate in person?
+R: For signature confirmation normally yes. Check opening times and online booking.
+Q: Is a video notary in Korea possible for me abroad?
+R: Korean rules have electronic notarisation with conditions. Ask the notary office.
+Q: What about a Korean court affidavit?
+R: Ask the court or lawyer for the form accepted from abroad before making an appointment.
+S: courts koreauae
+
+=== online-poa-drafting-attestation
+D: Korean power of attorney for Dubai: wiim-jang limits, project offices, company formation, apartments, online notary and attestation through Seoul.
+E: A one-line wiim-jang with a seal picks up certificates in Korea. In Dubai one line will not even pick up a parking card.
+A: For Dubai the power names principal, attorney, authority and each act in Arabic, usually with English. Sign online with a UAE notary or on paper in Korea with notarisation, consular confirmation and UAE Embassy attestation. We draft the text and coordinate the order.
+K: Seal plus certificate does not replace notarisation | Project offices need authority for daily matters | Payments must be limited | Update powers when a project manager rotates
+B: Quick route=Online UAE notary, if identification succeeds || Paper route=Notary office, foreign ministry, UAE Embassy, UAE foreign ministry || Company=Minutes authorising the signatory
+## A project manager's authority
+Headquarters should decide which daily acts are allowed: labour papers, leases for staff housing, utility contracts, customs, site permits, meetings with the municipality. Exclude or limit loans, guarantees, claims settlement, bank signature. If he returns to Seoul, revoke on the same day the successor receives his power. Old powers in a site container are a real risk.
+## Apartment buyers
+Investors who bought from a seminar in Gangnam receive messages about handover, service charge and resale. An independent attorney checks defects and signs. Never give "all rights including sale" to the person who calls you every week with an offer.
+## Preparing the text
+Send passport copies of both, contract, title or reservation, purpose and period. We return a draft with open points. Read the English slowly. Names of buildings in Dubai are similar: "Tower B" and "Building B" may be different towers. Company cases should be read together with the [memorandum](/services/moa-drafting-amendments/south-korea/).
+Q: How long does the paper route take?
+R: Several weeks are realistic, including courier. The online route may take days.
+Q: Can I give it to two people?
+R: Yes. State whether each may act alone.
+Q: Does it expire if I change my passport?
+R: Not automatically, but offices may ask for proof connecting both passports.
+Q: Can my Korean lawyer draft it?
+R: He can. We compare it with Dubai's requirements before notarisation.
+S: courts dld mofaseoul
+
+=== legal-typing-form-drafting
+D: UAE forms and letters for Koreans in Dubai: pyeong and square metres, won amounts, titles, age and dates, bilingual drafts and final checks.
+E: Your flat has 25 pyeong, your rent is in dirhams, and the form wants square metres. Somebody has to do the maths.
+A: We type UAE forms and draft NOCs, notices, undertakings and simple agreements in Arabic and English for Korean residents and companies. Units, sums and names are converted and checked. Legal advice and sworn translation come from licensed professionals.
+K: International age is used, not Korean age | Eok and man are written out in figures | Job titles are translated by function | Short sentences reduce mistakes
+B: Units=1 pyeong is about 3.3 square metres || Money=KRW and AED with code, in figures and words || Review=Draft in English before Arabic is final
+## Titles
+"Gwajang", "chajang", "team jang", "CPO": these say something about rank in Korea and little about work. A UAE permit needs a function such as sales manager, civil engineer or accountant. Choose one that fits degree and salary, and use it in letter, contract and insurance.
+## Numbers
+1억 5천만 원 is KRW 150,000,000. In a loan agreement both the won amount and the dirham amount may appear, with a date for the rate. 2027.03.05 is 5 March 2027. Phone numbers begin with +82 and lose the zero.
+## Tone in dispute
+Korean emails to a landlord sometimes end with "please understand our situation". The landlord understands, and does nothing. Better: "The air conditioning has failed since 3 June. Under clause 7 please repair it within three days." Firm and polite is a good combination here. For submission at a counter see [Amer and Tasheel](/services/amer-tasheel-tadbeer-services/south-korea/).
+Q: Can I send a Korean contract for summary?
+R: Send an English version. For full or official translation use a licensed translator.
+Q: Do you prepare resumes or cover letters?
+R: No, we concentrate on official papers and simple agreements.
+Q: Is an electronic signature platform from Korea valid?
+R: Between companies it can be. Authorities use their own systems.
+Q: How many corrections are included?
+R: Corrections of our errors always. New facts after approval may need a new draft, which we tell you beforehand.
+S: ugov dld
+
+=== pro-services
+D: PRO services in Dubai for Korean contractors, brands and start-ups: fast communication, realistic dates, site staff lists and transparent government fees.
+E: Ppalli-ppalli is a strength. With authorities it works only when all papers are ready before anyone begins to run.
+A: Our PRO team handles licence, labour, residence, municipality and attestation work for Korean companies in Dubai. We answer quickly, give honest dates and show receipts. Your representative approves actions and official fees.
+K: Quick answers, honest dates | One shared list instead of forty chat messages | Site workers and office staff are managed differently | No unofficial "fast" payments
+B: Clients=Contractors, beauty brands, IT firms || Tools=Shared table, email, chat for urgent matters || Hours=Seoul's afternoon is Dubai's morning
+## Speed that can be planned
+We mark every step in three colours. Green depends on us: drafting, uploading, booking. Yellow depends on you: signature, payment, photo. Red depends on others: authority, landlord, embassy. When headquarters asks why something takes a week, the colour gives the answer. Pushing harder on a red step does not make it green.
+## Construction sites
+Site lists change daily. We need entry and exit dates, trade, passport, insurance and accommodation. Workers may start only with valid permission and safety training. A subcontractor's staff remain his duty, but the main contractor feels the consequence of an inspection. Ask subcontractors for proof each month.
+## Clean money
+Korean rules on foreign bribery apply to your employees abroad. If someone offers to solve a problem for cash without receipt, say no and tell us. Official express services exist; they have a price list. For staff files see [visas](/services/visa-processing/south-korea/).
+Q: Can you answer after 6 p.m. in Dubai?
+R: For real emergencies we agree on a contact. Authorities are closed then in any case.
+Q: Do you have Korean-speaking staff?
+R: Please assume English and Arabic. A bilingual colleague on your side helps.
+Q: Can we pay fees from Korea?
+R: Service fees yes. Government vouchers often need local or card payment within a short time.
+Q: Can one PRO serve the whole consortium?
+R: Possible, with separate mandates and invoices for each company.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Dubai service centres for Koreans: Amer, Tasheel and Tadbeer in plain words, number tickets, helpers at home, part-time staff and visit extensions.
+E: Number ticket, coffee, screen, counter. If you know a Korean community centre, you already know half of an Amer centre.
+A: Amer deals with residence and visits, Tasheel with employees of companies, Tadbeer with staff in private homes. We identify the right service, prepare your documents and submit applications where representation is possible.
+K: Say what you need, not what you think it is called | A part-timer needs a permit too | Home help is legal through licensed companies | Visit days are counted by the system, not by memory
+B: Amer=Visa, residence, family || Tasheel=Work permits, contracts || Tadbeer=Nanny, housekeeper, cook
+## Typical requests
+**"My mother's 90 days."** The number of days allowed depends on nationality and entry record. Check it online on the day after arrival and write the last date on the fridge.
+**"A student for our café at weekends."** Part-time or student permit, contract, insurance. Trial work without it is not allowed.
+**"A housekeeper who cooks Korean food."** If she has another job or a spouse's visa, private cash payment is still irregular. Use an authorised contract or a company.
+**"My visa was cancelled yesterday."** Look up the grace period, then decide on new job, own company or departure.
+## Prepare a phone folder
+Passport, visa, Emirates ID, photo on white, lease, marriage paper, insurance. JPEG and PDF, each with a clear file name in Latin letters. Hangul names may fail at upload. Forms that need wording can be [typed first](/services/legal-typing-form-drafting/south-korea/).
+Q: Is there a delivery service for documents?
+R: Some centres offer courier. Many results are digital.
+Q: Can I go to any branch?
+R: Usually yes for general services. Special cases are sent to particular offices.
+Q: Do I need Arabic?
+R: No. The form is Arabic and English, and staff speak English.
+Q: Can my company's driver submit papers?
+R: If properly authorised, for certain services. Personal biometrics need you.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Dubai health insurance for Koreans: NHIS suspension, silson claims, employer plans, dentists, skin clinics, childbirth and quick doctor visits.
+E: In Seoul you see an ENT doctor at lunch for the price of the lunch. In Dubai the insurance plan decides whether that habit survives.
+A: Dubai requires recognised health cover: employers insure staff, sponsors insure family. Korean national insurance and private silson policies do not normally satisfy it. We compare plans by network, share and limits and prepare proof for residence.
+K: Ask NHIS about suspension during a long stay abroad | Silson policies may exclude treatment overseas | Skin treatment is often cosmetic, so not covered | Construction workers need suitable cover from day one
+B: Employee=Employer pays || Spouse and children=Sponsor pays, unless the company offers it || Home leave=Check cover in Korea
+## Visiting a specialist
+Some plans allow direct access, others require a general practitioner first. If you are used to choosing a specialist yourself, this point matters more than a pretty app. Also look at the share per visit: twenty small visits a year with twenty percent each change the calculation.
+## Return trips to Korea
+National health insurance may be suspended and reactivated under rules on residence and length of stay. Those who fly home for dental work or a full check-up should ask what they will pay. Collect UAE bills with diagnosis if a Korean policy might reimburse a part.
+## Company plans
+Compare age groups, maternity, site accidents and emergency transport. Work accidents involve other duties of the employer as well. Give every newcomer a one-page explanation in Korean, made by your HR. The start date must fit the [visa process](/services/visa-processing/south-korea/).
+Q: Is laser skin care covered?
+R: For medical diagnoses perhaps. For appearance normally not.
+Q: Can I bring medicines for three months?
+R: Personal amounts with prescription may be possible, but some substances are controlled. Check the official list.
+Q: Is oriental medicine covered?
+R: Only in some plans and with licensed practitioners. Ask for the written benefit.
+Q: How do I add a newborn?
+R: Inform the insurer in the first days and submit the birth papers. Do not wait for the passport.
+S: dha
+
+=== dubai-municipality-approvals
+D: K-beauty and Korean food approvals in Dubai: Montaji registration, functional cosmetics, soju flavours, pork in ramyeon, labels and CEPA origin.
+E: Ten steps of skin care mean ten products, and every single one wants its own file.
+A: Korean cosmetics, sheet masks, foods and supplements must be registered or assessed in Dubai before sale. We review ingredient lists and claims, collect free sale and manufacturer papers, compare labels and submit files through a licensed company. CEPA lowers duty but does not replace approval.
+K: Functional cosmetics may be classified differently | Snail, collagen and placenta need source details | Ramyeon soup often contains pork or beef without halal proof | Certificate of origin is a separate paper
+B: Cosmetics=Montaji, per product and size as required || Food=Label, ingredients, health papers || Tariff=CEPA preference with origin proof
+## Beauty: order the range by difficulty
+**Easy:** cleansing foam, moisturiser, simple masks.
+**More questions:** sun protection, whitening, wrinkle care, hair-loss shampoo.
+**Difficult:** products with medicine-like ingredients, exosomes, injectable-looking ampoules, placenta.
+Start with six easy products, earn money and send the others later. Ask the factory in Korea for a full formula, GMP or ISO certificate, analysis and stability data. An OEM may refuse to share the formula with you; clear this in the contract.
+## Food
+Soup powder, seaweed snacks with sesame oil, kimchi with fermented shrimp, drinks with soju flavour: check pork, alcohol, additives and names. A cocktail picture on a non-alcoholic drink can already be a problem. Halal certificates from Korea should come from a body recognised for the UAE.
+## Restaurant
+Table grills need strong extraction and fire approval. This decides about the location before the menu does. For combined concepts read [DET services](/services/det-services/south-korea/).
+Q: Is KFDA or MFDS approval enough?
+R: It is useful evidence. Registration in Dubai is still necessary.
+Q: Can influencers sell our unregistered samples?
+R: No. Free samples for promotion can also need approval.
+Q: Does a sheet mask need a period-after-opening symbol?
+R: It is for single use, so label instructions should say so. Expiry and batch are required.
+Q: Who keeps the registration?
+R: The applicant company here. Make sure your brand can move it if you change distributor.
+S: dm kotra moiat
+
+=== official-government-approvals-clearances
+D: Dubai approvals for Korean firms: contractor classification, smart city devices, medical tourism, clinics, e-sports and performers, planned in order.
+E: You built the tower everyone knows. For the small villa next door, the form still asks about your engineers.
+A: Construction, medical services, telecom devices, games, performances and drones need approval by Dubai or federal authorities. We define the category, prepare Korean references with attestation and organise approvals around licence and contract dates.
+K: Classification follows local proof | Devices with wireless functions go to TDRA | Aesthetic doctors need Dubai licences | Performers and fan events need permission by date
+B: Construction=Municipality and related bodies || Wireless devices=TDRA || Clinics=DHA || Entertainment=DET
+## Contractors and suppliers
+References from Korea should state project, value, share of work and completion. A consortium certificate has to show what your company did. Key engineers must be named and present. For building materials, test reports are compared with local codes, and fire-related parts go to civil defence.
+## Technology
+CCTV, access control, robots, body-worn sensors and 5G equipment touch several authorities at once. Make a table: function, radio, camera, health claim, data storage. Each filled cell leads to an authority. Data location and Arabic user information should be settled before the demo to a public client.
+## Aesthetic medicine
+Korean clinics have a strong name here. A visiting surgeon still cannot consult or treat in a hotel suite. Facility, doctor, device and advertising each need approval. Referral commissions for medical tourism deserve legal advice.
+## Shows
+For K-pop events the organiser, venue, artists, visas, music rights and minors in the audience are checked. Food and beauty stalls need the [municipality](/services/dubai-municipality-approvals/south-korea/).
+Q: Can we begin with a pilot without approval?
+R: Only if the authority confirms it in writing. "Pilot" is not an exemption.
+Q: Are KC certificates valid?
+R: They support the file, but do not replace UAE conformity requirements.
+Q: Is a Korean nurse licence recognised?
+R: Experience, verification and an exam or assessment may be needed, depending on the title.
+Q: Who applies for artist permits?
+R: Normally the licensed organiser, in good time before tickets are sold.
+S: tdra dha dm det
+
+=== virtual-office-ejari-registration
+D: Desk, project office or showroom in Dubai for Korean companies: Ejari, visa numbers, staff housing, landlord checks and contract terms to negotiate.
+E: A shared office in Gangnam gives you beer, plants and a mailbox. A Dubai licence is interested only in the contract.
+A: Korean start-ups can often use a registered flexi desk, contractors a project office, beauty brands a store or showroom. The lease must fit activity and staff numbers. We check offer, Ejari and link with the licence before the deposit is paid.
+K: A tour of the lounge is not due diligence | Site containers are not a licensed office | Staff housing has separate rules | Ask for the cancellation clause in one sentence
+B: Start-up=Flexi desk || Contractor=Office plus site facilities and approved housing || Brand=Showroom or shop
+## Negotiate these points
+- One month's notice instead of three, if possible
+- Fixed price for the second year
+- Right to upgrade without new deposit
+- Meeting rooms included, with number of hours
+- Name on the door or directory
+- Date by which Ejari is issued
+A discount for paying two years at once sounds attractive. If the project ends in month nine, it is not.
+## Contractors
+Your head office in Dubai, the site office and workers' accommodation are three locations with different rules. Accommodation must be approved and inspected. Do not rent a villa for thirty people because it is available immediately.
+## Showrooms
+Beauty brands like central streets. Check parking, sign, storage, water connection for treatments and whether the landlord allows events. The use on the lease must match the activity. The dates should run with the [licence renewal](/services/trade-license/south-korea/).
+Q: Can we use our distributor's address?
+R: Not without a proper registered contract and permission. Your independence from him also matters.
+Q: Is there a deposit like jeonse?
+R: No. Deposits are much smaller and rent is paid for the use.
+Q: How many visas does a desk bring?
+R: A small number, set by the authority. Ask for confirmation in writing before hiring.
+Q: Can we register the lease from Korea?
+R: Yes, with signed contract and ID papers, usually through the centre or an authorised person.
+S: dld det

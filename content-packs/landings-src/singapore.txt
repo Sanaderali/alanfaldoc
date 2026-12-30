@@ -1,0 +1,399 @@
+=== company-formation
+D: Dubai company for Singapore founders: ACRA papers, SAL legalisation, GCC trade agreement, substance for two hubs and choosing mainland or free zone.
+E: You already run a company in one efficient hub. The question is not how to open a second one, but what it should do.
+A: Singaporeans and Singapore companies can own most Dubai companies in full. ACRA documents are notarised, legalised by the Singapore Academy of Law and attested by the UAE Embassy. Decide first which contracts, people and margins belong to Dubai, so that both companies have a clear purpose.
+K: Give each entity a job | ACRA records need legalisation, not a printout | There is a tax treaty between Singapore and the UAE | No company secretary requirement like in Singapore
+B: Parent papers=Business profile, constitution, resolution || Trade framework=GCC-Singapore free trade agreement || Time difference=Dubai is 4 hours behind
+## What should Dubai do?
+**Sales office for the Gulf and Africa.** The company signs regional clients and employs the team here. Mainland is often suitable.
+**Goods hub.** Containers cross Jebel Ali while Singapore keeps purchasing. A free zone near port or airport may fit.
+**Regional treasury or holding.** Possible, but both tax offices will ask who decides.
+**A second passport for the brand.** A licence that nobody uses costs money every year and convinces no bank.
+## Intercompany basics
+Write a service agreement between the two companies before the first invoice. Who owns the software, who bears the risk, how is the price set? Transfer pricing rules exist in both countries. The treaty helps with double taxation only where residence and facts are clear.
+## Differences you will notice
+There is no Bizfile where every citizen looks up directors. There is no mandatory company secretary, but there is a manager with wide responsibility. Your lease is a legal condition for the licence. And a bank account may take longer than the incorporation. Prepare source of funds, group chart and real contracts early.
+Q: Can I incorporate online in a day?
+R: Some packages are quick. Regulated activities, corporate shareholders and banking are not.
+Q: Does the Dubai company need an annual general meeting?
+R: Company law has duties for approving accounts and similar matters. They depend on company type; we list those for yours.
+Q: Can we invoice in Singapore dollars?
+R: Yes, by agreement. UAE tax records are kept in dirhams or converted by accepted rules.
+Q: Is a branch or a subsidiary better?
+R: A branch shows the parent's strength and carries its liability. A subsidiary limits risk. The bank's view also counts.
+S: det iras mofasingapore
+
+=== moa-drafting-amendments
+D: Memorandum for Singapore-owned Dubai companies: constitution versus MOA, nominee arrangements, board control, ESOP plans and amendments by resolution.
+E: Nominee directors are a licensed service in Singapore. In Dubai the person named as manager really is the manager.
+A: We prepare the Dubai memorandum in Arabic and English for Singapore shareholders, taking the main points from your constitution and shareholders' agreement. Ownership and control must be real and disclosed. Later changes to shares or managers are registered as amendments.
+K: No nominee culture: beneficial owners are recorded | A board resolution alone does not change the register | Share options need a structure above the Dubai company | Read the manager clause twice
+B: Closest document=Constitution || Record of owners=UAE beneficial owner register || Text=Arabic prevails, English parallel
+## Nominees and control
+In Singapore a foreign founder may appoint a locally resident nominee director, with an undertaking in the drawer. If you name a friend as manager in Dubai, banks, landlords and authorities deal with that friend. He can sign, and he can be held responsible for unpaid wages or cheques. Choose somebody who knows the business, and set limits in the text.
+## Start-up terms
+Convertible notes, preference shares, pools for staff: investors from the region expect these at the holding level. A common design has the Singapore company on top and a simple Dubai subsidiary with one shareholder. The memorandum then stays short, and new rounds do not touch the Dubai licence. If the holding should be here instead, a suitable financial free zone and a lawyer are the right place to begin.
+## Amendments
+Forget the habit of lodging a change yourself within minutes. An amendment is drafted, signed by shareholders or attorneys and approved, and then licence, bank and visa records follow. Corporate shareholders provide a fresh resolution through the [legalisation route](/services/document-clearing/singapore/).
+Q: Can we sign with Singpass?
+R: Not in UAE systems. Identification takes place with UAE Pass, a notary or an attested document.
+Q: Must all shareholders be present?
+R: No. Remote signature or a power of attorney is possible, subject to the authority.
+Q: Can the memorandum refer to our group policy?
+R: It can, but outsiders are not bound by a policy they have not seen. Put essential limits in the memorandum.
+Q: Is there a minimum number of directors?
+R: An LLC has one or more managers. Other company types can require a board.
+S: det courts
+
+=== trade-license
+D: Dubai licence renewal for Singapore companies: compare with ACRA annual return, lease timing, UAE tax dates, dormant entities and branch updates.
+E: An ACRA annual return is information. A Dubai renewal is permission. That is why the second one can stop your business.
+A: Singapore owners renew the Dubai licence with a valid lease, correct manager and shareholder data and paid fines. It can be done remotely. We compare the Dubai file with current ACRA records and prepare the renewal about two months in advance.
+K: Late filing in Singapore costs a penalty; an expired licence here blocks operations | Update Dubai when the parent changes | Dormant does not mean exempt | Lunar New Year and Eid shift timelines
+B: ACRA equivalent=Annual return and business profile || UAE corporate tax return=Nine months after year end || Owner's task=Approve fees, confirm data
+## Compare the two records once a year
+Print the ACRA business profile and put the Dubai licence next to it. Same registered address? Same directors who signed the last resolution? Same name after rebranding? If the parent moved from Shenton Way to Paya Lebar, Dubai does not know. Banks here do periodic reviews and find it.
+## The dormant subsidiary
+Groups like to keep a small Dubai company "for later". Here it still needs a lease, a licence, tax filings and perhaps visa cancellation. Calculate two years of standing cost against the price of a new formation. Closing is respectable and often cheaper.
+## Practical timing
+Dubai's afternoon is Singapore's evening. Fee vouchers sent at 3 p.m. arrive at 7 p.m. on your side, and some expire the same day. Agree on a float or on a local approver for renewal week. Around Lunar New Year, plan signatures in advance; the same applies here for Eid.
+Activity changes can be added to the renewal, see [DET services](/services/det-services/singapore/).
+Q: Can our corporate secretary in Singapore do it?
+R: She can coordinate. The submission needs authorised access in Dubai.
+Q: Do we need audited accounts for the renewal?
+R: Not usually for a mainland licence. Some free zones, banks and tax rules ask for them.
+Q: Can GIRO be used?
+R: There is no such mandate for licence fees. Payment is by voucher, card or transfer.
+Q: What if the manager has left?
+R: Appoint a successor before or with the renewal. A company without a reachable manager runs into problems quickly.
+S: det tax acra
+
+=== det-services
+D: Licence activities in Dubai for Singapore businesses: fintech, F&B brands, tuition, commodities and tech, with SSIC codes compared and approvals.
+E: SSIC 46900 says "wholesale trade of a variety of goods". Dubai has an answer to this too, but asks more questions first.
+A: We translate SSIC codes and business models into DET activities, identify second approvals, check the trade name and file licence or amendment. For financial, food, health and education businesses the sector regulator comes in early.
+K: SSIC codes are statistical, DET activities are permissions | MAS licences are not passported | Hawker concepts need full kitchen approval | Commodity trade means bank scrutiny
+B: Issuer=DET for mainland Dubai || Often requested=F&B, IT, tuition, trading, consulting || Bring=SSIC list, website, contracts, product list
+## Four typical cases
+**A bubble tea or chicken rice brand.** Restaurant activity, brand registration, franchise agreement if a local partner operates, and approved suppliers. The menu needs a check for alcohol in sauces and for gelatine.
+**A tuition centre.** Private lessons in groups are education. The premises, teachers and programme are reviewed.
+**Payments and wallets.** A MAS licence shows competence, but the UAE central bank or a financial free zone regulator decides here. "Software" is not a disguise for payment services.
+**Oil, metals and agricultural commodities.** The activity can be simple. The bank will ask for counterparties, shipping papers and sanctions checks.
+## Naming
+Initials and names of public bodies are sensitive, as are "Asia", "International" and similar terms, which may carry conditions. Two- or three-letter abbreviations often fail. Send three complete options.
+## Adding lines later
+When business develops, add the activity before invoicing it. If a company offers cloud software and begins to install cameras for its customers, security rules apply. See [regulated approvals](/services/official-government-approvals-clearances/singapore/).
+Q: Is general trading the best choice?
+R: Only if you really trade in many categories. It can cost more and makes banks curious.
+Q: Can our Dubai company hire out staff to clients?
+R: Labour supply is a separate, regulated activity. Consulting on the client's site is something else.
+Q: Does an online shop need a physical unit?
+R: An address yes, a shop no. Storage needs a suitable solution.
+Q: Can we use the same UEN?
+R: No. The Dubai company receives its own licence and registration numbers.
+S: det khda dm
+
+=== visa-processing
+D: UAE residence for Singaporeans and PRs: legalised degrees, employment steps compared with EP rules, National Service exit permits and family timing.
+E: You know the Employment Pass from the employer's side. In Dubai you may be the foreigner in the file for the first time.
+A: Singapore citizens can live in Dubai with employment, company-owner or other residence. We handle the permit, residence, medical and Emirates ID steps. Degrees are notarised, legalised by the Singapore Academy of Law and attested by the UAE Embassy. The UAE authorities decide.
+K: No points system like COMPASS, but job title and degree must fit | Men liable for National Service need MINDEF permission to stay abroad | PR status in Singapore has re-entry rules | CPF does not continue automatically
+B: Degree=Notary public, SAL, UAE Embassy || Work permit=MOHRE || Singapore duties=Exit permit, tax clearance questions, CPF
+## Things to settle in Singapore
+Male citizens and permanent residents with National Service obligations need an exit permit for longer stays overseas, and families with sons should know the ages and deadlines. Operationally ready servicemen notify their absence. These are not UAE rules, but they can end an assignment.
+Permanent residents of Singapore need a valid re-entry permit to keep their status while they are abroad. Renewal depends on ties to Singapore. Foreign employees who leave a Singapore job go through tax clearance by the employer.
+## Singapore and Dubai compared
+In both places the employer applies and the job must match the qualification. In Dubai the permit is followed by a medical, an identity card and a fixed residence period, and changing employers has its own process. An employment contract in the official system prevails over a polished offer letter.
+## If you own the company
+Partner or investor residence depends on licence and lease, not on your salary slip. After entry permit or change of status, go on to [medical and ID](/services/emirates-id-medical-fitness/singapore/).
+Q: Can I commute between both cities?
+R: Yes. Watch the six-month rule for UAE residence and the tax effect of days in each country.
+Q: Will my polytechnic diploma do?
+R: For many roles yes, if the title and skill level fit. We check before the offer is filed.
+Q: Do employers contribute to a pension here?
+R: Foreign employees receive end-of-service benefits. CPF contributions abroad are voluntary and have rules.
+Q: Can my helper from Singapore come along?
+R: She needs a new contract and visa in the UAE, and permission rules of her home country apply.
+S: mohre gdrfa mofasingapore
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Singapore residents of Dubai: UAE Pass versus Singpass, Chinese and Malay name formats, medical test and driving licence rules.
+E: The Emirates ID does what the NRIC does. UAE Pass does what Singpass does. Getting both takes a needle and ten fingerprints.
+A: New residents from Singapore complete a medical screening in Dubai, biometrics and the Emirates ID application. Reports from a Singapore clinic do not count. We check name order, book appointments and follow the card.
+K: Name order must match the passport, not the NRIC habit | Medical at an approved centre only | A Singapore driving licence needs extra steps | Activate UAE Pass with a local number
+B: Digital identity=UAE Pass || Card number=15 digits starting with 784 || Driving=RTA lists Singapore separately, with a knowledge test reported
+## Four naming traditions, one field
+TAN WEI MING, RACHEL is a perfectly clear name in Singapore. In a UAE form somebody asks for "first name" and types RACHEL, or MING, or TAN. Malay names with "bin" or "binte" and Indian names with "s/o" cause similar questions. The passport line decides, and we use the same split for entry permit, card, bank and lease. Send us the passport page rather than your business card.
+## The medical
+Blood test and chest X-ray. Hepatitis B or a tuberculosis history can lead to more questions, depending on the job. If you are a permanent resident of Singapore with another nationality, the test is the same.
+## Driving
+Many licences are exchanged with an eye test only. For Singapore, reports describe a route with a knowledge test, and sources differ on details. We look up the current RTA rule before you book. You will also need to get used to driving on the right and to wide highways.
+With an active card you can sponsor [family members](/services/family-visit-visa-documentation/singapore/).
+Q: Can I store the card digitally?
+R: Yes, in the official app. Some offices still ask for the physical card.
+Q: Does the card work for paying the metro?
+R: No. Use a Nol card for public transport.
+Q: Is my fingerprint data reused for my next visa?
+R: Biometrics may be on file, so later steps can be shorter. The system decides.
+Q: What if I lose access to UAE Pass?
+R: Recover it through the official app or a kiosk. Do not give codes to anyone who offers help by phone.
+S: icp rta
+
+=== family-visit-visa-documentation
+D: Family sponsorship in Dubai for Singaporeans: ROM and Syariah marriage papers, birth certificates, sons and NS, helpers, schools and grandparents.
+E: Two children, one helper, one grandmother who cooks. A Singapore household needs four different files in Dubai.
+A: A resident of Dubai can sponsor spouse and children with Singapore marriage and birth certificates legalised by the Singapore Academy of Law and attested by the UAE Embassy. Helpers and grandparents follow separate routes. We plan the order and prepare each file.
+K: Digital certificates must be accepted by SAL and the embassy | Sons: check exit permit rules | A helper needs a UAE contract | Grandparents: visit or parent sponsorship
+B: Spouse and children=Income guide AED 4,000, or AED 3,000 with housing || Helper=Household employment through Tadbeer || Parents=Stricter income and insurance conditions
+## Certificates
+Marriages are recorded by the Registry of Marriages or, for Muslim couples, the Registry of Muslim Marriages. Newer certificates are digital. Before you print and notarise one, check the legalisation service's current format for digital papers. Children born overseas to Singaporeans have a foreign birth certificate plus a citizenship document; Dubai wants the first to prove parentage.
+## Sons and long stays
+Boys who live abroad for years remain subject to National Service rules. Exit permits and bonds may come into play from a certain age. Parents often hear of it at a passport renewal. Ask the Singapore authority early and keep the letters.
+## Helper
+You cannot transfer a Singapore work permit. The helper resigns or completes her contract, fulfils the requirements of her home country and enters the UAE for a new job. Some countries restrict or regulate such moves. Start with [Tadbeer](/services/amer-tasheel-tadbeer-services/singapore/).
+## School
+Dubai offers British, IB, American, Indian and other curricula. PSLE and O-Level years are poor moments to switch. Bring results and teacher reports.
+Q: Can grandmother stay all year?
+R: Parent sponsorship is possible under conditions. Otherwise plan visits, with days counted carefully.
+Q: Can a wife sponsor her husband?
+R: Yes, in many cases, depending on salary and job. We check the current conditions.
+Q: Do children need the medical test?
+R: Younger ones generally do not have blood tests. The application states what is needed.
+Q: Are our Singapore vaccination records fine?
+R: Yes, usually in English. Schools compare them with the local schedule.
+S: gdrfa mofasingapore ugov
+
+=== document-clearing
+D: Singapore documents for Dubai: notary, SAL legalisation, UAE Embassy in Singapore, MOFA. How government-issued and private papers differ, with tips.
+E: The Singapore Academy of Law issues apostilles and legalisations at the same place. Ask for the second one.
+A: Government-issued Singapore papers and notarised private papers are legalised by the Singapore Academy of Law, then attested by the UAE Embassy in Singapore and confirmed by the UAE foreign ministry. The UAE is not an apostille country. We check which type of paper you have.
+K: Private documents go to a notary public first | SAL replaced the foreign ministry for this step in 2021 | The UAE mission is still required | Check the format of digital certificates
+B: Step 1=Notary public, for private papers || Step 2=Singapore Academy of Law || Step 3=UAE Embassy, Singapore || Step 4=UAE Ministry of Foreign Affairs
+## Government-issued or not?
+**Government-issued:** birth and marriage certificates, police clearance, ACRA records in the accepted form. They can usually go to the legalisation service directly.
+**Not government-issued:** degrees, employment letters, resolutions, copies. A lawyer who is a notary public issues a notarial certificate, which is authenticated by the Academy.
+Degrees from autonomous universities feel official, but follow their own verification path. Foreign degrees, from Australia or Britain for example, cannot be made Singaporean by a Singapore notary when the final office wants the country-of-issue route. Ask this question first; many professionals in Singapore studied overseas.
+## Working from Dubai
+Singapore missions in the UAE explain on their websites how Singapore papers are legalised for use here. They do not carry out the Singapore steps. If you are already in Dubai, a relative or law firm at home sends the document through notary, Academy and embassy, and we continue on arrival.
+## Trade papers
+Certificates of origin, preferential proof under the GCC agreement and invoices follow customs rules and electronic attestation. They should not wait in the same envelope as your degree.
+Papers that still need a signature: [notary services](/services/notary-public-legal-attestations/singapore/).
+Q: My notary attached an apostille automatically. What now?
+R: Ask the notary for a certificate intended for legalisation in the UAE. It is a different option in the system.
+Q: Is translation needed?
+R: English is accepted by many departments. Courts and some licensing steps need Arabic.
+Q: How long does it take?
+R: The Singapore side is efficient, but the embassy has its own working days. Plan at least one to two weeks, and more in festive periods.
+Q: Can one notarial certificate cover three degrees?
+R: Better not. Each receiver may keep one paper, and a mistake affects all three.
+S: sal mofasingapore mfasg
+
+=== notary-public-legal-attestations
+D: Notarisation in Dubai for Singapore clients: HDB and property papers, commissioner for oaths, mission services and undertakings under UAE practice.
+E: Commissioner for Oaths, notary public, Singapore mission: three stamps, three uses. A Dubai notary makes four.
+A: Documents for Dubai are signed before a UAE notary, in Arabic with English. Papers for Singapore, such as property, CPF or probate forms, are signed as the lawyer, HDB or bank there requires, often before a notary with further steps or at a Singapore mission. We check the instruction and arrange it.
+K: Ask the Singapore lawyer which officer may witness | HDB matters often need their own power form | UAE notary papers need legalisation for Singapore | Never sign a blank Arabic page
+B: Singapore papers=By instruction of lawyer, bank or agency || Dubai papers=Dubai Courts or private notary || Mission=Consulate or embassy of Singapore, by appointment
+## Selling a flat in Tampines while living here
+Your lawyer needs signatures at several moments: option, acceptance, completion. A power to a sibling in Singapore can cover all of them, but HDB and banks may prescribe the text. Request the draft from the lawyer, make the appointment at the mission or notary, and send the original by courier. Rushing this in the week of completion is stressful and avoidable.
+## Probate and estates
+If a parent leaves a bank account in Singapore and you live in Dubai, affidavits have to be sworn before the right person. If someone leaves assets in Dubai, a Singapore grant of probate is a starting point only; it is legalised, translated and presented to the court here.
+## Dubai documents
+Guarantees, settlement papers, management powers and undertakings follow UAE practice. The clerk may refuse a wording that a Singapore lawyer likes, for instance unlimited indemnities. Leave time to adjust the draft.
+For someone to act on your behalf, see [power of attorney](/services/online-poa-drafting-attestation/singapore/).
+Q: Can a Singapore notary sign me by video while I am in Dubai?
+R: The rules at the notary's side decide. Ask your lawyer whether physical presence is needed.
+Q: Do Dubai notaries accept a Singapore passport only?
+R: Yes for identification. Residents should bring the Emirates ID as well.
+Q: Is a company seal needed?
+R: Dubai companies use a stamp. A Singapore company may sign without a common seal, but the authority of the signatory must be proven.
+Q: What languages are possible?
+R: Arabic, usually with English. For Mandarin, Malay or Tamil speakers an interpreter may be required.
+S: courts mfasg
+
+=== online-poa-drafting-attestation
+D: Power of attorney for Dubai signed in Singapore: LPA is different, SAL legalisation, off-plan launches, company powers and safe payment clauses.
+E: Dubai projects are launched in Singapore hotels every few weeks. Handover happens in Dubai. In between lies a power of attorney.
+A: A Lasting Power of Attorney under Singapore law covers mental incapacity and does not work in Dubai transactions. You need a specific Arabic and English power, signed by video with a UAE notary or before a notary public in Singapore, legalised by the Singapore Academy of Law and attested by the UAE Embassy.
+K: LPA and Dubai POA serve different purposes | Copy the unit and project name from the sales contract | Payments only to your own account | Set an end date
+B: Video route=UAE notary, passport and identity check || Paper route=Notary public, SAL, UAE Embassy, MOFA || Attorney=Relative, lawyer or independent service
+## Before you appoint the sales agent
+The agent who sold the unit is helpful and always in Dubai. He also earns from the resale. If you appoint him, exclude sale and collection of money. For snagging, choose somebody who gains nothing from a quick signature. Write: "may refuse handover until defects are recorded".
+## For companies
+A Singapore parent authorises a person to form its subsidiary. Its directors' resolution states name, shareholding, capital and manager. The power refers to this resolution. If you use a service provider, limit the power to formation and exclude bank matters. The text of the [memorandum](/services/moa-drafting-amendments/singapore/) should be approved by you before the attorney signs.
+## Practical timing
+Singapore is four hours ahead. An online notary session at 2 p.m. in Dubai is 6 p.m. for you, which is convenient. Have the passport, a stable connection and the final draft ready. Persons who are only listening should leave the room, because the notary wants to be sure you act freely.
+Q: Can my attorney collect rent for me?
+R: Yes, if the power says so. Let the tenant pay directly to your account wherever possible.
+Q: Is a power from 2023 still valid?
+R: Perhaps legally, but offices may reject it as too old or ask for confirmation. A new one is quicker.
+Q: Do I need the attorney's signature?
+R: Mostly not at your signing, but his passport or ID details must be exact.
+Q: What does cancellation require?
+R: A formal revocation and notice to the attorney and to each office that has used it.
+S: courts dld sal
+
+=== legal-typing-form-drafting
+D: Arabic and English forms for Singaporeans in Dubai: race and name fields, block and unit numbers, NOC letters, tenancy notices and accuracy checks.
+E: #12-345 is clear to every postman in Singapore. A UAE form thinks it is a phone extension.
+A: We type application forms, NOCs, employment letters, notices and simple agreements in Arabic and English for Singapore residents and companies in Dubai. Names, addresses and sums are compared with originals. Legal advice stays with licensed lawyers.
+K: Addresses are rewritten in words | "Race" on Singapore papers is not asked here, religion sometimes is | Short, factual letters work best | Amounts in dirhams, also in words
+B: Forms=Residence, labour, tenancy, municipality || Letters=NOC, salary, undertaking, notice || Check=Names, sums and dates against your originals
+## Conversions
+- "Blk 234 Ang Mo Kio Ave 3 #12-345" becomes Flat 12-345, Block 234, Ang Mo Kio Avenue 3, Singapore.
+- "S$" is written SGD, since "$" alone suggests US dollars.
+- NRIC numbers are not passport numbers. Use the passport.
+- "Next-of-kin" becomes a named person with relationship.
+- Job titles such as "Associate Director, Growth" need a title that exists in the ministry's list.
+## Forms that ask about religion
+Some UAE forms contain a field for religion. It is used for certain legal matters. Answer truthfully and consistently; you may also ask us why a specific form contains it.
+## Agreements in plain words
+Singapore templates are long and well made for Singapore. For a six-month desk sublet or a loan between friends, two pages are enough: parties, amount, dates, consequences, signatures. A lawyer should review anything with intellectual property or large sums. For notarised versions see [notary services](/services/notary-public-legal-attestations/singapore/).
+Q: Can you prepare a tenancy agreement?
+R: Leases in Dubai use the official form. We fill it in and add terms both sides have agreed on.
+Q: Is my digital signature valid?
+R: Between companies often yes. Authorities use UAE Pass or their own procedure.
+Q: Do you store my data?
+R: Only as long as the task needs it. Tell us if you want it deleted when the task is finished.
+Q: How are errors after submission handled?
+R: Some can be corrected the same day. Others require a new application, which is why you see the text first.
+S: ugov dld
+
+=== pro-services
+D: PRO services for Singapore companies in Dubai: corporate secretary duties plus on-site work, dashboards, compliance checks and regional HR support.
+E: In Singapore, one firm does your secretarial work, payroll and EP applications from a browser. In Dubai somebody still walks to a counter now and then.
+A: Our PRO service covers the government side of a Singapore-owned Dubai company: licence, establishment card, permits, residence, attestations and municipal matters. You receive receipts and a clear status list. We act only within a written mandate.
+K: Part online, part in person | Status list shared weekly or monthly | Prevention of Corruption Act applies to Singaporeans abroad too | One responsible person per approval
+B: Similar roles=Corporate secretary and EP consultant || Platforms=DET, MOHRE, GDRFA, ICP || Time overlap=From late morning to evening in Singapore
+## What your regional HR manager can expect
+A table with one line per employee: permit, residence, card, insurance, passport, next step. Dates in ISO format if you like, so that your system can read it. Escalation if a deadline is under thirty days. In return we need documents within two working days and a person who can approve official fees.
+## Compliance
+Singapore law on corruption follows its citizens overseas. Official payments are made against vouchers; hospitality for officials is not part of the service. Group auditors can inspect the receipts. We also flag points outside our work, such as overdue tax registration.
+## Local surprises
+Employment ends with a gratuity and a formal cancellation. Wages run through the protection system, and late transfer blocks new permits. Companies with fifty or more employees have Emiratisation targets, with some smaller firms in certain sectors also affected. Speak to a labour lawyer when targets and restructuring meet.
+For individual staff see [visa processing](/services/visa-processing/singapore/).
+Q: Can you work in our ticket system?
+R: Often yes, if access is simple. Otherwise we send updates by email.
+Q: Do you take care of free zone companies?
+R: Yes, for tasks outside the zone and, where permitted, inside. Tell us which zone it is.
+Q: Do you guarantee turnaround?
+R: We commit to our own preparation time. The authority's time is only an estimate.
+Q: How do we end the service?
+R: With notice as agreed, a handover list and return of originals. Then remove our access to portals.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel and Tadbeer for Singaporeans: ICA, MOM and helper agencies compared, with steps for families, employers and visiting relatives here.
+E: ICA, MOM, maid agency. You know the system already; only the names have changed.
+A: Amer is the place for residence and visit matters, like ICA. Tasheel handles company labour services, like MOM's employer side. Tadbeer covers domestic workers. We tell you which one applies, prepare the papers and file where we may act for you.
+K: Amer = immigration | Tasheel = work permits | Tadbeer = household staff | Many steps can be done in an app with UAE Pass
+B: Instead of ICA=Amer or the GDRFA channels || Instead of MOM=MOHRE through Tasheel || Instead of an employment agency=Tadbeer
+## Hiring a helper: compare before you sign
+In Singapore you pay a levy, buy a bond and attend an orientation. Dubai has a different package: contract through an authorised centre, medical, residence, insurance and duties on rest, accommodation and leave. There are two models. Either you sponsor the helper yourself, or the centre employs her and you pay a monthly rate. The second costs more per month and saves administration and risk.
+## For small employers
+First hire? You need an establishment file, an electronic quota, an offer signed by the employee and then the permit. Part-time staff and freelancers need the appropriate permit type. Interns do too.
+## For guests
+Singapore passport holders usually receive a visit permission on arrival. Relatives with other passports, such as a mother-in-law with a Malaysian or Indonesian one, may have different rules. Check each passport, not the family.
+Bring the lease and the sponsor's ID. If a form is missing, [typing](/services/legal-typing-form-drafting/singapore/) can be arranged first.
+Q: Is there an SMS or app update?
+R: Yes, usually both. Use a UAE number.
+Q: Can the helper have her passport?
+R: Yes, it belongs to her. Keep a copy for your file.
+Q: Can I hire my neighbour's helper on Sundays?
+R: No, not privately. Use a licensed part-time service.
+Q: What is the first step after a rejection?
+R: Get the reason in writing and check whether it is a data error or a rule. Then decide on correction or a new application.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Medical cover in Dubai for Singapore families and firms: MediSave limits, Integrated Shield plans, direct billing, maternity and regional policies.
+E: MediShield Life, MediSave and an Integrated Shield plan are a careful system. None of it opens the door of a Dubai clinic.
+A: Dubai residents need a local health policy, paid by the employer for staff and by the sponsor for dependants. Singapore schemes do not satisfy this requirement. We compare local plans with your existing cover and prepare the certificates for the visa.
+K: MediSave cannot simply be used for care in Dubai | Do not cancel Shield plans in haste | Regional group policies need local recognition | Check cover in Singapore during home leave
+B: Employer duty=All employees || Sponsor duty=Spouse, children, helper || Question for your insurer=Status during years abroad
+## Keep, pause or cancel?
+Those who return to Singapore later may regret a cancelled Shield plan, since pre-existing conditions are assessed again. Ask your insurer how the plan works for citizens living abroad and what premiums continue. The answer differs for permanent residents.
+## Regional programmes
+Many groups in Singapore insure all of Asia with one contract. For Dubai the insurer needs a recognised local partner that issues the certificate. Ask for a specimen certificate before the first employee flies, not for a brochure. Check the outpatient limit and the hospital list at the same time.
+## Daily use
+You show the ID, pay a share and the clinic bills the insurer. TCM and acupuncture are covered only in some plans. Dental is usually a separate limit. For a planned birth, compare maternity limits and whether you want to deliver in Singapore, where local cover may not apply.
+For helpers, choose an accepted plan and keep the renewal date with the [residence file](/services/visa-processing/singapore/).
+Q: Can parents on a visit see a doctor?
+R: Yes, at their own cost or with travel insurance. Existing illnesses need explicit cover.
+Q: Is there a subsidised public option?
+R: Public hospitals exist, but foreigners normally pay or use insurance.
+Q: Does the plan cover evacuation to Singapore?
+R: Some international plans do. Local basic plans usually do not.
+Q: How are chronic medicines handled?
+R: Ask about annual limits and formularies. Bring a letter with generic names for the first prescription.
+S: dha
+
+=== dubai-municipality-approvals
+D: Singapore food and beauty brands in Dubai: halal MUIS certificates, sauces with alcohol, supplements, product registration and outlet inspections.
+E: Your products passed SFA and HSA. Dubai will be polite about it, and then ask for the formula.
+A: Food, cosmetics, supplements and consumer goods from Singapore need registration or assessment in Dubai before sale, and food outlets need approved layouts and trained staff. We review ingredients and labels, collect legalised certificates and follow the process.
+K: A MUIS halal certificate is valuable, check recognition for each product type | Mirin, rice wine and some soy sauces contain alcohol | Bird's nest and herbal soups need special review | A central kitchen needs its own approval
+B: Beauty=Montaji registration || Food=Registration, label, import certificates || Outlets=Drawing, inspection, person in charge
+## Ingredients to look at twice
+Hua diao wine in chicken marinades, mirin in glazes, alcohol in vanilla or soy sauce; pork-based stock powder; gelatine in jellies and pearls. For a brand that wants to grow in the Gulf, a separate recipe book is worth the effort. Write supplier names into it, since a changed soy sauce is a changed product.
+## Herbal and wellness products
+Ginseng, cordyceps, bird's nest, essential oils with claims to relieve pain: the category can move to medicine or supplement, and labels must be moderate. HSA listings and GMP certificates help. A traditional remedy with a long ingredient list can take longer than the entire restaurant.
+## Outlet operations
+In Singapore you know grades and hygiene courses. Here you need inspection, a trained person in charge, temperature logs, pest control and approved suppliers. Food courts in malls add their own manual. The licence side: [DET services](/services/det-services/singapore/).
+Q: Can we ship sauces by air as samples?
+R: Small samples for testing can be possible with correct papers. Sale starts only after approval.
+Q: Is a QR code enough for Arabic information?
+R: No. Required information belongs on the label itself.
+Q: How many products can we register at once?
+R: As many as you like, but begin with best sellers. Each one needs complete documents.
+Q: Does our Singapore lab report count?
+R: If the laboratory is accredited and the test fits the requirement, often yes. Some tests may be repeated.
+S: dm sfa moiat
+
+=== official-government-approvals-clearances
+D: Sector approvals for Singapore businesses in Dubai: fintech and virtual assets, enrichment centres, medical aesthetics, drones, security and logistics.
+E: Singapore's regulators have a strict reputation. It earns respect here, and no exemption.
+A: Fintech, health, education, security technology and transport need permission from UAE sector regulators in addition to the licence. We define the responsible body, prepare a file from your Singapore evidence and coordinate timing with licence and premises.
+K: MAS approval is evidence, not a passport | Enrichment classes count as education | Cameras and access control are regulated by SIRA | Ask about capital and local staff early
+B: Payments and banking=UAE central bank or financial free zones || Virtual assets=VARA in Dubai || Education=KHDA || Security=SIRA
+## Fintech without detours
+Write down the flow of money: who holds it, for how long, in which account, who can lose it. This single page tells whether you provide software, payment services, credit, investment or virtual assets. Each belongs to another regulator and capital class. Regulatory sandboxes exist, but admission needs an application as well.
+## Education and care
+Maths enrichment, coding, ballet, student care: Singapore has thousands of such centres. In Dubai the programme, tutors, safety of children and premises are checked. Franchise contracts should state who obtains approvals and who pays if they take longer.
+## Health and aesthetics
+Doctors registered with the Singapore Medical Council go through source verification and licensing. Laser and injection treatments need medical premises. Devices need registration.
+## Logistics and smart city products
+Dangerous goods, bonded storage, drones and sensors on public roads involve customs, civil defence, aviation or the transport authority. A pilot project with a government body still needs written permits.
+Product registration for food and cosmetics: [municipality page](/services/dubai-municipality-approvals/singapore/).
+Q: Can we market our app while the application is pending?
+R: For regulated finance, advertising can itself need approval. Wait for written confirmation.
+Q: Do regulators accept documents in English?
+R: Mostly yes. Constitution and resolutions may need legalisation and Arabic.
+Q: Must key persons live in Dubai?
+R: Often some of them. Clarify roles before hiring.
+Q: Can a local partner's licence be used?
+R: Only for his own activity and responsibility. Renting a licence is a risk for both.
+S: vara khda dha
+
+=== virtual-office-ejari-registration
+D: Office choices in Dubai for Singapore SMEs: registered desk, serviced suite or warehouse, Ejari steps, visa quota, stamp duty myths and exit terms.
+E: A corporate secretary's address is fine for a Singapore company. For a Dubai licence you need a lease with your own name in it.
+A: Singapore SMEs can begin with a registered flexi desk in Dubai, if the activity allows it. Trading with stock, food or retail needs real premises. We check whether the contract is accepted for licence, visa and bank, and register it in Ejari or with the zone.
+K: Space per head is a visa question here | Ask what happens to the address if you leave | Warehouses need approved use | No stamp duty as in Singapore, but registration fees
+B: Digital and advisory firms=Desk or suite || Importers with stock=Warehouse or logistics partner || Registration=Ejari or free zone lease
+## Two hubs, two offices
+If the Singapore office does the work and Dubai only signs contracts, a desk is an honest solution. If Dubai carries the regional margin, both tax administrations expect people, space and decisions here. Match the size of the office to the function, not to the visiting card.
+## Quick comparison of offers
+Ask each centre for five figures: price for year one, price for year two, deposit, cost of one additional visa slot, cost of leaving early. Then ask for one document: a sample of the registration. Providers who hesitate at the document make the decision easy.
+## If you hold goods
+A third-party logistics company can store, pick and deliver without a warehouse of your own. Check whose name stands on the customs papers, who is responsible for product registration and how you get the goods back in a dispute. A unit of your own brings visas and duties, such as fire safety.
+Keep lease and [licence renewal](/services/trade-license/singapore/) in the same month.
+Q: Can one desk serve two companies of our group?
+R: Usually each licence needs its own contract, even at the same address.
+Q: Is rent paid monthly like in Singapore?
+R: Serviced offices may offer it. Normal leases are paid in one to several instalments a year.
+Q: Do we get a mailbox?
+R: P.O. box or centre reception. Check how packages for customs are handled.
+Q: Can we install our sign?
+R: Signs need the landlord's consent and municipal approval in many cases.
+S: dld det customs

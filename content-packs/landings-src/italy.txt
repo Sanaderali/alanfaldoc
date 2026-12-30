@@ -1,0 +1,400 @@
+=== company-formation
+D: Company formation in Dubai for Italians: tax residence presumption, treaty, visura camerale, S.r.l. as shareholder and Italian brands entering the UAE.
+E: Registering with AIRE is one step. Convincing the Agenzia delle Entrate is another, and the second one asks for evidence.
+A: Italians can own Dubai companies, usually in full. The UAE is on the Italian list of 1999 that reverses the burden of proof on residence for citizens who move there. A move therefore needs substance and documents. An S.r.l. can be shareholder with legalised company papers.
+K: Moving to the UAE can leave you presumed resident in Italy until you prove otherwise | There is a treaty between Italy and the UAE | A company run from Milan may be Italian for tax | Register the brand before the distributor does
+B: Shareholder company=Visura, statuto, resolution, legalised || Treaty=Italy-UAE convention against double taxation || Time difference=2 hours in summer, 3 in winter
+## The proof that you really left
+Keep a file from the first day: AIRE registration, UAE residence, Dubai lease, electricity bills, school certificate, flight list, local doctor, sale or rental of the Italian home, bank movements. If your partner and children stay in Bergamo, the file becomes thin, whatever the visa says. The presumption can be rebutted, but you have to do it. Speak with a commercialista who knows this field before the first dividend.
+## Companies and holding
+An S.r.l. owning a Dubai company has reporting duties and rules for controlled foreign companies. Where the director makes decisions may matter more than where the licence hangs. We form the company here and give your adviser the documents he needs.
+## Italian businesses that travel well
+Furniture, fashion, food, yachts, design, restaurants, machines. Each has a slightly different path: a design firm sells hours, a food brand needs product registration, a restaurant needs a kitchen. Continue with [activities](/services/det-services/italy/).
+Q: Is a partita IVA transferable?
+R: No. Close it or keep it in Italy with correct tax treatment. The Dubai licence is new.
+Q: Do I need a notaio for the formation?
+R: Not in Dubai in the Italian sense. Italian papers may need his certification.
+Q: Can a "ditta individuale" be shareholder?
+R: The person behind it can. A sole business is not a separate company.
+Q: How much money do I need?
+R: Licence, office, visa and first months of operation. We calculate the official parts for your activity; no honest figure fits everyone.
+S: det entrate tax
+
+=== moa-drafting-amendments
+D: Dubai memorandum for Italian soci: amministratore powers, family shares, patto di famiglia limits, capital, exits and amendments signed from Italy.
+E: "Poi vediamo" is charming at dinner. In a memorandum it means the judge will see to it.
+A: The memorandum defines partners, shares, capital, profit and management of the Dubai company, in Arabic with English. We turn Italian expectations, such as the amministratore unico or family arrangements, into terms the UAE recognises. Amendments are drafted and registered here.
+K: Amministratore and manager are similar, not equal | A patto di famiglia does not bind a Dubai register | Write down who works and who only invests | Leave no point for later
+B: Italian counterpart=Atto costitutivo and statuto || Binding language=Arabic || Italian company as partner=Visura and verbale, legalised
+## Family firms
+Three generations, one brand, two opinions. If the Dubai company belongs to the Italian S.p.A., control stays in the family structure, and the memorandum is short. If a son holds the shares personally, ask what happens at marriage, separation, death or if he falls in love with Australia. Italian forced heirship and UAE procedure do not automatically agree, so take advice in both places.
+## What the manager may do
+State it in numbers. Contracts to AED 100,000 alone, above that two signatures; no loans; hiring within budget. An Italian "firma disgiunta" or "firma congiunta" has to be described in words, because the abbreviation says nothing here.
+## Changing partners
+In Italy a commercialista or notaio files the transfer of quotas. Here the partners sign an amendment in the prescribed form and the licence is updated. Do not sign only an Italian private agreement and believe the job is done. From Italy you can use a [procura](/services/online-poa-drafting-attestation/italy/).
+Q: Can we keep "recesso" and "prelazione"?
+R: The ideas yes: right to leave and right of first refusal. The wording must work under UAE practice.
+Q: Must capital be paid to a bank first?
+R: This depends on company type and activity. We state the requirement before you transfer.
+Q: May a partner work without salary?
+R: Clarify it in writing, including visa and insurance. Friendship is a poor payroll system.
+Q: Can the memorandum be in Italian?
+R: Only as a courtesy translation.
+S: det courts
+
+=== trade-license
+D: Dubai trade licence renewal for Italians: August closures, lease and visura updates, UAE tax return, delays and how to stop an unused licence.
+E: Ferragosto is sacred. So put the renewal, the passport and the landlord into July.
+A: Italian owners renew their Dubai licence with valid lease, manager data, approvals and no open fines, mostly without travelling. We start about two months in advance. An S.r.l. with a new director or registered office must update its attested papers as well.
+K: August and Christmas are bad months for missing signatures | New visura, new data in Dubai | Tax return and licence are two duties | An unused licence still produces costs
+B: Rhythm=Usually yearly || Return for UAE corporate tax=Within nine months of year end || Files to check=Lease, manager, fines, permits
+## A short check in June
+Is the lease valid until the new licence date? Is the manager's passport longer than a few months? Did the S.r.l. move, merge or change amministratore? Has the restaurant's food permit an earlier expiry? Is the phone number still yours? Five questions, ten minutes, and a quiet August.
+## What the commercialista needs
+He wants the renewed licence, accounts, bank statements, lease and proof that work was done here. Italy's foreign asset reporting, the Quadro RW, may concern residents with shares or accounts abroad. If you have moved, he needs evidence for that too. Send the documents once a year in one folder and spare both of you thirty emails.
+## When it did not work out
+A pop-up that ended, a distributor who took over, a plan that remained a plan: close officially. Cancel permits, lease, tax registration and licence, and keep the certificates. A new idea may justify an [amendment](/services/det-services/italy/) instead.
+Q: Can I renew by PEC?
+R: Certified email is Italian and has no official role here. Use the authority's portal or an authorised person.
+Q: Is there "ravvedimento" for late renewal?
+R: Not as in Italy. Penalties follow local rules, sometimes with reductions announced by the authority.
+Q: Do you need my SPID?
+R: No. Keep it private. UAE services use other identification.
+Q: Can the restaurant stay open during renewal?
+R: If you renew before expiry, normally yes. Afterwards you take a risk.
+S: det tax entrate
+
+=== det-services
+D: Licence activities for Italian businesses in Dubai: restaurants, fashion, furniture and marble, yachts and design studios, with permits and brand names.
+E: Gelateria, showroom, studio di design: Italian words sell well in Dubai. The licence needs the plain English version.
+A: We select DET activities for Italian food, fashion, furniture, marine and design businesses, check second approvals and the name, and file licence or change. The ATECO code is a useful hint, but the Dubai list decides.
+K: Selling furniture and fitting it are different | Wine is outside a normal restaurant licence | A design studio is not an engineering office | "Italian" in a name can be restricted
+B: Authority=DET || Typical sectors=Food, fashion, furniture, marble, yachts, design || Useful papers=ATECO, catalogue, brand registration
+## Furniture and stone
+Showroom sale is retail. Import for projects is wholesale. Installing a kitchen touches carpentry, electricity and water. Cutting marble needs a workshop with dust and water treatment. Tell us where your work ends: at the pavement, at the door or on the wall.
+## Food
+A gelateria produces, stores and serves. A pizzeria with wood oven needs special fire approval, or a different oven. A restaurant that wants to serve wine needs a location and permits for it, often in a hotel or approved area. A shop with olive oil and pasta is grocery retail with product labels.
+## Design, fashion, yachts
+Interior design covers drawings and advice; technical drawings for construction need a licensed consultant. A fashion label can sell, tailor or show, each with its permit. Yacht sale, charter and maintenance belong to three activities with maritime rules.
+## Names
+Family names are possible, usually with full name and proof. Known brands and places can be refused. Check the trademark at the same time. The office choice is explained under [Ejari](/services/virtual-office-ejari-registration/italy/).
+Q: Can I sell second-hand luxury bags?
+R: With the right activity, proof of origin and authenticity. Rules on used goods apply.
+Q: Is private cooking at clients' homes allowed?
+R: Catering needs licence and approved preparation. A chef without permits takes a risk.
+Q: Can an architect work as "designer" to avoid approval?
+R: Not if he signs or offers architectural services. The real work counts.
+Q: Do I need an Emirati agent for my brand?
+R: Not in general. Check existing distribution contracts before opening your own shop.
+S: det dm
+
+=== visa-processing
+D: Italians moving to Dubai: legalised laurea and diploma, chefs and designers, AIRE timing, work permits, remote jobs and proof of real residence.
+E: A chef with twenty years of experience and no diploma, and a graduate with a laurea and no experience. Both can get a permit, by different arguments.
+A: Italian citizens can receive UAE residence as employees, company owners, remote workers or in other categories. We compare qualification and role, prepare permit, medical and ID, and explain how Italian diplomas are legalised. The UAE authorities decide on approval.
+K: Diplomas are legalised in Italy, not by apostille | Experience letters must be concrete | Register with AIRE within the Italian deadline | A tourist entry does not allow a trial week in a kitchen
+B: Laurea=Italian legalisation, UAE Embassy or consulate || Work permit=MOHRE || AIRE=Through the consulate after moving
+## Chefs, barbers, craftsmen
+For trades, references matter: employer, dates, tasks, signature, contact. "He worked well with us" is kind and useless. If you own a professional certificate from a regional school, bring it. Barbers, beauticians and food handlers may need health cards and professional checks in Dubai too.
+## Graduates and professionals
+A laurea triennale, magistrale and a master di primo livello are easily confused in translation. Request a diploma supplement in English. Doctors, engineers and lawyers need permission from sector authorities; the residence comes afterwards.
+## AIRE and deadlines
+Citizens who move abroad for more than twelve months must declare it, generally within ninety days. The date is evidence in tax matters, but only one piece. Keep Dubai lease, contract and entry stamps together. Cancelling the Italian doctor and changing the car registration also show that life has moved.
+Next: [Emirates ID and medical](/services/emirates-id-medical-fitness/italy/).
+Q: Can I work remotely for an Italian company from Dubai?
+R: There is a residence for remote workers with income proof. Italian social security, tax and your employer's position must be checked.
+Q: Is a work trial permitted if unpaid?
+R: No. Even unpaid work needs permission.
+Q: Will my TFR be paid when I leave?
+R: That is Italian employment law. Ask your employer or union before resigning.
+Q: How long until I can start?
+R: With complete papers a few weeks. Legalisation in Italy may take longer than the permit.
+S: mohre gdrfa mofarome
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Italians: codice fiscale confusion, double names, medical test, licence exchange, UAE Pass and proof for AIRE after your move here.
+E: The codice fiscale can be calculated from your name and birthday. The Emirates ID number cannot. You have to go and get it.
+A: Italian residents complete a medical test and biometrics in the UAE for the Emirates ID. Blood results from an Italian laboratory do not replace the test. We check first and second names, book appointments and follow the status until the card is issued.
+K: All given names from the passport are entered | The Italian identity card is not enough for the process | Appointments follow visa approval | A copy of the ID helps with the consulate
+B: Tests=Blood sample and X-ray || Card number=Starts with 784 || Licence=Italian driving licence normally exchangeable after eye test
+## Names with company
+Maria Grazia, Giovanni Battista, De Luca, D'Angelo, Dell'Acqua. Is Maria Grazia one name or two? Does the apostrophe disappear? The passport's machine line answers it: apostrophes go, spaces become fillers. Married women keep their own surname in Italian passports, which fits well with practice here. Use the same order at bank, landlord and school.
+## Medical and appointments
+You do not need a letter from your family doctor. Bring passport, application and phone. If you take medicines, check import rules and have a prescription with the generic name. Pregnant women inform the staff before the X-ray.
+## What the card is good for
+Bank account, phone contract, Ejari, health insurance, vehicle, school. It also supports your registration at the Italian consulate, together with residence and lease. It does not settle tax residence. For that a separate certificate from the UAE tax authority may be needed.
+Bring your spouse and children next: [family visa](/services/family-visit-visa-documentation/italy/).
+Q: Do I have to translate my driving licence?
+R: A translation may be requested, though the EU format is widely known. Check with RTA before the visit.
+Q: Can I use my tessera sanitaria for the test?
+R: No. It belongs to the Italian health system.
+Q: How much time passes until the card arrives?
+R: Often some days after biometrics. Delays happen when data or photo do not match.
+Q: Does a tattoo studio visit last month matter?
+R: Not for the application. The blood test looks for infections, whatever the cause.
+S: icp rta dha
+
+=== family-visit-visa-documentation
+D: Italian families in Dubai: estratto and copia integrale, legalisation, unione civile limits, custody, schools, nonni visits and sponsorship income.
+E: Nonna would like to know three things: when you go, whether the children will eat, and how long she may stay.
+A: Residents sponsor spouse and children with Italian marriage and birth records legalised in Italy and by a UAE mission. An autocertificazione is not accepted. We check the type of extract, prepare translation and file, and clarify visits by grandparents.
+K: Self-declaration ends at the Italian border | Ask the comune for the version suitable for legalisation | An unione civile does not open spouse sponsorship | Custody agreements need attention before you move
+B: Marriage and birth=Comune, Italian legalisation, UAE mission || Income guide=AED 4,000 or AED 3,000 plus housing || Visits=Limited days by nationality and entry rule
+## Extract, certificate, full copy
+**Certificato:** confirms the event.
+**Estratto:** adds details and marginal notes.
+**Copia integrale:** reproduces the whole act.
+For children the names of the parents must be visible. For marriages notes on separation or property regime may appear. The multilingual European forms are useful within the EU, but ask the UAE mission whether they are accepted.
+## Families that do not fit the form
+Unmarried parents, separated parents, civil unions, children with two surnames: everything normal in Italy, but not in each UAE procedure. A partner in a civil union needs an own basis for residence. A separated parent brings the court decision or the agreement and written consent to the move.
+## School and food
+There are schools of many systems and small Italian communities with language classes. Ask for nulla osta, reports and vaccination record. As for nonna: her visit is counted in days, and [insurance](/services/corporate-medical-insurance-processing/italy/) should cover her heart medicine. The children will eat.
+Q: Can my wife work after arrival?
+R: Yes, once she has a work permit through an employer or own company.
+Q: Our son was born in Switzerland and registered in Italy. Which record?
+R: The Italian record may be usable if the authority accepts it. Otherwise the Swiss certificate with its own route.
+Q: Can my mother move here permanently?
+R: Parent sponsorship exists with stricter conditions. Long visits are often more practical.
+Q: Do we have to give up the Italian doctor?
+R: Registration abroad changes health entitlement in Italy. Ask your ASL before departure.
+S: gdrfa mofarome ugov
+
+=== document-clearing
+D: Legalise Italian documents for Dubai: Procura or Prefettura, UAE Embassy in Rome or consulate in Milan, sworn translations and common mistakes.
+E: Marca da bollo, asseverazione, legalizzazione. Italian has beautiful words for paperwork, and the UAE wants the third one.
+A: Italian documents for the UAE are legalised by the Procura or Prefettura, depending on who signed them, and then by the UAE Embassy in Rome or the consulate in Milan. The UAE foreign ministry completes the process. An apostille is not the route for Dubai.
+K: Procura for notaries and court papers, Prefettura for most administrative papers | Ask which UAE mission serves your region | A sworn translation is a second document with its own legalisation | Say "legalizzazione per gli Emirati"
+B: Notarial and judicial=Procura della Repubblica || Comune, school, ministry=Prefettura, subject to local practice || UAE side=Embassy or consulate, then UAE foreign ministry
+## Who signed it?
+This question solves nearly everything. A notaio signed: Procura of his district. A registrar of the comune signed: Prefettura. A university secretary signed: check whether the signature is deposited and with whom. A private company signed: first a notaio or chamber of commerce. A legalisation office can only confirm a signature it has on file.
+## Visura and company papers
+The visura downloaded by your commercialista is information. For Dubai order a certificate from the chamber of commerce for use abroad, preferably in English, with signature. Verbali and procure are certified by a notaio.
+## Translation
+A sworn translation, asseverata in court, bears a clerk's signature. If the UAE mission wants it, that signature needs legalisation too. In many cases it is cheaper to legalise the Italian or English original and translate into Arabic in Dubai. Ask the final receiver first.
+Signatures given in Dubai are explained under [notary](/services/notary-public-legal-attestations/italy/).
+Q: The office offers only apostille. What do I say?
+R: Mention that the UAE is not a member of the Apostille Convention and that you need legalisation for consular use.
+Q: Do I need a marca da bollo?
+R: Some certificates and copies require it. The issuing office tells you the amount or exemption.
+Q: Can I legalise in Dubai at the Italian consulate?
+R: It has its own list of services. Most Italian originals begin their route in Italy.
+Q: Are digital certificates from ANPR suitable?
+R: They are valid in Italy. For foreign legalisation a signed version from the office may be necessary.
+S: farnesina mofarome mofa
+
+=== notary-public-legal-attestations
+D: Italian matters in Dubai: notaio versus notary public, procura for house sales, consulate acts, wills, undertakings and reading Arabic drafts calmly.
+E: The notaio in Verona knows your grandmother, the land register and the tax. The notary in Dubai knows your passport number.
+A: Papers for Dubai are signed before a UAE notary, in Arabic with English. Papers for Italy, such as a procura for a house sale, follow your notaio's instructions, through the consulate or a certified and legalised act. We prepare the UAE side and ask the right questions.
+K: The Italian notaio decides which procura he can use | The consulate performs notarial acts by appointment for certain persons | A UAE notary will not explain Italian tax | Bring the final text, not a chat history
+B: House, inheritance, company in Italy=Notaio's instructions || Lease, staff, partners in Dubai=UAE notary || Interpreter=When the language is not understood
+## Selling the house in Puglia
+There are four siblings, one buyer and a cadastral plan from 1974. You are in Dubai. The notaio sends a text for the procura speciale with cadastral data and price. Do not shorten it. Ask whether he wants an act made by the consulate or accepts an act before a UAE notary with translation and legalisation. Then book. The buyer's mortgage offer has a date, so begin early.
+## Succession
+Renouncing, accepting with benefit of inventory, declarations of heirs: deadlines are Italian and forms are strict. For your property in Dubai consider a will that works here. One will for the world sounds elegant and may be slow in both countries.
+## Dubai papers
+Undertakings, guarantees, settlements with staff, a declaration to a landlord: we draft, you read, the notary certifies. "È solo una formalità" is not a reason to sign. For actions by others see the [procura for Dubai](/services/online-poa-drafting-attestation/italy/).
+Q: Does the Italian consulate serve non-residents?
+R: Priority and services may differ for people registered with AIRE. Ask before the appointment.
+Q: Is my digital signature from Italy accepted?
+R: In the EU yes. A Dubai notary uses his own verification.
+Q: Can the notary certify a translation into Italian?
+R: Translations are made by licensed translators. For Italy ask which sworn form is required.
+Q: How long is an appointment?
+R: The signing is short; the preparation takes longer. Drafts should be ready days before.
+S: courts italyuae
+
+=== online-poa-drafting-attestation
+D: Procura for Dubai from Italy: speciale not generale, apartment handover, rental, company formation, legalisation via Procura and UAE mission.
+E: A procura generale opens nearly every door in Italy. In Dubai it opens a discussion.
+A: For Dubai you need a special power of attorney in Arabic, usually with English, that lists the acts, property or company. It can be signed online with a UAE notary, or before an Italian notaio, legalised by the Procura and attested by the UAE mission. We write it for the exact office.
+K: Speciale, detailed, dated | A cousin with time is better than an agent with commission | State what is forbidden | Family arrangements also deserve receipts
+B: Online=UAE notary, passport, video || Paper=Notaio, Procura della Repubblica, UAE Embassy or consulate, UAE foreign ministry || Common use=Handover, rent, resale, company
+## What to write for an apartment
+- Building, floor, unit, number of the contract
+- Acts: inspect, accept, pay fees, receive keys, activate utilities
+- For letting: minimum rent, contract term, Ejari, account for payments
+- For sale: minimum price, transfer at the land department, cheque in your name
+- Not allowed: mortgage, gift, sale to himself or relatives
+- End date
+One page of clear rules prevents a very long lunch with the family.
+## For the company
+A holding in Turin authorises its export manager to form a subsidiary. The verbale names him, the procura refers to it, the certificate of the chamber shows the amministratore. If names differ, everything stops. Compare with the [memorandum](/services/moa-drafting-amendments/italy/) before signing.
+## Dates in Italy
+Notaio, Procura, mission and courier each have opening hours, and some prefer appointments. Add August, 25 April and the patron saint's day. The online route avoids most of this, if the notary's system can identify you.
+Q: Can my commercialista act as attorney?
+R: Yes, if he can appear here or act online and accepts the responsibility.
+Q: Is the text valid without Arabic?
+R: For offices in Dubai, Arabic is needed. Prepare it from the start to avoid a second notarisation.
+Q: Does the procura end when I return to Dubai?
+R: No, only at expiry, revocation or legal end. Revoke it if you no longer need it.
+Q: How do I revoke it?
+R: By a formal act and notice to the attorney, bank, developer and offices concerned.
+S: courts dld mofarome
+
+=== legal-typing-form-drafting
+D: Forms and letters in Dubai for Italians: decimal commas, addresses with numero civico, shorter sentences, tenancy notices and clear agreements.
+E: Italian official letters can contain one sentence and two subordinate universes. The Dubai version has a subject and a verb.
+A: We complete UAE forms and prepare NOCs, notices, undertakings and simple contracts in Arabic and English for Italian residents and firms. Data is compared with passport and contract. For legal advice we refer you to a lawyer.
+K: 12.000,00 becomes 12,000.00 | "Il sottoscritto" is replaced by name and passport number | The request comes first | Attachments are listed and numbered
+B: Work=Forms, letters, simple agreements || Languages=Arabic, English || Not included=Legal opinions, sworn translation
+## Data that causes trouble
+- "Via Roma 12/B int. 4" becomes 12/B Via Roma, apartment 4.
+- "nato a Bari (BA)" becomes Bari, Italy.
+- "Cittadinanza italiana" is entered as Italian.
+- "Dott.", "Ing." and "Rag." are titles, not names.
+- Dates follow day, month, year, and we write the month in letters.
+- The partita IVA is Italian; a UAE tax registration number is another thing.
+## A letter that works
+"I request permission to install an awning at unit 7. The drawing and safety certificate are attached. Work is planned from 4 to 6 May." There is no need for "con la presente siamo cortesemente a richiedere". The Arabic version adds the courteous greeting that belongs here.
+## Agreements with people you like
+A friend lends you money, a cousin manages the flat, a colleague sublets a desk. Two pages with amounts, duties and end date keep the friendship. If larger sums or property are involved, a lawyer should look at it. For certification see the [notary page](/services/notary-public-legal-attestations/italy/).
+Q: Can I dictate in Italian?
+R: You may send notes in Italian to explain. Please confirm facts in English, so that nothing is guessed.
+Q: Do you fill in Italian forms too?
+R: We concentrate on UAE papers. AIRE and tax forms belong to consulate, patronato or commercialista.
+Q: Can a PEC be used for notice to a landlord?
+R: No. Follow the lease and local rules on service.
+Q: Do I get the editable file?
+R: For simple letters yes. Submitted forms are delivered as final copies.
+S: ugov dld
+
+=== pro-services
+D: PRO services for Italian brands, restaurants and contractors in Dubai: permits, inspections, staff, renewals and Modello 231 friendly documentation.
+E: No contact replaces a complete file in Dubai. That suits companies with a Modello 231, because everything can be documented.
+A: We take care of licence, permits, residence, municipality, attestation and renewals for Italian businesses in Dubai. Everything is paid officially and documented. Your manager keeps the decisions; we keep the dates.
+K: No shortcuts, only complete files | Receipts suitable for group controls | Restaurant and showroom permits on one calendar | A contact in Italy for approvals
+B: Clients=Restaurants, showrooms, contractors, studios || Authorities=DET, municipality, MOHRE, GDRFA || Coordination=English, morning hours overlap well
+## Compliance for groups
+Many Italian companies have an organisation model against corporate offences. It asks who meets officials, who pays them and what is recorded. Our mandate, price list, receipts and reports answer that. Gifts at Christmas, a dinner for the inspector or "a small thank you" are not part of our work.
+## A restaurant's paper life
+Licence, lease, food permit, hygiene training, health cards, pest control, grease trap, gas or oven approval, sign, music, terrace, delivery bikes, staff visas. Each has another date. We put them into a calendar and send the kitchen manager only what concerns him, because he reads nothing during service.
+## Project businesses
+Installers from Brianza come for three weeks to fit wardrobes in a hotel. They need the right permission, insurance and access to the site. Tell us when the container leaves Italy, not when the men are at the airport. Individual files: [visa processing](/services/visa-processing/italy/).
+Q: Can you negotiate with the inspector?
+R: We can explain and submit proof. The result follows the rules.
+Q: Do you keep our company stamp?
+R: Preferably not. If needed for a task, handover is recorded.
+Q: Can we have one invoice at year end?
+R: Regular invoices are clearer, because official fees change monthly.
+Q: Do you help with trade fairs?
+R: Yes, with permits, temporary staff questions and attested papers. The stand builder has his own duties.
+S: mohre det dm gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel, Tadbeer for Italians in Dubai: like questura, centro per l'impiego and CAF, only different. Which centre, which papers and when.
+E: Questura, patronato, CAF: every Italian has a mental map of offices. Here is the Dubai map, and it is smaller.
+A: Amer handles residence and visits, Tasheel company employment, Tadbeer domestic workers. We translate your request into the right service, prepare the file and submit it for you where permitted. Biometrics and certain signatures remain personal.
+K: Amer for people | Tasheel for company jobs | Tadbeer for the home | A colf or badante cannot be hired informally
+B: Instead of the questura=Amer and GDRFA channels || Instead of labour office filings=Tasheel || Instead of the CAF for household staff=Tadbeer
+## The colf question
+In Italy you register a domestic worker with INPS, sometimes for six hours a week. In Dubai a private person hires full time through the authorised system, or uses a licensed company by the hour. Payment in cash to somebody else's employee is irregular for all three. If grandmother needs care, ask about licensed home nursing, which is a health service.
+## Three small stories
+*Marco overstayed two days.* He pays according to the system at exit or before extension. Waiting makes it bigger.
+*Giulia changes from visitor to employee.* Her employer applies, then her status is changed inside the country, if possible.
+*Paolo opens a bar and hires his nephew.* The nephew needs offer, permit and residence before he makes the first espresso.
+## At the counter
+Say hello, name the service, show the papers, ask for the total amount, keep the receipt. The queue is orderly. If a letter is missing, have it [typed](/services/legal-typing-form-drafting/italy/) rather than written on the wall.
+Q: Can I go without an appointment?
+R: Often yes. Early morning is best, and some services have online booking.
+Q: Do they accept the Italian identity card?
+R: Use the passport. Residents also show the Emirates ID.
+Q: Is there a patronato for Italians?
+R: Some Italian organisations offer help on Italian matters. UAE applications go through UAE channels.
+Q: What if the clerk says no?
+R: Ask which rule or paper is missing. A precise no is more useful than a vague maybe.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Dubai health insurance for Italians: life after the ASL, employer duties, chefs and site staff, therapy abroad, maternity and visiting parents.
+E: The medico di base knows you, writes prescriptions and sends you no bill. Enjoy the memory, then read the policy.
+A: Health insurance is mandatory in Dubai. Employers pay for staff, sponsors for dependants. The Italian health service generally no longer covers residents abroad beyond limited rights during visits. We compare plans and prepare the certificate for residence.
+K: The European card does not work in the UAE | Existing therapy needs a plan before the flight | Restaurant staff should know the nearest clinic | Pregnancy cover is a contract question
+B: Employees=Paid by company || Family=Paid by sponsor || Visits to Italy=Check emergency rights and insurer's region
+## Before leaving the ASL
+Ask your doctor for a summary in English: diagnoses, medicines by generic name, allergies, vaccinations. Obtain a reserve of medicines within the rules, after checking the UAE's list of controlled substances. When you register abroad, your entitlement in Italy changes, so ask what remains for urgent care during holidays.
+## Reading a plan the Italian way
+What does the doctor cost me? Can I choose him? Is the hospital good? How much for medicines, for a birth, for a tooth? Four answers fit on a page. If the seller answers with "premium gold platinum", ask again.
+## Staff of restaurants and sites
+Burns, cuts, bad backs. Outpatient treatment, physiotherapy and emergency access count more than cover in Milan. Work injuries also involve the employer's legal duties. The policy begins with [residence](/services/visa-processing/italy/), and leaving staff must be removed in time.
+Q: Can my parents use Italian travel insurance?
+R: Yes for visits, with sufficient limits and declared illnesses. Keep the assistance number.
+Q: Is homeopathy covered?
+R: Only in some plans. Dental and optical care often need an extra.
+Q: Can I be treated in Italy?
+R: If your plan includes Europe or you pay yourself. Ask for prior approval in planned cases.
+Q: Does the company have to insure my family?
+R: The legal duty lies with the sponsor, though many employers offer it. Check your contract.
+S: dha
+
+=== dubai-municipality-approvals
+D: Italian food, wine-based products, cosmetics and restaurants in Dubai: salumi, cheese, pizza ovens, labels, Montaji and practical kitchen planning.
+E: Guanciale, Marsala, grappa in the dolce: half of Nonna's recipe book needs a translator, and the other half needs a halal supplier.
+A: Food, cosmetics and restaurants from Italy need registration, labels or premises approval in Dubai. We check recipes for pork and alcohol, review drawings and product files and coordinate the applications. DOP and organic seals are welcome, but do not replace approval.
+K: Pork and alcohol need special permission or another recipe | Wood ovens need fire approval | Cosmetic claims must be moderate | Pasta is simple, filled pasta is not
+B: Restaurant=Drawing, inspection, trained staff || Food import=Health certificate, Arabic label || Cosmetics and perfume=Montaji
+## The menu in three columns
+**Unproblematic:** pizza margherita, pasta with vegetables, fish, gelato without alcohol, coffee.
+**Needs change:** ragù with pork, risotto with wine, tiramisù with Marsala, desserts with gelatine of unknown origin.
+**Only with special permission:** pork dishes, wine and spirits, usually in approved venues with separate storage and preparation.
+Restaurants outside such venues use beef or turkey products and alcohol-free alternatives. Write them honestly on the menu: "beef pancetta", not "pancetta".
+## Oven, smoke and space
+A wood-burning oven weighs tonnes and needs a flue. In a tower that is usually impossible. Gas or electric ovens are simpler to approve. Gelato needs a clean production zone, not only a pretty display. Fresh pasta needs refrigeration and a place without draught.
+## Cosmetics
+Olive oil soaps, thermal creams, hair products: composition in percent, factory certificate, free sale certificate, artwork. "Curative" water is not a cosmetic. Activities are listed under [DET services](/services/det-services/italy/).
+Q: Can I import cheese in my suitcase for the restaurant?
+R: No. Commercial food needs import documents and controlled temperature.
+Q: Is parmesan with animal rennet allowed?
+R: Origin and rennet have to be declared and assessed. Ask before you order a full pallet.
+Q: Can the label be Italian and English?
+R: Arabic is needed for required information. A compliant sticker may be possible.
+Q: Is HACCP training from Italy accepted?
+R: It is a good basis. Local requirements for training and a person in charge still apply.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Approvals for Italian projects in Dubai: architecture, yachts, art, clinics, events and building products, with registration order and proof needed.
+E: A yacht, a chandelier, a plastic surgeon: three Italian exports, three authorities and not one common form.
+A: Architecture, marine business, health, events, art and construction products need approvals from Dubai or federal bodies. We identify the right one, arrange Italian qualifications and test reports and connect the timing with licence, lease or project contract.
+K: Albo membership is evidence, not a licence here | Yacht charter follows maritime rules | Large light fixtures are electrical products too | Permits belong in the project plan
+B: Architects and engineers=Municipality and professional registration || Yachts=Maritime authority || Doctors=DHA || Building products=Municipality, Civil Defence
+## Studio di architettura
+A concept for a villa can be delivered from Italy to a client. Signing, submission and site supervision need a locally registered consultant. Many studios cooperate: the Italian name designs, the Dubai office is responsible to the authority. The contract should state who owns the drawings, who pays for changes and who is liable.
+## Yachts
+Sale, brokerage, berth, crew, charter, repair. The flag of the boat and the place of charter decide which permissions are necessary. A sunset tour for paying guests is commercial, even on your own boat.
+## Art and historic pieces
+Italy controls the export of cultural goods. A dealer needs Italian export papers and in Dubai licence, customs value and insurance. A gallery opening with music and catering adds event permits.
+## Materials
+Glass, facades, fire doors, lifts, lighting: CE marking is a start. Local tests or registration may follow. For kitchens and restaurants see the [municipality page](/services/dubai-municipality-approvals/italy/).
+Q: Can an Italian doctor visit for a day of consultations?
+R: Only with the authority's permission and an approved clinic.
+Q: Is a CE declaration enough for customs?
+R: Depends on the product. Some need a UAE certificate before shipment.
+Q: Who applies for a fashion show?
+R: The licensed organiser, with venue, music, security and guest numbers.
+Q: Can we begin fit-out while waiting?
+R: Without the landlord's and authority's permission it is risky. Demolition of a new wall is expensive.
+S: dm dha rta det
+
+=== virtual-office-ejari-registration
+D: Office or showroom in Dubai for Italians: flexi desk, design district, Ejari, tax substance, deposits and the questions to ask before you fall in love.
+E: The light is perfect, the ceiling is high, the agent smiles. Before you say "bellissimo", ask what the unit may be used for.
+A: Consultants and agencies can start with a registered desk; Italian furniture, fashion and food brands usually need premises. We check permitted use, contract, Ejari, visa effect and the timing with the licence, so that a beautiful place is also a legal one.
+K: Use first, beauty second | A desk weakens an argument of real management if nobody uses it | Rental brokers must be licensed | Fit-out rules belong to the contract
+B: Consulting and online=Flexi desk || Furniture and fashion=Showroom || Food=Unit approved for a kitchen
+## Showroom checklist
+Floor load for marble and kitchens. Delivery at night or by day? Height of the lift. Power for lighting. Permission for a sign. Rent-free weeks during fit-out. Who removes the previous tenant's walls? Does the landlord insist on his contractor? Two showrooms at the same rent can differ by a small fortune in these points.
+## Substance, again
+Because Italy may presume that you are still resident there, a mailbox does not help your story. A real lease, regular presence, staff and local decisions do. We deliver contracts and registration; your commercialista evaluates them together with your personal file.
+## Paying
+Rent may be demanded in one to four cheques. An unpaid cheque has serious consequences, so open the bank account in time and discuss other methods. Never pay an agent's private account. Ask for a receipt from the landlord or his authorised company.
+Lease and [licence renewal](/services/trade-license/italy/) should end close to each other.
+Q: Can I use a friend's showroom corner?
+R: Only with a legal sublease and permission of landlord and authority.
+Q: Is there a contract of six plus six years?
+R: That is Italian practice. Leases here are often annual or for a few years, with renewal rules.
+Q: Does Ejari cost extra?
+R: Yes, there is a registration fee. Ask who pays it and when it will be done.
+Q: Can I live in the showroom?
+R: No. Residential and commercial use are separate.
+S: dld det entrate

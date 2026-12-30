@@ -1,0 +1,388 @@
+=== company-formation
+D: Company formation in Dubai from Qatar: GCC citizen rights, expatriate owners in Doha, corporate shareholders, tax treaty status and first steps.
+E: Doha and Dubai are an hour apart by air. For company law the distance depends on the passport you carry, not on the city you live in.
+A: Qatari citizens can own Dubai businesses with the rights given to GCC nationals. Expatriates living in Qatar apply under the rules for their own nationality. A Qatari company can be a shareholder with documents attested by Qatar's foreign ministry and the UAE Embassy in Doha.
+K: A Qatari residence permit gives no GCC ownership rights | Bring the commercial registration, not only the trade licence | The riyal and dirham are both pegged to the dollar | Check the tax treaty's start date before you rely on it
+B: Qatari national=GCC treatment || Expatriate in Qatar=Rules of own nationality || Time difference=Dubai is 1 hour ahead
+## Two people from Doha, two files
+A Qatari retailer from The Pearl and the Indian manager of the same shop may want the same licence. The retailer shows a Qatari passport or ID and is treated as a Gulf citizen. The manager needs an ordinary foreign owner's file and, if employed, should read the employment contract in Qatar about outside business. Mention both facts in the first call and the list becomes short.
+## A second branch or a separate company?
+Qatari family groups often begin with a branch, because the name is known. A separate company keeps the risks of Dubai away from the assets at home. If several relatives own the Qatari business, the resolution must show who agreed.
+## Tax between the two countries
+Qatar ratified an agreement with the UAE against double taxation in 2026. We could not confirm the date from which it applies, so ask your adviser before using it in a calculation. The UAE charges 9 percent corporate tax on taxable income above AED 375,000, and Gulf-owned companies are not exempt because of nationality.
+Q: Can a Qatari own the company alone?
+R: In many activities yes. A few sectors have their own conditions, which we check first.
+Q: Do I need a UAE residence visa as a Qatari?
+R: No, GCC citizens do not need one to live here. Banks and some services may still ask for an Emirates ID.
+Q: May the Dubai company trade in Qatar?
+R: A UAE licence covers the UAE. Work in Qatar needs what Qatari law requires there.
+Q: Is a Qatar Financial Centre company accepted as shareholder?
+R: It can be, with its own registration papers. Tell us early, as its documents differ from a mainland commercial registration.
+S: det ugov tax mofadoha
+
+=== moa-drafting-amendments
+D: Memorandum for Qatari shareholders in Dubai: family ownership, authorised signatories, Arabic wording, share transfers and proof from the Doha register.
+E: Both sides read Arabic, so mistakes should be impossible. They happen anyway, mostly in names, percentages and the powers of the manager.
+A: The memorandum of a Dubai company is written in Arabic, usually with English beside it. Qatari partners can read the binding text themselves. We draft it from your agreement, compare it with the Qatari register papers and prepare later amendments.
+K: Arabic is binding, so read that column | Commercial registration shows who may sign | Verbal family agreements need a written line | A share transfer changes several records
+B: Qatari company proof=Commercial registration, articles, resolution || Common owners=Brothers, cousins, family groups || Later change=Amendment plus licence update
+## The missing sentence
+Family partners often agree at a dinner that one brother works in the business and the others only invest. The memorandum then says 25 percent each and nothing about salary, reporting or exit. Two years later the working brother feels unpaid and the others feel uninformed. We ask for three sentences: who works, what is paid for it, and how somebody leaves.
+## Authorised signatory in Doha, manager in Dubai
+A Qatari establishment card names the authorised signatories. The Dubai manager is a separate role. If the same person holds both, he will be asked to sign here regularly. If he travels often, appoint someone local with written limits.
+## Transfers inside the family
+A gift of shares to a son or daughter still needs a signed transfer and proof of relationship if a preferential fee or treatment is requested. A share held by a minor needs a guardian and, in some cases, court approval. Inheritance follows its own procedure, not an ordinary amendment.
+Signing from Doha is possible with a [power of attorney](/services/online-poa-drafting-attestation/qatar/).
+Q: Can we use the text of our Qatari company?
+R: As a source for your wishes, yes. References to Qatari law must be replaced.
+Q: Does the English column matter?
+R: It helps banks and foreign staff. If the texts differ, Arabic counts.
+Q: Can a partner be an investment company of the family?
+R: Yes, if its ownership is documented up to the natural persons.
+Q: Can profit be shared differently from the shares?
+R: Often it can be agreed within the law. It must be written clearly.
+S: det courts
+
+=== trade-license
+D: Dubai licence renewal for owners in Qatar: digital steps from Doha, expired QID copies, weekend differences, fines and changing the local manager.
+E: Your office in Doha is closed on Friday and Saturday. Dubai works on Friday morning. One lost day a week adds up when a licence is about to expire.
+A: Owners in Qatar can renew a Dubai licence without travelling when lease, identity data and approvals are in order. We compare the file about sixty days ahead, collect missing copies by email and submit the renewal with your approval.
+K: Friday morning is a working time in Dubai | An expired QID does not matter for a Qatari citizen's passport file, but does for contact data | The lease comes first | Keep a UAE phone number active
+B: Working week in Qatar=Sunday to Thursday || Working week in Dubai=Mostly Monday to Friday || Licence term=Generally one year
+## The five-day week becomes a three-and-a-half-day week
+Sunday is a working day in Doha and a weekend here. Friday is the opposite. In practice Monday to Thursday are the common days. Approvals requested on Thursday afternoon wait until Monday. Add the summer months and Ramadan, and sixty days is not generous, only sensible.
+## What stops renewals
+- The phone number on the file belongs to a former employee, so nobody receives the code.
+- The manager has left, but is still named on the licence.
+- The office contract ended and the centre assigned the desk to someone else.
+- A traffic or labour fine is linked to the company.
+- An external approval, for example for food or transport, was forgotten.
+## If the business is no longer needed
+Several Gulf owners keep a licence for reputation. It is a fair choice if they know the yearly cost, tax duties included. Otherwise close it with cancellation papers. To turn it into something new, compare [activities](/services/det-services/qatar/).
+Q: Can I pay from a Qatari bank card?
+R: Often yes, if the card is open for international online payment. Vouchers have a limited validity.
+Q: Do I need to come for a signature?
+R: A simple renewal usually does not require it. Changes of owner or manager can.
+Q: Does the licence renew itself?
+R: No. Some offers include help, but an application and payment are always needed.
+Q: Is a Qatari owner exempt from tax registration?
+R: No. The company's position is decided by UAE tax law, not by the owner's citizenship.
+S: det tax
+
+=== det-services
+D: Dubai activities for Qatari investors: perfume and oud, car rental, contracting, camping gear, cafés and e-commerce, with names and approvals.
+E: Oud from one shelf, coffee from another, camping gear in winter: a Doha shop can be one business. In Dubai it is three lines on a licence.
+A: We match the activities on a Qatari commercial registration to the DET list, check whether another authority must approve them, reserve the name and submit the licence. Qatari activity codes are helpful background, not a replacement.
+K: Each product group needs a fitting activity | Perfume blending is not the same as selling | Rental of cars needs transport approval | A Doha brand should be protected here as well
+B: Authority=DET || Frequent fields=Perfume, cafés, contracting, fashion, car services || Look at first=Name in both countries
+## From shelf to licence
+Sale of oud, bakhoor and bottled perfume is retail. Mixing a scent for a customer may count as production or a special service. Adding a coffee corner brings kitchen approval, ventilation and staff training. We draw the shop as a plan with zones, and each zone gets its activity.
+## Winter and event business
+Tents, generators, desert camping and falconry equipment sell well for four months. Selling is one thing. Organising a camp for guests is tourism or events, with safety permits. For a pop-up in a mall or season market, ask for a temporary permit rather than stretching the retail licence.
+## The name
+A brand known on Banana Island or in Katara may already be registered in Dubai by someone else. Search the trade name and the trademark before you print bags. If the name is taken, a family name with a clear business word often works.
+Food and cosmetics continue with [municipality approvals](/services/dubai-municipality-approvals/qatar/).
+Q: Can I add contracting to a shop licence?
+R: Usually not. Contracting has separate conditions on engineers, experience and office.
+Q: Is a home business licence available to GCC citizens?
+R: There are home-based options with conditions on nationality, residence and activity. We check the current list.
+Q: Can I sell on Instagram from Doha to Dubai?
+R: Regular selling into the UAE touches customs, tax and licensing. Ask before volumes grow.
+Q: Does a chamber certificate from Qatar help?
+R: As evidence of experience, sometimes. It is not required for every activity.
+S: det dm rta
+
+=== visa-processing
+D: Moving from Qatar to Dubai: what Qatari citizens need, how expatriates transfer jobs, exit steps in Doha, attested degrees and permit timing.
+E: Citizens can stay as long as they like. Their colleagues with a QID need a new permit, a new contract and usually new stamps.
+A: Qatari nationals need no residence visa in the UAE, but a private employer registers their work and pension. Expatriates living in Qatar need an entry permit, work permit, medical and Emirates ID like any newcomer. We prepare the file that fits your passport.
+K: The QID is not transferable | Leave Qatar properly before you begin here | Degrees must be attested through the issuing country | Family files come after yours
+B: Qatari citizen=No residence visa, registered employment || Expatriate=Full residence process || Pension=Home scheme extended to GCC staff
+## For Qatari citizens
+You can rent, work and study here on your national documents. A private employer applies for a permit for GCC nationals and pays into the pension system that applies to you at home. If you want an Emirates ID, for example for a bank or school, the registration is possible for GCC residents.
+## For expatriates changing from Doha
+Work through the exit in Qatar first: notice, settlement, end-of-service benefit, bank loan, phone contract, cancellation of the residence permit. A loan left behind can follow you across the Gulf. Then the Dubai employer applies.
+A degree already attested for Qatar shows a Qatari chain. For the UAE, the stamp of the UAE mission in the country that issued the degree is normally expected. Our [document page](/services/document-clearing/qatar/) explains the difference.
+## Commuting
+Some people try to live in Doha and work in Dubai three days a week. Work needs a UAE permit even for three days. Travel days, tax and both labour laws should be checked with your employer.
+Q: Can I come as a visitor and look for a job?
+R: Visiting and attending interviews is one thing, starting work another. Wait for the permit.
+Q: Is my Qatar driving licence valid?
+R: GCC licences have favourable treatment, though the exact rule depends on nationality and residence status. Check with RTA.
+Q: Does a Qatari work ban affect the UAE?
+R: The systems are separate, yet employers and authorities can ask for explanations. Be open about it.
+Q: How long does the change take?
+R: Plan several weeks. Attestation and the exit in Qatar take most of the time.
+S: mohre gdrfa gpssa mofadoha
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Qatari citizens and expatriates from Doha: who needs a medical test, QID versus Emirates ID, Arabic names and UAE Pass set-up.
+E: A Gulf passport opens the border. It does not open every app. For that, Dubai uses the Emirates ID and UAE Pass.
+A: Expatriates moving from Qatar complete a medical test and biometrics for the Emirates ID. Qatari citizens follow the registration for GCC nationals, which differs in documents and requirements. The QID and Qatar's medical results are not used in place of the UAE steps.
+K: Two routes: GCC citizen or foreign resident | A recent medical in Doha does not count | Arabic family names must match the passport | Metrash habits do not carry over
+B: GCC citizen=Registration with national ID or passport || Expatriate=Medical, biometrics, residence || Mobile access=UAE Pass
+## Why a Qatari might want the card
+Opening a salary account, registering children at school, using online services or proving a UAE address becomes easier with it. Without the card you can still cross the border and stay in a hotel. We ask what you want to do here before you spend a morning at a centre.
+## Names in Arabic
+Tribal names such as Al-Kuwari, Al-Marri or Al-Thani are written with or without a hyphen, with "Al" attached or separate. In Arabic there is one form, in English there are five. Take the passport's version for every English field. Women keep their own family name, so couples show different surnames; this is normal here.
+## Expatriates: do not repeat Doha's order
+You may remember fingerprints at the medical commission in Qatar. Here health centre and identity centre are separate, and the visa stage decides when each appointment is possible. Bring your passport, not only the QID.
+Next steps for spouse and children are under [family visa](/services/family-visit-visa-documentation/qatar/).
+Q: Does Metrash work in the UAE?
+R: No. It belongs to Qatar's interior ministry. Use UAE Pass and the official apps here.
+Q: Can I keep my QID while I have an Emirates ID?
+R: A citizen keeps the national card. An expatriate should clarify residence in Qatar with the employer there.
+Q: Is the GCC card process quicker?
+R: It has fewer steps in many cases. Time depends on documents and appointments.
+Q: What happens if my passport has a new number?
+R: The records must be updated. Bring both passports if the old one is still referred to.
+S: icp ugov
+
+=== family-visit-visa-documentation
+D: Family papers for moves from Qatar to Dubai: citizens' foreign spouses, expatriate dependants, birth certificates issued in Doha, school transfer.
+E: A Qatari father, a British mother and a son born in Doha: one family car, three sets of rules at the counter.
+A: Family members who are GCC citizens do not need a residence visa. A foreign spouse of a Qatari and the family of an expatriate do. Certificates issued in Qatar are attested by its foreign ministry and the UAE Embassy in Doha. We prepare the right file for each person.
+K: Check nationality person by person | Qatari birth certificates of expatriate children need attestation here | School years overlap well between both cities | Domestic staff are not dependants
+B: Issued in Qatar=Qatari foreign ministry, UAE Embassy Doha || Issued elsewhere=Route of that country || Sponsor's income=AED 4,000, or AED 3,000 with housing, as usual guide
+## Children born in Doha
+A Filipino or Egyptian child born at a hospital in Doha has a Qatari birth certificate. It was enough for the QID. In Dubai it is a foreign document and has to be attested in Qatar while you can still do it easily. After the family has left, a relative or service must be asked. Put it on the list before the farewell dinner.
+## Spouse of a GCC national
+The foreign wife or husband of a Qatari can apply under rules for family members of GCC citizens. The marriage document, both passports and proof of residence or presence are usual. If the marriage needed official approval in Qatar, keep this paper too.
+## Schools
+Leaving certificates, two years of reports and vaccination records are requested. Both cities have British, Indian and American schools, so a change within one curriculum is common. Popular grades fill before June. Household staff who should come with you are covered under [Tadbeer](/services/amer-tasheel-tadbeer-services/qatar/).
+Q: Can my family stay in Qatar while I start?
+R: That depends on who sponsors them there. If their residence depends on yours, ask before cancelling it.
+Q: Do Qatari grandparents need anything?
+R: As citizens they enter with valid identification. Medical cover is still advisable.
+Q: Is a marriage certificate from a Sharia court in Doha accepted?
+R: Yes, once attested. It is already in Arabic, which saves a translation.
+Q: Do twins need two files?
+R: Yes. Each child has an own application and certificate.
+S: gdrfa mofadoha ugov
+
+=== document-clearing
+D: Attestation of Qatari documents for Dubai: Ministry of Foreign Affairs in Doha, UAE Embassy digital service, original papers and third-country degrees.
+E: The UAE Embassy in Doha works digitally, but not on trust: the original document is still needed.
+A: Documents issued in Qatar are certified by the Qatari Ministry of Foreign Affairs, then attested by the UAE Embassy in Doha through its digital service, where processing is described as two to three working days. The UAE foreign ministry step completes the use in Dubai.
+K: Qatari foreign ministry first | A degree from Manila or Amman cannot be attested in Doha | Arabic originals need no Arabic translation | Do not laminate certificates
+B: Step 1=Issuing office in Qatar || Step 2=Ministry of Foreign Affairs, Doha || Step 3=UAE Embassy, Doha || Step 4=UAE Ministry of Foreign Affairs
+## Issued in Qatar, or only used in Qatar?
+This is the main question. A salary certificate from Doha, a Qatari birth certificate, a local court paper or a commercial registration belongs to the Qatari chain. An Indian degree that lived in a drawer in Al Sadd for ten years is still Indian. The stamps of the Qatari ministry on it served Qatar.
+So make two piles. The first is handled before you leave. The second is sent to the home country, which takes weeks.
+## Company papers
+Commercial registration, articles, board decisions and authorisations go through chamber or ministry certification, depending on type. Check that the register extract is recent and that the name of the person signing is on it. Trade invoices and certificates of origin use other electronic services.
+## Small things that delay
+Hospital letters without a stamp, birth certificates in plastic, English names that differ between passport and certificate, and photos of documents taken at an angle. For signed declarations see [notary services](/services/notary-public-legal-attestations/qatar/).
+Q: Do Qatari documents need an apostille?
+R: No. The route is ministry, embassy and UAE confirmation.
+Q: Can somebody else submit for me?
+R: Often yes, with authorisation. Ask the embassy's service about its current requirement.
+Q: Are electronic certificates from Hukoomi accepted?
+R: Some carry a verifiable code. The ministry decides whether it can certify them.
+Q: Is my police certificate from Qatar enough?
+R: It covers your time in Qatar. The receiver may also want one from your home country.
+S: mofadoha mofa
+
+=== notary-public-legal-attestations
+D: Notary papers in Dubai for clients from Qatar: loan and rent undertakings, documents for Doha courts, guarantor risks and attestation between both.
+E: A cousin asks you to guarantee a loan in Dubai. The signature takes five minutes. Read what it can cost first.
+A: Dubai notaries certify Arabic or bilingual documents for clients from Qatar. A paper signed here for use in Doha then needs UAE and Qatari attestation. We prepare the text, check authority to sign and explain the meaning of common clauses in plain language.
+K: A guarantee binds you, not only your cousin | Qatari ID or passport is needed for identification | Papers for Doha need further stamps | Private agreements can be notarised only if the text allows it
+B: Use in Dubai=Notary, then receiving office || Use in Qatar=Notary, UAE foreign ministry, Qatari Embassy || Language=Arabic
+## Guarantees and personal undertakings
+"Jointly liable" means that the creditor may come to you first. "Until full settlement" has no end date. These phrases are frequent in finance, car purchase and family help. We mark them in the draft and advise you to ask a lawyer if the amount matters to you. A polite no is cheaper than a court case in another country.
+## For use in Qatar
+You live in Dubai and must send an authority for a plot in Lusail, a declaration for a court or consent for a child's passport. The Doha office may have a required form. Obtain it first. The signature here is then followed by the UAE foreign ministry and Qatar's embassy. Citizens can ask their embassy whether it offers a direct service.
+## At the appointment
+Bring the original identification, the draft and proof if you act for a company. A phone picture is not enough. Whoever does not read Arabic should have the English column and time to read it.
+To let someone act for you, see [power of attorney](/services/online-poa-drafting-attestation/qatar/).
+Q: Is a paper from a Doha notary valid in Dubai?
+R: After attestation in Qatar and here, many are. The receiving office decides on the content.
+Q: Can a verbal loan be turned into a notarised one?
+R: Yes, if both sides sign an acknowledgement with amount and dates.
+Q: Can my wife sign separately?
+R: Yes. She signs in her own name with her own identification.
+Q: Does the notary keep a copy?
+R: There is an official record. Keep your own certified copy as well.
+S: courts mofadoha
+
+=== online-poa-drafting-attestation
+D: Power of attorney between Qatar and Dubai: property, cars, courts and companies, Tawtheeq papers, precise Arabic wording and attestation steps.
+E: A wakala from Doha is in good Arabic and still may not work. Dubai looks for different names of departments.
+A: A power of attorney from Qatar can be used in Dubai after Qatari attestation and the UAE Embassy, or you can sign directly with a UAE notary online. The Arabic text must name the Dubai authority, the asset and each permitted act. We draft or review it.
+K: Name the Dubai office, not the Qatari one | "All matters" is too vague for a property sale | Cancel old powers in both countries | Your attorney carries an original
+B: Signed in Qatar=Qatari attestation, UAE Embassy, UAE foreign ministry || Signed online=UAE notary || Time difference=Only 1 hour, easy to schedule
+## Similar language, different offices
+A Qatari text authorises action before "the Ministry of Justice and Real Estate Registration". In Dubai property is handled by the Dubai Land Department, vehicles by RTA, licences by DET. If the text mentions only Qatari bodies, an officer cannot extend it by goodwill.
+## Property in Dubai owned from Doha
+Many owners bought during a weekend trip. For a sale, write building, unit, permission to sign the contract and transfer, permission to receive the cheque or not, and the bank account. For renting, add registration of leases, notices and maintenance. One attorney may do both, but two documents keep control simple.
+## Court matters
+Lawyers need special authority for claims, settlement, waiver and appeal. "To represent me in court" may be too short to accept a settlement. Let the lawyer send the text and we compare it with your aims.
+For company signatures see [memorandum](/services/moa-drafting-amendments/qatar/).
+Q: Can I sign during a visit to Dubai?
+R: Yes. It is often the simplest way: one appointment, and no Qatari chain.
+Q: May a woman appoint her brother?
+R: She may appoint any capable adult, and is under no obligation to choose a relative.
+Q: How long is a power valid?
+R: As written, or until revoked. Offices may want a recent document for sales.
+Q: What if my attorney lives in Doha too?
+R: He has to appear in Dubai or be allowed to act online. Choose someone who can.
+S: courts dld mofadoha
+
+=== legal-typing-form-drafting
+D: Typing in Arabic and English for clients from Qatar: riyal and dirham sums, zone addresses, HR letters, undertakings and form checks before filing.
+E: Zone 66, Street 320, Building 14 is a complete address in Doha. The Dubai form wants an area name and a P.O. box.
+A: We complete Dubai forms and draft letters, undertakings, NOCs and simple agreements for people and firms connected with Qatar. Arabic and English are prepared side by side and compared with your documents. Legal advice remains with lawyers.
+K: Write QAR or AED, never only "riyals" | Zone, street and building are added in full | Quote the QID only when requested | A letter from Doha needs a contact who answers
+B: Service=Forms, letters, simple agreements || Originals=Passport, QID, commercial registration || Output=Arabic and English
+## Currency words cause real mistakes
+"Riyal" may be Qatari, Saudi or Omani with a different spelling, and the Omani one is worth about ten times more. In contracts between Doha and Dubai state the currency code, the sum in words and who pays bank charges. One Qatari riyal is close to one dirham, close enough that people forget to convert, and different enough for a dispute.
+## Employment letters
+Dubai offices often ask former residents of Qatar for an experience certificate, a no-objection letter or proof of clearance. Ask your employer in Doha to print it on letterhead, with commercial registration number, signature and stamp, and name of the signatory. A one-line email from HR is rarely sufficient.
+## Correct tone
+Arabic letters from Qatar often open with titles and long greetings. We keep one respectful greeting and state the request in the first paragraph. Officers thank you for that.
+Finished forms may be filed at [Amer or Tasheel](/services/amer-tasheel-tadbeer-services/qatar/).
+Q: Can you type my CV?
+R: We concentrate on official forms and letters. For a CV use a career service.
+Q: May I send voice notes in Arabic?
+R: As an explanation yes. Names, dates and sums should come in writing.
+Q: Is a digital stamp from a Qatari company valid?
+R: Some offices accept it if it can be verified. Others want wet ink.
+Q: How do I know the Arabic is the same as the English?
+R: We show both and explain key terms. You can also have a third person read them.
+S: ugov dld
+
+=== pro-services
+D: PRO service in Dubai for Qatari groups: branch administration, GCC staff, visa lists, approvals from Doha and a clear record of government fees.
+E: The mandoob in Doha knows every counter at home. In Dubai he would need a new map, and a new authorisation.
+A: Our PRO team runs government errands for Dubai branches and companies owned from Qatar: licence, labour, residence, municipality and attestations. We work with your office in Doha, provide receipts and keep an expiry list.
+K: One Dubai contact for the Doha office | GCC employees are registered differently from expatriates | Sunday messages are answered on Monday, unless urgent work was agreed | Fees are documented
+B: Offices=DET, MOHRE, GDRFA, ICP, municipality, MOFA || Usual client=Branch of a family group || Shared working days=Monday to Thursday
+## Working with your mandoob
+He knows your owners, your documents and how decisions are taken. We know the Dubai side. Give him the role of internal coordinator: he collects signatures and Qatari papers, we file and follow up. Without this link, two people ask the owner for the same passport copy three times.
+## Staff categories
+A Qatari sales director, an expatriate accountant from the Doha office and a new local driver need three processes. The director has no residence visa, but employment and pension registration. The accountant needs a UAE permit even for a transfer inside the group. The driver needs a licence class that is valid here. The list shows the category in the first column.
+## Budget
+We send a monthly table: authority, reference, amount in dirhams, receipt, our fee. Your accountant in Doha can book it in riyals without guessing. More on individual files: [visa processing](/services/visa-processing/qatar/).
+Q: Can your team sign for our owner?
+R: Only acts covered by a written authority. Bank and ownership matters normally stay with the owner.
+Q: Do you also work in Qatar?
+R: Our work is in the UAE. For stamps in Doha we tell you what is needed and from whom.
+Q: Can we use you only for the summer?
+R: Yes, cover for a holiday or a vacancy is a clear and useful assignment.
+Q: Who stores the originals?
+R: You decide. We record each handover, so nothing is lost between two cities.
+S: mohre det gdrfa gpssa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel and Tadbeer for families and firms from Qatar: Metrash and MOL equivalents, bringing a driver or nanny, and what citizens can skip.
+E: Used to doing it all in Metrash? In Dubai there are apps as well, and three kinds of centre for whatever the app refuses.
+A: Amer handles entry, residence and family files, Tasheel company labour matters, and Tadbeer domestic workers. Qatari citizens need Amer less often for themselves, but often for a spouse or staff. We prepare papers and tell you which counter applies.
+K: Citizens: mostly no residence file | Household staff need UAE status after a visit ends | Company permits go through Tasheel | Keep the staff member's passport with the staff member
+B: Amer=Residence and visit || Tasheel=Labour || Tadbeer=Domestic workers
+## The family driver travels too
+Many Gulf families cross to Dubai with driver and nanny. For a holiday, staff accompanying GCC citizens or residents need the correct entry permission for their nationality. If the family settles here, a Qatari sponsorship is no longer the right basis. A UAE contract, medical, insurance and residence follow.
+Driving is a separate question. A visitor's permission to drive is not the same as working as a driver for months. Check the licence rules by nationality before you hand over the keys.
+## Company counter
+Has your Doha company sent two men to install shelves in a new Dubai shop? Installation is work. Use a licensed contractor here or obtain suitable permits. An inspection in the fit-out phase is common.
+## Before you go
+Take the sponsor's passport or Emirates ID, relationship proof, lease and photos. If something is only in Arabic, that is fine. If the form is unclear, we can [type it](/services/legal-typing-form-drafting/qatar/) in advance.
+Q: Is my nanny's Qatari contract useful?
+R: As proof of experience and salary. She still needs a new contract here.
+Q: Can a Qatari sponsor domestic workers in Dubai?
+R: It can be possible under conditions on residence and housing. We check the current requirements for your case.
+Q: Which day is quietest?
+R: Midweek mornings are often calmer than Mondays. Appointments are better than luck.
+Q: Do I need cash?
+R: Cards are standard. A Qatari card may add conversion charges.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health insurance in Dubai for people from Qatar: Hamad health card limits, branch employees, Gulf citizens, families and treatment on short visits.
+E: The Hamad health card is useful in Doha. At a Dubai clinic it is a piece of plastic with a nice photograph.
+A: Dubai employers must insure their staff, including employees who came from Qatar. Residents insure their dependants. Qatari group policies and health cards do not normally satisfy Dubai's requirement. We compare suitable plans and prepare certificates for the visa file.
+K: Ask whether the group policy names the UAE network | GCC employees belong in the employer's plan | Pre-existing conditions must be declared | Weekend patients need travel or regional cover
+B: Employees=Paid by employer || Dependants=Paid by sponsor || Visitors=Travel cover recommended
+## Branch in Dubai, policy in Doha
+An insurer in Qatar may offer "GCC coverage". Two meanings are possible: treatment in the Gulf during travel, or a recognised local policy for residents of Dubai. The second needs a UAE-licensed arrangement and registration here. Ask in writing which one you are buying. Finding out at visa stamping costs a week.
+## Citizens
+A Qatari who works in Dubai should be in the employer's plan as well. For major treatment, many citizens think of facilities at home or support for care abroad. Check whether this still applies while you live here and how a referral works.
+## Families between two cities
+Children study in Dubai while father works in Doha. Who is the sponsor, and which insurer pays for a broken arm on a school day? Choose a plan by where the family sleeps most nights, then add regional cover. The school needs the certificate too. Residence questions are on the [family page](/services/family-visit-visa-documentation/qatar/).
+Q: Can I use a pharmacy prescription from Doha?
+R: Many medicines need a UAE prescription. Bring a report with generic names.
+Q: Are vaccinations for school covered?
+R: It depends on plan and age. Schools tell you what is missing.
+Q: Does the basic plan include hospitals I know?
+R: Often not. Compare the network list before looking at the price.
+Q: What if a visitor has an emergency?
+R: Hospitals treat emergencies; the bill is settled afterwards. Travel insurance prevents a painful surprise.
+S: dha
+
+=== dubai-municipality-approvals
+D: Municipality approvals in Dubai for Qatari brands: perfume and bakhoor, karak kiosks, dates, home kitchens turned business and Gulf label rules.
+E: Your karak is famous in Al Wakrah. The Dubai inspector has not tasted it and would like to see the sink.
+A: Food outlets, perfumes, cosmetics and packaged foods from Qatar need approval or registration in Dubai. Gulf standards are similar, which helps with labels, but a Qatari permit does not transfer. We review product files and layouts and submit the applications.
+K: Same Gulf labels, separate registration | Perfume oils need composition details | A kiosk needs water, drainage and storage too | Home recipes need a licensed kitchen
+B: Perfume, bakhoor, creams=Montaji || Karak, sweets, food=Food permit and inspection || Packaged goods=Label check, import papers
+## Karak and kiosk
+Small does not mean simple. Milk needs a cold chain, a gas flame needs safety approval, and staff need training. Before you rent a kiosk or truck, ask whether the location allows cooking, how waste water is removed and where stock is kept overnight.
+## Perfume, oud, bakhoor
+For oils and sprays you need a composition list, safety data and photographs of the pack. Handmade mixes with a different formula every week cannot be registered as one product. Decide on fixed recipes. Bakhoor and charcoal have extra conditions in transport and storage. Words such as "removes the evil eye" or "cures" should not appear on the label.
+## Home business from Qatar
+An Instagram kitchen in Doha that wants to serve Dubai can use a licensed production kitchen here or export from an approved plant in Qatar with health certificates. Sending trays with a friend in a car is neither.
+The business activity is chosen under [DET services](/services/det-services/qatar/).
+Q: Do goods made in Qatar pay customs duty?
+R: Goods of Gulf origin can benefit from the customs union with correct proof. Imported goods re-exported from Qatar are a different matter.
+Q: Is a Qatari lab report accepted?
+R: Where laboratory and test meet the requirement, it may be. We ask before you pay for a second test.
+Q: Can I hand out samples at an event?
+R: Food tasting needs event and food permission. Speak with the organiser early.
+Q: Must staff speak Arabic?
+R: Not as a rule. The person in charge must understand the hygiene requirements.
+S: dm moiat customs
+
+=== official-government-approvals-clearances
+D: Special approvals in Dubai for Qatari companies: contracting class, events, transport, clinics, media and how past projects in Doha are proven.
+E: Stadiums, metro, hotels: companies in Qatar have built a lot. In Dubai the achievement has to arrive on attested paper.
+A: Contractors, transport firms, event organisers, clinics and media companies from Qatar need approval by the responsible Dubai or federal body. We identify it, arrange proof of projects and qualifications, and connect the file with the trade licence.
+K: Project certificates need Qatari attestation | GCC ownership does not remove technical requirements | Events need a permit for every date and venue | Ask who holds the approval: company or person
+B: Contracting=Dubai Municipality classification || Transport and rental=RTA || Events=DET || Clinics=DHA
+## Proving experience from Doha
+A list of projects in a brochure is marketing. An authority wants a completion certificate with client, value, dates and your role. "Subcontractor for steel works" is honest and useful; "built the stadium" is not. Collect these certificates while the client's project team still exists.
+Engineers show degree, experience and registration in their own name. If the chief engineer stays in Doha, he cannot fill the post in Dubai at the same time.
+## Events, sport, culture
+Exhibitions, fan zones, horse shows and concerts follow a chain: venue, organiser licence, event permit, security, civil defence, sometimes content review. A sponsor's logo from a regulated sector, such as finance or medicine, may need its own approval.
+## Transport
+Limousine, bus and delivery services are regulated by RTA. Qatari registration plates and permits do not allow local commercial transport here. For food trucks see the [municipality page](/services/dubai-municipality-approvals/qatar/).
+Q: Can we start with the class we have in Qatar?
+R: The class is assessed again here. Your record in Qatar can support the application.
+Q: Is a joint venture with a Dubai contractor easier?
+R: It can be quicker for the first project. Responsibilities and approvals must be clear in the contract.
+Q: Do media companies need permission?
+R: Yes, for many activities and for filming in public places.
+Q: What if approval is refused?
+R: Read the reason, correct what can be corrected and apply again. Some refusals need a change in the project.
+S: dm rta dha det
+
+=== virtual-office-ejari-registration
+D: Office space in Dubai for Qatari owners: desk, majlis-style office or shop, Ejari from Doha, name on the lease and yearly planning made simple.
+E: You may visit the Dubai office six days a year. The licence still wants it to exist for all twelve months.
+A: A Dubai licence needs a registered lease. Owners who live in Qatar often choose a flexi desk or a small serviced office. Retail, food and contracting need real premises. We check the offer, register the lease and link it to the licence.
+K: The company, not the owner's family, is the tenant | Post and calls should reach somebody | Prices are per year in most offers | A villa is not an office
+B: Management from Doha=Serviced desk with reception || Shop or café=Unit with approved use || Registration=Ejari
+## What a remote owner should demand
+An address where a courier finds someone. A receptionist who does not say "unknown company" when the bank rings. Access to a meeting room when you fly in. Scans of official mail on the same day. These four services are worth more to you than a sea view that you see in February only.
+## Villa, majlis, office
+In Qatar and here, business is discussed at home. For the licence a residential villa is not accepted in general. Investors who want a comfortable place to receive guests can rent a small office with a lounge. Tell the agent the activity first, so he does not show you ten beautiful places with the wrong use.
+## Dates
+Write the end of the lease in the same calendar as the [licence](/services/trade-license/qatar/). If the desk provider increases the rent, you want to know it two months before, not on renewal day. Ask for the notice rule and the deposit refund in writing.
+Q: Can I sign the lease from Doha?
+R: Many centres accept electronic signature. Ejari registration then uses the signed contract and IDs.
+Q: Can my Dubai apartment and office be in one contract?
+R: No. A home and a commercial unit are registered separately.
+Q: Does a desk allow staff visas?
+R: Often a few, depending on the authority's calculation. Growing teams need more space.
+Q: Do GCC citizens pay less?
+R: Rent is a private price. Some government fees may differ by nationality, and we check that.
+S: dld det
