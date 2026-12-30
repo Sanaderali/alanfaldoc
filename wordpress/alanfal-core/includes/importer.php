@@ -142,6 +142,14 @@ function aad_upsert( $type, $slug, $post, $meta, $update ) {
 	);
 	if ( $found ) {
 		$post['ID'] = $found[0];
+		// An update changes the text, not the place in the list or the day it went live.
+		$old                = get_post( $found[0] );
+		$post['menu_order'] = $old->menu_order;
+		if ( 'publish' === $old->post_status ) {
+			$post['post_date']     = $old->post_date;
+			$post['post_date_gmt'] = $old->post_date_gmt;
+			$post['post_status']   = 'future' === $post['post_status'] ? 'publish' : $post['post_status'];
+		}
 	}
 	$id = wp_insert_post( wp_slash( $post ), true );
 	if ( is_wp_error( $id ) ) {
