@@ -1,0 +1,86 @@
+=== hub
+D: Dubai business setup from Italy: AIRE and the residence presumption, legalizzazione, treaty, product approvals and how the first weeks run.
+E: The UAE is one of the countries for which Italy asks its citizens to prove that they have really left. Plan with that in mind.
+A: Italian citizens can own most Dubai companies in full. Because the UAE is on Italy's 1999 list, a citizen who moves is presumed to remain resident until evidence shows otherwise. Documents are legalised by the Procura or Prefettura and by a UAE mission.
+K: AIRE registration is necessary but not sufficient | Collect proof from the first week | Legalizzazione, not apostille
+B: Currency=Euro, floating || Tax treaty=Italy-UAE convention || Legalisation=Procura or Prefettura, then UAE mission || Clock=Dubai is 2 hours ahead in summer, 3 in winter
+F: Currency=Euro (EUR) || Who to ask about tax=Agenzia delle Entrate and a commercialista || Company register=Camera di commercio
+## Build the evidence while you build the company
+Put these in one digital folder each month: lease, DEWA bill, school or gym contract, card payments in Dubai, boarding passes, medical visits. Add the sale or rental of the home in Italy. It is dull work, and it answers a questionnaire that may arrive four years later.
+## The first weeks here
+**Week one:** activity, name, drafts.
+**Weeks two to four:** lease and licence for a simple activity.
+**After that:** entry permit, medical test, fingerprints, bank.
+Food, health, transport and engineering add authorities and time. These are examples of order, not promised periods.
+## Which office in Italy?
+Look at the signature on the paper. A notaio leads to the Procura, a comune usually to the Prefettura. The embassy in Rome and the consulate in Milan serve different regions. See [Italian documents](/services/document-clearing/italy/).
+## Products made in Italy
+The phrase helps sales, but customs and authorities want composition, origin and Arabic labels. Check [municipality approval](/services/dubai-municipality-approvals/italy/) for food, cosmetics and materials that touch food before you print packaging.
+## A two-minute test for your business idea
+Explain your project to a friend in two minutes. What do you sell, who pays, and why in Dubai? If the answer is "because everybody is going", keep the ticket for a holiday. If it is "because three hotels asked for our lamps", you have a beginning. This matters for the file as well: the activity on the licence, the profile for the bank and the plan for the visa all repeat this short story. When they differ, someone will ask. Then write the story in English, half a page, with figures for the first year. It is the most useful document you can bring.
+Q: Must I register with AIRE?
+R: Italian citizens who live abroad for more than twelve months must. Do it early, as the date matters.
+Q: Can I keep my partita IVA open for a while?
+R: Only for activity that is really carried on in Italy. Two half-closed businesses are hard to explain.
+Q: What about INPS contributions?
+R: They follow Italian rules. Ask a patronato or consulente about voluntary payments.
+Q: Can my Italian company employ me in Dubai?
+R: It needs a UAE basis for work here, such as a branch or a local employer.
+S: entrate mofarome farnesina det
+
+=== fdi
+T: Italian Brands in Dubai: Protect, Test, Then Open
+D: Entry plan for Italian food, fashion, furniture and machinery firms: trademark, first importer, showroom and the right Dubai company.
+E: Three verbs in the correct order save an Italian brand from the most expensive mistakes.
+A: Italian companies should protect the trademark in the UAE, test demand through an importer, showroom or project, and then open a branch or company if orders repeat. The order prevents a former distributor from owning your name.
+K: The trademark comes before the distributor | Furniture sells through projects as well as shops | Machinery customers ask for local service
+## Protect
+Register name and logo in the UAE, in the classes for goods and for retail. Check the Arabic version, because a transliteration chosen by someone else may stay with you.
+## Test
+- **Food:** an importer with cold storage and a first list of restaurants
+- **Fashion:** a multi-brand store or a pop-up
+- **Furniture:** two contract projects with an interior firm
+- **Machinery:** a demonstration unit and one service partner
+Set a period and a sales target. Without them a test never ends.
+## Open
+A mainland trading company serves shops and builders. A showroom in a design district is attractive but dearer than a warehouse office. A branch of the S.r.l. suits installation contracts. Decide who can sign delivery notes when you are in Italy in August.
+## Paper and money
+The S.r.l. needs a legalised chamber certificate and resolution. SACE or SIMEST support, if you want it, should be requested before the investment. The Dubai side is explained under [company formation](/services/company-formation/italy/).
+## Example: kitchens from Pesaro
+A kitchen maker supplies a developer in Dubai with twenty show flats. The developer then asks for eight hundred. The factory can produce them, but installation, storage and complaints are new territory.
+It forms a branch for the contract, rents storage and takes on an experienced site manager from the region. Fitters come from a licensed subcontractor. The contract defines who receives goods, who checks damage and how long the guarantee runs. Payment follows floors completed, not containers shipped.
+After the project, the branch can close or continue as a showroom. Since the owner thought about both endings, the lease has a break clause. The developer's next tower may come, but the company does not depend on it.
+Q: Can one distributor cover the whole Gulf?
+R: It can, but start with one country and agree on targets for each further one.
+Q: Who is liable for a defective machine?
+R: Contract and law decide. Define installation, training and maintenance in writing.
+S: det dm moiat customs
+
+=== holding
+T: UAE Holding for Italian Owners: Esterovestizione Explained
+D: What esterovestizione means for a UAE holding owned by Italians, how CFC rules work with it, and which facts support a genuine structure.
+E: The Italian word for a foreign company that is really Italian is long. The idea is simple.
+A: Esterovestizione describes a company registered abroad but run from Italy. A UAE holding owned by Italians can be treated as Italian if its management is there. Controlled foreign company rules can also tax its income. Real management in the UAE is therefore essential.
+K: Management counts more than registration | CFC rules look at tax level and type of income | Proof must exist before the question
+## How an auditor would look
+Emails, telephone locations, travel, bank tokens and who answers the accountant. If all lead to Verona, a Dubai address changes little. If the finance head, meetings and contracts are in Dubai, the picture is consistent.
+## A holding above Italian companies
+Special presumptions can apply when a foreign company holds Italian companies and is controlled or directed by Italian residents. This is the least comfortable version. Do not transfer S.r.l. shares to a new UAE company without an opinion.
+## A holding above Gulf companies
+More natural, above all if the owners live in the UAE. The holding appoints managers, receives dividends and lends to subsidiaries. UAE tax has an exemption for qualifying participations, with conditions.
+## Cost of doing it properly
+Director, office, accounts, audit where required, advice in two countries. If this costs more than the advantage, a direct shareholding is the better answer. We will say so before drafting the [atto costitutivo's UAE equivalent](/services/moa-drafting-amendments/italy/).
+## Five documents that tell the truth
+If you want to know how your structure looks from outside, open these five.
+1. The calendar of the managing director
+2. The list of people with bank access
+3. The last three contracts, with place of signature
+4. The email thread before the largest purchase
+5. The payroll of the holding
+If all five point to the UAE, the story is consistent. If they point to Bergamo, change the facts and not the paper. That can mean moving a person, giving real powers to a local director, or accepting Italian residence of the company and paying tax there with a clear conscience.
+Do this review once a year, for instance when the accounts are approved, and keep a signed note of the result with the minutes.
+Q: Can my brother in Italy be sole director?
+R: Legally possible in many cases, but it supports the claim that the company is managed in Italy.
+Q: Does the holding need Italian accounts?
+R: It needs UAE accounts. Italian shareholders may have to report their holding and income in Italy.
+S: entrate tax det

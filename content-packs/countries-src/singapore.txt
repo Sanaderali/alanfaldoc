@@ -1,0 +1,85 @@
+=== hub
+D: Dubai business setup from Singapore: differences between two hubs, SAL legalisation, tax treaty limits, currency and next steps.
+E: Singapore and Dubai are often compared. For a business owner, the useful question is how the two work together.
+A: Singaporeans and Singapore companies can own most Dubai businesses fully. Private papers go through a notary and the Singapore Academy of Law, then the UAE Embassy. Budget more time for banking and government steps than an ACRA incorporation needs.
+K: Ask SAL for legalisation, not apostille | Residence visas depend on licence and office | Two hubs need two clear roles
+B: Currency=Singapore dollar, managed float || Tax treaty=Singapore-UAE agreement || Legalisation=SAL, UAE Embassy in Singapore || Clock=Dubai is 4 hours behind
+F: Currency=Singapore dollar (SGD) || Who to ask about tax=IRAS and a Singapore tax adviser || Company register=ACRA
+## Same idea, different habits
+- **Incorporation:** Bizfile is one system. In Dubai, the authority depends on mainland or free zone.
+- **Office:** a registered address service may be enough in Singapore. A Dubai licence is tied to a lease.
+- **Work passes:** no points test like COMPASS, but quotas, contracts and medical tests.
+- **Corporate tax:** 17 percent with exemptions there, 9 percent above AED 375,000 here.
+- **Annual filing:** both expect proper accounts.
+## Documents
+Civil certificates and ACRA records are treated as government papers. Everything else needs a notary public. The academy issues both kinds of certificate, so the application must name the United Arab Emirates. See [Singapore documents](/services/document-clearing/singapore/).
+## People who move
+National Service obligations, CPF and property rules do not disappear with an Emirates ID. HDB owners should read the rules on living abroad and subletting. For the UAE side we prepare [family files](/services/family-visit-visa-documentation/singapore/) and insurance.
+## Goods and services between the hubs
+The GCC-Singapore agreement can lower duty on qualifying goods. Most regional service firms do not need it. They need an activity that lets them bill clients in several countries.
+## What to bring from Singapore
+Bring clean accounts and written approvals; they help with every bank. Do not expect one login to show everything. UAE Pass is widely used, but federal, Dubai and free zone portals remain separate. Save receipts and application numbers yourself. For the family, order fresh extracts of birth and marriage records, and ask schools about places before you choose a home, since distances in Dubai are longer than they look on a map. A car is usual for most families, although the Metro serves many offices. Finally, inform your bank in Singapore of the move and ask which services remain for non-residents.
+Q: Is Dubai cheaper than Singapore?
+R: Rent, school fees and visas can go either way. Compare your real numbers for housing, office and staff.
+Q: Can I manage the Dubai company from Singapore?
+R: Yes, but consider management and control. IRAS and the UAE tax authority both look at facts.
+Q: Do Singaporeans need a visa for a visit?
+R: Singapore passport holders are normally admitted on arrival. Check the present conditions before you fly.
+Q: Can PRs of Singapore use the same route?
+R: They apply with their own nationality. Papers issued in Singapore still go through SAL.
+S: iras acra sal mofasingapore det
+
+=== fdi
+T: Singapore Companies in Dubai: Which Zone Fits?
+D: Mainland, trade free zone or financial free zone? A location guide for Singapore companies in trade, fintech, logistics and consulting.
+E: For Singapore firms the question is rarely "if" and mostly "which zone". Here is how we narrow it down.
+A: Choose a mainland company if Dubai customers are the target, a logistics zone for goods in transit, and a financial free zone only for regulated finance or where common law courts matter. Most consultancies do not need the most expensive address.
+K: Customers first, courts second | Financial zones serve regulated business | Check visa numbers per office
+## Trading and logistics
+Zones near Jebel Ali and Al Maktoum airport combine storage with customs procedures. Compare handling fees, not just rent. If half your sales end in Dubai shops, plan a mainland partner or company from the beginning.
+## Fintech and funds
+Payment services, digital assets and fund management need a regulator's permission. The financial free zone in Dubai uses English-language common law, which feels familiar. A MAS licence is good evidence of experience but is not transferable. Early talks with the [relevant regulators](/services/official-government-approvals-clearances/singapore/) save months.
+## Consultancies and agencies
+Look at who signs your contracts. Government-linked customers may insist on a mainland supplier. Overseas customers rarely care.
+## Food and retail concepts
+Café and bakery brands can start with a franchise partner who already has approved kitchens. Halal rules apply to ingredients and suppliers.
+## Decision sheet
+Give each location points for customers, visas, storage, bank reputation and exit cost. Fill it in twice, once with today's customers and once with those you expect in three years.
+## Example: a logistics software company
+It has twenty customers in Asia and a pilot with a freight forwarder in Jebel Ali. The forwarder does not care where the supplier is registered, but its bank wants invoices from a UAE entity and support in local time.
+The founders compare three offices. The financial zone impresses investors but regulates and costs more than they need. A technology zone gives visas and a desk near partners. The mainland would help with government tenders, which are two years away. They choose the technology zone and write "review mainland branch" in the plan for the following year.
+The intellectual property remains in Singapore. The Dubai company sells and supports, for a service fee that both tax advisers have seen. Customer data gets its own section in the contract, since rules in both countries apply.
+Q: Can a VCC invest in a Dubai company?
+R: A variable capital company can hold investments. UAE registers and banks will ask for its manager and beneficial owners.
+Q: Is Enterprise Singapore funding available?
+R: Certain grants support overseas expansion. Apply before you commit costs, because timing is a condition.
+S: det vara customs tax
+
+=== holding
+T: Singapore or UAE Holding Company? A Comparison
+D: Compare a Singapore and a UAE holding company for regional groups: foreign dividends, substance, treaty access, cost and banking.
+E: Owners with a Singapore company sometimes want a second holding in the UAE. Often one is enough.
+A: Keep the holding in Singapore if directors and investors are there. Consider the UAE if management has moved or the assets are in the Gulf and Africa. Dividends from a UAE company to Singapore may not meet the usual foreign dividend exemption, so test the flow.
+K: One holding, unless two have a reason | The 15 percent headline rate condition matters | Follow the people who decide
+## The dividend question
+Singapore exempts certain foreign dividends when, among other conditions, the source country's headline tax rate is at least 15 percent. The general UAE rate is 9 percent. Credits or other reliefs may still apply. This single point can change the whole diagram, so ask for a written view.
+## Reasons for the UAE
+- Founders and finance staff already live here
+- Subsidiaries are in Saudi Arabia, Egypt or East Africa
+- Family owners want a foundation or local succession tools
+## Reasons to stay in Singapore
+- Venture investors expect a Singapore topco
+- Intellectual property and staff incentives sit there
+- Board members do not want to travel
+## If both exist
+Draw a line between them. For example, Singapore owns Asia and the UAE owns the rest. Services between the two need contracts at market price. A structure that nobody can explain in two minutes will not survive a bank's questions.
+We prepare the UAE [memorandum and resolutions](/services/moa-drafting-amendments/singapore/) and coordinate with your corporate secretary.
+## Two short cases
+**Case one.** Three founders in Singapore, investors from Japan, a new subsidiary in Dubai. The topco stays in Singapore. Dubai is an operating company, and dividends will be small for years, so the exemption question can be prepared calmly.
+**Case two.** A family sold its business in Singapore and moved to Dubai. It now buys clinics in the Gulf and a hotel in Zanzibar. Directors, bank and accountants are here. A UAE holding is the natural owner, and the old Singapore company can be wound up once its last claims are settled.
+In both cases, the deciding fact was where people work and what will be bought next. The tax rate came third. Put these facts in order for your own group, and the answer often appears without a consultant.
+Q: Can the Singapore company move its seat to the UAE?
+R: Transfer of domicile is possible in some zones and needs approval on both sides. A share swap is another way.
+Q: Is nominee ownership acceptable?
+R: Beneficial owners must be declared. A nominee does not make them invisible.
+S: iras tax det

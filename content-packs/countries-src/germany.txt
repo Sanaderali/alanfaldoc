@@ -1,0 +1,90 @@
+=== hub
+D: Dubai business setup from Germany: expired tax treaty, exit tax, legalisation instead of apostille, and what to settle before you deregister.
+E: Much advice for German founders is older than 2022. This page uses the present position.
+A: German citizens and companies can own most Dubai businesses fully. The double tax agreement between Germany and the UAE expired on 31 December 2021, so German domestic rules decide on residence, exit tax and place of management. Documents need legalisation, not an apostille.
+K: No tax treaty in force at present | A flat kept in Germany can keep you taxable there | Legalisation passes three German-side offices
+B: Currency=Euro, floating against the dirham || Tax treaty=Expired at the end of 2021 || Legalisation=State, federal office (BfAA), UAE mission || Clock=Dubai is 2 hours ahead in summer, 3 in winter
+F: Currency=Euro (EUR) || Who to ask about tax=Your Finanzamt and a Steuerberater with cross-border practice || Company register=Handelsregister
+## Read this before you book a one-way flight
+Three facts belong on the first page of every plan.
+1. **No treaty.** Talks on a new agreement are under way, and both governments spoke in September 2026 of an early conclusion. Nothing is in force yet.
+2. **Exit tax.** One percent of a GmbH can be enough to trigger tax on gains that nobody has paid you.
+3. **Home.** Keys to an available flat can count as residence, even if you sleep there twice a year.
+Ask your Steuerberater about these in the same meeting, since the answers affect each other.
+## Deregistering is only one stamp
+The Abmeldung ends an entry in the residents' register. Health insurance, child benefit, trade registration and the tax return for the year of departure each need their own notice. Keep the deregistration certificate; banks abroad ask for it.
+## German documents
+A civil status certificate, a diploma and a register extract have different certifying offices, depending on the federal state. The Bundesamt für Auswärtige Angelegenheiten and the UAE mission follow. The page on [German papers](/services/document-clearing/germany/) lists who signs first.
+## What we do in Dubai
+[Licence and company form](/services/company-formation/germany/), lease, residence, tax registration and the municipal or technical approvals. German tax stays with your adviser, and we send them the UAE documents they need.
+## A realistic order for the last three months
+**Month three before the move:** meeting with the tax adviser, value of shareholdings, decision on the flat.
+**Month two:** certificates, legalisation, school, cancellation periods for insurance and contracts.
+**Month one:** deregistration appointment, bank notices, forwarding address, power of attorney for someone in Germany.
+German contracts often run on for months after notice, from gym to electricity. A trusted person with a written authority can deal with letters that arrive after you leave, including those from the tax office with short deadlines. Appoint an authorised recipient if the office requires one. In Dubai, start with the licence and residence, not with the car.
+Q: Can I keep my Gewerbe in Germany?
+R: Yes, if there is still a business there. Its profits remain taxable in Germany.
+Q: Is a German health insurance card useful in Dubai?
+R: No. UAE residents need local cover. Ask about a dormant policy if you may return.
+Q: Are German trade qualifications recognised?
+R: Some jobs and technical approvals accept them after legalisation and translation. A Meisterbrief is not automatically a licence.
+Q: Do Germans need a visa to visit?
+R: German passport holders are normally admitted without a prior visa for a limited stay. Check the current rule first.
+S: bzst bfaa mofaberlin det
+
+=== fdi
+T: German Companies in Dubai: Agent, Branch or Sales Company?
+D: For German Mittelstand firms: compare an agent, a service branch and a sales company in Dubai, with tax points after the end of the treaty.
+E: Machines are sold once and serviced for twenty years. That sentence helps to choose the structure.
+A: A German manufacturer can work with a commercial agent, a service branch or its own sales company in Dubai. Service obligations often decide. Because no tax treaty is in force, assignments, permanent establishments and withholding need a check before the contract.
+K: Agency law protects registered agents | Technicians need permits, not visit visas | No treaty means no treaty definition of a branch
+## Agent
+Useful for the first machines. Limit territory, products and term. Registered agencies are protected by law, so have a UAE lawyer read the contract before it goes to registration.
+## Service branch
+Spare parts, technicians, inspections. Customers accept the parent's certificates and reputation. Technicians sent "for two weeks" still need the correct permission to work, and site passes can take longer than the flight.
+## Sales company
+Own stock, prices and team. Worth it when orders repeat. The capital and the first losses should be in the budget of the parent, not hidden in travel costs.
+## Tax without a treaty
+Normally a treaty says when a building site or an agent creates taxable presence. Here, each country applies its own law. Record how many days staff spend in the UAE and who signs contracts.
+## Technical approval
+Machines, electrical parts and pressure equipment may need UAE conformity certificates. CE marking is good evidence but not a UAE certificate. See [clearances](/services/official-government-approvals-clearances/germany/).
+## Example: packaging machines from Swabia
+The company has sold six machines in the Emirates through an agent. A dairy now wants a service contract with a response time of eight hours. The agent has no technicians. The company compares two answers: train the agent's staff, or open a service branch with one German and two local technicians.
+It chooses the branch and keeps the agent for new sales. The agent's contract is amended first, because service revenue was included in his commission. The branch needs a store for parts, permits for technicians and access passes for food factories.
+At home, the management records which decisions are made by the branch manager. This helps with liability, and also with the question of where profits arise now that no treaty gives a common answer.
+Q: Can our GmbH hire a local employee without a company?
+R: Employer-of-record services exist. For permanent sales work, a licensed entity is clearer.
+Q: Are German standard terms valid here?
+R: Only if agreed, and mandatory UAE law remains. Have delivery, warranty and jurisdiction clauses adapted.
+S: bzst det moiat tax
+
+=== holding
+T: UAE Holding for German Owners: Risks After the Tax Treaty
+D: A UAE holding above German or Gulf companies: exit tax, foreign tax act, place of management and treaty gap explained in plain English.
+E: Structures drawn before 2022 often rely on a treaty that has gone. Check the date of your diagram.
+A: A UAE holding for German owners needs particular care, because no tax treaty is in force. Low-taxed passive income can be added to the income of a German shareholder, moving GmbH shares can trigger exit tax, and management from Germany can make the holding taxable there.
+K: Check any diagram older than 2022 | Moving GmbH shares is a taxable event in many cases | Passive income is watched closely
+## The three German questions
+**Who owns?** A person living in Germany faces the Foreign Tax Act on low-taxed, passive income of controlled companies.
+**Who manages?** The place of day-to-day management counts. A managing director with a home office near Munich creates a German link.
+**What is moved?** Contributing GmbH shares to a foreign company is not a private drawer change. It can realise hidden reserves.
+## Where it may still make sense
+Owners who have truly moved, hold operating companies in the Gulf and have no German companies in the chain are in the simplest position. A family with partners from several countries can also use a holding for voting and exit rules.
+## Reversal has a price
+Unwinding a holding means share transfers, bank closures and final accounts in two systems. Write down before the start what must happen if you go back to Germany.
+## Documents we prepare
+Application, [memorandum](/services/moa-drafting-amendments/germany/), owner declaration, lease and tax registration. Register extracts from Germany need legalisation.
+## Checklist for an existing structure
+Many Germans already have something in place. Go through these points once this year.
+- Was the plan based on the treaty that expired at the end of 2021?
+- Who has signed bank transfers in the last twelve months, and from which country?
+- Do minutes exist, and do they describe real discussions?
+- Is income mainly from services and trade, or from rent, licences and interest?
+- Is a German flat, family or office still available to the managing director?
+- Has each German shareholder reported the shareholding?
+Several uncertain answers do not mean that something illegal has happened. They mean that a cross-border tax adviser should see the file before the tax office does. Correcting a structure voluntarily is far easier than explaining it during an audit.
+Q: Will a new treaty solve these questions?
+R: It may set clearer rules. The content and start date are not known, so decide on the law in force today.
+Q: Is a German family foundation an alternative?
+R: Possibly. Compare it with a UAE foundation only with advisers from both countries.
+S: bzst tax det

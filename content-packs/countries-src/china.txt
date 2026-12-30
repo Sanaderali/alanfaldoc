@@ -1,0 +1,76 @@
+=== hub
+D: Dubai business setup from China: outbound investment filing, consular authentication, chops and signatures, trading districts and visas.
+E: This page follows the order in which a Chinese company or founder meets each rule, from approval at home to the first container.
+A: Chinese companies and citizens can own most Dubai businesses. Capital must leave China through the official outbound route, and papers need consular authentication, because the UAE does not accept apostilles. After that, the Dubai licence is the fastest part.
+K: File the outbound investment before sending capital | Choose consular authentication at the notary | A signature counts in Dubai, not a chop
+B: Currency=Renminbi, with exchange controls || Tax treaty=China-UAE agreement || Legalisation=Notary, foreign affairs office, UAE Embassy or consulate || Clock=Dubai is 4 hours behind Beijing
+F: Currency=Renminbi (CNY) || Authorities at home=NDRC, commerce department and your bank for foreign exchange || Company register=Administration for Market Regulation
+## Stage one: permission to invest
+Projects are filed with the development and commerce authorities, and the bank registers the foreign exchange. New State Council regulations have applied since July 2026, so an old checklist may be out of date. Ask your local commerce bureau which documents from Dubai it wants to see. We prepare them in English.
+## Stage two: usable papers
+The notary booklet should include an English translation and state that the paper is for the UAE. China's apostille, introduced in November 2023, is meant for member countries only. See [Chinese documents](/services/document-clearing/china/) for the route.
+## Stage three: location and licence
+Dragon Mart and the wholesale areas suit showrooms. Jebel Ali suits containers. Software and design firms are free to choose. The activity on the licence must match the goods on the invoice, so give us a product list with HS codes.
+## Stage four: people
+Technicians, sales staff and family members each have a separate [residence file](/services/visa-processing/china/). The company's seal is useful on letters but does not replace the signature of the manager named on the licence.
+## Before you send the first staff member
+Choose a manager who can speak to customers and authorities in English, or budget for someone who can. Rent the flat after the residence is issued if possible, since landlords ask for an Emirates ID and cheques from a local account. Give the manager a written list of powers: rent, hiring, bank, customs. Phones, accounts and web domains should belong to the company, not to the employee. If the person leaves, you then lose a colleague and not the business. Keep copies of all licences at head office, and note renewal dates in both calendars, because Chinese New Year and UAE holidays do not fall together.
+Q: Can I pay the capital from a friend's account in Hong Kong?
+R: Do not. The bank in Dubai must understand where the shareholder's money comes from, and China expects the registered route.
+Q: Is WeChat Pay enough for local sales?
+R: Tourists use it in many shops. A company still needs a UAE bank account and card terminal for local business.
+Q: Can contracts be in Chinese?
+R: Between the parties yes. For authorities and courts you need Arabic, and English is common in business.
+Q: Which name goes on the licence?
+R: A name in English and Arabic letters. Choose the pinyin or brand spelling once and use it everywhere.
+S: ndrc mofcom safe mofabeijing det
+
+=== fdi
+T: Chinese Companies in Dubai: Showroom, Warehouse or Branch?
+D: Compare entry models for Chinese manufacturers, exporters and contractors in Dubai, including after-sales service, warranty and local staff.
+E: A factory in Foshan, an online seller in Shenzhen and a contractor from Beijing need three different Dubai set-ups.
+A: Manufacturers usually choose a showroom with a trading licence, re-exporters a free zone warehouse, and contractors a mainland branch with classification. Home filings are the same subject for all three; Dubai approvals differ widely.
+K: The buyer's location decides the licence | After-sales service wins repeat orders | Contractors need classification first
+## Model one: showroom
+You sell to shops and builders in the Emirates and neighbouring countries. A mainland trading licence and a unit in a wholesale district are typical. Keep spare parts in Dubai. Buyers compare price once and service every month.
+## Model two: free zone warehouse
+Containers arrive, are split and leave for Africa, Central Asia or Europe. Customs duty is not due while goods stay in the zone, but sales into the city need import procedures. Know your customers and sanctions rules, since banks will ask.
+## Model three: project office or branch
+Construction and energy projects need the parent's references, engineers with approved degrees and a performance bond. Begin with [contractor approvals](/services/official-government-approvals-clearances/china/) months before the tender closes.
+## Model four: brand without a shop
+Electronics and home brands often start on marketplaces with a small licence and a fulfilment partner. Register the trademark before the first shipment, not after a copy appears.
+## Questions for head office
+Who may sign alone, up to which amount? Who answers a complaint in English on a Friday? Clear answers save more than a cheaper office.
+## Example: lighting from Zhongshan
+A lamp factory supplies ten dealers in Dubai by container. Returns are a problem: broken goods are thrown away and dealers deduct the price. The factory opens a small trading company with a storeroom, a repair table and two employees. Returns fall, and architects can finally see the full range.
+The first months go into things nobody mentioned at the trade fair: conformity certificates for each lamp family, energy labels, Arabic instructions and a consumer guarantee. The factory prepares test reports before the container leaves, not when it stands in the port.
+Dealers remain customers. The factory does not sell to the public at a lower price, and it says so in writing. Otherwise its new showroom would destroy its old network.
+Q: Can we send our own workers?
+R: Yes, with quota, permits, medical tests and housing that meets the rules. Local recruitment is faster for sales and driving jobs.
+Q: Do products need testing again?
+R: Many regulated goods need a UAE conformity certificate. Chinese test reports can help if the laboratory is accepted.
+S: mofcom moiat customs det
+
+=== holding
+T: UAE Holding for Chinese Investors: Control and Compliance
+D: Using a UAE holding for Chinese-owned businesses: outbound filing at each level, controlled company rules, treaty proof and voting rights.
+E: An overseas holding gives a group one regional owner. It must appear in the Chinese filing exactly as it will be built.
+A: A UAE holding can own Middle East and Africa subsidiaries of a Chinese group. The outbound filing should name the final destination of the investment, and later changes need updates. Profit left abroad without a business reason can be taxed in China.
+K: Declare the final project, not only the first company | Retained profit needs a reason | Personal owners have fewer options
+## One regional owner
+Groups with companies in Dubai, Riyadh and Nairobi use a holding to appoint managers, share cash and sign bank facilities. A new market can then be added without another decision by the board in China, as far as the filing allows it.
+## Reporting does not stop
+Chinese investors report changes, annual results and important events. A new subsidiary under the holding may count as reinvestment and need its own notice. Keep one table with entity, percentage, filing number and date.
+## Tax questions
+China can treat profits of controlled companies in low-tax places as distributed. It can also treat a foreign company as Chinese if it is effectively managed there. The treaty with the UAE helps only a company with real residence, shown by a certificate, staff and decisions.
+## Agreement between partners
+Partners who know each other well often skip the paperwork. Write down voting rights, exit price and who holds the seal and bank token. We include it in the [memorandum or a side agreement](/services/moa-drafting-amendments/china/).
+## When a branch is the better answer
+A contractor with one power station project does not need a holding. The branch carries the parent's qualifications, and after completion it can be closed. A brand with online sales in one country does not need one either.
+The holding becomes interesting with the third country or the first outside partner. A typical trigger is an investor who wants shares in the African business but not in the Dubai warehouse. If each country has its own subsidiary below one regional owner, that is easy to arrange.
+Prepare a group chart in Chinese and English with the same numbers. Banks, the commerce department and partners will all ask for it. When a percentage changes, update every version on the same day and keep the old one with its date.
+Q: Can an individual register an offshore holding with SAFE?
+R: Certain cases exist for residents who raise finance or return investment. The conditions are narrow; ask a Chinese lawyer.
+Q: Which currency should the holding use?
+R: Dirham or dollar accounts are the norm. Renminbi accounts are offered by several banks.
+S: ndrc safe tax det

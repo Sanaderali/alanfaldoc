@@ -1,0 +1,84 @@
+=== hub
+D: Moving a business from the UK to Dubai: tax residence, FCDO and embassy stamps, sterling costs, and which of our services to start with.
+E: What changes, and what stays the same, when a British founder or UK company opens in Dubai.
+A: British nationals can own most Dubai companies in full, and individuals need few documents. Two subjects deserve more time than the licence: where you are tax resident under UK rules, and how Companies House papers are legalised if a UK company will hold the shares.
+K: Residence is counted in days and ties, not in visas | FCDO legalisation is followed by the UAE Embassy in London | Pound income against dirham costs is a currency risk | The UK-GCC trade deal still awaits ratification
+B: Currency=Pound sterling, floating against the dirham || Tax treaty=UK-UAE agreement in force || Legalisation=FCDO, then UAE Embassy in London || Clock=Dubai is 3 hours ahead in summer, 4 in winter
+F: Currency=Pound sterling (GBP) || Who to ask about tax=HMRC guidance and a UK tax adviser || Company register=Companies House
+## Your first month, in a workable order
+1. Write one page: what you sell, to whom, and who will live in Dubai.
+2. Show it to a UK accountant and ask about residence and place of management.
+3. Choose the owner: you personally, or the limited company.
+4. Only then reserve a name. We take over from here with the [licence file](/services/company-formation/united-kingdom/).
+People who reverse this order often end up changing shareholders a few weeks after the licence is issued, and that costs a new memorandum.
+## Leaving the UK on paper as well as by plane
+The Statutory Residence Test looks at days in the country, work, homes and family. Someone who keeps a house in Leeds and flies back every other weekend can remain resident for the whole tax year. Since April 2025 the former non-domicile regime is gone, so worldwide income is the starting point for most residents.
+## British documents, two different piles
+Certificates from a register office or Companies House carry an official signature and can go to the FCDO. Degrees, letters and passport copies need a solicitor or notary beforehand. After the FCDO, both piles go to the UAE Embassy in London; the apostille by itself is not enough. Details are on the page about [UK documents](/services/document-clearing/united-kingdom/).
+## Paying in dirhams from a sterling account
+The dirham follows the US dollar. If your clients pay in pounds, rent and salaries in Dubai become dearer whenever sterling falls. Keep a few months of costs in dirhams or dollars, or agree dollar prices with Gulf clients.
+## Which British papers people forget
+Three items come up late in almost every file, because nobody asks for them in the UK. The first is the long version of a birth certificate, which names both parents; the short one does not prove a family link. The second is proof of address in the owner's own name, from a bank or council and not from a mobile phone contract. The third is a letter from the university registrar, if the degree has to be verified. Order them while you still have a UK address. Reposting originals from Dubai to a registry in Newport or Edinburgh is slow and nerve-racking.
+Q: Do British citizens need a visa to visit Dubai and look around first?
+R: British passport holders normally receive entry permission on arrival. Check the current length of stay before you book, and do not work on a visitor status.
+Q: Can my limited company in the UK simply open a Dubai branch?
+R: Yes, for many activities. The parent then carries the branch's obligations directly, which is why some owners prefer a separate company.
+Q: Will my UK pension or National Insurance record continue?
+R: Not automatically. Ask about voluntary contributions before you leave; it is a UK matter that the Dubai company does not solve.
+Q: Which service do most UK clients need first?
+R: Usually a planning call and the licence. Families often add [residence for spouse and children](/services/family-visit-visa-documentation/united-kingdom/).
+S: hmrc govuklegal mofalondon det
+
+=== fdi
+T: UK Investors in Dubai: Branch, Subsidiary or Distributor?
+D: How British companies enter Dubai: testing demand with a distributor, a branch for projects, a subsidiary for growth, and what each means in the UK.
+E: Three entry routes for UK businesses, judged by risk, cost and how easily you can leave again.
+A: A UK company can enter Dubai through a distributor, a branch or its own subsidiary. A distributor is cheapest to test, a branch suits projects won on the parent's record, and a subsidiary suits long-term sales and hiring.
+K: Test demand before paying for a lease | A branch exposes the UK parent | Exit terms belong in the first contract
+"Because our competitor has one" is a weak reason for a Dubai company. Better reasons lead to better structures.
+## Route 1: appoint someone who already sells here
+A Dubai distributor has the licence, storage and customers. You keep the trademark and set targets. Read the agency rules before you sign: a registered commercial agent has legal protection that is hard to undo.
+## Route 2: a branch
+Engineering firms, consultancies and contractors like it because tender committees see the UK track record. The parent signs, and the parent pays if something goes wrong. Certified accounts and a board resolution are part of the file.
+## Route 3: a subsidiary
+Your own staff, stock and bank account. Losses stay in the Dubai company unless you have given guarantees. HMRC may still look at who takes the decisions, so give the local manager real authority.
+## A simple test
+If a contract is worth less than a year of licence, rent and one salary, choose route 1. If the client insists on your balance sheet, choose route 2. If you expect three hires in twelve months, choose route 3.
+We can prepare the papers for the second and third through [company formation](/services/company-formation/united-kingdom/) and [approvals](/services/official-government-approvals-clearances/united-kingdom/).
+## A worked example
+Take a maker of commercial kitchen equipment in Sheffield. In year one it appoints a dealer, supplies three hotels and learns that customers want spare parts within a day. In year two it registers a small subsidiary with a technician and a parts shelf, while the dealer keeps selling. In year three it decides whether the dealer or its own team should deal with hotel groups. At no point did it need a large office.
+The lesson is not the industry but the order: first evidence, then people, then rent. Write the dates for the next decision into the board minutes so that a weak market does not drift on for years.
+## Papers from Companies House
+A branch or subsidiary with a UK parent needs the certificate of incorporation, articles, a recent good standing certificate and a resolution. They go to the FCDO and the UAE Embassy. Order two sets, since bank and licensing authority may both want to see originals.
+Q: Does the UK-GCC trade deal change which route is best?
+R: It may lower duties once in force. It does not remove the need for a licence, so choose the route on commercial grounds.
+Q: Can a sole trader open a branch?
+R: No. A sole trader is a person, so the person can own a Dubai company instead.
+S: det govuklegal tax
+
+=== holding
+T: UK Owners and a UAE Holding Company: When It Helps
+D: A UAE holding company for British owners: useful cases, UK controlled company rules, place of management, and the documents a bank will want.
+E: A holding company can tidy a group. For British owners it also creates questions that HMRC knows well.
+A: A UAE holding company can own several businesses or properties for a British owner. It works when decisions, records and people are really in the UAE. For a UK resident who runs it from home, the tax position may hardly change.
+K: Purpose first, rate second | UK company residence can follow management | Keep minutes, not just a certificate
+## Cases where we see a point
+- Two or three Gulf companies with the same shareholders
+- A family that already lives in Dubai and wants one owner for its investments
+- Partners who want to sell one business later without disturbing the others
+A single consultant with one client gains nothing except a second set of fees.
+## What a UK adviser will test
+Central management and control can make a foreign company UK resident. If the only director dials in from Surrey, the shareholder agreement and minutes will tell that story. UK companies that own the holding must consider the controlled foreign company rules. Individuals who leave and return within a few years should ask about temporary non-residence.
+## UAE side
+UAE corporate tax has a participation exemption for dividends and share sales, subject to conditions such as size of holding, holding period and how the subsidiary is taxed. The holding must still register, keep accounts and disclose its beneficial owners.
+## Paperwork
+Shareholder passports, a group chart, source of wealth and a [memorandum](/services/moa-drafting-amendments/united-kingdom/) that allows the holding of shares. Papers of existing UK companies follow the FCDO and embassy route.
+## Picture two owners
+**Owner one** lives in Reading, has a Dubai property company and flies out twice a year. A holding would add accounts, a licence and a tax question, and she would still report in the UK. We would advise her to keep the direct ownership and spend the money on proper bookkeeping.
+**Owner two** moved with his family, runs two restaurants and a food importer, and wants to bring in an investor for the restaurants only. A holding lets him sell part of one branch without touching the importer. He keeps a finance manager in Dubai who prepares the minutes.
+Same nationality, opposite answers. If you recognise yourself in the first picture, wait.
+Q: Can the holding own my UK limited company?
+R: Legally it can. A share transfer may trigger UK tax and stamp duty questions, so do not sign it as a formality.
+Q: Is a free zone or the mainland better for a holding?
+R: It depends on what it owns. Some free zones have dedicated holding licences; property and mainland subsidiaries may set other conditions.
+S: hmrc tax det

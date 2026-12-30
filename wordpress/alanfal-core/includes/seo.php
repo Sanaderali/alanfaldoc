@@ -41,7 +41,17 @@ function aad_seo_cut( $d, $max = 158 ) {
 	return rtrim( preg_replace( '/\s+\S*$/u', '', mb_substr( $d, 0, $max - 2 ) ), ' ,;:-' ) . '...';
 }
 
+/** Description with the page number, so that page 2 of a list does not repeat page 1. */
 function aad_seo_desc() {
+	$d = aad_seo_desc_text();
+	if ( $d && is_paged() && ! is_singular() ) {
+		/* translators: 1: page number, 2: description. */
+		$d = aad_seo_cut( sprintf( __( 'Page %1$d: %2$s', 'alanfal-core' ), (int) get_query_var( 'paged' ), $d ) );
+	}
+	return $d;
+}
+
+function aad_seo_desc_text() {
 	if ( is_singular() || is_home() ) {
 		$id = get_queried_object_id();
 		$d  = get_post_meta( $id, '_aad_seo_desc', true );
@@ -142,6 +152,34 @@ add_action(
 	1
 );
 
+/**
+ * Articles that were merged into a page about the same subject: old address, new address.
+ * Only used while the article itself is not published, so publishing it again brings it back.
+ */
+add_action(
+	'template_redirect',
+	function () {
+		if ( is_404() ) {
+			$path = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '', PHP_URL_PATH );
+			foreach ( array(
+				'attest-([a-z-]+)-documents-uae-steps'         => '/services/notary-public-legal-attestations/%s',
+				'ejari-rules-dubai-([a-z-]+)-business-owners'  => '/services/virtual-office-ejari-registration/%s',
+				'dubai-licence-types-([a-z-]+)-founders'       => '/services/det-services/%s',
+				'set-up-business-dubai-from-([a-z-]+)'         => '/countries/%s',
+			) as $old => $new ) {
+				if ( preg_match( '#/blog/' . $old . '/?$#', $path, $m ) && aad_by_slug( 'aad_country', $m[1] ) ) {
+					wp_safe_redirect( home_url( user_trailingslashit( sprintf( $new, $m[1] ) ) ), 301 );
+					exit;
+				}
+			}
+		} elseif ( ( is_category() || is_tag() ) && ! have_posts() ) {
+			wp_safe_redirect( home_url( user_trailingslashit( '/blog' ) ), 302 );
+			exit;
+		}
+	},
+	1
+);
+
 /** Login names are nobody's business: the public user list is only for signed-in staff. */
 add_filter(
 	'rest_endpoints',
@@ -161,6 +199,32 @@ add_filter(
 	2
 );
 
+/** Picture for social networks and structured data: the featured image, else the card made for this subject. */
+function aad_share_image() {
+	if ( is_singular() ) {
+		$id = get_queried_object_id();
+		if ( has_post_thumbnail( $id ) ) {
+			return get_the_post_thumbnail_url( $id, 'large' );
+		}
+		$type = get_post_type( $id );
+		$slug = get_post_field( 'post_name', $id );
+		if ( 'aad_landing' === $type ) {
+			$slug = get_post_meta( $id, '_aad_service', true );
+		} elseif ( 'aad_country' === $type ) {
+			$slug = 'country-' . $slug;
+		} elseif ( 'aad_region' === $type ) {
+			$slug = 'country-' . get_post_meta( $id, '_aad_country', true );
+		} elseif ( preg_match( '/^(?:fdi-routes-dubai|holding-company-uae)-(.+)-(?:investors|owners)$/', $slug, $m ) ) {
+			$slug = 'country-' . $m[1];
+		}
+		$file = 'assets/img/share/' . sanitize_file_name( $slug ) . '.jpg';
+		if ( $slug && file_exists( AAD_DIR . $file ) ) {
+			return AAD_URL . $file;
+		}
+	}
+	return AAD_URL . 'assets/img/share.jpg';
+}
+
 add_action(
 	'wp_head',
 	function () {
@@ -178,7 +242,7 @@ add_action(
 		$desc  = aad_seo_desc();
 		$title = wp_get_document_title();
 		$url   = is_singular() ? get_permalink( get_queried_object_id() ) : aad_current_url();
-		$img   = is_singular() && has_post_thumbnail( get_queried_object_id() ) ? get_the_post_thumbnail_url( get_queried_object_id(), 'large' ) : AAD_URL . 'assets/img/share.jpg';
+		$img   = aad_share_image();
 		if ( $desc ) {
 			echo '<meta name="description" content="' . esc_attr( $desc ) . '">' . "\n";
 		}
@@ -192,6 +256,7 @@ add_action(
 			'og:description' => $desc,
 			'og:url'         => $url,
 			'og:image'       => $img,
+			'og:image:alt'   => $title,
 			'og:locale'      => str_replace( '-', '_', get_locale() ),
 		) as $p => $v ) {
 			if ( $v ) {
@@ -297,11 +362,14 @@ function aad_schema() {
 			'description' => aad_opt( 'about' ),
 			'telephone'   => aad_opt( 'phone' ),
 			'email'       => aad_opt( 'email' ),
-			'address'     => array(
-				'@type'           => 'PostalAddress',
-				'streetAddress'   => aad_opt( 'address' ),
-				'addressLocality' => 'Dubai',
-				'addressCountry'  => 'AE',
+			'address'     => array_filter(
+				array(
+					'@type'           => 'PostalAddress',
+					// "Dubai, UAE" is a city, not a street: left out until the settings hold the real office address.
+					'streetAddress'   => preg_match( '/^\s*dubai\s*,?\s*(?:uae|u\.a\.e\.|united arab emirates)?\s*$/i', (string) aad_opt( 'address' ) ) ? '' : aad_opt( 'address' ),
+					'addressLocality' => 'Dubai',
+					'addressCountry'  => 'AE',
+				)
 			),
 			'areaServed'  => array( 'United Arab Emirates', 'Dubai', 'Abu Dhabi', 'Sharjah' ),
 			'openingHoursSpecification' => aad_hours_schema(),
@@ -366,7 +434,7 @@ function aad_schema() {
 				'datePublished'    => get_the_date( 'c', $id ),
 				'dateModified'     => get_the_modified_date( 'c', $id ),
 				'mainEntityOfPage' => get_permalink( $id ),
-				'image'            => has_post_thumbnail( $id ) ? get_the_post_thumbnail_url( $id, 'large' ) : AAD_URL . 'assets/img/hero-team.webp',
+				'image'            => aad_share_image(),
 				'author'           => array(
 					'@type' => 'Organization',
 					'name'  => get_post_meta( $id, '_aad_author', true ) ? get_post_meta( $id, '_aad_author', true ) : get_bloginfo( 'name' ),

@@ -1,0 +1,80 @@
+=== hub
+D: Dubai business setup from Qatar: citizens and residents compared, Doha document route, pegged currencies, Hayya myths and first steps.
+E: Two groups read this page: Qatari citizens and people who live in Doha with another passport. The headings show which part is yours.
+A: Qatari citizens can live and trade in Dubai as GCC nationals, without a residence visa. Residents of Qatar with another nationality follow ordinary foreign investor rules. Papers issued in Qatar need its foreign ministry and the UAE Embassy in Doha.
+K: A Qatar ID is not a GCC passport | Riyal and dirham are close to equal | Foreign degrees cannot be attested in Doha for Dubai
+B: Currency=Riyal, tied to the dollar at 3.64 || Tax treaty=Ratified in 2026, start date to be confirmed || Legalisation=Ministry of Foreign Affairs, UAE Embassy in Doha || Clock=Dubai is 1 hour ahead
+F: Currency=Qatari riyal (QAR) || Who to ask about tax=General Tax Authority and a Qatari adviser || Company register=Ministry of Commerce and Industry
+## If you hold a Qatari passport
+You can enter with your ID, stay, buy property in many areas and own a business in most ordinary fields. You still need a licence, lease and staff permits. An Emirates ID is not compulsory for you, but makes banks and telephone contracts easier.
+## If you live in Qatar as an expatriate
+Your rights in Dubai come from your passport. Look first at your employment contract: many forbid outside business or require consent. If you plan to leave Qatar, finish end-of-service payment, loans and cancellation there before your new visa starts.
+## Papers from Doha
+Commercial registration, salary certificate, school report and marriage contract can start in Doha. A degree from Beirut or Mumbai cannot. Sort your documents with our page on [Qatari papers](/services/document-clearing/qatar/).
+## Money
+100 riyals are roughly 101 dirhams, and both follow the dollar, so prices are easy to compare. Transfers still need a purpose and evidence of origin.
+## Often requested from Doha
+[Trade licence](/services/company-formation/qatar/), property paperwork for a second home, translation and attestation, and a branch for an existing Qatari firm.
+## Timing a move between two Gulf jobs
+Expatriates in Doha often go directly to a new job in Dubai. The usual order is resignation and notice in Qatar, settlement, cancellation of residence, UAE entry permit, then medical test and Emirates ID. Do not cancel the family's status before school places and housing are clear. Collect your salary certificate, police certificate and experience letters while the company in Doha still answers its phone. Close loans or arrange payment in writing, since unpaid debts can lead to a travel restriction. Ship personal goods only when the address in Dubai is known. A car can sometimes be brought, but its specification and export papers must be checked first.
+Q: Does a Hayya card or Qatar visa help me enter the UAE?
+R: They are Qatari documents. Expatriate residents of GCC states may be able to apply for a UAE entry permit online; check your profession and nationality.
+Q: Can I drive my Qatari car in Dubai?
+R: For visits, with valid registration and insurance. Long-term use needs registration here.
+Q: Do Qataris pay UAE corporate tax?
+R: The company does, under the same thresholds as others.
+Q: Can I open the company without travelling?
+R: Many steps are digital or possible with a power of attorney. Banks often want a meeting.
+S: ugov mofadoha tax det
+
+=== fdi
+T: Investing in Dubai From Doha: Branch, Partner or New Company
+D: For Doha-based businesses: choose between branching out, buying in or starting fresh in Dubai, with contracts, staff and brand checks.
+E: The flight takes about an hour. The decision between these three models should take longer.
+A: A business from Doha can open a branch, buy into an existing Dubai company or form a new one. A branch is quick to explain, a purchase brings customers and hidden debts, and a new company starts clean but empty.
+K: Buying needs due diligence on debts and staff | A branch shares the parent's liability | Check that your brand name is free in the UAE
+## Branch of a Qatari company
+Contractors, event firms and trading houses use it to show references. The resolution should limit the manager's powers. Accounts of the branch flow into those of the parent, so agree on monthly reports from the first day.
+## Buying a share or a whole business
+A café, salon or maintenance company for sale can save months. Ask for lease, licence, staff list, end-of-service amounts, VAT filings, fines and supplier debts. Payment should depend on registration of the [amended memorandum](/services/moa-drafting-amendments/qatar/), not on a handshake.
+## New company
+Choose it if you have your own customers or a product nobody else sells. You control name, team and systems, and you wait for the first sale.
+## Three Doha examples
+**Events company:** branch or partner, plus event permits for each show.
+**Perfume and oud shop:** new company, product registration, trademark.
+**Facility management firm:** purchase or branch, with labour accommodation checks.
+## Example: buying a salon in Jumeirah
+Two partners from Doha are offered a beauty salon with twelve employees. The seller shows good monthly sales on a phone. The buyers ask for VAT returns, the lease, the staff list with joining dates and the municipality's inspection reports.
+The papers tell another story: end-of-service amounts of several long-term employees have not been set aside, and the lease ends in five months. The buyers do not walk away. They reduce the price, ask the landlord for a new contract before payment, and keep a part of the money until the licence and memorandum are changed.
+They also learn that the name on the door belongs to the seller's cousin. A new brand is registered before the handover. Two weeks of questions cost less than the first unpaid claim would have.
+Q: Can our Doha staff rotate to Dubai?
+R: They need UAE permission to work. A Qatari visa does not cover them.
+Q: Can one lease serve two related companies?
+R: Sometimes, with approval of authority and landlord. Separate space is simpler.
+S: det tax ugov
+
+=== holding
+T: UAE Holding for Business Owners in Qatar: Who Is It For?
+D: When owners in Doha benefit from a UAE holding, what QFC offers instead, and how nationality, heirs and tax reach the decision.
+E: Some owners in Doha need a regional holding. Others only need a better shareholders' agreement.
+A: A UAE holding suits owners in Qatar with businesses in several countries or partners of different nationalities. Qatari families with local assets should compare a Qatar Financial Centre entity first. Expatriate owners must also think about rules in their home country.
+K: Compare with a QFC entity | Expatriates have a third country in the picture | A shareholders' agreement may be enough
+## Three profiles
+**Qatari family with companies in Doha only.** The holding should probably be in Qatar.
+**Qatari family with Dubai property and shops.** A UAE holding can collect the Dubai side and leave Doha untouched.
+**Lebanese, Indian or British partners in Doha.** A UAE holding can outlast their residence permits, but each has tax or reporting duties linked to nationality or future home.
+## Questions on inheritance
+For Muslim families, shares pass under Sharia rules unless arranged otherwise within the law. Non-Muslim owners can register a will in the UAE for assets here. State in the family file which country each asset belongs to.
+## Tax position
+UAE corporate tax applies to the holding, with possible exemption for qualifying participations. The treaty with Qatar was ratified in 2026; ask for its effective date before relying on reduced rates or tie-breakers.
+## Set-up in brief
+Activity, zone, owner documents, [constitution and resolutions](/services/moa-drafting-amendments/qatar/), beneficial owners, bank. Qatari company papers are attested in Doha.
+## A test with three envelopes
+Write on three envelopes: "Doha", "Dubai" and "Elsewhere". Put a note for each business, property and loan into the right one.
+If Dubai is thick and the others are thin, a UAE holding for the Dubai envelope can bring order. If all are equally full, talk to an adviser about one owner per country and a family agreement above them. If only Doha is full, look at Qatar's own options first.
+Then turn each note around and write who would run this business if you were ill for six months. Empty reverse sides are more urgent than any company form. Name a deputy, give written powers and tell the bank. A holding with an unclear chain of command only moves the problem to a new letterhead.
+Q: Can the holding own a Qatari company?
+R: As a foreign investor it needs what Qatari law requires. Ask there before you move shares.
+Q: What if a partner leaves Qatar?
+R: The holding continues. The agreement should state voting, sale price and notice in that case.
+S: tax det ugov

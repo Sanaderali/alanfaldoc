@@ -1,0 +1,216 @@
+=== mainland-vs-free-zone
+T: Mainland vs Free Zone in Dubai: How to Choose
+D: Mainland or free zone in Dubai? Compare customers, ownership, office, visas, tax and later changes, with five examples and a short decision test.
+E: Ownership used to decide this question. Today your customers, your premises and your tax position decide it.
+A: Choose the mainland if you sell to shops, homes, contractors or public bodies in the UAE. Choose a free zone if most clients are abroad, or if you need storage, a port or a regulator located in that zone. Full foreign ownership is possible in both for most activities.
+K: Customers decide more than ownership | Selling from a free zone into the city follows extra rules | A free zone company is not automatically tax free | You can add the second licence later
+B: Mainland=Direct access to customers across the UAE || Free zone=Trade abroad, logistics, specialised sectors || Ownership=Full foreign ownership in most activities on both sides || Office=Registered lease on the mainland, zone package or unit in a free zone
+A few years ago most foreigners on the mainland needed a local partner, so the free zone was the usual answer. That reason has largely gone. Now compare what the company will do on an ordinary working day.
+## Follow the invoice
+Write down your first five customers. If they are restaurants, villa owners, building contractors or a ministry, a mainland licence from the Department of Economy and Tourism is usually the straight road. If they are companies in Riyadh, London or Nairobi, a free zone can serve them well.
+A free zone company that wants to sell goods inside the city needs an importer, distributor or other permitted route. Rules on mainland work by free zone companies have been relaxed in some cases, but a permit and conditions apply. Ask before you sign with a mainland client.
+## Compare the parts that cost money
+- **Premises:** the mainland licence is tied to a lease registered in Ejari. Zones offer desks, offices, warehouses and land.
+- **Visas:** the number depends on office size or package. Count staff for two years, not for the first month.
+- **Approvals:** food, health, education, transport and engineering need the specialist authority wherever you are.
+- **Renewal:** compare the second year as well. A cheap first year can hide a normal price later.
+## Tax: read past the headline
+UAE corporate tax applies to companies on the mainland and in free zones. A qualifying free zone person can have a zero percent rate on qualifying income only, with conditions on activity, substance and accounts. Other income is taxed at the ordinary rate above the threshold. Do not choose a zone on the sentence "no tax".
+## Five short examples
+1. A café in Al Barsha: mainland, with kitchen approval.
+2. A software team with clients in Europe: free zone, unless a government client is planned.
+3. A spare-parts dealer who re-exports: a zone with storage near the port.
+4. An interior fit-out contractor: mainland, with technical approvals.
+5. An online shop for UAE homes: often mainland, sometimes a zone with a logistics partner.
+## If you choose wrongly
+It is not fatal. A free zone company can open a mainland branch or sister company, and the reverse is possible. It costs a second file, though, so spend one hour on the decision now. We compare both in writing under [business consulting](/services/business-consulting/) and prepare the [company formation](/services/company-formation/) after that.
+Q: Can I live anywhere in Dubai with a free zone visa?
+R: Yes. The visa is issued through the zone, but you may rent a home elsewhere in the city.
+Q: Is a mainland company more expensive?
+R: Not always. Compare licence, premises, visas and renewal for your exact activity.
+Q: Do banks prefer one of them?
+R: Banks look at owners, activity and money flows first. A zone or address with little substance can bring more questions.
+Q: Can a free zone company bid for government work?
+R: Many tenders ask for a mainland licence. Read the supplier conditions of the body concerned.
+S: det ugov tax
+
+=== golden-visa-basics
+T: UAE Golden Visa: Who Qualifies and How to Prepare
+D: UAE golden visa explained: main categories, what property, business and professional applicants must show, family members, and mistakes to avoid.
+E: Ten years sounds simple. The work lies in proving that you belong to one of the categories.
+A: The UAE golden visa is a long-term residence permit for investors, entrepreneurs, skilled professionals, outstanding students and some other groups. It needs no employer as sponsor. Each category has its own evidence, so choose the category first and collect documents second.
+K: The category decides the documents | Property value is checked against land department records | Family can be included | Approval is always the authority's decision
+B: Length=Long-term and renewable, commonly ten years || Sponsor=No employer or partner needed || Decision=ICP, or GDRFA in Dubai || Family=Spouse and children can apply through the holder
+The golden visa separates your residence from your job. Lose or change the job, and the residence can continue as long as the conditions of your category are met. That is the main advantage.
+## Which category could be yours?
+**Property investor.** You own property with a value from AED 2 million. Mortgaged and jointly owned property is assessed by its own rules, so bring the title deed and a statement from the bank.
+**Entrepreneur or investor in a business.** The file rests on accounts, approvals from recognised bodies, or invested capital.
+**Skilled professional.** Occupation level, degree, salary and a valid contract count. A high salary alone is not enough if the job title or degree does not match.
+**Doctors, scientists, creative people, students.** These routes need a recommendation, licence, award or grades from a named authority.
+Limits and evidence are revised. Look at the official page on the day you apply and keep a copy.
+## Prepare in this order
+1. Check your category on the official portal.
+2. Compare the name in your passport with the title deed, degree and contract.
+3. Have foreign degrees and certificates attested for the UAE. This often takes longest.
+4. Arrange health insurance.
+5. Apply for the nomination or eligibility check, then for residence, medical test and Emirates ID.
+Do not cancel your present visa before the new route is confirmed.
+## Family
+Spouse and children can receive residence through the holder. Marriage and birth certificates need attestation and an Arabic translation. Rules for adult children and parents differ, so ask about each person.
+## Where files get stuck
+- The degree is genuine but not attested
+- The property is below the limit after the mortgage or joint share is considered
+- The contract shows another job title than the labour record
+- The applicant trusts an agent who "guarantees" approval
+Nobody outside the authority can guarantee it. We check the file, arrange [attestation](/services/document-clearing/) and [translation](/services/legal-translation/), and follow the application under [visa services](/services/visa-processing/).
+Q: Does the golden visa give citizenship?
+R: No. It is residence. Citizenship is a separate matter with its own law.
+Q: Can I stay outside the UAE for more than six months?
+R: Golden visa holders are treated more generously than ordinary residents here. Confirm the present rule before a long absence.
+Q: Do I still need a work permit?
+R: Yes, for employment. Residence and permission to work are separate records.
+Q: What happens if I sell the property?
+R: The basis of a property-related visa can fall away. Ask before you sign the sale.
+S: ugov icp gdrfa dld
+
+=== document-attestation-guide
+T: Document Attestation for the UAE: Step-by-Step Guide
+D: How a foreign certificate becomes valid for the UAE: first signature, foreign ministry, UAE embassy, MOFA, translation, and why an apostille fails.
+E: Each stamp confirms only the signature before it. Once you understand that, the whole chain makes sense.
+A: A foreign document for the UAE is certified in the country that issued it, confirmed by that country's foreign ministry or named authority, attested by the UAE embassy there and finally by the UAE Ministry of Foreign Affairs. The UAE is not in the Apostille Convention, so an apostille alone does not replace this chain.
+K: The country of issue decides the route, not your nationality | An apostille is not enough for the UAE | Translate after the last foreign stamp | Never laminate or unstaple a document
+B: Step 1=Issuing office, notary or registry || Step 2=Foreign ministry or authority named by that country || Step 3=UAE embassy or consulate in that country || Step 4=UAE Ministry of Foreign Affairs || Then=Certified Arabic translation where needed
+A Dubai clerk cannot know whether the registrar of a small town abroad really signed your birth certificate. So each office confirms the signature that it can recognise. At the end, the UAE foreign ministry knows its own embassy's stamp, and the clerk knows the ministry.
+## Which papers need it?
+- Marriage and birth certificates for family visas
+- Degrees for regulated jobs and some visa categories
+- Police certificates, when an employer or authority asks
+- Company certificates, resolutions and powers of attorney for a licence
+Ask the receiving office in writing what it wants. Some requests can be met with a simple copy, others with electronic verification.
+## Public and private papers start differently
+A registry, court or ministry has official signatures on file. A private university, employer or company does not. Private papers therefore begin with a notary or a comparable confirmation. This first step is where most people lose time.
+## The apostille misunderstanding
+Many countries issue apostilles for use in other member countries of the Hague convention. The UAE is not a member. Ask for legalisation or authentication "for the United Arab Emirates". If you already have an apostille, do not throw the paper away: ask the embassy whether the same original can continue or a new one is needed.
+## Where you live does not matter
+An Indian degree of someone who lives in Kuwait goes back to India. A British marriage certificate of a couple in Singapore goes back to Britain. We describe the route for 20 countries, for example [India](/services/document-clearing/india/), [the United Kingdom](/services/document-clearing/united-kingdom/) and [Germany](/services/document-clearing/germany/).
+## Checklist before the courier
+1. Is the certificate recent enough and the long version?
+2. Are all names spelled as in the passport?
+3. Is the destination country stated?
+4. Have you scanned every page?
+5. Do you know who pays the return courier?
+We review scans before you spend money and handle the UAE steps under [document clearing](/services/document-clearing/) and [legal translation](/services/legal-translation/).
+Q: How long does attestation take?
+R: It depends on the country, document and queue. Count in weeks, especially if a university or registry must reply first.
+Q: Does an attestation expire?
+R: The stamp itself normally does not, but offices can ask for a recent certificate, for example for police records.
+Q: Can a scan be attested?
+R: Usually the original or an official electronic document is needed. A picture is enough only for a first check.
+Q: Do Arabic documents need translation?
+R: Not for UAE offices. The attestation steps still apply.
+S: mofa ugov
+
+=== trade-license-renewal-checklist
+T: Dubai Trade Licence Renewal: Checklist and Timeline
+D: Renew a Dubai trade licence without a gap: a 60-day plan, lease and approvals, fines, changes to make at the same time, and what a lapse affects.
+E: The renewal form takes minutes. The lease, the approvals and the unpaid fines behind it take weeks.
+A: Start about 60 days before the trade licence expires. Check that the lease will be valid and registered, collect external approvals, clear fines, decide on changes, then request the payment voucher and pay. An expired licence can bring fines and block visas and bank services.
+K: The lease is the usual obstacle | Outside approvals have their own expiry dates | Make changes before renewal, not in the last week | Update the bank and customs with the new licence
+B: 60 days before=Check lease, approvals, fines || 30 days before=Decide on changes, renew the lease || 14 days before=Submit and request the voucher || After payment=Update bank, customs, tax and tenders
+A licence is linked to other records like links in a chain. The licensing system looks at your lease, your approvals and your fines. If one is not in order, the voucher does not appear, even if you are ready to pay.
+## Day 60: look
+- Expiry dates of the licence, establishment card, lease and external approvals
+- Fines at the licensing authority, municipality, transport and labour side
+- Names and passports of owners and manager
+- Activities: do you still do what is written there?
+## Day 45: lease
+On the mainland, the tenancy must usually be valid for the coming period and registered in Ejari. If you want to move, do it now, because a new address can require a new inspection. See [virtual office and Ejari](/services/virtual-office-ejari-registration/).
+## Day 30: decide on changes
+A new activity, a partner who leaves or a different manager needs an application of its own, sometimes with a notarised [memorandum amendment](/services/moa-drafting-amendments/). Doing it together with the renewal can save one round of paperwork, but only if you begin early.
+## Day 14: submit and pay
+Check the voucher line by line: licence, chamber membership, local fees, fines. Pay through the official channel and save the receipt with the licence.
+## The day after
+Send the new licence to the bank, customs, main customers, insurer and landlord. Check whether tax registration needs an update of address, activity or owners. Put the next date in two calendars.
+## If the licence has already expired
+Do not wait for a better moment, since fines can grow and other services stop. Continuing to trade with an expired licence is risky for contracts and staff. If you no longer need the company, cancel it properly. Letting it lapse is not a closure.
+We track the dates and prepare the file under [trade licence services](/services/trade-license/).
+Q: Can I renew for more than one year?
+R: Some licences allow a longer period. It depends on authority and lease.
+Q: Do free zone companies follow the same list?
+R: The idea is the same, but the zone has its own portal, lease and audit requirements.
+Q: Can visas be renewed while the licence is expired?
+R: Usually not. Renew the licence and establishment card first.
+Q: Is a renewal needed if the company had no sales?
+R: Yes, as long as the company exists.
+S: det dld mohre tax
+
+=== visa-rejection-reasons
+T: UAE Visa Delayed or Rejected? 8 Common Reasons
+D: Why UAE visa applications are delayed or refused, how to read the message, what you can correct yourself, and when to wait before applying again.
+E: "Rejected", "returned" and "under process" are three different messages. Each needs a different reaction.
+A: UAE visa files are most often delayed by unclear scans, names that do not match, missing attestation, old visa records, or a sponsor whose own file is not in order. A returned application can be corrected. A refusal needs its reason first, before you pay again.
+K: Returned is not the same as refused | Check the sponsor as well as the applicant | Old overstays and open cancellations matter | Do not apply again without changing anything
+B: Returned=Correct and submit within the given time || Under process=Wait, do not file a second one || Refused=Find the reason, then decide || Most frequent=Scans, names, attestation, old records
+A second application with the same mistake costs a second fee and gives the same answer. Read the message in the system before you do anything.
+## Eight reasons we check first
+1. **Photo or passport scan.** Shadows, cut edges, reflections or an old photo.
+2. **Names.** One family name in the passport, two in the certificate, a different spelling in Arabic.
+3. **Passport validity.** Less than six months left, or damaged pages.
+4. **Missing attestation.** Marriage, birth or degree certificates without the full chain of stamps.
+5. **Old record in the UAE.** An uncancelled visa, an overstay or an absconding report.
+6. **Sponsor.** Expired licence, no quota, income or housing below the requirement.
+7. **Wrong category.** A visit visa for someone who will work, or a job title that does not suit the degree.
+8. **Security or profile checks.** The authority does not always explain these.
+## What to do for each message
+**Returned for modification.** Read the comment, correct exactly this point, and answer before the deadline. Do not replace other papers at the same time.
+**Under process.** Wait. Two open files for one person confuse the system.
+**Refused.** Ask whether a reason is shown. If it is a document, repair it. If it concerns an old record, solve that with the authority or the former sponsor first. If no reason is given, a pause is wiser than a new attempt the next morning.
+## Before you book a flight
+A ticket does not speed up a visa. Book when the permit is issued and compare its name, passport number and entry date with the passport.
+## Can a consultant change the result?
+Nobody honest can promise an approval. A good check removes avoidable mistakes, and that is what we do in [visa processing](/services/visa-processing/) and [family files](/services/family-visit-visa-documentation/). For certificates start with [document clearing](/services/document-clearing/).
+Q: Do I get the fee back after a refusal?
+R: Government fees are often not returned, and deposits have their own rules. Check the receipt.
+Q: Does a refusal stay on my record?
+R: The authority keeps its files. Answer truthfully if a later form asks about it.
+Q: Can I change from a visit visa to residence inside the UAE?
+R: Often a status change is possible, for a fee and within the valid stay. Conditions change.
+Q: Can the medical test lead to a refusal?
+R: Yes, certain results can prevent residence. The health authority explains the procedure.
+S: icp gdrfa mohre ugov
+
+=== opening-a-corporate-bank-account
+T: Corporate Bank Account in the UAE: What Banks Ask
+D: How to prepare a UAE corporate bank account: documents, business profile, source of funds, typical questions, reasons for refusal and a first-month plan.
+E: The bank does not ask whether your company exists. It asks whether it understands your money.
+A: A UAE bank reviews the licence, owners, activity, expected payments and source of funds before it opens a corporate account. Each bank decides by its own policy. A short business profile with real customers and matching documents helps more than a thick folder.
+K: Explain where the money comes from and goes | Owners are checked back to real people | Different banks suit different companies | Never pay for a "guaranteed" account
+B: Company papers=Licence, memorandum, lease, share certificate || People=Passports, Emirates ID, proof of address || Business=Profile, contracts, invoices, website || Money=Source of funds, expected monthly amounts, countries
+Opening the account can take longer than getting the licence. The bank has to know its customer by law, and it will be asked later why it accepted you. Your task is to make that answer easy.
+## Write one page before you visit
+- What do you sell, in words your neighbour understands?
+- Who are the first three customers and suppliers, and in which countries?
+- How much will come in and go out in a normal month?
+- Who owns the company in the end?
+- Where does the opening money come from?
+Attach proof: a contract, offers, earlier invoices, bank statements of the owner for six months.
+## Questions in the interview
+They will ask about cash, trade with sensitive countries, crypto, payments to third parties, and why you chose Dubai. Give short, true answers. If something is unusual, bring it up yourself with an explanation. A contradiction between two partners is worse than a complicated business.
+## Choose the bank by use
+Compare minimum balance, monthly fee, transfer costs, online access, cheque book, currencies, card terminal and trade finance. A digital bank can suit a small service company. A trader who needs letters of credit should look elsewhere. Ask what happens if the balance falls below the minimum.
+## Frequent reasons for a no
+Licence activity and real business do not match. The ownership chain is long without a reason. The address is only a desk while staff and stock are claimed. Documents from abroad are not [attested](/services/document-clearing/). The owner cannot be reached.
+## After a refusal
+Ask politely whether more information would help. Correct the file before you send it to five other banks. Keep supplier payments out of personal accounts; it creates the next problem.
+## The first month
+Use the account as described. Pay in the share capital, send contracts with larger transfers, and tell the bank about new activities or owners. Accounts are reviewed again and again, not only at the start.
+We prepare the profile and documents and accompany you under [bank account opening](/services/bank-account-opening/). The decision remains with the bank.
+Q: Can I open the account without being in the UAE?
+R: Some banks allow parts of it remotely, but many want to meet the signatory and see an Emirates ID.
+Q: Is there a law on the minimum balance?
+R: Banks set their own conditions within the rules. Ask for the fee sheet in writing.
+Q: Can I start business before the account is open?
+R: You can sign contracts under your licence. Agree on payment dates that leave room for the bank process.
+Q: Who regulates the banks?
+R: The Central Bank of the UAE. Financial free zones have their own regulators.
+S: cbuae det tax

@@ -114,6 +114,7 @@ SRC = {
     'dirco': ('Department of International Relations and Cooperation, South Africa', 'https://dirco.gov.za/legalisation-services/'),
     'mofapretoria': ('Embassy of the UAE in Pretoria', MOFA + 'Pretoria'),
     'sauae': ('Department of International Relations: South African missions abroad', 'https://dirco.gov.za'),
+    'cbuae': ('Central Bank of the UAE', 'https://www.centralbank.ae'),
     'fda': ('US Food and Drug Administration', 'https://www.fda.gov'),
 }
 ADJ = {'india': 'Indian', 'united-kingdom': 'British', 'china': 'Chinese', 'saudi-arabia': 'Saudi', 'united-states': 'American',
@@ -135,7 +136,7 @@ WHO = {
 def seo_title(s, c):
     a, b = WHO[s]
     t = f'{a} {ADJ[c]} {b}'
-    return t + ' | Al Anfal Doc' if len(t) <= 47 else t
+    return t + ' | Al Anfal Doc' if len(t) <= 45 else t
 
 def inline(t):
     t = html.escape(t, quote=False)
@@ -190,19 +191,20 @@ def parse(block, country, known):
     assert '|' not in out['contentHtml'] and '](' not in out['contentHtml'] and '**' not in out['contentHtml'], where
     return out
 
-data = json.load(open(DATA, encoding='utf-8'))
-by = {(r['service'], r['country']): r for r in data['landings']}
-known = {f'/services/{s}/{c}/' for s, c in by}
-pack = []
-for f in sorted(glob.glob(HERE + '/*.txt')):
-    c = os.path.basename(f)[:-4]
-    pages = [parse(b, c, known) for b in re.split(r'^=== ', open(f, encoding='utf-8').read(), flags=re.M)[1:]]
-    assert {p['service'] for p in pages} == set(WHO) and len(pages) == 17, c
-    for p in pages:
-        r = by[(p['service'], c)]
-        p['seo'] = {**r.get('seo', {}), 'title': seo_title(p['service'], c), 'description': p['seo']['description']}
-        r.update(p)
-        pack.append(r)
-json.dump(data, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-json.dump({'format': data['format'], 'landings': pack}, open(PACK, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-print(len(pack), 'pages; longest title', max(len(p['seo']['title']) for p in pack))
+if __name__ == '__main__':
+    data = json.load(open(DATA, encoding='utf-8'))
+    by = {(r['service'], r['country']): r for r in data['landings']}
+    known = {f'/services/{s}/{c}/' for s, c in by}
+    pack = []
+    for f in sorted(glob.glob(HERE + '/*.txt')):
+        c = os.path.basename(f)[:-4]
+        pages = [parse(b, c, known) for b in re.split(r'^=== ', open(f, encoding='utf-8').read(), flags=re.M)[1:]]
+        assert {p['service'] for p in pages} == set(WHO) and len(pages) == 17, c
+        for p in pages:
+            r = by[(p['service'], c)]
+            p['seo'] = {**r.get('seo', {}), 'title': seo_title(p['service'], c), 'description': p['seo']['description']}
+            r.update(p)
+            pack.append(r)
+    json.dump(data, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump({'format': data['format'], 'landings': pack}, open(PACK, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print(len(pack), 'pages; longest title', max(len(p['seo']['title']) for p in pack))

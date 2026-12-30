@@ -1,0 +1,86 @@
+=== hub
+D: Dubai business setup from Japan: internal approval, foreign ministry authentication, yen budgeting, tax treaty and daily life for staff.
+E: Information for a head office, a posted manager or a founder, arranged so that it can be used in an internal proposal.
+A: Japanese companies and citizens can own most Dubai businesses in full. Register certificates and resolutions must be authenticated by the Ministry of Foreign Affairs and attested by the UAE Embassy in Tokyo, which does not accept an apostille. Plan time for internal approval.
+K: Prepare the full cost list before asking for approval | Originals only, never separate stapled pages | The economic partnership agreement was concluded in negotiation in March 2026
+B: Currency=Japanese yen, floating || Tax treaty=Japan-UAE convention || Legalisation=Ministry of Foreign Affairs, UAE Embassy in Tokyo || Clock=Dubai is 5 hours behind Tokyo
+F: Currency=Japanese yen (JPY) || Who to ask about tax=National Tax Agency and a zeirishi with overseas practice || Company register=Legal Affairs Bureau
+## Items for the internal proposal
+1. Purpose of the office and expected customers
+2. Legal form and who signs
+3. Official fees, rent, insurance and visa costs for twelve months
+4. Risks: delay of approvals, exchange rate, staff turnover
+5. How the office would be closed if results are poor
+We can fill in items two, three and five for your activity. A proposal with an exit plan is usually approved with fewer questions.
+## Preparing papers in Japan
+A certificate of registered matters is a public paper. A board resolution or translation is private and starts at a notary. Certificates should be recent. The page on [Japanese documents](/services/document-clearing/japan/) explains both lines.
+## For the person who is posted
+Housing contracts are yearly and often paid with several cheques. The weekend is Saturday and Sunday, with Friday afternoon quieter. There is a Japanese school in Dubai, and places should be requested early. Residence and [medical test](/services/emirates-id-medical-fitness/japan/) take place after arrival.
+## Exchange rate
+Rent and salaries are paid in dirhams, which follow the dollar. A yen budget should include a margin or an internal rate that is reviewed each quarter.
+## Communication that suits both sides
+Dubai offices often answer by phone or WhatsApp and expect a quick yes or no. A head office usually needs a written summary and time to consult. Agree on a simple rule: decisions by email, questions by chat, and one weekly call at a fixed hour. The five-hour difference leaves the Japanese afternoon and the Dubai morning. Holidays differ as well. Golden Week, Obon and the New Year break should be marked in the project plan, together with Ramadan hours and Eid, whose dates move each year. This small table prevents a permit from expiring while one side is away.
+Q: How early should we contact you?
+R: When the idea exists, before the resolution. The wording of the resolution then fits the Dubai application.
+Q: Is a personal seal accepted?
+R: Dubai offices work with signatures and online approval. The signature should match the passport.
+Q: Can a manager start work before the visa is complete?
+R: Work should begin only when the permit allows it. Meetings and market visits are a separate matter.
+Q: Does the tax treaty cover our dividends?
+R: It contains rules on dividends. Your tax adviser must confirm conditions and forms.
+S: jetro mofajapan mofatokyo det
+
+=== fdi
+T: Japanese Companies in Dubai: From Study to Subsidiary
+D: A step-by-step entry path for Japanese companies: market study, distributor, branch and subsidiary, with decision points for head office.
+E: Moving in stages keeps the first investment small. Each stage below has a clear condition for the next.
+A: Many Japanese companies enter Dubai in stages: a market study, a distributor contract, then a branch or subsidiary. Set a measurable condition for each step so that head office can decide on facts and nobody has to defend a guess.
+K: Define the condition for the next step in advance | Product approval belongs to stage two | A subsidiary needs local authority to decide
+## Stage 1: study, about three months
+Visit trade fairs, speak to ten possible customers and check import rules. No licence is needed for meetings. Result: a report with prices of competing products.
+## Stage 2: distributor, about one to two years
+The distributor imports and sells. Your company keeps the trademark, approves advertising and receives stock figures every month. Food, cosmetics and machines may need registration in the UAE. Condition for the next stage: a sales level you have written down.
+## Stage 3: branch or subsidiary
+A branch supports existing customers and service contracts under the parent's name. A subsidiary can hold stock and hire freely. Give its manager a spending limit; a company that must ask Osaka for every order loses customers.
+## Regional function
+Some groups use Dubai to look after the Gulf, Africa and Turkey. If so, choose an activity that covers management services as well as sales. The [licensing authority](/services/det-services/japan/) checks the wording.
+## After approval
+Collect authenticated papers, appoint the manager and reserve the office in parallel. That shortens the period between resolution and opening.
+## Example: a machine tool maker from Nagoya
+Its cutting machines already run in three workshops in Sharjah and Dubai, sold through a trading house. Customers ask for quicker service. Stage one is a visit to all three and a list of failures in the last two years. It shows that most problems need a trained person, not a part.
+Stage two is a service contract with a local engineering firm, whose technicians are trained in Japan for a month. The condition for stage three is written in the plan: twelve installed machines. When it is reached, head office approves a subsidiary with one Japanese engineer, two local technicians and a demonstration unit.
+Because the condition was agreed in advance, the approval took one meeting. Without it, the discussion would have started again from the beginning.
+Q: Is a joint venture advisable?
+R: It can be useful for construction or retail. Agree on decision rights and separation terms in the same document.
+Q: When will the economic partnership agreement apply?
+R: After signature and ratification. Follow announcements from the ministry and do not price it in yet.
+S: jetro det moiat
+
+=== holding
+T: Regional Holding in the UAE for Japanese Groups: Key Checks
+D: UAE regional holding for Japanese companies: anti-tax-haven rules, dividend exemption, substance, and governance documents to prepare.
+E: A regional holding can shorten decisions for the Middle East and Africa. Japanese tax rules set the conditions.
+A: A UAE holding can manage a Japanese group's regional subsidiaries. Because UAE tax is low, Japan's controlled foreign company rules need attention. Real business, local management and complete records are the basis for relief from them.
+K: Economic activity tests should be met and documented yearly | A paper company is the worst option | Dividends may be largely exempt for corporate owners
+## Purpose statement
+Write why the region needs an owner of its own. Examples are faster approval of local investments, common services for several countries, or a partner who wants to invest at regional level. A lower tax rate should not be the first sentence.
+## Japanese tax checks
+Japan can include the income of a low-taxed foreign company in the parent's income. Companies with a real business, fixed place, own management and appropriate transactions may be exempt in whole or part. Dividends from foreign subsidiaries can be mostly excluded for corporations that meet the holding conditions. Individuals are treated differently and should be especially careful.
+## Evidence to keep every year
+- Employment contracts and office lease
+- Agenda and minutes of meetings in the UAE
+- Service agreements with subsidiaries
+- Accounts, tax registration and returns
+## UAE formalities
+Declare the beneficial owners. A listed parent may follow simplified rules. We prepare the [memorandum](/services/moa-drafting-amendments/japan/) in English and Arabic, and a Japanese translation can be arranged for your archive.
+## Timeline for a group decision
+**First quarter:** the business department describes purpose and countries. Tax and legal departments list their questions.
+**Second quarter:** advisers in Japan examine the anti-tax-haven rules, and we prepare the UAE options with costs.
+**Third quarter:** the board decides, names directors and approves a budget for three years, not one.
+**Fourth quarter:** formation, bank, transfer of the first subsidiary, service agreements.
+A smaller company can move faster, but the order is the same. Transfer of existing subsidiaries should come last, after the holding has a bank account and staff. If the bank delays the account, the operating companies then continue as before. Appoint one person at head office who receives every document, so that the archive in Japan and the files in Dubai always match.
+Q: Can the regional head also manage the Dubai sales company?
+R: Yes, if both roles are described and time is recorded.
+Q: Should the holding be in a financial free zone?
+R: Such zones have familiar company law and higher costs. For a small group, a simpler zone may be enough.
+S: tax det jetro

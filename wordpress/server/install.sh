@@ -187,8 +187,10 @@ AddOutputFilterByType DEFLATE text/html text/css application/javascript text/jav
 Header always set X-Content-Type-Options "nosniff"
 Header always set X-Frame-Options "SAMEORIGIN"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+Header always set Content-Security-Policy "base-uri 'self'; object-src 'none'; frame-ancestors 'self'; upgrade-insecure-requests"
 </IfModule>
-<FilesMatch "^(xmlrpc\.php|wp-config\.php|\.ht.*|\.env.*)$">
+<FilesMatch "^(readme\.html|license\.txt|xmlrpc\.php|wp-config\.php|\.ht.*|\.env.*)$">
 Require all denied
 </FilesMatch>
 Options -Indexes

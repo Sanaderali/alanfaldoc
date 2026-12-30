@@ -1,0 +1,90 @@
+=== hub
+D: Dubai business setup from the Netherlands: emigration and box 2, CDC legalisation, B.V. or personal owner, practical order and costs.
+E: A plain overview for Dutch entrepreneurs: what to do, in which order, and who does it.
+A: Dutch citizens can own most Dubai companies in full. If you emigrate with a B.V., expect a protective tax assessment on your substantial interest. Documents are certified by the first competent desk, legalised by the CDC in The Hague and attested by the UAE Embassy there.
+K: Emigration and licence are two projects | CDC and embassy are both in The Hague | A Dutch director can make a company Dutch
+B: Currency=Euro, floating || Tax treaty=Netherlands-UAE convention || Legalisation=First desk, CDC, UAE Embassy || Clock=Dubai is 2 hours ahead in summer, 3 in winter
+F: Currency=Euro (EUR) || Who to ask about tax=Belastingdienst and a belastingadviseur || Company register=KvK
+## Who does what
+- **You:** choose activity and owner, collect papers, open the bank conversation
+- **Your belastingadviseur:** emigration return, box 2, position of the B.V.
+- **Us:** name, licence, lease, visas, filings, translations
+- **The authorities:** approvals, on their own schedule
+If a provider tells you that one party does all four, ask which part is missing.
+## Emigrating with a B.V.
+With five percent or more, the tax office normally sets a protective assessment at departure. Payment can often be deferred, but dividends and sales afterwards may collect it. The B.V. itself stays Dutch, with its yearly accounts, even if you live on another continent.
+## Deregistering
+You leave the BRP when you expect to be abroad for at least eight of twelve months. DigiD, health insurance and AOW accrual change with it. Arrange DigiD while your Dutch phone still works.
+## The Hague in one day?
+For some papers, CDC and embassy can be close together in time. A diploma still needs DUO first, and a notarial act the court. The order per paper is on our page on [Dutch documents](/services/document-clearing/netherlands/).
+## Costs without a surprise
+Ask any provider for government fees, rent, insurance, visa costs and service fee on separate lines, for the first year and for renewal. We send our [formation quote](/services/company-formation/netherlands/) in that form.
+## A list for the kitchen table
+Put it on the fridge and tick it off together.
+- Passports valid for at least a year
+- Birth and marriage extracts in the international version, where available, plus legalisation
+- Diplomas checked with DUO
+- Rent out, sell or keep the house: decided
+- Health insurer, municipality, school and tax office informed
+- Bicycle: leave it, or buy a new one here for the winter months
+The last line is meant seriously. Dubai has long cycling tracks, but daily transport is by car or Metro. The first weeks are calmer if you choose a home near work or school. Rent is usually signed for a year, so take a serviced flat for a month and look around first.
+Q: Can I keep my house in the Netherlands and rent it out?
+R: Yes, but the house stays taxable there and its availability can affect residence.
+Q: Does AOW continue?
+R: Accrual usually stops when you leave. Voluntary insurance through the SVB has a deadline.
+Q: Can I test Dubai first?
+R: Yes. Visit, meet customers and compare offices as a visitor. Do not start work without the correct status.
+Q: Do I need Dutch translations of UAE papers?
+R: English is often accepted by Dutch advisers. An office may ask for a sworn translation.
+S: belastingdienst nlww mofahague det
+
+=== fdi
+T: From Rotterdam to Jebel Ali: Dutch Trade Routes Into Dubai
+D: Dutch flower, food, logistics, water and maritime companies in Dubai: which licence, which zone, and when an importer is enough.
+E: Two port cities understand each other quickly. The customs file still has to be right.
+A: Dutch traders can work through an importer, a free zone logistics company or a mainland company. Goods in transit suit a free zone, city deliveries suit the mainland. Water, maritime and agricultural technology often begin as a project with a local partner.
+K: Transit and city sales are different flows | Fresh goods depend on hours, not days | Pilot projects need a contract too
+## Flowers and fresh food
+Plants need phytosanitary certificates; food needs registration and temperature records. Most growers sell to an importer near the airport. Your own company pays off if you want to supply hotels and supermarkets directly.
+## Logistics and e-commerce
+Splitting containers for the region is a typical free zone activity. Ask for the full tariff of handling, storage and customs entries. The licence for storage does not automatically allow delivery vans in the city.
+## Water, greenhouses and climate technology
+Customers want proof in local heat and salt. Agree who pays for a pilot, who owns the data and what happens if it works. Approvals from [technical authorities](/services/official-government-approvals-clearances/netherlands/) can be needed even for a test.
+## Maritime
+Ship supply, repair and crewing fall under port rules and their own approvals. Check access to the quay before renting an office.
+## Decide with a flow chart
+Draw supplier, ship, customs, storage and customer. Where the ownership of goods changes, a contract or licence is needed.
+## Example: a bulb grower with a new plan
+For years a grower from Lisse sold cut flowers through an importer near Dubai's airport. Hotels then asked for weekly arrangements with a guarantee of freshness. The importer was not interested in service.
+The grower and a Dubai florist agree on a trial: the florist holds the licence and team, the grower supplies flowers, training and a cooling unit. They record waste per week. In summer it doubles, because delivery vans stand in the sun for too long. An insulated van solves more than a new supplier.
+After the trial, they form a mainland company together. Shares are sixty to forty, with a rule for buying each other out. The importer remains customs partner and is paid per shipment. Everyone does what they are good at, which is a very practical form of investment.
+Q: Does an EORI number work in Dubai?
+R: No, it is an EU number. UAE customs gives its own code.
+Q: Is RVO funding possible?
+R: Some schemes support international projects. Apply before you commit.
+S: customs det dm belastingdienst
+
+=== holding
+T: Dutch B.V. or UAE Holding: Do You Need Both?
+D: Should a Dutch holding own the Dubai company, or should a UAE holding be added? Participation exemption, substance, exit and yearly costs.
+E: Many Dutch owners already have a holding. The useful question is whether a second one adds anything.
+A: A Dutch personal holding can own the Dubai operating company, and that is often enough. A UAE holding may make sense after a real emigration or for several Gulf companies. Check whether the participation exemption applies to a UAE subsidiary before relying on it.
+K: One holding is easier to explain than two | The participation exemption has conditions | Emigrated owners still have a link through the B.V.
+## Option A: Dutch holding on top
+Your existing holding owns Dubai. Dividends may be exempt in the Netherlands if the participation is not a low-taxed passive investment and other tests are met. One set of annual accounts at home, one here.
+## Option B: UAE holding on top
+You live in the UAE and own the holding personally. Clean for new Gulf activities. Moving an existing B.V. below it is a transfer with tax consequences and touches the protective assessment.
+## Option C: both
+Dutch assets below the Dutch holding, Gulf assets below the UAE one. Clear, provided that you do not lend money back and forth without contracts.
+## What the second holding costs each year
+Licence, address, accounting, tax return, perhaps an audit, bank fees, and time for minutes. Put a number next to each word. If the benefit is only "flexibility", postpone.
+If you go ahead, we prepare the [memorandum](/services/moa-drafting-amendments/netherlands/), the resolutions and the KvK papers for legalisation.
+## A calculation on the back of an envelope
+Take the second holding's yearly cost and call it K. Then write down what you expect: dividends you would otherwise pay out, a planned sale, a partner who wants to join, or risk you want to separate. Give each a value in euros and a probability. If the sum is less than twice K, leave it.
+Do the same with the exit. What does it cost to close the holding, transfer the shares back and explain it to the bank? Many owners calculate the entrance and forget the way out.
+Finally, ask who will do the work. A structure with four companies needs one person who reads every letter. If you do not know who that is, you have found the real weakness, and no memorandum will solve it.
+Q: Can a STAK be involved?
+R: A Dutch trust office foundation is unusual for UAE registers. It must disclose who is behind the certificates.
+Q: Is a tax ruling useful?
+R: In some cases prior consultation with the Dutch tax authority gives certainty. Your adviser can judge that.
+S: belastingdienst tax det

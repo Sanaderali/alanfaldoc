@@ -151,3 +151,4 @@ vite.config.ts.timestamp-*
 # Dashboard content store + uploaded images (persist on the server, never commit)
 /content/
 .env*.local
+__pycache__/

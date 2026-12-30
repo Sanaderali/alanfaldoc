@@ -1,0 +1,85 @@
+=== hub
+D: Dubai business setup from France: tax residence tests, the 2025 legalisation reform, treaty limits, French status questions and next steps.
+E: For French founders and families, the move often fails on small French formalities and not on the Dubai licence.
+A: French citizens can own most Dubai companies in full. Since 1 September 2025 French papers are legalised through the notaires, then go to the UAE Embassy in Paris. A tax treaty exists, yet it helps only people whose UAE residence is genuine and documented.
+K: Forget the former ministry counter for legalisation | The family home is a strong sign of French residence | Kbis and civil records must be originals
+B: Currency=Euro, floating || Tax treaty=France-UAE convention || Legalisation=Notaires, then UAE Embassy in Paris || Clock=Dubai is 2 hours ahead in summer, 3 in winter
+F: Currency=Euro (EUR) || Who to ask about tax=impots.gouv.fr and an avocat fiscaliste || Company register=Registre national des entreprises and Infogreffe
+## A departure file in five folders
+- **Tax:** departure return, exit tax check, address for non-residents
+- **Social:** health cover, pension quarters, Caisse des Français de l'étranger if you want it
+- **Business:** closing or keeping the micro-entreprise, SASU or SARL
+- **Family:** school reports, livret de famille, custody papers
+- **Proof:** UAE lease, utility bills, tax residency certificate
+Whoever keeps these five folders can answer most later questions within an hour.
+## Documents after the reform
+A notaire's service now legalises French public documents for use abroad. Private letters first need a certified signature. For Dubai the embassy step in Paris remains. We describe exceptions under [French documents](/services/document-clearing/france/).
+## Starting the company
+Think in activities, not in French categories. "Prestation de services" is too wide for Dubai; "management consultancy" or "web design" is a licence activity. Send us two sentences on what you do, and we suggest [activities](/services/det-services/france/).
+## Life details that touch the file
+Marriage and birth certificates are needed for family visas. Unmarried couples and PACS partners should ask us first, because sponsorship rules refer to marriage.
+## Two calendars that collide
+The French tax and school year, holidays in August and UAE school registration do not fit together by themselves. If you plan to arrive in September, places in French-curriculum schools should be requested months earlier. August is also the month when notaires, town halls and employers in France work with reduced staff, so legalisation belongs in spring. In Dubai, summer is hot but offices are open, and it can be a good time for a company file. For the year of departure, France expects a declaration of income before and after the move. Note the date on which the family, and not only the first parent, really left.
+Q: Can I invoice French clients from Dubai?
+R: Yes. French VAT rules on the place of supply and possible withholding tax still have to be checked per service.
+Q: Do I need to close my French bank account?
+R: No. Tell the bank about your new residence and declare what is required for the year.
+Q: Is my permis de conduire accepted?
+R: French licences can normally be exchanged after residence is issued. Check the RTA list on the day.
+Q: Is there help in French?
+R: Our documents are in English and Arabic. Certified translations from French can be arranged.
+S: impots diplomatiefr mofaparis det
+
+=== fdi
+T: French Businesses in Dubai: Boutique, Bureau or Franchise
+D: How French fashion, food, beauty and engineering companies can enter Dubai, with leases, product rules and legalised company papers.
+E: Paris on the shop sign attracts visitors. The lease, the stockroom and the permit keep the shop open.
+A: French companies commonly enter Dubai through a franchise, a commercial agent, a branch or a subsidiary. Retail brands should compare rent and turnover clauses first. Engineering and service companies should compare liability and staffing.
+K: Mall leases are contracts in their own right | Franchise terms should cover e-commerce | Beauty and food need registration before sale
+## Franchise for retail and restaurants
+The local partner pays for the site and team. You provide concept, training and control. State who owns the online shop for the region, since this is where disputes begin. Protect name and logo in the UAE classes that matter.
+## Own boutique
+Malls ask for concept, fit-out plan and deposits, and often a share of turnover. Read opening hours, renewal and refurbishment duties. A small first unit or a department store corner is a less costly rehearsal.
+## Bureau d'études, digital and consultancy
+A service company needs little space. For engineering, the approvals of the Dubai authorities and the qualification of the signing engineer are decisive. Start with [technical clearances](/services/official-government-approvals-clearances/france/).
+## Wine, cheese, perfume
+Alcohol follows a special permit system. Cheese needs cold chain and food registration. Perfume and cosmetics are registered by product, and samples count too.
+## Relationship with the parent
+A French SAS owning the Dubai company should document services, brand licence and prices between both. French and UAE rules on related parties apply.
+## Example: a pastry house from Lyon
+The founder has two shops and wants to be in a Dubai mall by winter. A franchise partner offers three sites, but wants the right to change recipes. A mall offers one small unit directly, with a turnover rent.
+She takes neither at first. For four months, a hotel kitchen produces six of her cakes under a supply agreement. She learns that sugar levels, delivery in the heat and gift boxes matter more than the window display. With these figures she signs the franchise, on her terms: recipes fixed, online sales shared, yearly audit.
+Ingredients with alcohol or gelatine had to be replaced. That took two months of testing and would have been a disaster after the opening. Check every recipe early, including flavours and glazes.
+Q: Can Bpifrance or Business France help?
+R: They offer support for exporters under their own conditions. Ask before spending, since support is rarely granted afterwards.
+Q: May our Paris staff open the shop?
+R: Yes, with work permits. Short trips for meetings are different from serving customers.
+S: det dm customs impots
+
+=== holding
+T: A UAE Holding for French Owners: Substance Before Tax Rate
+D: French rules that affect a UAE holding: article 209 B, 123 bis, exit tax and abuse of law, plus useful non-tax reasons for a holding.
+E: French tax law has a long memory for foreign holdings. A short list of rules shows why facts matter.
+A: French residents who control a UAE holding can be taxed on its profits under anti-avoidance rules, even without a dividend. A holding is reasonable when it has a business purpose, people and decisions in the UAE, or when its owners have truly moved.
+K: Article 123 bis targets individuals, 209 B companies | Artificial structures can be ignored | Contribution of shares needs prior advice
+## Rules to raise with your avocat
+- **Article 123 bis:** individuals holding at least ten percent of an entity in a low-tax regime
+- **Article 209 B:** French companies controlling such entities
+- **Exit tax:** substantial shareholdings at departure
+- **Abuse of law:** steps that serve only a tax aim
+This is a reading list, not an opinion. It tells you why a cheap online package cannot be the whole answer.
+## Reasons that survive a question
+"We have three businesses in the Gulf, two partners who are not French and a finance manager in Dubai." That can be explained and proved. "The rate is lower" cannot stand alone.
+## Family aspects
+French inheritance law reserves shares for children. The UAE offers registered wills and foundations. Which law applies depends on residence, choice of law and assets. Take a notaire into the discussion before you use a holding to divide an estate.
+## Forming it
+Chart, activity, lease, [memorandum](/services/moa-drafting-amendments/france/), beneficial owner declaration, bank file. A French company in the chain brings an original Kbis and legalised decisions.
+## Example: three restaurants and a farm
+A French couple lives in Dubai with two children and owns three restaurants here with an Emirati friend. They also own a farm in Brittany through an SCI. An adviser suggested putting everything into one UAE holding.
+A better separation is possible. The restaurants can go under a UAE holding, because owners, managers and business are here. The friend holds shares in the restaurants only. The farm stays where it is, with French property tax and inheritance rules, and is mentioned in the couple's will.
+The result has fewer arrows and fewer questions. If the couple returns to France one day, the restaurants can be sold or managed by others, and exit planning concerns one clear block of assets. Combining the two would have linked a kitchen lease with a family house.
+Q: Can my SCI be owned by a UAE holding?
+R: Possible, but French property taxes and annual declarations follow. Ask first.
+Q: Is the holding invisible to France?
+R: No. Information is exchanged between tax authorities, and French residents declare foreign accounts and entities.
+S: impots tax det

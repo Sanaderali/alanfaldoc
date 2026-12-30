@@ -1,0 +1,84 @@
+=== hub
+D: Dubai business setup from Canada: CRA residency ties, Global Affairs Canada authentication, currency, the 2026 CEPA and a realistic sequence.
+E: For Canadians the paperwork at home sets the calendar. This page shows what to begin before the Dubai application.
+A: Canadians can own most Dubai companies alone. Start at home with two items: your residency position with the CRA, and authentication of documents for a country that does not accept apostilles. Dubai licensing then runs comparatively quickly.
+K: Ties decide tax residency, not the Emirates ID | Always write the destination country on document requests | CEPA was signed in October 2026 but is not yet in force
+B: Currency=Canadian dollar, floating || Tax treaty=Canada-UAE convention || Legalisation=Global Affairs Canada or province, then the embassy in Ottawa || Clock=8 to 11 hours ahead of Toronto to Vancouver in summer, 9 to 12 in winter
+F: Currency=Canadian dollar (CAD) || Who to ask about tax=Canada Revenue Agency and a cross-border accountant || Company register=Corporations Canada or the provincial registry
+## Two calendars
+**In Canada:** ordering certificates, authentication, the embassy in Ottawa, a talk with your accountant, ending or keeping provincial health cover.
+**In Dubai:** trade name, activity, lease, licence, bank, residence.
+The first calendar is slower. Allow for postal delays and for a paper that comes back with a question.
+## Ceasing residency is an event, not a feeling
+The CRA weighs a home that stays available, a spouse or children in Canada, and then smaller ties. On the day you leave, some assets are treated as sold. If you own a corporation worth real money, ask for the calculation while you can still change the date.
+## Since Canada joined the apostille system
+That happened in January 2024, and it made many destinations easier. The Emirates are not one of them. Request authentication for the UAE, then embassy attestation. Our page on [Canadian papers](/services/document-clearing/canada/) shows which office handles which document.
+## Services Canadians ask us about
+[Company licence](/services/company-formation/canada/), [power of attorney signed in Canada](/services/online-poa-drafting-attestation/canada/) and family residence are the usual three. Professionals such as engineers and nurses should also check recognition of their qualification before resigning.
+## What newcomers underestimate
+Dubai has no provincial system behind you. There is no family doctor assigned to you, no free school place and no employment insurance. In return there is no personal income tax on salaries. Put rent, private school, health insurance and flights home into one yearly figure in Canadian dollars, and compare that figure with your present net income. For founders, add a cushion for the months before the first invoice is paid. Families that do this calculation openly tend to choose a smaller home at the start and move later, which is easier than the other way round.
+Q: Can I keep my Canadian bank accounts?
+R: Often yes. Tell the bank about your new address and tax status, since non-resident withholding can apply to interest and other income.
+Q: Do I lose provincial health insurance?
+R: Each province has its own absence limits. Dubai residents need local health insurance in any case.
+Q: Is French-language paperwork from Quebec a problem?
+R: No, but it needs a certified translation. Tell us the language when you send the scan.
+Q: What does the trade agreement mean today?
+R: Nothing binding until both countries have completed their procedures. Plan with the present customs rules.
+S: cra gac mofaottawa det
+
+=== fdi
+T: Canadian Investment in Dubai: Choosing a Route by Sector
+D: Which Dubai entry route suits Canadian food, energy, technology and education businesses, and what the CRA expects to be told about it.
+E: Sector by sector: how Canadian businesses usually enter Dubai and where they lose time.
+A: The best route depends on what you sell. Food exporters often begin with an importer, technical firms with a mainland company, and software companies with a free zone licence. A Canadian owner should also plan the reporting of foreign affiliates.
+K: Match the route to the product | Food and technical work need extra approvals | Foreign affiliates are reported to the CRA
+## Food and agriculture
+Pulses, grains, maple products and meat enter through a licensed importer with product registration, Arabic labels and, for meat, halal certificates. A Canadian brand can manage its first season with a good importer and no company.
+## Energy, construction and environmental services
+These jobs need classification, engineers' approvals and insurance. Allow time for [technical clearances](/services/official-government-approvals-clearances/canada/), and avoid promising a start date before they are in hand.
+## Software and professional services
+Few physical needs and clients in many countries. A free zone company is often enough. If the customer is a Dubai government body or a large local group, ask what kind of supplier it can register.
+## Schools and training
+Education needs a permit from the education authority in addition to a licence. Course names such as "college" or "certified" are checked.
+## What goes to the CRA
+A Canadian corporation reports a foreign affiliate on Form T1134. Active business profits earned in a treaty country can receive favourable treatment when paid up as dividends, provided the conditions are met. Ask for this in writing.
+## Example: a food brand from Ontario
+A producer of oat snacks wants shelf space in Dubai. Its importer registers the product, translates the label and stores the first pallet. After eight months the producer sees which flavours sell, and that school canteens order more than supermarkets.
+Now a Dubai company may make sense, because canteens want direct contracts and quick replacement. The producer keeps the importer for customs and storage, and its own small company handles sales. Shares are held by the Canadian corporation, so the accountant prepares the foreign affiliate filing from the first year.
+If the numbers had been weak, the exit would have cost one pallet, not a lease. That is the reason to start with a partner.
+## Watch the calendar
+Halal, organic and vitamin claims each need evidence. Ask for the list before printing new packaging in French, English and Arabic.
+Q: Is a partner in Dubai required?
+R: For most sectors no. A partner can still be worth having for contacts or storage, with a written agreement.
+Q: Can Export Development Canada support matter here?
+R: It may help Canadian exporters with insurance and finance. Apply through its own channels; it does not affect the licence.
+S: cra det tax
+
+=== holding
+T: Canadian Families and a UAE Holding Company: Pros and Limits
+D: Holding companies in the UAE for Canadian owners: surplus rules, passive income, residency and why the date of departure matters most.
+E: The answer depends on one question: will the owner be a Canadian resident next year?
+A: For Canadians who stay resident, passive income inside a UAE holding is usually taxed in Canada as it arises. For those who have properly left, a holding can organise Gulf companies and investments. Fix the residency question first.
+K: Residents face the foreign accrual property income rules | Leaving Canada has its own tax day | Directors should be where the decisions are
+## Situation A: you remain in Canada
+Rent, interest and portfolio income in a controlled foreign company generally count as foreign accrual property income and are taxed to the Canadian shareholder yearly. The holding then brings order, not deferral. Form T1134 and possibly T1135 apply.
+## Situation B: you leave
+After you cease residency, new income of the holding is a matter for your new country. But shares you owned on the departure date may have been taxed as if sold, and Canadian real estate keeps its ties to Canada. Families who go back after a few years need to plan that return too.
+## Situation C: half the family leaves
+One spouse in Mississauga and one in Dubai is the hardest case. Control, attribution and family ties overlap. Do not build a structure until an adviser has described the likely result on paper.
+## Forming it here
+We need the owners, their shares, the assets to be held and a source-of-wealth note. The [memorandum](/services/moa-drafting-amendments/canada/) should say what happens if a shareholder dies or moves country.
+## Questions for the first meeting with your adviser
+1. On which date would the CRA accept that I left?
+2. What would my shares be worth on that date?
+3. Is security available for deferred departure tax?
+4. Which income of the holding would be passive?
+5. What happens if we return after three years?
+6. Do any beneficiaries or children remain resident in Canada?
+Bring a one-page family sheet: who lives where, who owns what, who works in which company. It will save an hour of questions. Ask for the answers in writing, and send us only the part that concerns the UAE documents. If question one has no clear answer, the best structure is usually no structure for now.
+Q: Can a Canadian family trust be the shareholder?
+R: Registers and banks want natural persons at the end of the chain. Trusts are possible in some zones but slow the bank down.
+Q: How many people must the holding employ?
+R: There is no single number. It should have enough people and time to take its own decisions.
+S: cra tax det

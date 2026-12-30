@@ -1,0 +1,85 @@
+=== hub
+D: Dubai business setup from Kuwait: citizens and residents, documents issued in Kuwait, dinar conversion, employment limits and next steps.
+E: Citizens, residents and companies in Kuwait start from different positions. Find yours before you compare licences.
+A: Kuwaiti citizens can live and own businesses in Dubai as GCC nationals. Residents of Kuwait with another passport need to check their employer, residence article and UAE entry rules. Kuwait-issued papers are attested by its foreign ministry and the UAE Embassy.
+K: Check your employment status before you sign | Do not laminate documents | One dinar is about 12 dirhams, but not fixed
+B: Currency=Kuwaiti dinar, managed against a basket || Tax treaty=Kuwait-UAE treaty ratified in 2024 || Legalisation=Ministry of Foreign Affairs, UAE Embassy in Kuwait || Clock=Dubai is 1 hour ahead
+F: Currency=Kuwaiti dinar (KWD) || Who to ask about tax=Ministry of Finance and a Kuwaiti adviser || Company register=Ministry of Commerce and Industry
+## Citizens: job first, licence second
+Private business owners can go ahead. Civil servants, military staff and some professionals may need permission or be excluded from management. Being a silent shareholder is not always a solution, so ask your department in writing.
+## Residents: three permissions
+1. Your employer's consent, if the contract restricts other work
+2. Kuwait's rules on holding shares under your residence article
+3. A UAE entry permit and, later, residence
+A Dubai licence obtained during a holiday does not answer the first two.
+## Kuwait papers and all others
+The UAE Embassy in Kuwait accepts papers issued in Kuwait. An Egyptian degree goes back to Egypt, an Indian one to India. Pack them separately and early. Our page on [Kuwaiti documents](/services/document-clearing/kuwait/) shows examples.
+## Dinar to dirham
+The dinar is linked to a basket, not only to the dollar. The rate moves little, but for a building or a large order it matters. Take the bank's rate on the day and write both amounts in the contract.
+## Popular requests
+Restaurants, home-business brands that want a shop, investment property and family trips that turn into residence. Start with [activity and licence](/services/det-services/kuwait/).
+## From idea to list
+After the first talks with partners, write down who really offered money and who only offered encouragement. Then answer six points: activity, place, partners, budget, manager and start date. For the budget, use dinars and dirhams side by side and add a reserve of three months. For the manager, name a person who will live in Dubai. Remote control from Kuwait works for a rented flat, but rarely for a kitchen or shop. For the start date, count backwards from the season: winter for terraces, Ramadan for sweets, back-to-school for children's goods. If a point stays empty, that is the subject of the next meeting. With all six answered, a licence application is quickly prepared.
+Q: Can Kuwaitis enter with the civil ID?
+R: Kuwaiti citizens can normally travel within the GCC with it. Bring the passport for notary and bank matters.
+Q: Can my domestic staff accompany me?
+R: For visits, under the rules for companions of GCC citizens. Ask before travel.
+Q: Is my Kuwaiti home-business licence valid in Dubai?
+R: No. It can show experience, but a Dubai activity needs a Dubai licence.
+Q: Do I need to speak to a lawyer?
+R: For partnerships, franchises and family assets it is money well spent. A simple licence often does not require one.
+S: ugov mofakuwait tax det
+
+=== fdi
+T: Kuwaiti Concepts in Dubai: Expanding a Restaurant or Brand
+D: How to bring a Kuwaiti café, restaurant, fashion or online brand to Dubai: own branch, franchise or cloud kitchen, step by step.
+E: A concept that fills tables in Salmiya still has to win its first hundred guests in Dubai.
+A: Kuwaiti brands can enter Dubai with a cloud kitchen, a franchise partner or their own outlet. A cloud kitchen tests the menu at lower rent, a franchise shares cost and control, and an own outlet gives control but needs kitchen approval and staff.
+K: Test the menu before the interior | Kitchen drawings need approval before building | Trademark both the Arabic and Latin name
+## Test: cloud kitchen
+Delivery only, small team, shared facility. Look at repeat orders after eight weeks and at the commission of delivery platforms. The kitchen must still hold food permits for your activity.
+## Share: franchise
+A partner with sites and staff opens for you. Provide recipes, supplier list and training. Reserve the right to inspect, and set a rule for changes to the menu. The franchise fee is only worthwhile if the partner earns as well.
+## Own: your outlet
+The order is location, lease conditions, drawings, approval, fit-out, inspection, opening. Paying a contractor before approval is the usual mistake. See [municipality approvals](/services/dubai-municipality-approvals/kuwait/) for kitchens and signage.
+## Fashion and online brands
+Abaya, perfume and accessories labels often start with pop-ups and a UAE online shop. You need a licence, return address, payment gateway and, for perfume, product registration. Instagram orders to UAE customers are sales, not a hobby.
+## Numbers to know
+Average bill, food cost, rent as a share of sales, staff per shift, days to break even. Bring Kuwait's figures and we list the Dubai costs from official sources next to them.
+## Example: a burger brand from Kuwait City
+Four friends have two busy branches and a strong following online. They open a cloud kitchen in Al Quoz with half the menu. After eight weeks the best seller at home is only number five in Dubai, and customers ask for smaller portions and a healthier option.
+They change the menu, then compare a franchise with their own shop. The franchise partner would open three sites quickly, but wants freedom with suppliers. Because the sauce is the heart of the brand, they decide on one shop of their own and keep the cloud kitchen for delivery.
+One friend moves to Dubai as manager with a salary, separate from his share of profits. The others may visit, but orders and staff matters go through him. This rule was the hardest to agree on, and the most useful.
+Q: Can I bring my chef?
+R: Yes, with a work permit, medical fitness and food safety training.
+Q: Do I need a local partner for a restaurant?
+R: Usually not by law. A partner can bring location and experience.
+S: det dm tax
+
+=== holding
+T: A UAE Holding for Kuwaiti Families: Control Without Conflict
+D: Practical governance for Kuwaiti families with a UAE holding: voting, managers, large group tax, exits and the papers required.
+E: Family businesses rarely break over tax. They break over who decides, who works and who gets paid.
+A: Kuwaiti families can hold companies and property through a UAE holding with written rules on voting, management and exit. Large multinational groups must also consider Kuwait's 15 percent minimum tax. For small families, one well-written agreement may do the same job.
+K: Put decision limits in writing | Minimum tax concerns very large groups | Property and trading risk should be separated
+## Four rules worth writing down
+**Limits.** Up to which amount can the manager decide alone?
+**Work.** Which relatives are employees, with what salary?
+**Dividends.** What share is paid out and what is kept for investment?
+**Exit.** Who may buy first, and who sets the price?
+If the family can agree on these four, forming the company takes little effort. If it cannot, the company will not repair that.
+## Separate the risks
+A restaurant can fail. A building should not fail with it. Put trading companies and property in separate subsidiaries below the holding and do not cross-guarantee debts without a reason.
+## Large groups
+Kuwait taxes multinational groups above the international revenue threshold at a minimum of 15 percent, and the UAE has similar rules for such groups. Family offices with investments in many countries should ask whether they are included.
+## Papers
+Civil IDs or passports, attested documents of Kuwaiti companies, proof of ownership of assets and the family resolution. We draft the [memorandum](/services/moa-drafting-amendments/kuwait/) in Arabic and English.
+## Example: a building and a restaurant
+A father owns a small building in Dubai. His daughter wants to open a restaurant on the ground floor. The simple way would be to add the restaurant to the same company and save a licence.
+If a supplier or guest later makes a claim, however, the building would stand behind it. The family therefore separates the two. The building remains in its company and rents the space to the restaurant company at a normal price. Father and daughter each hold shares in both, in different proportions.
+A holding above is considered, but with two assets it adds little. They write a one-page agreement instead: the restaurant pays rent like any tenant, and after three months of arrears the family meets to decide. Everyone hopes that page will stay in the drawer.
+Q: Can a waqf be part of the structure?
+R: Endowments follow their own law. Discuss it with the competent authority and a scholar before including assets.
+Q: Can we start with cousins as equal partners?
+R: Yes. Decide how a tie is resolved, or equal shares can stop every decision.
+S: tax dld det

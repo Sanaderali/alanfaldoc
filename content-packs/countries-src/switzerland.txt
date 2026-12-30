@@ -1,0 +1,81 @@
+=== hub
+D: Dubai business setup from Switzerland: cantonal and federal stamps, residence, franc and dirham, pension questions and suitable first steps.
+E: From canton to confederation to embassy: Swiss formalities are clear if they are done in this order.
+A: Swiss citizens and companies can own most Dubai businesses fully. Papers are authenticated by the canton, the Federal Chancellery and the UAE Embassy in Bern. Before moving, clarify tax domicile, pension fund and any company that you continue to manage from Switzerland.
+K: The canton that issued the paper comes first | Leaving means a formal deregistration at the commune | Francs and dirhams float against each other
+B: Currency=Swiss franc, floating || Tax treaty=Switzerland-UAE convention || Trade=GCC-EFTA agreement || Clock=Dubai is 2 hours ahead in summer, 3 in winter
+F: Currency=Swiss franc (CHF) || Who to ask about tax=Cantonal tax office and a Treuhänder or tax adviser || Company register=Commercial register of the canton (Zefix)
+## Questions for the commune, the fund and the bank
+**Commune:** from which date are you deregistered, and does a second home stay?
+**Pension fund:** can the second pillar be paid out or moved to a vested benefits account?
+**AHV:** is voluntary insurance open to you outside the EU, and until when?
+**Bank:** what fee applies to clients living in the UAE? Some Swiss banks raise it or close smaller accounts.
+Four letters written before departure prevent a year of correspondence.
+## Company matters
+An AG with a Dubai project should decide who signs. Swiss registers show collective signature "by two"; the Dubai file must repeat that or appoint one manager with written power. Otherwise two people have to sign each form.
+## Authentication
+Register extract from Zug, diploma from Geneva, birth record from Chur: three chancelleries, then one in Bern. Read the page on [Swiss papers](/services/document-clearing/switzerland/) before you post originals.
+## Where clients usually begin
+Traders ask for [company formation](/services/company-formation/switzerland/). Families ask for residence and schools. Family offices begin with a discussion of whether they need a licence for financial services at all.
+## Vocabulary that avoids misunderstandings
+Swiss terms do not travel well. A "Wohnsitzbestätigung" is not an Emirates ID, a "Handlungsvollmacht" is not a notarised power of attorney, and "Aufenthaltsbewilligung" describes your status in Switzerland only. When we ask for proof of address, a health insurance invoice or a bank letter is usually more helpful than the certificate from the commune. When we ask for a resolution, we need names, date, powers and signatures as shown in the commercial register. Tell us which cantonal language your papers use. A bilingual certificate, for example from Fribourg or Valais, should be translated from one language consistently, so that names of places do not appear in two forms.
+Q: Do Swiss citizens need a visa for a visit?
+R: They are normally admitted without a prior visa for a limited stay. Check the current rule.
+Q: Can cross-border workers with a G permit apply?
+R: Yes, with their nationality and their own documents. Swiss-issued papers go through Bern.
+Q: Does German, French or Italian text need translation?
+R: Usually yes, into Arabic, sometimes through English. One translator should handle all names.
+Q: Is military service relevant?
+R: Swiss duty of notification and exemption tax are Swiss matters. Ask your canton before a long stay abroad.
+S: bk estv mofabern det
+
+=== fdi
+T: Swiss Firms in Dubai: Trading Desk, Sales or Project?
+D: Practical entry choices for Swiss commodity traders, medtech, watch and engineering firms in Dubai, including staff and compliance.
+E: The time zone sits between Asia and Europe. That is one good reason; your business plan needs two more.
+A: Swiss companies enter Dubai with a trading desk, a sales and service company or a project branch. Traders need strong compliance and bank relations, medtech needs product approval, and engineers need qualified signatories. The licence follows the activity.
+K: Banks look at counterparties and routes | Medical devices need registration | A regional office must have a real task
+## Trading desk
+Metals, energy and agricultural goods each carry different licence and due diligence duties. Precious metals and stones come under anti-money-laundering supervision. Prepare a map of suppliers, routes, financing and sanctions checks before you meet the bank.
+## Medtech and pharma
+Products are registered by the health authorities, often through a licensed local representative. A sales office without that step can talk but not deliver. Allow months, not weeks, and begin with the product file.
+## Watches and jewellery
+Hallmarking and precious metal rules apply. Service centres handle valuable customer goods, so ask about insurance and secure premises. After-sales service can be a separate company from retail.
+## Engineering and building technology
+A project office suits a single contract. A company with technicians suits maintenance. See which [clearances](/services/official-government-approvals-clearances/switzerland/) the site owner wants.
+## Trade agreement
+The EFTA states and the GCC have had an agreement since 2014. Swiss origin must be shown, and assembly alone may not qualify.
+## Example: a medtech company from the Jura
+It makes instruments for dental implants and already sells to clinics in Riyadh through a dealer. Dubai clinics want training and quick replacement. The company needs product registration before any sale, so it appoints a licensed local representative and starts the file with technical documentation from Switzerland.
+While the registration is running, it plans the entity. A small company will employ a product specialist and hold loan sets for operations. The dealer continues to import and invoice. Payments to dentists for lectures are checked against health sector rules and the company's own code.
+The time was used well: when the first product number arrived, trainer, stock and contracts were ready. Without this parallel work, the company would have paid an employee for months before the first permitted sale.
+Q: Can a representative office sell?
+R: No. It may promote the parent. Sales need a commercial licence.
+Q: Will Swiss work contracts apply?
+R: Staff employed in Dubai need UAE contracts. Secondment agreements can add Swiss terms.
+S: customs det dm estv
+
+=== holding
+T: Swiss Families and the UAE: Holding Company or Foundation
+D: Compare a UAE holding company with a foundation for Swiss families: control, succession, cantonal tax, and questions from the bank.
+E: One has shareholders, the other has a purpose. That difference decides which of them fits a family.
+A: A UAE holding company suits owners who want shares, votes and dividends. A foundation suits families who want assets kept together under fixed rules. For Swiss residents, either can be looked through or taxed in Switzerland, so obtain a cantonal view first.
+K: Shares can be sold, foundation assets follow the charter | Swiss residents should request a ruling | The bank wants one clear controller
+## Holding company
+You own shares and can sell, pledge or give them away. New partners join easily. On death the shares form part of the estate, and foreign inheritance steps may be required.
+## Foundation
+Available in certain UAE financial centres and zones. A founder transfers assets, a council manages them and the charter names beneficiaries. Nobody owns shares, so there is nothing to inherit in the usual sense. In return, you give up part of your freedom.
+## The Swiss view
+Cantons ask who controls the assets and who benefits. If the founder keeps every right, assets may still be attributed to that person. Swiss cantonal tax offices give advance rulings, and this is a case for one. Swiss inheritance law has compulsory portions as well.
+## The bank's view
+Origin of wealth, controller, tax residence, purpose. Prepare a two-page summary that a compliance officer can read without calling you.
+Company documents are drafted under [memorandum services](/services/moa-drafting-amendments/switzerland/). For a foundation we coordinate with specialised counsel.
+## Example: the same family, two answers
+Two sisters inherit shares in a Basel engineering company, a flat in Dubai and securities. The elder lives in Dubai and wants to invest in new businesses. The younger lives in Basel and wants security for her children.
+For the elder, a holding company for her own investments is practical, since she wants to buy and sell. For the younger, nothing needs to move; her share stays under Swiss law and Swiss tax. The flat remains in joint names, with an agreement about use, rent and sale.
+A foundation for both was considered and rejected, because it would have tied one sister to the plans of the other. Structures should follow people. Before drafting begins, ask each family member separately what they would like to happen in ten years. The answers are rarely identical.
+Q: Can a foundation own a holding company?
+R: Yes, this combination is used when the family wants both continuity and simple company management.
+Q: Is confidentiality guaranteed?
+R: Public access is limited, but authorities, banks and tax exchange systems receive the necessary data.
+S: estv tax det

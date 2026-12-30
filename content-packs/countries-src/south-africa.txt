@@ -1,0 +1,85 @@
+=== hub
+D: Dubai business setup from South Africa: exchange control, SARS residency, DIRCO authentication, rand risk and where to begin.
+E: Rands, residency and ribbons: three South African subjects to clear before a Dubai licence is useful.
+A: South Africans can own most Dubai companies fully. Money must leave through the allowances and an authorised dealer. Documents need DIRCO authentication and the UAE Embassy in Pretoria. Tax residence ends only when the SARS tests are met and declared.
+K: R2 million discretionary allowance per year since 2026 | DIRCO authentication, not an apostille | Ceasing residency has a tax cost
+B: Currency=Rand, floating and often volatile || Tax treaty=South Africa-UAE agreement || Legalisation=DIRCO, UAE Embassy in Pretoria || Clock=Dubai is 2 hours ahead
+F: Currency=South African rand (ZAR) || Who to ask about tax and funds=SARS, a tax practitioner and an authorised dealer || Company register=CIPC
+## Rands: budget with a cushion
+Rent, school fees and salaries here are in dirhams, which follow the dollar. A move of ten percent in the rand changes your first year noticeably. Transfer in stages if your allowance and bank permit, and hold several months of costs in dollars or dirhams.
+## Residency: ordinary home and days
+SARS asks where you are ordinarily resident, then counts days over several years. Leaving for a two-year contract with a house in Durban and family there is not the same as emigrating. When residence ends, certain assets are treated as sold. Declare the date; do not let it be found.
+## Ribbons: how documents travel
+Home Affairs certificates should be the unabridged versions. Notarial papers pass the High Court. DIRCO binds its certificate with a ribbon, and once it is removed, the document is spoiled. The complete order is under [South African documents](/services/document-clearing/south-africa/).
+## Work and professions
+Nurses, teachers, engineers and pilots need recognition by the relevant authority. Start it before you resign. Founders can begin with [company formation](/services/company-formation/south-africa/) and then apply for residence.
+## Security, schools and the first impression
+Many families mention safety as the first reason for the move, then schools. Both affect the budget. Popular British and IB schools have waiting lists, and fees are charged per term. Bring reports, a transfer letter and vaccination records, and check in which grade a child will be placed, since South Africa's school year starts in January and most schools here begin around late August. For the car licence, find out whether yours can be exchanged directly at the time you arrive. Medical aid at home may allow a pause in membership; compare it with cancelling. Decide what happens to the house before you leave, because managing tenants from another country needs a person you trust.
+Q: Do South Africans need a visa to visit Dubai?
+R: As a rule, South African passport holders arrange a visa before travel. Check the latest requirements.
+Q: Can I access my retirement annuity when I leave?
+R: Early access is linked to several years of non-residence. Ask your fund and SARS.
+Q: Are police clearances valid for long?
+R: Receivers often want one that is only a few months old. Order it with the timeline in mind.
+Q: Can family still join me later?
+R: Yes, if income, housing and certificates meet the rules. Authenticate their papers at the same time as yours.
+S: sars dirco mofapretoria det
+
+=== fdi
+T: South African Businesses in Dubai: Funding the Move Legally
+D: Funding routes for South African companies and individuals who open in Dubai: allowances, approval for a Pty Ltd, loops and records.
+E: Before the question "mainland or free zone" comes the question "with which rands".
+A: South Africans can fund a Dubai company from personal allowances, through an approved investment by a Pty Ltd, or with money earned abroad. Each has its own evidence. Choose the source first, since the shareholder in Dubai must match it.
+K: The person who sends the money should own the shares | Company investments go through an authorised dealer | Record loop structures correctly
+## Source 1: personal allowances
+R2 million a year without tax clearance, and up to R10 million more with a SARS compliance PIN. Couples each have their own. If a husband sends money but the wife holds the shares, write down the loan or gift.
+## Source 2: the Pty Ltd
+Authorised dealers can approve foreign direct investment by companies within limits; larger amounts go to the Reserve Bank. They ask for a business plan, percentage held and yearly reports. A resolution and attested CIPC papers are needed for Dubai.
+## Source 3: income earned abroad
+Contractors with foreign earnings may use them if they were declared. Keep contracts and statements.
+## Which businesses follow?
+- **Wine, fruit and rooibos:** importer and food or alcohol rules
+- **Mining services:** free zone for work outside the UAE
+- **Security, safaris and tourism:** regulated activities with their own approvals
+- **Software:** the easiest file
+Ask us which [activity](/services/det-services/south-africa/) and authority fits yours.
+## Loops
+If the Dubai company later owns something in South Africa, a loop structure arises. Many are permitted now but must be reported, and tax rules were adapted.
+## Example: an engineering firm from Midrand
+It repairs conveyor systems for mines in Zambia, Ghana and Kazakhstan. Clients pay in dollars, but money arrives in rands and leaves again for parts. The two owners plan a Dubai company to hold stock and invoice clients outside South Africa.
+They begin with the authorised dealer, not with a zone. The bank wants to know which contracts move, what the Pty Ltd receives in return and which staff will be in Dubai. The answer, a fair price for contracts and a service agreement for engineers, is examined by their tax adviser.
+Then the Dubai part is simple: a trading and technical services licence in a zone with storage. One owner moves, the other stays. Because he stays, decisions of the Dubai company must not be taken in Midrand by habit. They fix a monthly meeting here and keep the notes.
+Q: Can I use crypto to move the funds?
+R: Exchange control and bank checks still apply. Take advice before you do anything irreversible.
+Q: Is a loan from my Pty Ltd possible?
+R: Yes, with approval where needed, an agreement and interest at a reasonable rate.
+S: sars det customs
+
+=== holding
+T: Holding for South Africans: Mauritius, UAE or Neither?
+D: How South African owners can weigh the UAE against Mauritius or a simple direct holding: effective management, CFC rules, loops, cost.
+E: The two popular names are not the only choices. "Neither" is on the list for a reason.
+A: South African residents who own an offshore holding usually fall under controlled foreign company rules and effective management tests. The UAE fits owners who live or operate in the Gulf. Mauritius is a common choice for Africa. Direct ownership may be cheapest of all.
+K: Effective management decides company residence | A high-tax exemption is unlikely at 9 percent | Fees continue in bad years
+## Choose by activity
+**Gulf businesses:** UAE.
+**African investments with outside investors:** often Mauritius, sometimes the UAE.
+**One foreign share portfolio:** perhaps no company.
+**One Dubai operating company:** own it directly until there is a second.
+## The South African filters
+If residents hold more than half, the holding is normally a controlled foreign company. Its passive income can be included in yours. Exemptions exist for real foreign business establishments. The holding is itself South African for tax if it is effectively managed there, unless a treaty says otherwise.
+## Family trusts
+Many families use a South African trust. A trust that owns an offshore holding brings exchange control and attribution issues. UAE registers want trustees, founder and beneficiaries disclosed. Simplify before you expand.
+## A test before you sign
+Explain in three sentences who owns, who decides and why it exists. Read it to someone outside the business. If they ask "but why?", you are not ready for the [memorandum](/services/moa-drafting-amendments/south-africa/).
+## Example: one question, three answers
+A Durban couple has R9 million in savings and wants "something offshore".
+**If they stay in Durban** and only want to diversify, they can use their allowances and hold investments in their own names or through an approved product. No company is needed.
+**If they buy into a business in Dubai** run by a cousin, direct shares with a solid shareholders' agreement are sufficient for the beginning.
+**If they emigrate next year** and plan two businesses in the Gulf, a UAE holding formed after the move may fit. Formed before, it could fall under South African rules first and create an extra exit question.
+The money is the same in all three cases. Residence and plan are different. So answer those two before you compare brochures from Port Louis and Dubai.
+Q: Can I move an existing Mauritius company to the UAE?
+R: Some zones accept continuation of foreign companies. Tax, banking and approval need a project plan.
+Q: Does living in Dubai fix the CFC issue?
+R: If you have really ceased tax residence, South African rules on residents no longer apply to you in the same way. Other resident shareholders remain affected.
+S: sars tax det

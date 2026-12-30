@@ -1,0 +1,83 @@
+=== hub
+D: Dubai business setup from South Korea: CEPA in force since May 2026, foreign exchange report, consular confirmation and K-brand entry.
+E: The trade agreement has made Korean interest in Dubai stronger. Here is what the agreement covers, and what still needs an application.
+A: Korean citizens and companies can own most Dubai businesses in full. Report the overseas investment to your designated bank before sending capital, choose consular confirmation and not the online apostille for papers, and use the CEPA only for goods that meet its origin rules.
+K: CEPA in force since 1 May 2026 | Bank report before transfer | Cosmetics and food need product registration
+B: Currency=South Korean won, floating || Tax treaty=Korea-UAE agreement || Legalisation=Consular confirmation, UAE Embassy in Seoul || Clock=Dubai is 5 hours behind Seoul
+F: Currency=South Korean won (KRW) || Who to ask about tax and funds=A Korean tax accountant and your foreign exchange bank || Company register=Court registry
+## Four checks before you wire money
+1. Has the designated bank accepted the investment report?
+2. Is the shareholder in the report the same person as in the Dubai memorandum?
+3. Is the amount enough for a year, including rent?
+4. Do you hold the UAE trademark, or does someone else?
+The fourth check is often forgotten by beauty and food brands. A former partner with your trademark can stop your own shipment.
+## Papers without a detour
+Korea's online apostille is quick, but Dubai cannot use it. Ask for consular confirmation by the foreign ministry, then go to the UAE Embassy. Family certificates and register extracts are government papers; diplomas from private universities start at a notary. We list examples under [Korean documents](/services/document-clearing/south-korea/).
+## Working here
+Decisions by authorities follow their own timetable. Plan a product launch only after the registration number exists. For your team, begin with [residence files](/services/visa-processing/south-korea/) and health insurance.
+## Beyond trade
+Construction, nuclear energy, hospitals, games and content companies are active between the two countries. Each needs a different permit, so tell us the project and not just the industry.
+## Money questions for the first six months
+Dubai landlords often want rent in a few large payments, not monthly, and there is no jeonse system. A security deposit is smaller, but the first payment can be high. Schools ask for registration fees early. Suppliers want advance payment from a new company, while large customers pay after sixty days or later. Put these dates into a table and you will see the month when cash is lowest. Capital reported to your Korean bank should cover that month. A second transfer is possible, but it needs another report, and it always seems to be urgent.
+Q: Does CEPA reduce my licence fee?
+R: No. It concerns customs duties and market access. Licence fees are set by the Dubai authority.
+Q: Is a Korean resident registration number needed?
+R: Not for the licence. Avoid sending it in full; cover it on copies where it is not required.
+Q: Can men with military obligations move?
+R: Travel permission is a Korean matter. Settle it with the military manpower office before you accept a residence plan.
+Q: Can I use Korean contracts?
+R: For your own team yes. Employment and lease documents in Dubai follow UAE forms.
+S: kotra mofakorea mofaseoul det
+
+=== fdi
+T: Korean Brands in Dubai After the CEPA: Three Ways In
+D: How Korean beauty, food and technology companies can enter Dubai since the CEPA took effect: importer, own company or partner store.
+E: Lower duties make the price better. The route decides who owns the customer.
+A: Korean brands can enter Dubai through an importer, their own trading company or a partner store. The CEPA helps all three if origin is proven. Your own company costs more but keeps stock data, pricing and registrations in your hands.
+K: Register trademarks first | Whoever registers the product controls it | Forty percent Korean value is a common origin test
+## Way 1: importer
+A quick start for a first season. Ask in whose name the products are registered with the municipality. If it is the importer's name, changing partner later means registering again.
+## Way 2: your own trading company
+You employ a small team, hold stock in a third-party warehouse and sell to pharmacies, salons and online platforms. The licence, customs code and [product approvals](/services/dubai-municipality-approvals/south-korea/) belong to you.
+## Way 3: partner store or shop-in-shop
+Good for skincare, cafés and character goods. The partner supplies location and staff; you supply training and design. Fix who pays for unsold stock.
+## Using the agreement
+Duties disappear at once for some products and over several years for others. Look up your HS code, calculate Korean value and keep supplier declarations. A wrong origin statement is worse than paying five percent.
+## Technology and services
+Game studios, AI firms and engineering companies do not need customs rules. They need a suitable activity, data and content rules, and often a free zone near their customers.
+## Example: a sunscreen brand from Seoul
+Tourists already buy it at home, and small sellers offer it in Dubai without registration. The brand chooses its own trading company, because it wants control of price and expiry dates. First it registers the trademark in English and Arabic. Then it submits formula, label and safety documents for each product. Only after that does it send stock.
+SPF claims, whitening claims and words that sound medical are checked closely, so the Korean advertising text cannot simply be translated. The brand prepares a list of permitted claims for shops and influencers.
+Under the CEPA it calculates origin per product. Two serums qualify; a gift set with a foreign brush does not. The set is therefore priced with duty. A supplier declaration is stored for every batch, because the customs question may come two years later.
+Q: Do we need halal certification for cosmetics?
+R: It is not always compulsory, but labels and claims are checked and many buyers ask for it.
+Q: Can an influencer sell our products without a licence?
+R: Paid promotion and sales in the UAE are regulated. Ask for the person's permit.
+S: kotra customs dm det
+
+=== holding
+T: UAE Holding Company for Korean Shareholders: Practical Notes
+D: Points for Korean owners of a UAE holding: overseas investment reports, controlled company tax, dividends and planning for a second generation.
+E: Each new company below the holding is also a new line in your Korean foreign exchange file.
+A: A UAE holding can bring together Korean-owned companies in the Gulf. Korean residents must report overseas investments, including later changes, and may be taxed on retained profits of low-taxed companies. Set up the reporting table together with the company.
+K: Report subsidiaries as well as the holding | Low-taxed profit can be deemed distributed | Family transfers need tax advice in Korea
+## A small example
+A Busan family owns a Dubai cosmetics importer and plans a clinic with a local doctor. The holding would own 100 percent of the first and 60 percent of the second. Benefits: the clinic partner sees only the clinic. Costs: another licence, accounts and yearly reports in Korea.
+If the clinic is still an idea, wait. A holding can be placed above an existing company later, although transfer steps and approvals are then needed.
+## Korean side
+Tell the designated bank about the holding, the subsidiaries and each increase in capital. Korean rules can tax shareholders on undistributed income of controlled foreign companies in low-tax places unless there is real activity. Corporations may exclude most dividends from qualifying foreign subsidiaries.
+## Children and shares
+Giving shares to children is a gift under Korean law, wherever the company sits. Do not use the [Dubai memorandum](/services/moa-drafting-amendments/south-korea/) as a private inheritance plan without a Korean tax accountant.
+## Before you add the second level
+Go through this short test.
+- Is there a partner who should own one business but not the other?
+- Will profits be used for new companies here and not paid out to Korea?
+- Is somebody in the UAE able to decide and sign?
+- Can you pay for accounts and reports of two companies in a bad year?
+Four times yes speaks for a holding. Two or fewer speaks for a single company with separate cost centres.
+Also ask how you would leave. A buyer may want the operating company only, and then a holding is useful. If the buyer is Korean, the buyer's own bank and tax adviser will want to see all past overseas investment reports. A gap in that file can reduce the price or stop the sale.
+Q: Can the holding lend money to a subsidiary?
+R: Yes, with a written loan agreement and a reasonable rate.
+Q: Must the holding open its own bank account?
+R: In practice yes, if it receives dividends or pays costs. Prepare the group chart in English.
+S: kotra tax det

@@ -18,6 +18,10 @@ if ( is_search() ) {
 	$aadt_title = wp_strip_all_tags( is_category() || is_tag() ? single_term_title( '', false ) : get_the_archive_title() );
 	$aadt_text  = wp_strip_all_tags( get_the_archive_description() );
 }
+if ( is_paged() ) {
+	/* translators: 1: title, 2: page number. */
+	$aadt_title = sprintf( __( '%1$s, page %2$d', 'alanfal-doc' ), $aadt_title, (int) get_query_var( 'paged' ) );
+}
 aadt_hero(
 	array(
 		'title' => $aadt_title,

@@ -1,0 +1,84 @@
+=== hub
+D: Dubai business setup from Australia: the CEPA in force, no comprehensive tax treaty, DFAT authentication and a checklist before you resign.
+E: Trade between Australia and the UAE is easier since October 2025. Tax planning is not, and this page explains the difference.
+A: Australians can set up in Dubai as sole owners for most activities. The trade agreement helps with goods and services, but there is no comprehensive tax treaty to fall back on. Clear residency, company control and DFAT authentication before you move.
+K: CEPA applies since 1 October 2025 | No broad treaty means domestic rules decide | DFAT must authenticate, not apostille
+B: Currency=Australian dollar, floating || Trade=CEPA in force || Legalisation=DFAT, then the UAE Embassy in Canberra || Clock=Dubai is 6 or 7 hours behind Sydney
+F: Currency=Australian dollar (AUD) || Who to ask about tax=Australian Taxation Office and a registered tax agent || Company register=ASIC
+## Before you hand in your notice
+- Ask how the ATO would see you after the move: home, family, length of contract
+- Find out whether leaving creates a capital gains event on shares or crypto
+- Check HELP or HECS debts, which still have to be declared from overseas
+- Order police checks and certificates while you have an Australian address
+- Have the family's vaccination and school records signed
+Each item takes an hour in Australia and weeks from Dubai.
+## Reading the trade agreement properly
+It cuts tariffs for goods that qualify as Australian and improves access for some service providers. Beef, lamb, dairy, alumina and grain exporters are the obvious winners. A migration to Dubai, an ABN or a company licence is not covered by it.
+## Stamps for Australian papers
+The phrase to use is "authentication for the United Arab Emirates". A justice of the peace is fine for a local form, but private papers for Dubai need a notary public. The full path is described under [Australian documents](/services/document-clearing/australia/).
+## Time zones work in your favour
+When Dubai opens, the Australian day is ending. Consultants use this to hand over work overnight. It is less pleasant for board meetings, so agree on a fixed slot early in the Dubai morning.
+## Comparing cost of living without fooling yourself
+Many Australians look at the tax rate and stop there. Put school fees, rent paid in advance, a car, summer electricity and flights to Perth or Melbourne into the same table. Superannuation is no longer paid by the employer unless you arrange something, so set aside your own savings. End-of-service pay exists for employees, but it is not a pension. For a founder there is neither. On the other side of the table stand short commutes in some areas, low domestic help costs compared with home and no personal income tax. The result differs for a couple, a family of five and a single engineer.
+Q: Can I run my Australian company from Dubai?
+R: You can, but ask what happens to the tax residence of both the company and yourself, and who remains the resident director in Australia.
+Q: Will Medicare cover me in Dubai?
+R: No. You need UAE health insurance from the start of your residence.
+Q: Do Australians need a visa to visit?
+R: Australian passport holders are normally admitted on arrival. Confirm the current rule before travel.
+Q: What do Australians order most often from you?
+R: [Company formation](/services/company-formation/australia/), document checks before DFAT, and [residence files](/services/visa-processing/australia/).
+S: ato dfatcepa smartraveller mofacanberra
+
+=== fdi
+T: Australia-UAE CEPA: Export, License or Set Up in Dubai?
+D: After the CEPA: when an Australian business should export through an importer, license its brand or open a Dubai company, with practical limits.
+E: The agreement opened the door. Whether you should walk through it with a company is a separate decision.
+A: Australian businesses can export through an importer, license their brand or register a Dubai company. The CEPA improves the first option most clearly, through lower duties on qualifying goods. A company pays off when you need control, staff or stock.
+K: Origin has to be proven | Licensing a brand needs a registered trademark | A company brings yearly duties
+## Option 1: export
+Find an importer, prove origin and register the product where required. The duty saving belongs to the importer unless the price list says otherwise, so negotiate it. Alcohol, meat and supplements follow extra rules.
+## Option 2: license or franchise
+Cafés, gyms, childcare and training brands can earn fees without shipping anything. Register the trademark in the UAE first. Write down standards, audits and how the contract ends.
+## Option 3: your own company
+Choose it if customers expect local service, if tenders demand a UAE supplier, or if the importer has become your bottleneck. A Pty Ltd as parent needs an ASIC record and resolution, authenticated and attested.
+## Mining and engineering
+Many mining service companies use Dubai as a base for Africa and Central Asia. A free zone can handle that, while work on sites in the Emirates needs a mainland licence and [technical approvals](/services/official-government-approvals-clearances/australia/).
+## Compare on one page
+List for each option the first-year cost, the margin you keep and how long it takes to stop. The third column often decides.
+## Example: a training provider
+A Queensland company trains lifting and rigging crews. Its customers are contractors with sites in Dubai and Abu Dhabi. Exporting is impossible, since the product is a trainer in a yard. Licensing the course to a local centre brings income quickly but puts quality in someone else's hands. Its own company needs an education or technical approval, a yard and equipment.
+It chooses the middle way: a licence agreement for the first year, two of its own trainers for the difficult courses, and an option to buy into the centre later. The trademark and course books stay registered in its name.
+## What to ask an importer
+Which cold store, which supermarket buyers, how many competing Australian lines, and what happens to unsold stock before Ramadan or summer? The answers show whether the person knows the trade.
+Q: Does CEPA give my company a licence faster?
+R: No. It deals with trade terms between the countries. The licensing steps are the same.
+Q: Can services benefit as well?
+R: Some service sectors received clearer commitments. Check the schedule for yours or ask your industry body.
+S: dfatcepa det tax
+
+=== holding
+T: Australian Owners: Is a UAE Holding Company Worth It?
+D: UAE holding companies and Australian rules: central management and control, controlled foreign companies, trusts and beneficial owners.
+E: Without a tax treaty, the place where decisions are taken becomes the centre of the whole structure.
+A: A UAE holding can suit Australians who live in Dubai and own several businesses. For owners in Australia, the ATO can treat the company as resident through central management and control, or tax passive income under controlled foreign company rules.
+K: Decisions made in Australia can make the company Australian | Passive income is the sensitive part | Trusts complicate UAE registers
+## Start with the diary of the directors
+Where were they when they approved the last purchase? If the honest answer is a kitchen in Adelaide, the holding is exposed. Real directors in the UAE, real meetings and a budget they control are what an adviser wants to see.
+## Dividends, trusts and family groups
+Australian companies may receive some foreign dividends tax free when they own at least ten percent and meet the conditions. A discretionary trust in the chain breaks many of these assumptions. UAE authorities ask who benefits in the end, and "the class of beneficiaries" is not a name.
+## When we would say no
+- One property and one owner
+- A company that only invoices the owner's own work
+- An owner who plans to return to Australia within two years
+## When we would continue
+Several operating companies, partners from different countries, or an investor joining next year. Then we prepare the [constitutional documents](/services/moa-drafting-amendments/australia/), owner declarations and a schedule of yearly filings.
+## A sober calculation
+Suppose the holding costs a licence, a small office, accounts, a tax return and advice in two countries. Suppose it receives dividends from one company of AED 300,000 a year. A good part of the benefit is gone before anybody discusses tax. With three subsidiaries, the same cost is spread and the control is worth more.
+Then add the soft costs. Someone has to prepare minutes, answer bank reviews and renew documents each year. If this person is you, on a Sunday night in Brisbane, the holding is also being managed from Australia.
+Write the calculation down before the first meeting. Owners who see it often decide to wait for the second business, and that is a good result.
+Q: Does the lack of a tax treaty mean double taxation?
+R: Not necessarily. Australia gives credits or exemptions under its own law in some cases, but the tie-breaker rules of a treaty are missing.
+Q: Can my SMSF invest in the holding?
+R: Superannuation funds have strict investment rules. Get written advice from an SMSF specialist first.
+S: ato tax det

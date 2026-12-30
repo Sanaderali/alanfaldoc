@@ -1,0 +1,79 @@
+=== hub
+D: Dubai business setup for Americans: IRS duties abroad, State Department authentication, no income tax treaty, banks and FATCA, and where to begin.
+E: A guide for US citizens and companies who want a Dubai presence without surprises from the IRS.
+A: Americans can own most Dubai companies outright. The US keeps taxing its citizens after they move, so entity type and reporting forms should be settled with a CPA first. State documents need full authentication, including the UAE Embassy in Washington.
+K: Moving abroad does not end IRS filing | Ask for authentication, never an apostille | The dollar peg removes most currency risk | FATCA makes some banks slower
+B: Currency=US dollar; the dirham is fixed at 3.6725 || Income tax treaty=None that is comprehensive || Legalisation=State, State Department, UAE Embassy || Clock=8 to 12 hours ahead, by coast and season
+F: Currency=US dollar (USD), fixed rate to the dirham || Who to ask about tax=IRS publications and a CPA with international practice || Company register=Secretary of State of each state
+## What is easier for Americans
+Budgeting. Your revenue in dollars and your rent in dirhams move together, because the rate has been fixed for decades. US contracts, résumés and degrees are also well understood by employers and authorities here.
+## What is harder
+Tax reporting and banking. A Dubai LLC may need Form 5471 or 8858 every year, foreign accounts may need an FBAR, and the UAE has no Social Security agreement with the United States that would settle self-employment tax. Banks ask for a W-9 and sometimes decline US persons, so apply with a complete file and a second choice in mind.
+## Documents: two starting points
+Papers from a state, such as a birth certificate or an LLC certificate, begin with that state's Secretary of State. FBI checks and other federal papers go directly to the State Department. Both meet at the UAE Embassy. We explain it with examples under [US documents for Dubai](/services/document-clearing/united-states/).
+## Three common starting points
+**The remote founder** needs a service licence and one residence file.
+**The US company with a Gulf customer** should compare a branch with a subsidiary before the contract is signed.
+**The couple who relocate for a job** may need no company at all, only [family documents](/services/family-visit-visa-documentation/united-states/).
+Tell us which one is yours and we will list the steps and official fees for it.
+## Names, middle names and suffixes
+American documents love variety: a middle initial on the diploma, a full middle name in the passport, "Jr." on the birth record and a maiden name on the licence. UAE systems copy the passport exactly. Before you pay for authentication, lay all papers next to each other and compare them letter by letter. If they differ, ask for a corrected certificate or an affidavit that explains the difference, and have it authenticated too. Do this for children as well. Schools, visas and health insurance all use the same spelling, and a correction afterwards means several offices.
+Q: Do I still file US tax returns if I live in Dubai?
+R: Yes, as a citizen or green card holder. Exclusions and credits may reduce the bill, but the return is still due.
+Q: Can I use my US LLC to work in Dubai without a licence here?
+R: Working for clients from an office or home in Dubai needs a UAE basis. The US LLC alone does not provide one.
+Q: Is my American driving licence or degree accepted?
+R: A US licence can usually be exchanged under Dubai's rules. A degree is only needed for certain jobs and must then be authenticated.
+Q: How far ahead should I order documents?
+R: Before you book movers. State, federal and embassy steps each have their own queue.
+S: irs fincen statedept uaeusa det
+
+=== fdi
+T: How US Companies Invest in Dubai: Four Workable Routes
+D: Routes for American investors in Dubai: distributor, branch, LLC or free zone company, with IRS classification and contract points to settle early.
+E: Four ways for an American business to start in Dubai, and the tax form hidden behind each.
+A: US businesses usually enter Dubai through a distributor, a branch, a mainland LLC or a free zone company. The commercial choice also decides which IRS form is due, so agree on both at the same table.
+K: Entity choice drives IRS forms | Free zone companies need a plan for local customers | US export controls travel with your product
+## The routes side by side
+- **Distributor:** no UAE entity, few US filings, less control over price
+- **Branch:** one legal person with the US parent, results flow into its return
+- **Mainland LLC:** direct access to shops, contractors and public buyers
+- **Free zone company:** convenient for services abroad, re-export and shared offices
+## Pair the business plan with the tax plan
+An eligible foreign LLC can elect its classification. The election has a deadline and is awkward to reverse. Losses in the first years, a future sale and state taxes point in different directions, which is why the CPA should see a three-year forecast and not only a logo.
+## Rules Americans bring with them
+The Foreign Corrupt Practices Act, sanctions and export controls apply to US persons in Dubai too. Screen distributors, keep commission agreements in writing and know the final destination of goods, particularly when they are re-exported.
+## Our part
+We register the entity, coordinate the [Dubai licence authority](/services/det-services/united-states/) and arrange the lease and visas. For US filings we work with the adviser you name.
+## A pilot year, step by step
+A Texas maker of water filters wants to know whether villas in Dubai will pay for its product. It ships a small batch through an importer, lets two installers use it for six months and records water quality before and after. Only then does it decide on a company.
+During that year it settles four things on paper: who owns the test data, who holds product certificates, which law applies to the distributor contract, and how the parties separate. American contracts often name a US court; think about whether a judgment from there would help you in Dubai at all. Arbitration may be more practical.
+## Money for the first year
+Budget licence, rent, one visa, insurance, accounting in the UAE and the additional US filings. The last item is regularly missing from forecasts, although it returns every spring.
+Q: Is a Delaware parent better than owning it myself?
+R: Sometimes, for example when investors join. It adds authenticated papers and another layer of filings.
+Q: Can we start with a free zone and move to the mainland?
+R: You can add a mainland company or branch later. Treat it as a second project with its own cost.
+S: irs det tax
+
+=== holding
+T: UAE Holding Companies for American Owners: Read This First
+D: Why a UAE holding rarely lowers US tax by itself, which IRS rules apply to American shareholders, and when the structure still makes sense.
+E: For US persons a foreign holding company is mainly a reporting subject. There are still good reasons to have one.
+A: A UAE holding can organise ownership for American families and investors, but US rules look through it. Undistributed profit can be taxed to the shareholder each year, and passive holdings can fall under the PFIC regime. Get US advice before incorporation.
+K: Deferral is limited for US shareholders | Passive assets need special care | Succession and liability can be valid reasons
+## The American look-through
+If US persons control a foreign corporation, parts of its income can be taxed in their hands even if no dividend is paid. A company that mostly holds shares or cash may bring in passive foreign investment company rules for others. Both come with detailed annual forms.
+## So why do people still do it?
+Because tax is not the only subject. A holding can separate a trading risk from a property. It can gather partners from several countries under one agreement. It can also simplify inheritance, since UAE succession rules and US probate do not fit together naturally. A registered will or a foundation may solve that last point with less effort.
+## Before you form one
+Draw the chart with percentages. Mark every US person. Write next to each box what it earns: rent, dividends, fees or trading profit. An adviser can tell you more from that sheet than from a long description.
+We prepare the UAE [company documents](/services/moa-drafting-amendments/united-states/), registrations and attestations once the chart is final.
+## An example with three owners
+A US citizen, a Lebanese engineer and an Indian investor own a maintenance company together. They want a holding so that votes, dividends and a later sale follow one agreement. For the two others this is simple. For the American it decides whether the holding is a controlled foreign corporation, what is reported and when income is taxed.
+The three can still go ahead, but the shareholders' agreement should promise the American owner the figures needed for US returns by a fixed date each year. It should also say whether the company will make a US tax election. A partner who hears about this after signing may refuse to pay for it.
+Q: Does UAE corporate tax give me a US credit?
+R: Tax actually paid abroad can count towards foreign tax credits under US rules. How much is usable depends on income type.
+Q: Should a holding own my Dubai apartment?
+R: Not automatically. Personal ownership can be simpler for US reporting. Compare both before you sign the purchase contract.
+S: irs fincen tax

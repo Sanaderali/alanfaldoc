@@ -1,0 +1,81 @@
+=== hub
+D: Setting up in Dubai from India: LRS and overseas investment rules, first stamps by state, NRI status, CEPA trade and useful services.
+E: Families, traders and software firms from India all ask about Dubai. The correct first step is different for each.
+A: Indian citizens can own most Dubai companies fully. Residents of India must send capital under the overseas investment rules and through an authorised bank. Certificates begin with a state office or chamber, then the Ministry of External Affairs and a UAE mission.
+K: Resident or NRI status changes the money route | An apostille from the MEA does not finish the job for the UAE | CEPA has applied since May 2022
+B: Currency=Indian rupee, floating || Tax treaty=India-UAE agreement || Remittance limit=USD 250,000 per person and financial year (LRS) || Clock=Dubai is 1 hour 30 minutes behind
+F: Currency=Indian rupee (INR) || Who to ask about tax and funds=A chartered accountant and your authorised dealer bank || Company register=Ministry of Corporate Affairs (ROC)
+## Which of these are you?
+**Resident in India, investing in Dubai.** Your bank and the RBI rules lead. Begin with an appointment at the authorised dealer branch.
+**NRI already working in the Gulf.** Your savings here can fund the company, and Indian remittance limits are less of a topic. Your employment contract and visa come first.
+**Private limited company with buyers in the Gulf.** Board resolution, overseas investment filing and a decision between branch and subsidiary.
+**Family moving with a job.** You may need only [visa and certificate support](/services/family-visit-visa-documentation/india/), no licence.
+## Certificates: ask who signed it
+A Maharashtra degree, a Punjab birth record and a Delhi commercial invoice have three different first counters. Send us a phone photo; it is enough to name the first office. More in the guide to [Indian documents](/services/document-clearing/india/).
+## Trade under the CEPA
+Jewellery, textiles, food, leather and engineering goods can enter the UAE with reduced or zero duty when origin is proven. The certificate has to match the invoice line by line. An importer in Dubai needs a customs code and, for food or cosmetics, product registration.
+## Rupees, dirhams and patience
+Keep the bank trail simple: from the shareholder's own account to the company's account, with the purpose stated. Cash brought by relatives cannot be explained later to either tax office.
+## Schools, papers and the April question
+Families from India often plan the move around the school year. Indian-curriculum schools in Dubai begin in April, others in late summer. Transfer certificates may need confirmation by the education authority of the state, and this takes time during exams. Ask the present school for the certificate, the last two report cards and vaccination records in English. If one parent moves first, the other should hold a power of attorney for signatures in India, for example for property or bank matters. Prepare it before departure, since signing it later at the consulate means an appointment.
+Q: Do I need my PAN or Aadhaar for the Dubai licence?
+R: The licence uses your passport. PAN matters for your bank and tax filings in India.
+Q: How is NRI status decided?
+R: Mainly by days spent in India and, for some citizens, by income and tax liability elsewhere. Ask your accountant for each financial year.
+Q: Can my wife and parents join me?
+R: Spouse and children are usual. Parents have their own conditions on income, housing and insurance.
+Q: Can I open the company while on a visit visa?
+R: Many steps are possible as a visitor. Working needs the proper status.
+S: rbi mea cgidubai det
+
+=== fdi
+T: From India to Dubai: Overseas Investment Routes Compared
+D: LRS, overseas direct investment by a company, or funds of an NRI: how Indian investors can finance a Dubai business and stay compliant.
+E: Three sources of capital, three sets of rules. Mixing them is the most frequent mistake.
+A: Money for a Dubai company can come from a resident individual under the Liberalised Remittance Scheme, from an Indian company as overseas direct investment, or from an NRI's own foreign savings. Pick one source per shareholder and document it.
+K: One shareholder, one clear source | Annual reports continue after the investment | NRI funds follow a different path
+## Resident individual
+The yearly limit is USD 250,000 across all purposes, so tuition fees and travel use the same allowance. Investment in financial services and in structures with further subsidiaries is restricted for individuals. Tax is collected at source above a threshold and credited later.
+## Indian company or LLP
+The company invests through its designated bank within limits linked to its net worth. The bank wants a valuation where shares are bought from someone else, a resolution and the draft [memorandum](/services/moa-drafting-amendments/india/). A yearly performance report follows, even if the Dubai company is dormant.
+## Non-resident Indian
+Salary and savings in the UAE can be invested directly. Bringing in extra money from a resident brother makes him a lender or shareholder, with his own rules.
+## Which business fits?
+Gold, textiles and food traders gravitate to Deira and Ras Al Khor; IT firms prefer a free zone; contractors need mainland classification. Decide on the customer first, the address second.
+## Mistakes that cost a year
+Paying suppliers from a personal card before the company exists, declaring "gift" for share capital, and forgetting the annual filing in India.
+## Example: a textile exporter from Surat
+The family company sells saris and fabrics to wholesalers in Deira. Payment comes late, so the family wants its own shop and stock. The Indian company could invest as an overseas direct investment and own a mainland trading company. Or the younger brother, who already lives in Dubai as a resident, could own it with his savings.
+In the first case the profits belong to the Indian company and the bank in India receives annual reports. In the second they belong to the brother, and the relationship between both firms must be written down: prices, credit days, returns. What does not work is a mixture, with the brother as owner on paper and the company's money in the account.
+## Before the first shipment
+Agree on Incoterms, check whether the fabric qualifies under the CEPA rules, and keep the exporter's declaration with every invoice.
+Q: Can I take profits back to India?
+R: Yes, through banking channels. Indian tax depends on your residence and the treaty; keep the dividend resolution.
+Q: Can two friends invest together under LRS?
+R: Yes, each within the personal limit and each named as shareholder.
+S: rbi det tax
+
+=== holding
+T: UAE Holding for Indian Promoters: Rules on Both Sides
+D: What Indian promoters should know before placing a UAE holding above their companies: overseas investment layers, POEM, treaty and round-tripping.
+E: A Dubai holding above an Indian business sounds elegant. India has rules written for exactly this picture.
+A: Indian owners can hold foreign businesses through a UAE company, but Indian law limits layers of subsidiaries and watches money that returns to India. If the holding is effectively managed from India, it can be taxed there as a resident company.
+K: No more than two layers of subsidiaries in many structures | Place of effective management counts | Money looping back to India needs care
+## Direction matters
+**India owns the UAE holding, which owns foreign businesses.** This is normal overseas investment, with reporting.
+**UAE holding owns the Indian company.** If the final owners live in India, this can be round-tripping. It is allowed only within the rules and needs advice before the first transfer.
+**NRI family owns the UAE holding.** Usually the simplest version, because the owners live outside India.
+## Who takes the decisions?
+Indian tax law looks at the place of effective management. Three board minutes signed in Dubai do not outweigh daily instructions from Ahmedabad. If the managing director stays in India, consider whether a holding here adds anything.
+## Treaty and proof
+The India-UAE treaty can reduce double taxation, but tax offices ask for a tax residency certificate and substance. Capital gains on shares of Indian companies have their own article and history.
+## Practical file
+Group chart, net worth certificate, resolutions and [attested company papers](/services/document-clearing/india/). Succession clauses deserve a paragraph, so that shares can pass to the next generation without a new structure.
+## Example: three generations, two countries
+A Pune engineering group has a factory in India, a sales company in Dubai and plans a workshop in Oman. The grandfather and father live in India, the daughter in Dubai. A UAE holding above Dubai and Oman, owned by the Indian company, keeps the reporting line clear. Placing the Indian factory below it would bring a transfer of shares, tax and questions about round-tripping, without helping the factory.
+The daughter runs the holding from Dubai with written authority up to a limit. Larger decisions go to the board, which meets in Dubai twice a year with an agenda. If the family finds this too formal, it is a sign that the decisions will remain in Pune. Then a simple Indian parent with two foreign subsidiaries is the more honest picture.
+Q: Can a HUF be shareholder?
+R: A Hindu undivided family is unusual for UAE registers. In practice, individuals or a company are named.
+Q: Does the holding need an office?
+R: Yes, at least a registered address that the authority accepts. Tax and banks may expect more than a desk.
+S: rbi tax det

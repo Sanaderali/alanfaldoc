@@ -1,0 +1,82 @@
+=== hub
+D: Dubai business from Saudi Arabia: GCC citizens and Kingdom residents, foreign ministry stamps, zakat, road and air travel, and services.
+E: One city is a short flight away and speaks your language. The rules are still those of another country.
+A: Saudi citizens can live and do business in Dubai without a residence visa and can own companies in most fields. Foreign residents of the Kingdom apply under their own nationality. Commercial papers need the Saudi foreign ministry and the UAE mission.
+K: Passport decides, not the iqama | Two fixed currencies make budgeting simple | A Saudi licence is not valid for work in Dubai
+B: Currency=Riyal and dirham, both tied to the dollar || Tax treaty=Saudi-UAE agreement || Legalisation=Saudi Ministry of Foreign Affairs, UAE mission || Clock=Dubai is 1 hour ahead
+F: Currency=Saudi riyal (SAR) || Who to ask about zakat and tax=ZATCA and a Saudi adviser || Company register=Ministry of Commerce
+## What GCC citizenship gives you
+Entry with a national ID, the right to stay, and wide access to trade, professions and property. It does not replace a licence, a lease, municipal approval or employees' insurance. Offices will treat your shop like any other shop.
+## For expatriates in Riyadh, Jeddah and Khobar
+Your exit and re-entry status, sponsor and employment contract come from the Kingdom. A Dubai licence does not alter them. Before you invest, read what your contract says about other business. You will also need a normal entry permission for the Emirates.
+## Family businesses with several branches
+Decide which entity acts: the individual establishment, the company or one brother. Papers stamped for the establishment are of no use if the company is the shareholder. Send us the commercial registration first and we mark what is missing. The stamping order is under [Saudi documents](/services/document-clearing/saudi-arabia/).
+## Trade across the Gulf
+Goods moving between the two countries follow GCC customs rules, with attention to local content and free zone origin. Riyadh's regional headquarters policy can also matter if you want Saudi government contracts. Opening in Dubai does not close that door, but it should be part of the plan.
+## Weekends, seasons and signatures
+The Kingdom rests on Friday and Saturday, Dubai's offices mainly on Saturday and Sunday. Your common working week therefore runs from Monday to Thursday, with a Friday morning if necessary. Plan appointments accordingly, above all at the notary and bank. During the summer holiday and Eid many Saudi families are in Dubai anyway. This is a good time for site visits, but not for approvals, because offices are busy or on reduced hours. If several partners must sign, check before the trip that every ID is valid and every name is written in English as in the passport.
+Q: Can I bring my domestic worker from the Kingdom?
+R: For a visit under the rules that apply to workers of GCC citizens. To stay, a new UAE file is needed.
+Q: Do Saudis need an Emirates ID?
+R: It is useful for banks, telecoms and property, and GCC nationals living here can apply.
+Q: Is it possible to buy an office instead of renting?
+R: Yes in many areas. The licence still needs a registered address record.
+Q: How do I start?
+R: With the activity and the name of the owner. Then see [company formation](/services/company-formation/saudi-arabia/).
+S: zatca mofaksa mofariyadh det
+
+=== fdi
+T: Saudi Investors in Dubai: Property, Trade or a Company?
+D: Three investment types Saudi investors choose in Dubai, the approvals each needs and how to divide business between Riyadh and Dubai.
+E: Buying a building, opening a restaurant and moving goods are three investments with three different files.
+A: Saudi investors can buy property, open an operating company or invest with a partner in Dubai. Property needs no trade licence in simple cases. Restaurants, clinics and trading companies need licences and often specialist approvals.
+K: A flat is not a company | Restaurants are approved by the municipality | Decide which city signs which contract
+## Property
+GCC nationals enjoy broad ownership rights. Personal ownership is simple. Several relatives buying together should agree on management, sale and inheritance at the start. Short-term holiday letting needs its own permit.
+## An operating company
+Cafés and restaurant concepts from Riyadh and Jeddah often come first. The recipe travels; the kitchen approval does not. Ask for the drawing requirements before you rent, using our page on [municipality approval](/services/dubai-municipality-approvals/saudi-arabia/). Hire a local manager who can sign for deliveries and inspections.
+## Investing beside someone else
+If a friend runs the business and you provide capital, define salary, profit share and access to accounts. Silent partners who appear only in a private WhatsApp message have little protection.
+## Riyadh and Dubai together
+Many groups keep public-sector work in the Kingdom and use Dubai for tourism, trade and international staff. Write down which company invoices whom. Transfer pricing applies between related companies, even inside one family.
+## Example: a coffee roaster from Riyadh
+The brand has eleven branches at home and wants two in Dubai. The owner first planned to copy the Riyadh design. The landlord wanted a different front, the municipality asked for changes to the preparation area, and the roasting machine needed its own approval because of smoke.
+The solution was to roast in an industrial unit and keep the shops small. One company holds both licences. Beans come partly from Riyadh, so customs documents and food registration are needed for each blend. The opening took longer than planned, but no wall had to be built twice.
+Ask three questions before you sign the lease: is a kitchen allowed there, is extraction possible, and who pays if approval is refused?
+Q: Is there a minimum investment for Saudis?
+R: Not in general. Some activities and long-term visas have thresholds, and citizens do not need the visa.
+Q: Can I use a Saudi contractor for the fit-out?
+R: The contractor must be licensed for work in Dubai. Your Saudi firm can supply design or furniture.
+S: det dld dm
+
+=== holding
+T: UAE Holding for Saudi Families: Order and Succession
+D: How Saudi families use a UAE holding for shares and property, with zakat, inheritance, voting rights and the documents needed.
+E: For many families the real subject is not tax but how the second generation will decide together.
+A: A UAE holding can own companies and property for a Saudi family and set rules for voting, exit and succession. Zakat and Saudi tax still depend on the owners and assets. Agree on the family rules first, then form the company.
+K: Family agreement before memorandum | Zakat treatment needs a Saudi adviser | Keep household and company money apart
+## Problems a holding can solve
+- Ten heirs with small shares in five companies
+- A property portfolio registered in the name of one brother
+- No rule for selling when one branch of the family wants cash
+## Problems it cannot solve
+Unsettled disputes, missing accounts and guarantees given to banks years ago. These should be listed openly before anyone signs.
+## Voting, work and dividends
+Separate three things: who owns, who works and who receives. A cousin can hold shares without being a manager. A manager can earn a salary without owning anything. The [memorandum](/services/moa-drafting-amendments/saudi-arabia/) and a family agreement should use the same definitions.
+## Zakat and tax
+Investments in foreign companies can enter the zakat calculation of a Saudi entity. UAE corporate tax applies to the holding as to others, with possible exemption for qualifying dividends. Ask ZATCA's rules to be checked for your chart.
+## Inheritance
+Sharia principles apply to many families on both sides. A foundation or lifetime arrangement is possible in some free zones. Take religious and legal advice together.
+## A first family meeting, with an agenda
+1. List of assets, with registered owner and debts
+2. Who works in the business today, and for what pay
+3. Which relatives want income, which want growth
+4. What should happen when a member dies, divorces or moves abroad
+5. Who speaks for the family to banks and authorities
+Take minutes, even if it feels unusual among brothers. Nobody decides about company forms in this meeting. The second meeting reviews the list, when figures have been checked. In the third, a draft of voting rules is on the table.
+Families that begin with the licence often return to these five points two years later, then with lawyers. The slow start is the faster way.
+Q: Can shares be registered for minors?
+R: Guardianship rules apply and approvals may be required. Tell us the ages at the beginning.
+Q: Can the holding own Saudi companies too?
+R: It can be a foreign investor there, and Saudi investment rules then apply to it.
+S: zatca tax det
