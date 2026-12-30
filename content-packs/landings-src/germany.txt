@@ -51,7 +51,7 @@ S: det courts
 
 === trade-license
 D: Dubai licence renewal for German owners: deadlines without reminders, bridging German bookkeeping and UAE tax, manager changes and orderly closure.
-E: German owners are punctual. The usual trouble is not forgetting the date but underestimating what has to be valid on it.
+E: Forgetting the renewal date is rarely the problem. Underestimating what else has to be valid on that day is.
 A: The Dubai licence is renewed, usually once a year, with a valid lease, current identity data and no open fines. German owners can handle this from home. We check all linked papers about two months before and submit the renewal.
 K: The licence is a chain: lease, manager, fines, approvals | UAE corporate tax registration is a separate duty | Keep ten-year archives at home in mind | Do not let an unused company expire quietly
 B: Term=Mostly one year || UAE tax return=Nine months after the financial year || Small businesses=Relief up to AED 3 million revenue, on election, for periods to end of 2029
