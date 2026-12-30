@@ -198,7 +198,7 @@ function aad_cover( $post, $size = 'medium_large' ) {
 		return '';
 	}
 	if ( has_post_thumbnail( $post ) ) {
-		return '<div class="cover">' . get_the_post_thumbnail( $post, $size, array( 'loading' => 'lazy' ) ) . '</div>';
+		return '<div class="cover">' . get_the_post_thumbnail( $post, $size, array( 'loading' => 'lazy', 'sizes' => '(max-width: 700px) 92vw, 460px' ) ) . '</div>';
 	}
 	$icon = get_post_meta( $post->ID, '_aad_icon', true );
 	if ( ! $icon ) {

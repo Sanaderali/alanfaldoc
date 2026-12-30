@@ -205,7 +205,8 @@ add_filter(
 function aad_share_image() {
 	if ( is_singular() ) {
 		$id = get_queried_object_id();
-		if ( has_post_thumbnail( $id ) ) {
+		// Placeholder photos (_aad_dummy) are for the page only; the card below says more when shared.
+		if ( has_post_thumbnail( $id ) && ! get_post_meta( get_post_thumbnail_id( $id ), '_aad_dummy', true ) ) {
 			return get_the_post_thumbnail_url( $id, 'large' );
 		}
 		$type = get_post_type( $id );
