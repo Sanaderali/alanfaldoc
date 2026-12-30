@@ -794,12 +794,35 @@ function aad_sec_faqs( $s ) {
 	echo '</div></section>';
 }
 
+/** Stands in the place of the reviews until the first one is published: what every client can count on. */
+function aad_promise( $s ) {
+	aad_open( $s );
+	aad_head(
+		array(
+			'eyebrow' => __( 'Our promise', 'alanfal-core' ),
+			'title'   => __( 'What you can count on', 'alanfal-core' ),
+			'text'    => __( 'Three things we do for every client, whatever the size of the file.', 'alanfal-core' ),
+		)
+	);
+	echo '<ul class="grid grid-3">';
+	foreach ( array(
+		array( 'wallet', __( 'Fees before we start', 'alanfal-core' ), __( 'You get the fees in writing before any work starts, so you can decide in peace.', 'alanfal-core' ) ),
+		array( 'list-check', __( 'One complete checklist', 'alanfal-core' ), __( 'We tell you at the beginning which documents your file needs and check them before submission.', 'alanfal-core' ) ),
+		array( 'comments', __( 'News at every step', 'alanfal-core' ), __( 'We follow your file with the authorities and tell you where it stands at each stage.', 'alanfal-core' ) ),
+	) as $i ) {
+		echo '<li class="feature">' . aad_icon3d( $i[0], 84 ) . '<div><h3>' . esc_html( $i[1] ) . '</h3><p>' . esc_html( $i[2] ) . '</p></div></li>';
+	}
+	echo '</ul>';
+	if ( current_user_can( 'edit_posts' ) ) {
+		echo '<p class="admin-note" style="margin-top:24px" translate="no">' . esc_html__( 'Only you see this note: when you publish the first client review, the reviews take the place of this section.', 'alanfal-core' ) . ' <a href="' . esc_url( admin_url( 'edit.php?post_type=aad_review' ) ) . '">' . esc_html__( 'Open the reviews', 'alanfal-core' ) . '</a></p>';
+	}
+	echo '</div></section>';
+}
+
 function aad_sec_reviews( $s ) {
 	$list = array_slice( aad_posts( 'aad_review' ), 0, max( 1, (int) $s['count'] ) );
 	if ( ! $list ) {
-		if ( current_user_can( 'edit_posts' ) ) {
-			echo '<section class="sec sec-white"><div class="wrap"><p class="admin-note">' . esc_html__( 'Only you see this: client reviews appear here as soon as you publish one.', 'alanfal-core' ) . ' <a href="' . esc_url( admin_url( 'post-new.php?post_type=aad_review' ) ) . '">' . esc_html__( 'Add a review', 'alanfal-core' ) . '</a></p></div></section>';
-		}
+		aad_promise( $s );
 		return;
 	}
 	aad_open( $s );
