@@ -648,6 +648,7 @@ function aad_import_setup( $update ) {
 		$item( $m, 'Blog', $ids['blog'] );
 		$item( $m, 'About', $ids['about'] );
 		$item( $m, 'Contact', $ids['contact'] );
+		aad_menu_countries( $m );
 	}
 	$m = $menu( 'Useful Links', 'footer' );
 	if ( $m ) {
@@ -845,6 +846,73 @@ function aad_import_page() {
 	echo '<p><button type="submit" class="button button-primary button-hero">' . esc_html__( 'Start import', 'alanfal-core' ) . '</button></p><div class="aad-bar" hidden><i></i></div><p class="aad-msg" role="status"></p></form></div>';
 }
 
+/** Puts every published country under "Countries" in a menu. Links that are already there stay as they are. */
+function aad_menu_countries( $menu ) {
+	$parent = null;
+	$have   = array();
+	$items  = (array) wp_get_nav_menu_items( $menu );
+	$page   = get_page_by_path( 'countries' );
+	foreach ( $items as $it ) {
+		if ( ! $parent && $page && (int) $it->object_id === $page->ID && 'page' === $it->object && ! $it->menu_item_parent ) {
+			$parent = $it;
+		}
+	}
+	if ( ! $parent ) {
+		return 0;
+	}
+	foreach ( $items as $it ) {
+		if ( (int) $it->menu_item_parent === $parent->ID ) {
+			$have[] = (int) $it->object_id;
+		}
+	}
+	$add = array();
+	foreach ( get_posts(
+		array(
+			'post_type'   => 'aad_country',
+			'numberposts' => -1,
+			'orderby'     => array(
+				'menu_order' => 'ASC',
+				'title'      => 'ASC',
+			),
+		)
+	) as $c ) {
+		if ( ! in_array( $c->ID, $have, true ) ) {
+			$add[] = array( html_entity_decode( $c->post_title, ENT_QUOTES, 'UTF-8' ), $c->ID, 'aad_country' );
+		}
+	}
+	if ( $add && ! in_array( $page->ID, $have, true ) ) {
+		$add[] = array( 'All countries', $page->ID, 'page' );
+	}
+	// Make room directly below "Countries", so the order is also right in Appearance > Menus.
+	$pos = $parent->menu_order + count( $have );
+	foreach ( $items as $it ) {
+		if ( $add && $it->menu_order > $pos ) {
+			wp_update_post(
+				array(
+					'ID'         => $it->ID,
+					'menu_order' => $it->menu_order + count( $add ),
+				)
+			);
+		}
+	}
+	foreach ( $add as $n => $row ) {
+		wp_update_nav_menu_item(
+			$menu,
+			0,
+			array(
+				'menu-item-title'     => $row[0],
+				'menu-item-object-id' => $row[1],
+				'menu-item-object'    => $row[2],
+				'menu-item-type'      => 'post_type',
+				'menu-item-status'    => 'publish',
+				'menu-item-parent-id' => $parent->ID,
+				'menu-item-position'  => $pos + $n + 1,
+			)
+		);
+	}
+	return count( $add );
+}
+
 /** Contact links and verification codes kept in the old dashboard. */
 function aad_import_options( $dir ) {
 	$read = function ( $name ) use ( $dir ) {
@@ -883,6 +951,13 @@ function aad_import_options( $dir ) {
 
 /** Terminal: wp alanfal import [--file=export.json | --dir=/path/to/old/content] [--update] */
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
+	WP_CLI::add_command(
+		'alanfal menu-countries',
+		function () {
+			$loc = (array) get_theme_mod( 'nav_menu_locations', array() );
+			WP_CLI::success( sprintf( '%d links added under Countries.', empty( $loc['primary'] ) ? 0 : aad_menu_countries( $loc['primary'] ) ) );
+		}
+	);
 	WP_CLI::add_command(
 		'alanfal import',
 		function ( $args, $flags ) {

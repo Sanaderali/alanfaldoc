@@ -136,3 +136,25 @@ add_action(
 		}
 	}
 );
+
+// Country links in the dropdown carry their flag, and a long list is shown in columns.
+add_filter(
+	'nav_menu_item_title',
+	function ( $title, $item, $args, $depth ) {
+		return $depth && 'aad_country' === $item->object && function_exists( 'aad_flag' ) ? aad_flag( (int) $item->object_id, 24 ) . '<span>' . $title . '</span>' : $title;
+	},
+	10,
+	4
+);
+add_filter(
+	'wp_nav_menu_objects',
+	function ( $items ) {
+		$n = array_count_values( array_map( 'intval', wp_list_pluck( $items, 'menu_item_parent' ) ) );
+		foreach ( $items as $it ) {
+			if ( isset( $n[ $it->ID ] ) && $n[ $it->ID ] > 10 ) {
+				$it->classes[] = 'menu-cols';
+			}
+		}
+		return $items;
+	}
+);
