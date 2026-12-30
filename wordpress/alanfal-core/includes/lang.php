@@ -123,6 +123,7 @@ function aad_lang_patterns() {
 		'Updated {1}',
 		'{1} min read',
 		'Results for "{1}"',
+		'{1} ({2})',
 		'{1}, page {2}',
 		'{1} - Page {2}',
 		'Page {2}: {1}',

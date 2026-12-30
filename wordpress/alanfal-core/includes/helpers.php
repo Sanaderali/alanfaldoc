@@ -312,7 +312,7 @@ function aad_img( $v, $alt = '', $size = 'large', $eager = false ) {
 	if ( 0 === strpos( $u, AAD_URL . 'assets/photos/' ) ) {
 		$dim = ' width="' . ( preg_match( '/(free-quote|whatsapp)/', $u ) ? '1200" height="800' : '720" height="900' ) . '" srcset="' . esc_url( str_replace( '.webp', '-s.webp', $u ) ) . ( preg_match( '/(free-quote|whatsapp)/', $u ) ? ' 640w, ' . esc_url( $u ) . ' 1200w" sizes="(max-width: 900px) 100vw, 760px"' : ' 384w, ' . esc_url( $u ) . ' 720w" sizes="(max-width: 900px) 62vw, 230px"' );
 	}
-	return '<img src="' . esc_url( $u ) . '" alt="' . esc_attr( $alt ) . '"' . $dim . ' decoding="async" ' . ( $eager ? 'loading="eager"' . ( 'city' === $name ? ' fetchpriority="high"' : '' ) : 'loading="lazy"' ) . '>';
+	return '<img src="' . esc_url( $u ) . '" alt="' . esc_attr( $alt ) . '"' . $dim . ' decoding="async" ' . ( $eager ? 'loading="eager"' : 'loading="lazy"' ) . '>';
 }
 
 /** Social profiles that have a link. */
