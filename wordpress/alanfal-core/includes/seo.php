@@ -181,6 +181,36 @@ add_filter(
 	}
 );
 
+/** Shared links show the card of their subject; a picture chosen in the Yoast box of a page comes first. */
+add_filter(
+	'wpseo_add_opengraph_images',
+	function ( $images ) {
+		if ( is_singular() && get_post_meta( get_queried_object_id(), '_yoast_wpseo_opengraph-image', true ) ) {
+			return $images;
+		}
+		$u = aad_share_image();
+		$images->add_image( 0 === strpos( $u, AAD_URL ) ? array( 'url' => $u, 'width' => 1200, 'height' => 630, 'type' => 'image/jpeg' ) : array( 'url' => $u ) );
+		return $images;
+	}
+);
+
+/** People also write the name in other ways, so Yoast's own data names them too. What is filled in there stays. */
+$aad_yoast_names = function ( $d ) {
+	$d['alternateName'] = array_values( array_unique( array_filter( array_merge( (array) ( $d['alternateName'] ?? array() ), aad_brand_names() ) ) ) );
+	if ( 'wpseo_schema_organization' === current_filter() && empty( $d['logo'] ) ) {
+		$d['logo'] = array(
+			'@type'      => 'ImageObject',
+			'@id'        => home_url( '/#/schema/logo/image/' ),
+			'url'        => AAD_URL . 'assets/img/logo.webp',
+			'contentUrl' => AAD_URL . 'assets/img/logo.webp',
+			'caption'    => get_bloginfo( 'name' ),
+		);
+	}
+	return $d;
+};
+add_filter( 'wpseo_schema_organization', $aad_yoast_names );
+add_filter( 'wpseo_schema_website', $aad_yoast_names );
+
 /** /page/2/ would show the home page again under a second address. */
 add_action(
 	'template_redirect',
