@@ -2,7 +2,7 @@
 """Country pages, investment and holding articles, and the general guides: plain text -> starter data + import pack.
 
 Usage: python3 build.py
-Reads  *.txt here (one file per country: === hub, === fdi, === holding) and ../guides-src/guides.txt.
+Reads  *.txt here (one file per country: === hub, === fdi, === holding) and ../guides-src/guides.txt and ../regions-src/regions.txt.
 Writes wordpress/alanfal-core/data/countries.json and posts.json, and ../seo-pack-3.json (import with "update").
 Same line codes as ../landings-src/build.py, plus T: title and F: facts.
 """
@@ -19,7 +19,7 @@ C, P, L, S = load('countries'), load('posts'), load('landings'), load('services'
 P['posts'] = [p for p in P['posts'] if not p['slug'].startswith(MERGED)]
 posts = {p['slug']: p for p in P['posts']}
 countries = {c['slug']: c for c in C['countries']}
-known = {f"/services/{r['service']}/{r['country']}/" for r in L['landings']} | {f"/services/{s['slug']}/" for s in S['services']} \
+known = {f"/services/{r['service']}/{r['country']}/" for r in L['landings']} | {f"/services/{s['slug']}/" for s in S['services'] if s['slug'] not in ('business-consulting', 'business-immigration')} \
     | {f'/countries/{c}/' for c in countries} | {f'/blog/{p}/' for p in posts}
 
 
@@ -102,11 +102,20 @@ for f in sorted(glob.glob(HERE + '/*.txt')):
              seo={**r['seo'], 'title': title, 'description': h['desc']})
     pack['countries'].append(r)
     pack['posts'] += [put_post(f'fdi-routes-dubai-{c}-investors', b['fdi'], c), put_post(f'holding-company-uae-{c}-owners', b['holding'], c)]
+n = 0
+for k, t in blocks(HERE + '/../regions-src/regions.txt'):
+    c, g = k.split('/')
+    r, d = next(x for x in countries[c]['regions'] if x.get('slug') == g and x.get('contentHtml')), parse(t, k)
+    r.update({x: d[x] for x in ('summary', 'answer', 'takeaways', 'sources', 'faqs', 'contentHtml')}, headline=d['title'],
+             facts=[{'label': 'Country', 'value': countries[c]['name']}] + d['facts'], cities=d['facts'][0]['value'],
+             seo={**r['seo'], 'description': d['desc']})
+    n += 1
+assert n == 20
 for k, t in blocks(HERE + '/../guides-src/guides.txt'):
     pack['posts'].append(put_post(k, parse(t, k), k))
 assert len(pack['countries']) == 20 and len(pack['posts']) == 46
 for n, o in (('countries', C), ('posts', P)):
     json.dump(o, open(D + n + '.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 json.dump(pack, open(HERE + '/../seo-pack-3.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-ti = [x['seo']['title'] for x in pack['countries'] + pack['posts']]
+ti = [x['seo']['title'] for x in pack['countries'] + pack['posts']] + [x['seo']['title'] for c in C['countries'] for x in c.get('regions', []) if x.get('contentHtml') and x.get('seo')]
 print(len(ti), 'items; longest title', max(map(len, ti)), '; unique', len(set(ti)), '; posts left', len(P['posts']))

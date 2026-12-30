@@ -29,7 +29,9 @@ function aad_seo_title() {
 		/* translators: %d: page number. */
 		$t .= ' - ' . sprintf( __( 'Page %d', 'alanfal-core' ), (int) get_query_var( 'paged' ) );
 	}
-	return $t && false === strpos( $t, '|' ) ? $t . ' | ' . wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES ) : $t;
+	// Longer titles are cut in the results, so the name is only added where it fits.
+	$own = ' | ' . wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES );
+	return $t && false === strpos( $t, '|' ) && mb_strlen( $t . $own ) <= 60 ? $t . $own : $t;
 }
 
 /** Cut a description at the end of a word. */

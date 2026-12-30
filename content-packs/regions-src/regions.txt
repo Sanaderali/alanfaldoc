@@ -1,0 +1,516 @@
+=== canada/ontario
+T: From Ontario to Dubai: Toronto Business, Ottawa Stamps
+D: Ontario founders and Dubai: where documents are authenticated in Toronto and Ottawa, time difference, typical sectors and a practical first plan.
+E: The province has an advantage for paperwork: the federal office and the UAE Embassy are both in Ottawa.
+A: Businesses from Ontario can prepare most of a Dubai set-up from Toronto or Ottawa. Provincial papers can be authenticated in Ontario, but the UAE Embassy refers to Global Affairs Canada, so ask the embassy before choosing the office. An apostille is not enough for the UAE.
+K: Ask the embassy which office it accepts | Finance, mining services and food exports have different licences | Mornings in Toronto are the shared hours
+F: Main cities=Toronto, Ottawa, Mississauga, Hamilton || Known for=Finance, manufacturing, technology, mining services || Time difference=Dubai is 8 hours ahead in summer, 9 in winter
+## Toronto and Ottawa share the work
+Company records come from the Ontario Business Registry, birth and marriage certificates from ServiceOntario, and degrees from the university. Ontario's Official Documents Services deals with papers issued or notarised in the province. The last Canadian-side stop is the UAE Embassy in Ottawa. If you live near Toronto, a courier with tracking is usually simpler than two trips.
+## Which Ontario businesses look at Dubai?
+Mining service firms use it as a base for African clients. Food processors look for importers. Fintech teams ask about regulated activities, which need a permission and not only a licence. Consultants from Bay Street often need just one desk and one visa. Each case leads to a different authority, so the first question is always what you will invoice.
+## A sensible week
+Monday to Thursday, from eight to ten in the morning in Toronto, is late afternoon in Dubai. Put calls there. Send documents in the evening and you will often find comments the next morning.
+## Example: a pump repair firm from Sudbury
+The firm services mine pumps and has two customers in West Africa. It wants spare parts closer to them. In Dubai it needs a trading activity for the parts, a customs code and storage, but no workshop in the first year. The Ontario corporation remains the owner, so its articles, a certificate of status and a board resolution are prepared together. One technician applies for a visa later, once orders justify it. The degree and trade certificate of that technician are sent for authentication early, because they take a different route from the company papers.
+Continue with [Canadian documents](/services/document-clearing/canada/) or the [guide for Canada](/countries/canada/).
+Q: Is a notary in Mississauga good enough for Dubai?
+R: As a first step, yes. The notary's signature must then be authenticated, and the embassy attests the paper after that.
+Q: Do I start with an Ontario or a federal corporation?
+R: Either can own a Dubai company. The certificate comes from the registry where it is incorporated.
+Q: Can I sign from Toronto?
+R: Often, online or with a power of attorney. Visas and Emirates ID need you in the UAE.
+S: gac mofaottawa cra det
+
+=== united-kingdom/england
+T: From England to Dubai: Notaries, FCDO and First Contracts
+D: England-based founders and Dubai: finding the right notary, FCDO legalisation, embassy in London, university papers and sectors with Gulf demand.
+E: In England the question is often not whether a paper can be certified, but by whom.
+A: English documents for Dubai are certified by a solicitor or notary where needed, legalised by the FCDO and attested by the UAE Embassy in London. Founders from London, Manchester, Birmingham or Leeds can complete this by post and courier while the Dubai licence is being prepared.
+K: Solicitor or notary depends on the paper | The embassy in London comes after the FCDO | Creative, education and engineering firms need special approvals
+F: Main cities=London, Manchester, Birmingham, Leeds || Known for=Financial and professional services, universities, creative industries || Time difference=Dubai is 3 hours ahead in summer, 4 in winter
+## Solicitor or notary public?
+A solicitor can certify many copies. Powers of attorney and company resolutions for use abroad are usually safer with a notary public, who checks identity and authority and adds a seal. England has fewer notaries than solicitors, so book early outside the large cities. Ask for wording that names the United Arab Emirates.
+## University towns
+Graduates of English universities often need degree attestation for a job. Speak to the registry about verification letters before you visit a notary. A transcript is a separate document and needs its own certification if the employer asks for it.
+## Regional strengths
+**London:** funds, law, media. Regulated finance needs a regulator's approval.
+**Manchester and Leeds:** e-commerce, health technology, sport.
+**Birmingham:** engineering, vehicle parts, trade fairs.
+Scottish and Northern Irish papers have their own registries, so do not copy an English checklist for them.
+## Example: a training provider from Leeds
+A small company runs safety courses and has been asked to teach staff of a hotel group in Dubai. A single course for one client can sometimes be arranged through a licensed local provider. Regular public courses need a training licence and approval of the programme and trainers. The owner therefore starts with a partner agreement, has the trainers' certificates attested in the meantime, and decides after the second contract. The English company is still insured and invoiced in pounds; the Dubai price list is written separately, with VAT shown.
+See [UK papers](/services/document-clearing/united-kingdom/) and [business setup from the UK](/countries/united-kingdom/).
+Q: Can the post office certify my passport for Dubai?
+R: That kind of certification is not suitable for FCDO legalisation. Use a solicitor or notary.
+Q: Do I need to go to London?
+R: Not necessarily. Postal and agency routes exist. Check the embassy's current method.
+Q: Is a certificate from an English free school or academy accepted?
+R: School papers may first need confirmation of the signature. Send a scan so that we can tell you the first step.
+S: govuklegal mofalondon hmrc det
+
+=== united-states/california
+T: From California to Dubai: Sacramento Papers, Pacific Time
+D: California businesses in Dubai: Secretary of State certificates, LLC tax points, technology and media licences, and working with a 12-hour gap.
+E: The sun sets in Los Angeles about when Dubai starts work. That can be a problem or a service around the clock.
+A: California papers for Dubai begin with a notary or registrar and the Secretary of State in Sacramento, continue at the US Department of State and end with the UAE mission and foreign ministry. Order an authentication for the UAE. Franchise tax and US reporting continue for a California LLC.
+K: Say UAE on the state request form | A California LLC keeps its yearly state duties | Dubai is 11 or 12 hours ahead
+F: Main cities=Los Angeles, San Francisco, San Diego, San Jose || Known for=Technology, film and media, agriculture, trade || Time difference=Dubai is 11 hours ahead in summer, 12 in winter
+## Certificates from California
+A birth or marriage record should be a certified copy signed by an official whose signature the Secretary of State holds. Copies signed by some county officers need an extra county step. Notarised papers require a California notary with a complete acknowledgement; missing lines are a common reason for return.
+## The LLC that stays behind
+Many founders keep their California LLC for American clients. The state minimum tax and filings continue as long as it exists or does business there. Decide which company owns code, brand and customer contracts, and write a licence or service agreement between both.
+## Licences for typical businesses
+**Software and AI:** a technology activity, often in a free zone.
+**Film, podcast, creators:** media permits in addition to the licence.
+**Almonds, wine, fruit:** importer, food registration and special rules for alcohol.
+**Medical devices:** product registration before sales.
+## Living with the clock
+Agree on two fixed calls a week, at seven in the evening Pacific time. Everything else goes in writing.
+## Example: a camera accessory brand from San Diego
+The brand sells online and receives many orders from the Gulf. Shipping each parcel from California is slow and returns are expensive. Its owners compare a marketplace seller account through a local distributor with their own Dubai company. A distributor needs less paper but owns the customer data. Their own company needs a trading or e-commerce activity, a warehouse contract and product checks for batteries and wireless parts. They choose the distributor for six months with a clause that lets them end the exclusivity if sales stay below an agreed number.
+More: [US documents](/services/document-clearing/united-states/) and the [guide for the United States](/countries/united-states/).
+Q: Does leaving California end state tax?
+R: Not by itself. The state looks at residence and ties. Ask a California tax adviser before the move.
+Q: Is there a UAE consulate in California?
+R: The UAE has had a consulate in Los Angeles. Check with the mission which office takes your document.
+Q: Can my team in San Diego serve UAE clients without a Dubai company?
+R: Remote services are possible in many cases. Local work, stock or staff need a UAE basis.
+S: statedept uaeusa irs det
+
+=== australia/new-south-wales
+T: From Sydney and NSW to Dubai: Registry, DFAT, Launch
+D: New South Wales founders and Dubai: Births Deaths and Marriages certificates, notaries, DFAT, CEPA exporters in Sydney and Newcastle, time zones.
+E: From Sydney the documents travel to Canberra and then to Dubai. Here is how to send them only once.
+A: Papers from New South Wales are authenticated by DFAT and attested by the UAE Embassy in Canberra. Registry certificates can usually go to DFAT directly, while private papers need a notary public. Exporters can also use the Australia-UAE trade agreement if goods meet its origin rules.
+K: Order the full registry certificate, not a commemorative one | A notary public is not the same as a JP | CEPA papers follow customs rules, not embassy stamps
+F: Main cities=Sydney, Newcastle, Wollongong || Known for=Finance, education, energy, food and wine || Time difference=Dubai is 6 hours behind Sydney, 7 during daylight saving
+## Documents from the state
+The NSW Registry of Births, Deaths and Marriages issues the certificate that counts. The decorative version from a ceremony does not. TAFE and university papers should be checked for verification before notarisation. Strata, land and court papers need certified copies from the office that holds the original.
+## What Sydney and the regions sell to the Gulf
+Sydney offers funds, design, health and education services. Newcastle and the Hunter bring mining technology and wine. Farmers inland supply beef, lamb and grain. For goods, begin with importer and origin proof. For services, begin with the licence activity and the qualification of the person who signs.
+## Plan for summer in Sydney
+Between Christmas and Australia Day, many notaries, universities and offices close or slow down. Dubai works almost normally in that period. If you want to open in February, collect the Australian papers in November.
+## Example: a lamb exporter from the Riverina
+The exporter already supplies restaurants in Dubai through an importer. They ask if a company of their own would raise the margin. The answer depends on cold storage, halal certificates, food registration and who carries unpaid invoices. A Dubai office with one salesperson costs money even in weak months. In this case a better contract with the importer, with fixed payment dates and shared promotion, is compared with a company before any document goes to a notary. The origin proof for the trade agreement is checked on the next shipment.
+Next: [Australian papers](/services/document-clearing/australia/) or [setting up from Australia](/countries/australia/).
+Q: Can DFAT in Sydney stamp my paper on the same day?
+R: Service and appointments change. Check DFAT's current method before you travel to an office.
+Q: Will my NSW driver licence work in Dubai?
+R: Australian licences can usually be exchanged after residence. Keep the original card.
+Q: Does an NSW company name protect me in the UAE?
+R: No. Reserve the Dubai trade name and register the trademark separately.
+S: smartraveller mofacanberra dfatcepa det
+
+=== saudi-arabia/riyadh
+T: From Riyadh to Dubai: Two Offices, One Business Plan
+D: Riyadh companies expanding to Dubai: regional headquarters rules, attestation at the ministry and UAE Embassy, weekend overlap and sector examples.
+E: Many groups now need both cities. The plan should say what each office may sign.
+A: Companies in Riyadh can have commercial papers attested by the Saudi foreign ministry and the UAE Embassy in the same city, then use them for a Dubai branch or company. Groups that also want Saudi government work should consider the regional headquarters rules before deciding where managers sit.
+K: Both stamps can be obtained in Riyadh | Government contracts can depend on a regional headquarters in the Kingdom | Monday to Thursday are the common days
+F: Main cities=Riyadh, Diriyah, Al Kharj || Known for=Government, large projects, finance, technology || Time difference=Dubai is 1 hour ahead
+## One day for the stamps, several for the content
+The distance between ministry and embassy is short. What takes time is the resolution. It should contain the exact name in the commercial registration, the powers of the manager, the capital and the activity in Dubai. If one word differs, the licensing authority asks for a new one.
+## Who sits where?
+The Kingdom expects foreign groups that want certain government contracts to have their regional headquarters there. For a Saudi company the question is reversed: which tasks are better in Dubai? Usual answers are international sales, tourism, regional logistics and staff who are easier to recruit there. Write these tasks into the business plan, since the bank will ask.
+## Projects and suppliers
+Contractors on large Riyadh projects use Dubai for purchasing and engineers. They need clear contracts between both companies, with real services and prices. Event and entertainment firms need permits for each show in Dubai.
+## Example: an event agency from Diriyah
+The agency has a good record at home and a client who wants the same show in Dubai. For one evening, a licensed Dubai organiser can hold the permit and hire the agency as a supplier. For a yearly programme, an own licence is more practical. The agency lists its equipment, since lights and stage parts that cross the border need customs papers for temporary entry. Artists, tickets and food stands are cleared separately. The budget contains a reserve for changes the venue may demand during the inspection.
+Continue with [Saudi papers](/services/document-clearing/saudi-arabia/) or the [guide for Saudi Arabia](/countries/saudi-arabia/).
+Q: Can my Riyadh manager run the Dubai branch as well?
+R: Possible, but banks and authorities want a signatory who can be reached. A deputy in Dubai helps.
+Q: Are papers from the Chamber in Riyadh needed?
+R: For many commercial letters, yes, before the ministry. Registration extracts follow their own route.
+Q: Do expatriates in Riyadh have the same rights as Saudi citizens?
+R: No. Their nationality decides the rules in Dubai.
+S: mofaksa mofariyadh zatca det
+
+=== india/maharashtra
+T: From Maharashtra to Dubai: Mumbai, Pune and Nagpur Compared
+D: Maharashtra businesses in Dubai: Mantralaya and education attestation, UAE consulate in Mumbai, trade from Zaveri Bazaar to Pune software firms.
+E: Three cities, three typical Dubai plans, and one state government that stamps many of the papers first.
+A: Personal papers from Maharashtra normally start at the state government in Mumbai, education papers with the state education side and commercial papers with a chamber. The Ministry of External Affairs and the UAE mission follow. Owners who live in India also need the bank route for overseas investment.
+K: State attestation first, MEA second | The UAE has a consulate in Mumbai | Jewellery and gold trade has extra compliance duties
+F: Main cities=Mumbai, Pune, Nagpur, Nashik || Known for=Finance, jewellery, automotive, software, films || Time difference=Dubai is 1 hour 30 minutes behind
+## Mumbai
+Traders in jewellery, textiles, chemicals and films know Dubai well. Gold and diamond dealers fall under anti-money-laundering supervision in the UAE, with customer checks and reports. Film and event companies need permits for shooting and shows. Banks will look carefully at any business with a high share of cash.
+## Pune
+Software, engineering and car parts. A software firm can often begin with a small free zone licence. A component maker should ask whether its customer is a workshop in Dubai, a dealer for Africa or a factory, because stock and customs differ.
+## Nagpur, Nashik and the smaller cities
+Oranges, grapes and onions reach the Gulf through exporters with cold chain experience. The importer registers the food in Dubai. Many growers do better with a fixed supply contract than with a company of their own.
+## Degrees and names
+Older certificates show initials or a father's name in different order. Fix this with the university or by an accepted declaration before the first stamp.
+## Example: a gearbox maker from Pune
+The company supplies two assembly plants in India and receives requests from workshops in Dubai and East Africa. Instead of opening a branch immediately, it studies three months of orders. If most goods go on to Africa, storage in a free zone may suit. If workshops in Al Quoz are the main buyers, a mainland trading licence is more direct. The bank in Pune is asked early which form of overseas investment applies, because the Indian filing depends on the amount, the structure and the owner. Only then is the resolution drafted.
+See [Indian documents](/services/document-clearing/india/) and [setup from India](/countries/india/).
+Q: Is a notary in Pune enough for the first step?
+R: Often not. The state department or chamber must confirm the paper before the MEA accepts it.
+Q: Can documents be submitted in Mumbai?
+R: MEA attestation is collected through designated agencies, and the UAE mission has its own process. Check both before sending originals.
+Q: Does a GST number help in Dubai?
+R: It supports your business profile at the bank. It does not replace UAE registration.
+S: mea rbi cgidubai det
+
+=== china/shanghai
+T: From Shanghai to Dubai: Port, Fair and Paper Trail
+D: Shanghai companies in Dubai: municipal foreign affairs office, UAE consulate, free trade zone firms, shipping to Jebel Ali and first staff.
+E: Shanghai has its own foreign affairs office and a UAE consulate, which shortens the distance between stamps.
+A: Shanghai documents for Dubai pass through a notary office, the city's foreign affairs office for consular authentication and the UAE consulate. The outbound investment filing is made with the Shanghai authorities. After that, the Dubai licence and lease can be prepared in parallel.
+K: Consular authentication, not apostille | File the investment with the Shanghai authorities first | Goods and people need separate calendars
+F: Main districts=Pudong, Huangpu, Minhang, Lingang || Known for=Port, finance, trade, biotech, vehicles || Time difference=Dubai is 4 hours behind
+## Prepare with three offices
+The notary office produces the booklet with translation. The foreign affairs office authenticates it. The consulate attests it for the UAE. Each office checks the one before, so a mistake in the English company name returns to the start. Compare the name with your export licence, bank account and website before you begin.
+## Companies in the Shanghai free trade zone
+A company registered there may have a simpler filing for some projects, but it is still an outbound investment. Ask which office is responsible for your address and project size. Sensitive sectors take longer.
+## By sea or in a suitcase
+Samples for a trade fair can travel with staff if they are declared. Regular goods need an importer with a customs code. Shipping time from Shanghai should be added to the time for product certificates; the certificate usually takes longer than you expect.
+## Sectors
+Electric vehicles need approval and service points. Biotech and devices need registration. Trading companies need the correct goods group on the licence.
+## Example: a charger manufacturer from Minhang
+The factory makes chargers for electric cars and has met a property developer at a fair. The developer asks for ten units as a test. A test delivery needs product conformity and an importer, and the installation needs an approved electrical contractor. A Dubai company is not required on the first day. The factory signs a pilot contract, sends the certificates for review and starts its investment filing in Shanghai at the same time. If the pilot succeeds, the licence for trading and maintenance can follow with one engineer.
+Read about [Chinese documents](/services/document-clearing/china/) or go to [setup from China](/countries/china/).
+Q: Can a company from Suzhou or Hangzhou use the Shanghai route?
+R: The notary and foreign affairs office depend on where the paper was issued. The consular district should be checked.
+Q: Are electronic business licences accepted?
+R: Print the current extract and have it notarised. A picture of the QR code is not enough.
+Q: Can two directors sign in Shanghai?
+R: Yes, before the notary or online if approved. The names must match their passports.
+S: mofcom mofabeijing cnmfa det
+
+=== germany/bavaria
+T: From Bavaria to Dubai: Which Office Certifies What
+D: Bavarian documents and companies in Dubai: Regierung, Landgericht, UAE consulate in Munich, machine builders, breweries and family firms.
+E: In Bavaria the district government, the regional court and the UAE mission each have a part to play.
+A: Bavarian civil and administrative papers are certified by the responsible district government, notarial papers by the president of the regional court. The federal office and a UAE mission in Germany follow where required. For Dubai the goal is legalisation, not an apostille, and no tax treaty is currently in force.
+K: Ask for "Legalisation für die VAE" | Notarial papers go to the Landgericht | Exit tax should be examined before shares move
+F: Main cities=Munich, Nuremberg, Augsburg, Regensburg || Known for=Vehicles, machines, insurance, technology || Time difference=Dubai is 2 hours ahead in summer, 3 in winter
+## Three desks in Bavaria
+**Registry office or municipality:** issues the certificate. Ask for a fresh original.
+**District government, for example Oberbayern or Mittelfranken:** confirms the official's signature.
+**Regional court:** confirms notaries and court translators.
+Diplomas may follow another office depending on the university. The consular district of the UAE mission in Munich or Berlin should be confirmed before posting.
+## Companies we would treat differently
+A supplier in Regensburg that follows a car maker needs a logistics or service licence. A machine builder near Augsburg needs technicians' permits and spare parts. A food producer needs municipality registration, and beer falls under alcohol rules even if it is a gift. A software team in Munich needs little more than an activity, a desk and visas.
+## Family owners
+Before a generation change is mixed with a move abroad, ask about inheritance tax, exit tax and the management of the GmbH in one meeting. The Dubai company is the smallest of these three subjects.
+## Example: a packaging machine builder near Augsburg
+Three dairies in the Gulf use its machines. Each repair means a flight and a hotel. The company plans a service base with one technician and a parts shelf. The activity must cover maintenance as well as trade, otherwise the invoice for labour causes questions. In Bavaria, the articles, register extract and shareholder resolution are collected as notarial papers, while the technician's certificates are handled as a second file. The tax adviser checks if the base is a permanent establishment and how its profit is measured.
+More under [German documents](/services/document-clearing/germany/) and [setup from Germany](/countries/germany/).
+Q: Can an IHK in Bavaria certify trade papers?
+R: Yes, chambers certify many commercial papers. Invoices for the UAE also follow electronic attestation rules.
+Q: Is a translation by a Bavarian court translator useful?
+R: For some steps in Germany, yes. UAE offices usually want an Arabic translation made by a licensed translator there.
+Q: Can I open the Dubai company before deregistering in Munich?
+R: Yes, but your German tax position does not change by opening it.
+S: bfaa mofaberlin bzst det
+
+=== france/ile-de-france
+T: From Paris and Île-de-France to Dubai: A Practical Path
+D: Paris region businesses in Dubai: notaires since September 2025, embassy in Paris, La Défense groups, start-ups, luxury and event companies.
+E: Notaire, chamber, embassy: in the Paris region they are a Metro ride apart. The order still matters.
+A: Documents issued in Île-de-France are legalised through the notaires, then attested by the UAE Embassy in Paris. Companies should bring a recent original Kbis and a signed decision. A start-up, a luxury house and an event agency from Paris need different Dubai licences and approvals.
+K: Embassy and legalisation are both in the region | Kbis: recent and original | Event and fashion companies need permits beyond the licence
+F: Main areas=Paris, La Défense, Versailles, Saint-Denis || Known for=Head offices, luxury, media, start-ups, engineering || Time difference=Dubai is 2 hours ahead in summer, 3 in winter
+## A short route for papers
+Order a Kbis from the commercial court registry, have the decision signed by the authorised person and its signature certified, then ask the notaires' service for legalisation. The embassy comes last. Do not staple a translation to the original on your own. For certificates from other departments, the rule is the same, but the issuing town hall may take longer.
+## From La Défense
+Large groups need a branch with precise powers, transfer pricing notes and insurance. The Dubai manager often cannot sign alone at first, so approvals wait for Paris. Set limits before opening.
+## From the start-up scene
+Investors may want the parent to stay in France. The Dubai company then sells and supports. Look at French research incentives before you move people who work on them.
+## From fashion, art and events
+Showrooms, pop-ups and concerts need space, permits and customs papers for goods that go back. A temporary import is cheaper than paying duty and trying to recover it later.
+## Example: an interior studio from Saint-Denis
+Four designers win a restaurant project in Dubai Marina. The first contract can be performed from France with visits, if a licensed local firm submits the drawings and supervises work. When a second project arrives, the studio considers a design licence. Diplomas, professional insurance and references are translated once and used for the licence and the client file. The partners also agree who stays in Paris, because three weeks of absence each month would harm the clients there. They write that agreement down before they sign a lease.
+Read on: [French papers](/services/document-clearing/france/) and [setup from France](/countries/france/).
+Q: Can the CCI in Paris help with documents?
+R: Chambers certify many commercial papers. Ask whether the notaires' step is still needed for yours.
+Q: Is a Kbis by email accepted?
+R: An electronic extract has to be checked first. For legalisation a signed original is normally safer.
+Q: Can my Paris agency hire freelancers in Dubai?
+R: They need their own permit or a contract with a licensed company.
+S: diplomatiefr mofaparis impots det
+
+=== singapore/central-region
+T: From Singapore's Business District to Dubai
+D: Raffles Place firms and Dubai: funds, shipping, law and family offices, SAL legalisation, UAE Embassy and planning around the four-hour gap.
+E: Banks, shipping firms, family offices and restaurants sit within a few streets here. Their Dubai files have little in common.
+A: Companies in Singapore's central business district can have papers notarised and legalised within the city and attested at the UAE Embassy there. Regulated finance needs a UAE regulator; shipping, consulting and retail follow ordinary licensing. A MAS licence supports an application but cannot be transferred.
+K: Regulated finance is a separate process | Shipping firms should check port rules | Afternoon in Singapore is morning in Dubai
+F: Main areas=Raffles Place, Marina Bay, Orchard, Tanjong Pagar || Known for=Banking, funds, shipping, law, retail || Time difference=Dubai is 4 hours behind
+## Finance and family offices
+A single family office that manages only its own money is viewed differently from a manager who takes money from clients. Say clearly which one you are. In Dubai, the financial free zone and the federal regulators have separate territories, and a normal consultancy licence does not cover advice on investments.
+## Shipping and commodities
+Brokers, bunker suppliers and ship managers find similar partners in Dubai. Port access, storage of fuel and handling of dangerous goods need approvals. Trading desks should prepare sanctions checks for vessels and cargo.
+## Retail and restaurants from Orchard
+A brand with one successful shop can test Dubai in a food hall or department store. Read the lease for turnover rent and fit-out rules.
+## One lunch hour for paperwork
+Notary and legalisation service can be close to each other, but bring original documents and identity cards, and say "for the United Arab Emirates" at each counter.
+## Example: a ship supply broker from Tanjong Pagar
+The broker arranges provisions for vessels and wants an office for calls in Fujairah and Jebel Ali. Brokerage, trading and physical delivery are three different activities. As a broker the firm does not own the goods and needs less storage, but its commission contracts must be clear. If it buys and resells, customs and stock rules apply. Port access is requested for named people and vehicles. The firm begins as a broker with one manager, and adds trading only when two regular customers ask for it.
+Details: [Singapore papers](/services/document-clearing/singapore/) and [setup from Singapore](/countries/singapore/).
+Q: Can my corporate secretary prepare the resolution?
+R: Yes. We provide the points that the Dubai authority expects, and a notary certifies the signature.
+Q: Is a virtual office in Dubai enough for a fund manager?
+R: Regulated firms normally need real premises and approved people. Ask the regulator first.
+Q: Can we use Singapore law in contracts?
+R: Between companies often yes. Leases, employment and some local matters follow UAE law.
+S: sal mofasingapore iras det
+
+=== qatar/doha
+T: From Doha to Dubai: Setting Up an Hour Away
+D: Doha business owners and Dubai: ministry and embassy in one city, Lusail and QFC companies, weekend differences and who may own what.
+E: Everything needed for the Qatari side can be found in Doha. What you may own in Dubai depends on your passport.
+A: Papers issued in Doha are certified by the Ministry of Foreign Affairs and attested by the UAE Embassy in the same city. Qatari owners have GCC rights in Dubai; other residents apply under their nationality. Companies from the Qatar Financial Centre use their own registration papers.
+K: Sort papers by country of issue | QFC and mainland companies have different extracts | Friday and Saturday weekend in Qatar, Saturday and Sunday in Dubai
+F: Main areas=Doha, Lusail, West Bay || Known for=Energy, finance, construction, sport events || Time difference=Dubai is 1 hour ahead
+## West Bay, Lusail, Industrial Area
+An energy consultant in West Bay needs a professional activity and qualified engineers. An event firm in Lusail needs a Dubai event permit for each date. A workshop in the Industrial Area thinks about storage, drivers and permits for technicians. We ask for photographs of the present business, because they often show an activity that the owner forgot to mention.
+## A week with only four shared days
+Offices in Doha rest on Friday and Saturday. Dubai's public offices close on Saturday and Sunday and work a short Friday. Bank questions that arrive on Thursday evening are answered on Monday. Plan payment dates with this in mind.
+## Sending people for a project
+Qatari work permits have no effect in Dubai. Staff who come for more than meetings need UAE permission, even if the contract is signed between sister companies.
+## Example: a fit-out company from Lusail
+After several towers, the workload in Doha falls and the owner looks at shops in Dubai malls. Malls accept only approved contractors and ask for insurance, drawings and safety plans. A Dubai licence for decoration works is therefore the start and not the finish. The owner prepares project photographs, completion letters and the passports and qualifications of two engineers. Workers are not transferred from Doha for the first shop; a licensed local subcontractor is used, and the contract explains who is responsible for defects.
+See [Qatari papers](/services/document-clearing/qatar/) and [setup from Qatar](/countries/qatar/).
+Q: Can I finish the attestation in one morning?
+R: The ministry and embassy use appointments and digital steps, so count in days.
+Q: Is a tenancy contract from Doha useful?
+R: As proof of address, yes. For the Dubai licence you need a registered lease there.
+Q: Can a Doha bank guarantee be used?
+R: Ask the receiving office or landlord. Many want a guarantee from a UAE bank.
+S: mofadoha ugov det
+
+=== oman/muscat
+T: From Muscat to Dubai: Port, Office and Road
+D: Muscat companies in Dubai: ministry attestation by Oman Post, UAE Embassy, Ruwi trading houses, logistics and choosing between branch and company.
+E: Trading houses in Ruwi have done business with Dubai for generations. The formal file is newer than the relationship.
+A: In Muscat the foreign ministry's attestation can be reached through Oman Post, and the UAE Embassy is in the city. Omani owners have GCC rights in Dubai. Trading houses should decide between a branch, a new company and a simple supply agreement before papers are stamped.
+K: Oman Post is the usual entry to attestation | Old trade names should be checked in Dubai | The same clock makes daily work simple
+F: Main areas=Muscat, Muttrah, Ruwi, Seeb || Known for=Trade, logistics, tourism, energy services || Time difference=None
+## An old name in a new register
+A family name that everyone knows in Muttrah may already belong to someone else in Dubai's trade register. Check it first, with two alternatives. If you hold a trademark in Oman, it does not automatically protect you in the UAE.
+## Branch, company or agreement
+Choose the **branch** if customers trust the Omani house and want its guarantee. Choose the **company** if risk should be separate or a partner in Dubai joins. Choose the **agreement** if you simply need a buyer and storage space.
+## Tourism and energy
+Tour operators from Muscat who bring guests to Dubai work with licensed agencies there. Energy service firms need technical approval and site passes, and their vehicles need the correct permits.
+## Travelling with documents
+By road, plan for border time and carry insurance for both countries. By air, the flight is about an hour. Take the stamped originals in hand luggage and leave scans with someone in Muscat.
+## Example: a frankincense shop from Muttrah
+The shop sells resin, burners and perfume oils to tourists. A hotel in Dubai offers a corner for the winter season. The owner has to separate the products: burners are ordinary goods, while perfume oils and cosmetics can need product registration and labels. The hotel's licence may not cover sales by another business, so a short-term permit or a distributor is compared with a company. The family chooses a distributor for the first winter and registers the brand name in the meantime.
+More about [Omani papers](/services/document-clearing/oman/) and [setup from Oman](/countries/oman/).
+Q: Can a branch use the Omani company's bank account?
+R: For its operations in Dubai it needs a UAE account in practice.
+Q: Do I need a separate resolution for bank and licence?
+R: One resolution can cover both if the powers are clear. Banks sometimes ask for their own wording.
+Q: Can my Muscat accountant keep the UAE books?
+R: Yes, for the daily work, but UAE tax rules and records must be followed, and some filings need local knowledge.
+S: mofamuscat ugov det
+
+=== kuwait/al-asimah
+T: From Kuwait City to Dubai: Sharq Offices, Dubai Licence
+D: Kuwait City businesses in Dubai: ministry and embassy steps, Sharq investors, Shuwaikh workshops, invoices by electronic attestation.
+E: The governorate brings together ministries, banks and family offices, so the paper trail for Dubai can start within a few kilometres.
+A: Companies in Kuwait City can obtain the Kuwaiti foreign ministry's certification and the UAE Embassy's attestation in the country before travelling to Dubai. Investors from Sharq and traders from Shuwaikh need different set-ups. Trade invoices are attested electronically and separately from company papers.
+K: Company papers and trade invoices use different systems | Check employment rules before you become a manager | Agree who signs in Dubai
+F: Main areas=Kuwait City, Sharq, Shuwaikh || Known for=Banking, family offices, trade || Time difference=Dubai is 1 hour ahead
+## The investor in Sharq
+This owner looks for property or a share in a business. The most useful papers are a source-of-funds statement, civil ID or passport and a short plan. For property, compare direct ownership with a company. For a share in a business, ask for accounts and staff obligations.
+## The trader in Shuwaikh
+Vehicle parts, tyres, tools and household goods can be stored in Dubai for several markets. Think about brand rights: a dealership for Kuwait does not include the Emirates. The manufacturer has to agree in writing.
+## The family office
+Several relatives and investments, few written rules. Before opening another company, make a list of powers of attorney that are still valid. Old general powers are a greater risk than most owners believe.
+## In practice
+Government offices in Kuwait work in the morning. Ask about appointments, and do not plan ministry, embassy and airport on the same day.
+## Example: a café brand from Sharq
+The café has three branches and receives franchise requests from Dubai. Before a price is discussed, the brand needs registration in the UAE, a manual, supplier rules and a decision on who pays for training. The franchisee holds the Dubai licence, lease and food permits. The Kuwaiti company does not need a branch only to receive fees, though tax on both sides should be checked. If the family prefers to run the café itself, the plan changes completely, starting with location, kitchen approval and a manager.
+Go to [Kuwaiti papers](/services/document-clearing/kuwait/) or [setup from Kuwait](/countries/kuwait/).
+Q: Does Hawalli belong to the same governorate?
+R: No, it is a governorate of its own. For Dubai the difference is irrelevant; the papers are Kuwaiti in both cases.
+Q: Can my Kuwaiti dealership contract be used in Dubai?
+R: Only if it includes the UAE and meets local rules on agency and registration.
+Q: Can my brother sign for me?
+R: Yes, with a power of attorney that names the exact acts, attested for the UAE.
+S: mofakuwait customs det
+
+=== japan/tokyo
+T: From Tokyo to Dubai: Notary, Gaimusho, Embassy
+D: Tokyo companies preparing for Dubai: notary offices, Ministry of Foreign Affairs authentication, UAE Embassy, head office reporting and first staff.
+E: Head office, ministry and embassy are in the same city. The steps are close, but each needs a prepared document.
+A: In Tokyo, private papers are notarised, authenticated by the Ministry of Foreign Affairs and attested by the UAE Embassy, which does not accept an apostille. Some notary offices in the capital combine certification steps. Prepare the resolution and its translation together so that names and dates agree.
+K: Ask the notary office about combined certification | The embassy needs the authenticated original | Report in the format your head office uses
+F: Main areas=Marunouchi, Shinjuku, Minato, Shibuya || Known for=Head offices, trading houses, finance, technology || Time difference=Dubai is 5 hours behind
+## A paper that passes at the first attempt
+Write the English resolution first in short sentences: who, what, how much, who may sign. Then prepare the Japanese version. When both are translated in the opposite direction by different people, the words no longer match. Use the English company name from your articles, without "Ltd." in one place and "K.K." in another.
+## The one-page report for Marunouchi
+Each month, send status, open items, cost against budget, next decision. The Dubai manager saves time, and head office does not have to ask. We can provide our part, with application numbers and dates, in a table.
+## Start-ups from Shibuya
+Smaller companies move with a founder and one engineer. Look at founder residence, data hosting and a bank that accepts young companies. A pilot customer in Dubai is a stronger argument than a pitch prize.
+## When to visit
+Avoid the days around Golden Week and Obon in Japan, and check Ramadan and Eid dates here. Trade fair weeks are good for customers and bad for hotel prices.
+## Example: a water filter maker from Minato
+The company has a successful household filter and a trading partner who knows the Gulf. It wants to learn before it invests. The first step is to test the product for local water and to ask which conformity mark is required. Then a distributor gets a limited area and a fixed term. Head office receives sales figures each month in the same table. After one year, a service company in Dubai can be proposed with real numbers. The notary papers are prepared only after that proposal is approved.
+See [Japanese papers](/services/document-clearing/japan/) and [setup from Japan](/countries/japan/).
+Q: Can documents from Osaka be authenticated in Tokyo?
+R: The ministry works by post and at its offices. The notary step depends on where the paper is signed.
+Q: How old may a register certificate be?
+R: Offices often ask for one from the last three months. Order it when the resolution is ready.
+Q: Is an English-speaking manager required?
+R: Not by law in general, but banks, landlords and offices work in English and Arabic.
+S: mofajapan mofatokyo jetro det
+
+=== south-korea/seoul
+T: From Seoul to Dubai: Gangnam Brands, Yeouido Capital
+D: Seoul companies in Dubai: consular confirmation, embassy, foreign exchange bank report, beauty clinics, games, engineering and practical timing.
+E: Beauty, games, finance and engineering all have an address in Seoul. In Dubai each has a different authority.
+A: Seoul-based companies report the investment to their foreign exchange bank, have papers notarised, confirmed by the foreign ministry's consular service and attested by the UAE Embassy in the city. Beauty products, clinics, games and construction each need an additional approval in Dubai.
+K: Consular confirmation instead of apostille | Clinics and cosmetics have different authorities | Bank report before capital leaves Korea
+F: Main areas=Gangnam, Yeouido, Jongno, Seongsu || Known for=Beauty, finance, games, engineering || Time difference=Dubai is 5 hours behind
+## Gangnam
+A skincare brand registers products. A clinic concept needs a facility licence and licensed professionals from the health authority. They are often mixed up, because both use the word "beauty". A treatment that is ordinary in Seoul can be a medical service in Dubai. Send the treatment list first.
+## Yeouido
+Funds and brokers need a regulator. A company that only holds its owner's investments has other rules. Say which money is managed, and for whom.
+## Seongsu, Pangyo and Guro
+Fashion labels test with a pop-up. Game and software firms choose a technology or media activity. Content, age ratings and payment in the app should be checked for the region, including Arabic script.
+## Engineering head offices in Jongno
+Project companies need references, classification and staff accommodation. Papers for engineers' degrees should be started at the same time as the tender.
+## Example: a skincare label from Seongsu
+Ten products sell well online and a retail chain in Dubai asks for samples. Each product needs its ingredients, label and claims checked. Words such as "treatment" can move a cream into a stricter category. The label selects four products for registration and leaves the others for later, which lowers the cost of the first round. A local company or distributor has to hold the registration. The contract therefore states what happens to it if the partnership ends. Seoul keeps the trademark in its own name.
+Further reading: [Korean papers](/services/document-clearing/south-korea/) and [setup from South Korea](/countries/south-korea/).
+Q: Can the Seoul office handle everything online?
+R: Many applications yes. Originals, medical tests and bank meetings remain.
+Q: Is a doctor from Seoul allowed to work in Dubai?
+R: Only after the health authority has verified the qualification and issued a licence.
+Q: Do we need Arabic packaging before the first sale?
+R: Arabic information is required for many consumer goods. Ask for the rule for your product group.
+S: mofakorea mofaseoul kotra det
+
+=== italy/lombardy
+T: From Lombardy to Dubai: Milan Design, Brescia Industry
+D: Lombardy firms in Dubai: Procura or Prefettura, UAE consulate in Milan, furniture, machines, food, fashion and proof of residence for owners.
+E: A designer in Milan and a valve maker in Brescia share a region and a consulate, but not a business plan.
+A: Papers from Lombardy are legalised by the Procura or Prefettura according to the signatory, then attested by the responsible UAE mission, with a consulate in Milan. Industrial firms should plan service and certification; design and fashion firms should plan brand protection and showroom terms.
+K: The signatory decides between Procura and Prefettura | Register the brand before the first fair | Owners who move need proof of real residence
+F: Main cities=Milan, Bergamo, Brescia, Monza || Known for=Design, fashion, machinery, food || Time difference=Dubai is 2 hours ahead in summer, 3 in winter
+## Milan
+Architects, showrooms, fashion labels, advertising. Contracts with developers should state who owns drawings and what happens after the first tower. A showroom needs a trading licence; a studio needs a professional one. One licence does not automatically include both.
+## Brescia and Bergamo
+Valves, machine parts, metalwork. Customers want certificates, spare parts and a person on site. Begin with the list of standards your buyer uses, not with an office. Conformity rules for the UAE can apply even if CE papers are complete.
+## The Po valley
+Cheese, rice, wine and cured meat. Pork and alcohol are restricted. For dairy, the cold chain and registration decide the shipping plan.
+## Owners from Lombardy
+If the family stays in Monza and only the owner flies to Dubai, residence remains a weak point in Italy. Speak to your commercialista before the licence, not after the first dividend.
+## Example: a lighting company from Monza
+An architect in Dubai has included its lamps in a hotel design. The purchase order goes through a contractor, and payment is due after installation. That is a long time for a small firm. It negotiates a deposit, a letter of credit and a clear delivery point. The lamps need conformity papers for electrical goods. A Dubai company would not solve the payment question, so it is postponed. For spare parts and complaints, the firm appoints a local service partner and writes down response times.
+Continue: [Italian papers](/services/document-clearing/italy/) and [setup from Italy](/countries/italy/).
+Q: Can the chamber of commerce in Milan prepare papers for the UAE?
+R: It issues certificates and visas for trade papers. Ask which further legalisation yours needs.
+Q: Do all papers go to the consulate in Milan?
+R: Competence depends on region and paper. Check with the UAE mission before you send originals.
+Q: Is attendance at a Dubai fair already business activity?
+R: Showing samples is usually covered by the fair. Selling and delivering stock need proper arrangements.
+S: farnesina mofarome entrate det
+
+=== spain/catalonia
+T: From Catalonia to Dubai: Barcelona Services, Reus Exports
+D: Catalan businesses in Dubai: notarial and education papers, legalisation in Madrid, food, chemicals, design and mobile technology companies.
+E: The papers go through Madrid. The business can go directly from Barcelona to Dubai.
+A: Catalan documents are first recognised by the competent body, such as the notaries' college or the education authority, then legalised by the foreign ministry and attested by the UAE Embassy. Papers in Catalan need a certified translation. Food, chemical and technology firms follow different approvals in Dubai.
+K: Check whether the paper is in Catalan, Spanish or both | Chemicals need safety data and storage approval | Regional taxes matter for owners who stay
+F: Main cities=Barcelona, Tarragona, Girona, Reus || Known for=Food, chemicals, design, technology, logistics || Time difference=Dubai is 2 hours ahead in summer, 3 in winter
+## Language of the document
+Registry offices and universities can issue papers in Catalan, Spanish or a bilingual form. Ask for the bilingual or Spanish version if it is available, since there are far more translators for it in Dubai. Names must be written as in the passport, including both surnames. UAE systems have a field for the family name, and one surname is easily lost.
+## Barcelona
+Design studios, mobile technology, health start-ups and events. For events, separate the organiser's permit from the permits of artists and food stands. For health technology, find out whether the product is a medical device.
+## Tarragona and Reus
+Chemicals, nuts, olive oil and wine. Chemicals need safety data sheets, labels and approved storage. Nuts and oil need food registration, and tests of limits can be asked for.
+## Owners who remain in Catalonia
+Regional rules on wealth tax and family business relief should be part of the plan for a foreign holding.
+## Example: a hazelnut processor from Reus
+The processor supplies pastry makers and gets its first order for a full container. Food registration, labels with production and expiry dates, and test reports for contaminants come first. The importer in Dubai is responsible for clearance, but needs exact data from Spain. A heat-controlled warehouse matters more than a representative office, as summer temperatures damage the product. The company plans deliveries from October to April in the first year. A Dubai trading company is discussed again when three regular customers are supplied.
+Read [Spanish papers](/services/document-clearing/spain/) and [setup from Spain](/countries/spain/).
+Q: Do I have to travel to Madrid?
+R: Usually not. Agencies, post and electronic services are used, depending on the paper.
+Q: Is there a UAE mission in Barcelona?
+R: Ask the UAE Embassy in Madrid which mission handles your district and document at the moment.
+Q: Does ACCIÓ help with the Gulf?
+R: The Catalan agency supports exporters under its own programmes. Ask before you start spending.
+S: exteriores mofamadrid aeat det
+
+=== netherlands/north-holland
+T: From Amsterdam and North Holland to Dubai
+D: North Holland firms in Dubai: court and municipality papers, CDC in The Hague, Schiphol trade, creative studios, fintech and expats who leave.
+E: Schiphol makes the flight simple. For the documents, The Hague is the more important destination.
+A: Papers from North Holland begin at the municipality, court, DUO or KvK, continue at the CDC in The Hague and are attested by the UAE Embassy there. Companies around Schiphol often use Dubai for transit, while Amsterdam studios and fintech teams need service licences or regulatory approval.
+K: All routes meet in The Hague | Non-Dutch papers of expats return to their own country | Payment services need a regulator
+F: Main cities=Amsterdam, Haarlem, Hoofddorp, Alkmaar || Known for=Aviation, finance, creative industry, flowers || Time difference=Dubai is 2 hours ahead in summer, 3 in winter
+## Expats in Amsterdam who move on
+Many people who leave Amsterdam for Dubai are not Dutch. Their Brazilian degree or Turkish marriage certificate cannot be legalised by the CDC as a Dutch paper. Only the documents that Dutch bodies issued take the Dutch route. Make two piles in the first week.
+## Around Schiphol
+Freight forwarders, aircraft parts, flowers. Aircraft parts need traceable certificates. Flowers need speed. Forwarders need the correct logistics activity and customs registration. A Dubai airport zone can be more useful than a famous business address.
+## Studios and platforms
+Advertising, fashion, music and games companies often work with one or two people here. Rights and payments should be agreed before a local partner uses your brand. Influencer and media work can need a permit.
+## Haarlem, Alkmaar, the Zaan region
+Food machinery and family businesses that already export. For them, a service partner in Dubai is a reasonable first step.
+## Example: a game studio from Haarlem
+Two founders are not dependent on a place and think about moving one of them to Dubai. The studio's income comes from app stores. If the founder in Dubai makes the main decisions, the Dutch company's tax position can change, and if the rights move, their value has to be determined. The founders first decide who does which work. A small technology licence with one visa is enough for the start. The Dutch company keeps the existing game, and only the next title is developed under a new agreement.
+See [Dutch papers](/services/document-clearing/netherlands/) and [setup from the Netherlands](/countries/netherlands/).
+Q: Which court handles my sworn translation?
+R: It depends on where the translator is registered. Ask the translator and state that the paper is for the UAE.
+Q: Does the 30 percent ruling continue in Dubai?
+R: No, it is a Dutch rule for employees in the Netherlands.
+Q: Can I keep my Amsterdam address for post?
+R: A postal address may be possible, but tell the municipality the truth about where you live.
+S: nlww mofahague belastingdienst det
+
+=== switzerland/zurich
+T: From Zurich to Dubai: State Chancellery, Banks, Industry
+D: Zurich companies and families in Dubai: cantonal authentication, Bern, fintech and insurance rules, Winterthur engineering and bank preparation.
+E: Zurich brings experience with banks and compliance. In Dubai it is useful from the first form.
+A: Zurich papers are authenticated by the cantonal State Chancellery, then by the Federal Chancellery and the UAE Embassy in Bern. Financial firms need a UAE regulator's approval, whatever their status with FINMA. Engineering companies from Winterthur should start with approvals and qualified staff.
+K: Canton first, Bern second | FINMA status is not transferable | Prepare the bank file in plain words
+F: Main cities=Zurich, Winterthur, Uster || Known for=Banking, insurance, engineering, technology || Time difference=Dubai is 2 hours ahead in summer, 3 in winter
+## From the canton to Bern
+The State Chancellery confirms signatures of cantonal and municipal officials and notaries. In the canton of Zurich, notaries are public officials, so ask in advance which notary's office certifies a private signature. University certificates may need confirmation from the registrar. Then the papers go to Bern.
+## Banks, insurers, fintech
+An adviser, broker or payment company cannot begin with a general consultancy licence. First define the service, the clients and the place where contracts are made. Then find the regulator. A sales office that promises products before approval is a serious risk for the parent as well.
+## Winterthur and industry
+Pumps, rail technology and building systems need references and technical approvals. A framework contract with a local installer can bridge the first year.
+## Families
+Ask for the cantonal view on departure, real estate that remains and pension assets. If children finish school in Zurich, date and domicile of each parent should be recorded.
+## Example: a building sensor firm from Winterthur
+The firm measures energy use in offices and has a pilot in a Dubai tower. Sensors with radio parts need approval for telecommunications, and data about the building should be regulated in the contract. The installation is done by the facility manager's own team, trained by video. After the pilot the firm compares a distributor with a subsidiary. The decisive question is who answers when a sensor fails at night. A subsidiary with one engineer is more expensive, but it can offer a maintenance contract.
+Next: [Swiss papers](/services/document-clearing/switzerland/) and [setup from Switzerland](/countries/switzerland/).
+Q: Can papers from Zug be authenticated in Zurich?
+R: No, the canton that issued or certified the paper is responsible.
+Q: Is a Swiss bank reference helpful?
+R: Yes, if the bank provides one. It supports the profile but does not replace source-of-funds documents.
+Q: Can a Zurich trustee act as director in Dubai?
+R: It is possible, but consider where decisions are taken and who is available locally.
+S: bk mofabern estv det
+
+=== south-africa/gauteng
+T: From Gauteng to Dubai: Pretoria Stamps, Joburg Business
+D: Gauteng companies in Dubai: DIRCO and UAE Embassy in Pretoria, High Court step, Sandton finance, mining services and rand funding.
+E: Gauteng has the shortest attestation route in South Africa, because DIRCO and the embassy are both in Pretoria.
+A: People in Gauteng can bring papers to DIRCO and the UAE Embassy in Pretoria without sending them across the country. Notarised papers first go to the High Court with jurisdiction over the notary. Companies in Johannesburg also need their bank's approval for investments abroad.
+K: Pretoria has both DIRCO and the embassy | The notary's area decides the High Court | Bank approval before share capital
+F: Main cities=Johannesburg, Pretoria, Sandton, Midrand || Known for=Finance, mining services, manufacturing, government || Time difference=Dubai is 2 hours ahead
+## Two kinds of morning in Pretoria
+With a Home Affairs certificate that DIRCO recognises, the queue is the main obstacle. With a notarised paper, the High Court comes first, and the file needs another day. Check appointment rules, limits per person and collection times before you drive. Take a folder that keeps ribbons and seals flat.
+## Sandton and Rosebank
+Advisers, funds and technology firms. For funds and advice, ask about regulation before the brand. For software and consulting, a small licence is usually enough. Prepare the bank's exchange control file in the same week as the Dubai application.
+## East Rand, Midrand and the mines
+Repair shops, pumps, drilling and safety gear for sites across Africa. Dubai can work as a store and invoicing base. Compare freight from Johannesburg and from Dubai for each destination, since the second is not always better.
+## Leaving with a family
+School reports, unabridged birth certificates and police clearances can all be started in Pretoria. Begin with the slowest, normally the certificate from an office outside the province.
+## Example: a drilling supplier from Boksburg
+The supplier sells drill bits to mines in Zambia, the DRC and Ghana. Customers want invoices in US dollars and faster delivery. A Dubai trading company could buy from several makers and ship to each country. Before this, the owner compares air freight from Johannesburg and Dubai for the ten most ordered items. For Zambia, Johannesburg stays cheaper by road. For Ghana, Dubai looks better. The plan therefore covers West Africa only, which makes the application to the South African bank clearer and smaller.
+See [South African papers](/services/document-clearing/south-africa/) and [setup from South Africa](/countries/south-africa/).
+Q: Can someone else hand in my papers at DIRCO?
+R: Agencies and representatives are common. Check what authority DIRCO asks for.
+Q: Is a certificate from a Gauteng college enough for a job?
+R: The employer may want verification by the quality council before attestation.
+Q: Can I fly to Dubai to sign and return the same week?
+R: Possible for signatures and meetings. Residence steps and bank reviews take longer.
+S: dirco mofapretoria sars det
