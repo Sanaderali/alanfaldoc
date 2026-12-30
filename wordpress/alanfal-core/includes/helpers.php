@@ -12,7 +12,7 @@ function aad_defaults() {
 	return array(
 		'tagline'      => 'Document Clearing & Business Setup in Dubai',
 		'phone'        => '+971 50 805 1192',
-		'email'        => 'info@alanfaldoc.com',
+		'email'        => 'hello@alanfaldoc.com',
 		'whatsapp'     => '971509529201',
 		'wa_message'   => 'Hello Al Anfal Doc, I would like some help.',
 		'address'      => 'Dubai, UAE',

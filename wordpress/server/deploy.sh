@@ -16,7 +16,7 @@ main() {
 	warm() {
 		touch "$BASE/warm"
 		curl -ks --max-time 40 "$URL/wp-sitemap.xml" | grep -oE '<loc>[^<]+' | cut -c6- | while read -r M; do curl -ks --max-time 40 "$M"; done | grep -oE '<loc>[^<]+' | cut -c6- | sort -u |
-			nice xargs -P 3 -n 1 curl -ks --compressed --max-time 40 -o /dev/null
+			nice xargs -P 2 -n 1 curl -ks --compressed --max-time 40 -o /dev/null
 	}
 	# after a deploy and every 6 hours
 	if [ "$NEW" = "$OLD" ] && { [ ! -e "$BASE/warm" ] || [ -n "$(find "$BASE/warm" -mmin +360)" ]; }; then warm; fi
