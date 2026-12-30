@@ -24,7 +24,7 @@ main() {
 	# Opens every page of the sitemap once, so visitors get finished pages from the cache instead of waiting for WordPress.
 	warm() {
 		touch "$BASE/warm"
-		curl -ks --max-time 40 "$URL/wp-sitemap.xml" | grep -oE '<loc>[^<]+' | cut -c6- | while read -r M; do curl -ks --max-time 40 "$M"; done | grep -oE '<loc>[^<]+' | cut -c6- | sort -u |
+		curl -ksL --max-time 40 "$URL/wp-sitemap.xml" | grep -oE '<loc>[^<]+' | cut -c6- | while read -r M; do curl -ksL --max-time 40 "$M"; done | grep -oE '<loc>[^<]+' | cut -c6- | sort -u |
 			nice xargs -P 2 -n 1 curl -ks --compressed --max-time 40 -o /dev/null
 	}
 	# Files outside the theme and the plugin: the backup tool and the memory cache of the database.

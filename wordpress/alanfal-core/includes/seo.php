@@ -128,18 +128,57 @@ add_filter(
 	'wp_sitemaps_taxonomies_query_args',
 	function ( $a, $tax ) {
 		if ( 'category' === $tax ) {
-			$thin = array();
-			foreach ( get_terms( array( 'taxonomy' => 'category' ) ) as $c ) {
-				if ( $c->count < 3 ) {
-					$thin[] = $c->term_id;
-				}
-			}
-			$a['exclude'] = $thin; // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_exclude
+			$a['exclude'] = aad_thin_categories(); // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_exclude
 		}
 		return $a;
 	},
 	10,
 	2
+);
+
+/** The same rules when Yoast SEO makes the sitemap and the robots tag. */
+function aad_thin_categories() {
+	$thin = array();
+	foreach ( get_terms( array( 'taxonomy' => 'category' ) ) as $c ) {
+		if ( $c->count < 3 ) {
+			$thin[] = $c->term_id;
+		}
+	}
+	return $thin;
+}
+add_filter(
+	'wpseo_robots',
+	function ( $r ) {
+		return is_tag() || ( is_category() && get_queried_object()->count < 3 ) ? 'noindex, follow' : $r;
+	}
+);
+add_filter(
+	'wpseo_sitemap_exclude_taxonomy',
+	function ( $no, $tax ) {
+		return 'post_tag' === $tax ? true : $no;
+	},
+	10,
+	2
+);
+add_filter(
+	'wpseo_exclude_from_sitemap_by_term_ids',
+	function ( $ids ) {
+		return array_merge( (array) $ids, aad_thin_categories() );
+	}
+);
+add_filter(
+	'wpseo_exclude_from_sitemap_by_post_ids',
+	function ( $ids ) {
+		$hidden = get_posts(
+			array(
+				'post_type'   => 'any',
+				'numberposts' => -1,
+				'fields'      => 'ids',
+				'meta_key'    => '_aad_noindex', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key
+			)
+		);
+		return array_merge( (array) $ids, $hidden );
+	}
 );
 
 /** /page/2/ would show the home page again under a second address. */
