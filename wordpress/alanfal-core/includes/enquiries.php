@@ -64,14 +64,15 @@ function aad_form( $a = array() ) {
 		'email' => __( 'Please enter a valid email address, for example name@example.com.', 'alanfal-core' ),
 		'wait'  => __( 'Sending...', 'alanfal-core' ),
 		'net'   => __( 'No connection. Please check your internet and try again, or contact us on WhatsApp.', 'alanfal-core' ),
+		'code'  => __( 'Country code', 'alanfal-core' ),
+		'find'  => __( 'Search a country', 'alanfal-core' ),
+		'done'  => __( 'Received', 'alanfal-core' ),
 	);
-	$h     = '<form class="aad-form' . ( $full ? '' : ' aad-form-quick' ) . '" method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" data-rest="' . esc_url( rest_url( 'aad/v1/enquiry' ) ) . '" data-say="' . esc_attr( wp_json_encode( $say ) ) . '">';
-	$h    .= '<input type="hidden" name="action" value="aad_enquiry"><input type="hidden" name="t" value=""><input type="hidden" name="page" value="' . esc_url( aad_current_url() ) . '">';
+	$h     = '<form class="aad-form' . ( $full ? '' : ' aad-form-quick' ) . '" method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" data-rest="' . esc_url( rest_url( 'aad/v1/enquiry' ) ) . '" data-art="' . esc_url( AAD_URL . 'assets/' ) . '" data-say="' . esc_attr( wp_json_encode( $say ) ) . '">';
+	$h    .= '<input type="hidden" name="action" value="aad_enquiry"><input type="hidden" name="t" value=""><input type="hidden" name="lang" value="en"><input type="hidden" name="page" value="' . esc_url( aad_current_url() ) . '">';
 	$h    .= '<p class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>';
 	$h    .= $input( 'name', __( 'Your name', 'alanfal-core' ), 'text', 'name', true ) . $input( 'email', __( 'Email', 'alanfal-core' ), 'email', 'email', true );
-	if ( $full || $a['event'] ) {
-		$h .= $input( 'phone', __( 'Phone / WhatsApp', 'alanfal-core' ), 'tel', 'tel', false );
-	}
+	$h .= $input( 'phone', __( 'Phone / WhatsApp', 'alanfal-core' ), 'tel', 'tel', false );
 	if ( $a['event'] ) {
 		$h .= '<input type="hidden" name="event" value="' . (int) $a['event'] . '">';
 	} else {
@@ -79,7 +80,7 @@ function aad_form( $a = array() ) {
 		$groups = array();
 		foreach ( aad_posts( 'aad_service' ) as $s ) {
 			$g                                = aad_group_of( $s );
-			$groups[ $g ? $g->name : '' ][] = '<option' . selected( $a['service'], $s->post_title, false ) . '>' . esc_html( $s->post_title ) . '</option>';
+			$groups[ $g ? $g->name : '' ][] = '<option value="' . esc_attr( $s->post_title ) . '"' . selected( $a['service'], $s->post_title, false ) . '>' . esc_html( $s->post_title ) . '</option>';
 		}
 		foreach ( $groups as $g => $rows ) {
 			$h .= '' === $g ? implode( '', $rows ) : '<optgroup label="' . esc_attr( $g ) . '">' . implode( '', $rows ) . '</optgroup>';
@@ -111,6 +112,10 @@ function aad_save_enquiry( $in ) {
 	$name    = sanitize_text_field( $g( 'name' ) );
 	$email   = sanitize_email( $g( 'email' ) );
 	$phone   = sanitize_text_field( $g( 'phone', 40 ) );
+	$cc      = $g( 'phone_cc', 6 );
+	if ( '' !== $phone && preg_match( '/^\+\d{1,4}$/', $cc ) && ! preg_match( '/^(\+|00)/', $phone ) ) {
+		$phone = $cc . ' ' . preg_replace( '/^0(?=\d)/', '', $phone );
+	}
 	$service = sanitize_text_field( $g( 'service' ) );
 	$message = sanitize_textarea_field( $g( 'message', 3000 ) );
 	$event   = absint( $g( 'event' ) );
@@ -209,7 +214,7 @@ function aad_save_enquiry( $in ) {
 			array(
 				'to'      => $email,
 				'subject' => sprintf( '%s: we received your request (#%d)', wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES ), $id ),
-				'body'    => $body . "\n" . aad_opt( 'legal_name' ) . "\n" . aad_opt( 'phone' ) . "\n" . home_url( '/' ),
+				'body'    => $body . "\n" . aad_opt( 'legal_name' ) . ( aad_wa_show() ? "\nWhatsApp: " . aad_wa_show() : '' ) . "\n" . home_url( '/' ),
 			)
 		);
 	}
@@ -228,9 +233,13 @@ add_action(
 				'permission_callback' => '__return_true',
 				'callback'            => function ( WP_REST_Request $r ) {
 					$id = aad_save_enquiry( $r->get_body_params() );
-					return is_wp_error( $id ) ? $id : array(
+					$lang = sanitize_key( (string) $r->get_param( 'lang' ) );
+					if ( is_wp_error( $id ) ) {
+						return new WP_Error( $id->get_error_code(), aad_lang_say( $id->get_error_message(), $lang ), $id->get_error_data() );
+					}
+					return array(
 						/* translators: %d: reference number. */
-						'message' => sprintf( __( 'Thank you! We have received your request (reference #%d) and will reply as soon as possible.', 'alanfal-core' ), $id ),
+						'message' => aad_lang_say( sprintf( __( 'Thank you! We have received your request (reference #%d) and will reply as soon as possible.', 'alanfal-core' ), $id ), $lang ),
 					);
 				},
 			)

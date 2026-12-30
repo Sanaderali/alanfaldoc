@@ -26,7 +26,7 @@ aadt_hero(
 	array(
 		'title' => $aadt_title,
 		'text'  => $aadt_text,
-		'art'   => aadt_core() ? aad_cover_art( is_search() ? 'magnifying-glass' : 'newspaper', 2 ) : '',
+		'art'   => aadt_core() ? ' ' : '',
 	)
 );
 ?>

@@ -11,7 +11,6 @@ function aad_setting_groups() {
 	return array(
 		__( 'Contact details', 'alanfal-core' )       => array(
 			'tagline'    => array( __( 'Top bar line', 'alanfal-core' ), 'text' ),
-			'phone'      => array( __( 'Phone', 'alanfal-core' ), 'text' ),
 			'email'      => array( __( 'Email', 'alanfal-core' ), 'text' ),
 			'whatsapp'   => array( __( 'WhatsApp number with country code (empty = no button)', 'alanfal-core' ), 'text' ),
 			'wa_message' => array( __( 'WhatsApp first message', 'alanfal-core' ), 'text' ),
@@ -40,6 +39,9 @@ function aad_setting_groups() {
 			'ga_id'       => array( __( 'Google Analytics ID (G-...)', 'alanfal-core' ), 'text' ),
 			'google_code' => array( __( 'Google Search Console verification code', 'alanfal-core' ), 'text' ),
 			'bing_code'   => array( __( 'Bing verification code', 'alanfal-core' ), 'text' ),
+		),
+		__( 'Languages', 'alanfal-core' )             => array(
+			'groq_key' => array( __( 'Groq API key: texts that have no translation yet are translated in the background, a few every 5 minutes (stays on the server; empty = off)', 'alanfal-core' ), 'secret' ),
 		),
 		__( 'Layout and speed', 'alanfal-core' )      => array(
 			'header_tpl' => array( __( 'Header: use an Elementor template instead', 'alanfal-core' ), 'template' ),
@@ -75,6 +77,10 @@ function aad_sanitize_settings( $in ) {
 				$out[ $k ] = sanitize_textarea_field( $v );
 			} elseif ( 'url' === $f[1] ) {
 				$out[ $k ] = esc_url_raw( $v );
+			} elseif ( 'secret' === $f[1] ) {
+				// Shown as dots; left as it is unless a new one is typed. A single minus removes it.
+				$v         = sanitize_text_field( $v );
+				$out[ $k ] = '-' === $v ? '' : ( '' === $v ? aad_opt( $k ) : $v );
 			} elseif ( 'check' === $f[1] ) {
 				$out[ $k ] = $v ? '1' : '0';
 			} elseif ( 'template' === $f[1] ) {
@@ -126,6 +132,8 @@ function aad_settings_page() {
 						printf( '<option value="%d"%s>%s</option>', (int) $t->ID, selected( (int) $v, $t->ID, false ), esc_html( $t->post_title ) );
 					}
 					echo '</select>';
+				} elseif ( 'secret' === $f[1] ) {
+					printf( '<input id="%s" type="password" name="%s" value="" autocomplete="new-password" placeholder="%s">', esc_attr( 'aad-' . $k ), esc_attr( $n ), esc_attr( $v ? __( 'Saved. Type a new key to change it, or - to remove it.', 'alanfal-core' ) : '' ) );
 				} else {
 					printf( '<input id="%s" type="text" name="%s" value="%s">', esc_attr( 'aad-' . $k ), esc_attr( $n ), esc_attr( $v ) );
 				}

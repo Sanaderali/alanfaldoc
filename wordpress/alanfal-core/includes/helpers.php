@@ -11,7 +11,6 @@ defined( 'ABSPATH' ) || exit;
 function aad_defaults() {
 	return array(
 		'tagline'      => 'Document Clearing & Business Setup in Dubai',
-		'phone'        => '+971 50 805 1192',
 		'email'        => 'hello@alanfaldoc.com',
 		'whatsapp'     => '971509529201',
 		'wa_message'   => 'Hello Al Anfal Doc, I would like some help.',
@@ -36,6 +35,7 @@ function aad_defaults() {
 		'footer_tpl'   => '',
 		'fast_mode'    => '1',
 		'motion'       => '1',
+		'groq_key'     => '',
 	);
 }
 
@@ -61,6 +61,52 @@ function aad_icon( $name, $class = '' ) {
 		return '';
 	}
 	return '<svg class="' . esc_attr( trim( 'aad-i ' . $class ) ) . '" viewBox="' . esc_attr( $icons[ $name ][0] ) . '" aria-hidden="true" focusable="false">' . $icons[ $name ][1] . '</svg>';
+}
+
+/** The same icon as a small 3D picture; the flat icon where there is none. */
+function aad_icon3d( $name, $size = 64, $class = '' ) {
+	static $have = null;
+	if ( null === $have ) {
+		$have = array_flip( array_map( 'basename', (array) glob( AAD_DIR . 'assets/3d/i-*.webp' ) ) );
+	}
+	if ( ! isset( $have[ 'i-' . $name . '.webp' ] ) ) {
+		return aad_icon( $name, $class );
+	}
+	return '<img class="' . esc_attr( trim( 'i3 ' . $class ) ) . '" src="' . esc_url( AAD_URL . 'assets/3d/i-' . $name . '.webp' ) . '" alt="" width="' . (int) $size . '" height="' . (int) $size . '" loading="lazy" decoding="async">';
+}
+
+/** 3D object: passport, stamp, document, city, globe, plane, key, shield, chat. */
+function aad_obj( $name, $class = '', $eager = false ) {
+	$dim = array(
+		'city'     => array( 660, 840 ),
+		'passport' => array( 540, 600 ),
+		'stamp'    => array( 540, 600 ),
+		'document' => array( 540, 630 ),
+		'shield'   => array( 480, 540 ),
+		'globe'    => array( 540, 540 ),
+	);
+	$d   = isset( $dim[ $name ] ) ? $dim[ $name ] : array( 480, 480 );
+	return '<img class="' . esc_attr( trim( 'obj obj-' . $name . ' ' . $class ) ) . '" src="' . esc_url( AAD_URL . 'assets/3d/' . $name . '.webp' ) . '" alt="" width="' . $d[0] . '" height="' . $d[1] . '" decoding="async" ' . ( $eager ? 'loading="eager"' . ( 'city' === $name ? ' fetchpriority="high"' : '' ) : 'loading="lazy"' ) . '>';
+}
+
+/** The 3D object that fits an icon. */
+function aad_obj_for( $icon ) {
+	$map = array(
+		'passport'     => 'passport id-card address-card people-roof user graduation-cap',
+		'stamp'        => 'stamp landmark file-signature scale-balanced gears medal',
+		'city'         => 'building building-columns location-dot house briefcase',
+		'shield'       => 'shield-heart shield-halved lock',
+		'globe'        => 'earth-americas globe chart-line',
+		'plane'        => 'plane truck',
+		'key'          => 'key user-tie handshake wallet credit-card hand-holding-dollar',
+		'chat'         => 'headset comments envelope language',
+	);
+	foreach ( $map as $obj => $icons ) {
+		if ( in_array( $icon, explode( ' ', $icons ), true ) ) {
+			return $obj;
+		}
+	}
+	return 'document';
 }
 
 /** Icon names for select boxes. */
@@ -101,8 +147,10 @@ function aad_wa_link( $message = '' ) {
 	return $n ? 'https://wa.me/' . $n . '?text=' . rawurlencode( $message ? $message : aad_opt( 'wa_message' ) ) : '';
 }
 
-function aad_tel( $phone = '' ) {
-	return 'tel:' . preg_replace( '/[^\d+]/', '', $phone ? $phone : aad_opt( 'phone' ) );
+/** WhatsApp number as people read it. */
+function aad_wa_show() {
+	$n = preg_replace( '/\D+/', '', aad_opt( 'whatsapp' ) );
+	return $n ? ( preg_match( '/^971(\d{2})(\d{3})(\d{4})$/', $n, $m ) ? "+971 $m[1] $m[2] $m[3]" : '+' . $n ) : '';
 }
 
 /** Heading text: line breaks are kept and *words between stars* get the highlight colour. */
@@ -237,7 +285,7 @@ function aad_cover( $post, $size = 'medium_large' ) {
 }
 
 function aad_cover_art( $icon, $seed = 0 ) {
-	return '<div class="cover cover-art cover-' . ( 1 + ( absint( $seed ) % 4 ) ) . '" aria-hidden="true"><span>' . aad_icon( $icon ) . '</span></div>';
+	return '<div class="cover cover-art cover-' . ( 1 + ( absint( $seed ) % 4 ) ) . '" aria-hidden="true">' . aad_icon3d( $icon, 128 ) . '</div>';
 }
 
 /** Image from an Elementor media value, a URL or an attachment ID. */
@@ -261,7 +309,10 @@ function aad_img( $v, $alt = '', $size = 'large', $eager = false ) {
 		return '';
 	}
 	$dim = false !== strpos( $u, 'hero-team.webp' ) ? ' width="1400" height="650" srcset="' . esc_url( AAD_URL . 'assets/img/hero-team-800.webp' ) . ' 800w, ' . esc_url( $u ) . ' 1400w" sizes="(max-width: 1000px) 100vw, 780px"' : '';
-	return '<img src="' . esc_url( $u ) . '" alt="' . esc_attr( $alt ) . '"' . $dim . ' decoding="async" ' . ( $eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"' ) . '>';
+	if ( 0 === strpos( $u, AAD_URL . 'assets/photos/' ) ) {
+		$dim = ' width="' . ( preg_match( '/(free-quote|whatsapp)/', $u ) ? '1200" height="800' : '720" height="900' ) . '" srcset="' . esc_url( str_replace( '.webp', '-s.webp', $u ) ) . ( preg_match( '/(free-quote|whatsapp)/', $u ) ? ' 640w, ' . esc_url( $u ) . ' 1200w" sizes="(max-width: 900px) 100vw, 760px"' : ' 384w, ' . esc_url( $u ) . ' 720w" sizes="(max-width: 900px) 62vw, 230px"' );
+	}
+	return '<img src="' . esc_url( $u ) . '" alt="' . esc_attr( $alt ) . '"' . $dim . ' decoding="async" ' . ( $eager ? 'loading="eager"' . ( 'city' === $name ? ' fetchpriority="high"' : '' ) : 'loading="lazy"' ) . '>';
 }
 
 /** Social profiles that have a link. */

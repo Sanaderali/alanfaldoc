@@ -363,7 +363,12 @@ function aad_schema() {
 			'logo'        => AAD_URL . 'assets/img/logo.webp',
 			'image'       => AAD_URL . 'assets/img/hero-team.webp',
 			'description' => aad_opt( 'about' ),
-			'telephone'   => aad_opt( 'phone' ),
+			'contactPoint' => aad_wa_link() ? array(
+				'@type'       => 'ContactPoint',
+				'contactType' => 'customer service',
+				'name'        => 'WhatsApp',
+				'url'         => 'https://wa.me/' . preg_replace( '/\D+/', '', aad_opt( 'whatsapp' ) ),
+			) : null,
 			'email'       => aad_opt( 'email' ),
 			'address'     => array_filter(
 				array(
@@ -523,7 +528,7 @@ add_action(
 			return;
 		}
 		header( 'Content-Type: text/plain; charset=utf-8' );
-		$o = '# ' . get_bloginfo( 'name' ) . "\n\n> " . aad_opt( 'about' ) . "\n\nPhone: " . aad_opt( 'phone' ) . "\nEmail: " . aad_opt( 'email' ) . "\n";
+		$o = '# ' . get_bloginfo( 'name' ) . "\n\n> " . aad_opt( 'about' ) . "\n\nWhatsApp: " . aad_wa_show() . "\nEmail: " . aad_opt( 'email' ) . "\n";
 		foreach ( array(
 			'aad_service' => 'Services',
 			'aad_country' => 'Countries',

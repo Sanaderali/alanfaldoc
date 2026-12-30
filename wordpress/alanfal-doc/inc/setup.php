@@ -114,7 +114,7 @@ add_action(
 add_filter(
 	'styles_inline_size_limit',
 	function ( $limit ) {
-		return max( (int) $limit, 60000 );
+		return max( (int) $limit, 72000 );
 	}
 );
 

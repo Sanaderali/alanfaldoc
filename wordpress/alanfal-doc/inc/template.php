@@ -68,7 +68,24 @@ function aadt_hero( $a ) {
 	echo '<h1>' . esc_html( $a['title'] ) . '</h1>';
 	echo $a['text'] ? '<p class="lead">' . esc_html( $a['text'] ) . '</p>' : '';
 	echo $a['buttons'] ? '<div class="actions">' . $a['buttons'] . '</div>' : ''; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built with aad_btn().
-	echo '</div>' . ( $a['art'] ? '<div class="page-hero-art">' . $a['art'] . '</div>' : '' ) . '</div></section>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built with aad_cover().
+	echo '</div>' . ( $a['art'] ? '<div class="page-hero-art">' . ( aadt_core() ? aad_art3( $a['art'], aadt_obj() ) : $a['art'] ) . '</div>' : '' ) . '</div></section>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built with aad_cover().
+}
+
+/** The 3D object that belongs to this page. */
+function aadt_obj() {
+	$id   = is_singular() ? get_queried_object_id() : 0;
+	$type = $id ? get_post_type( $id ) : '';
+	if ( 'aad_service' === $type ) {
+		return aad_obj_for( (string) get_post_meta( $id, '_aad_icon', true ) );
+	}
+	if ( 'aad_landing' === $type ) {
+		$sv = aad_by_slug( 'aad_service', get_post_meta( $id, '_aad_service', true ) );
+		return $sv ? aad_obj_for( (string) get_post_meta( $sv->ID, '_aad_icon', true ) ) : 'document';
+	}
+	if ( in_array( $type, array( 'aad_country', 'aad_region' ), true ) ) {
+		return 'plane';
+	}
+	return 'aad_event' === $type || is_404() ? 'chat' : ( 'post' === $type ? array( 'document', 'stamp', 'passport', 'key' )[ $id % 4 ] : 'document' );
 }
 
 /** Quote + WhatsApp buttons. */
@@ -169,7 +186,7 @@ function aadt_side( $current = '' ) {
 	if ( ! aadt_core() ) {
 		return;
 	}
-	echo '<aside class="side"><div class="side-box side-cta"><h2>' . esc_html__( 'Get a free quote', 'alanfal-doc' ) . '</h2><p>' . esc_html__( 'We confirm the steps, documents and fees in writing before any work starts.', 'alanfal-doc' ) . '</p>' . aadt_cta_buttons() . '<p class="side-tel"><a href="' . esc_url( aad_tel() ) . '">' . aadt_icon( 'phone' ) . esc_html( aad_opt( 'phone' ) ) . '</a></p></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+	echo '<aside class="side"><div class="side-box side-cta"><h2>' . esc_html__( 'Get a free quote', 'alanfal-doc' ) . '</h2><p>' . esc_html__( 'We confirm the steps, documents and fees in writing before any work starts.', 'alanfal-doc' ) . '</p>' . aadt_cta_buttons() . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 	echo '<nav class="side-box" aria-label="' . esc_attr__( 'Services', 'alanfal-doc' ) . '"><h2>' . esc_html__( 'All services', 'alanfal-doc' ) . '</h2><ul class="side-list">';
 	foreach ( aad_featured( 'aad_service', 100 ) as $p ) {
 		echo '<li><a href="' . esc_url( get_permalink( $p ) ) . '"' . ( $p->post_name === $current ? ' aria-current="page"' : '' ) . '>' . esc_html( get_the_title( $p ) ) . '</a></li>';

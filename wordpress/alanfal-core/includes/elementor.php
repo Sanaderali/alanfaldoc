@@ -253,8 +253,8 @@ function aad_elementor_setup() {
 		};
 		$kit->update_settings(
 			array(
-				'system_colors'     => array( $color( 'primary', 'Green', '#0A5C36' ), $color( 'secondary', 'Dark green', '#062E1B' ), $color( 'text', 'Text', '#1A1A1A' ), $color( 'accent', 'Red', '#D32F2F' ) ),
-				'custom_colors'     => array( $color( 'aadpale', 'Light green', '#EDF7F1' ), $color( 'aadgrey', 'Light grey', '#F8F9FA' ), $color( 'aadwhite', 'White', '#FFFFFF' ) ),
+				'system_colors'     => array( $color( 'primary', 'Green', '#0A5C36' ), $color( 'secondary', 'Dark green', '#04301C' ), $color( 'text', 'Text', '#14231B' ), $color( 'accent', 'Bright green', '#12935A' ) ),
+				'custom_colors'     => array( $color( 'aadpale', 'Light green', '#ECF7F1' ), $color( 'aadgrey', 'Very light green', '#F6FBF8' ), $color( 'aadwhite', 'White', '#FFFFFF' ) ),
 				'system_typography' => array( $font( 'primary', 'Headings', '700' ), $font( 'secondary', 'Sub-headings', '600' ), $font( 'text', 'Text', '400' ), $font( 'accent', 'Buttons', '700' ) ),
 				'container_width'   => array(
 					'unit' => 'px',

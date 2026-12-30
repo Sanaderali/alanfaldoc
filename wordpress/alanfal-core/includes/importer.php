@@ -519,9 +519,9 @@ function aad_pages() {
 		'contact'   => array(
 			'Contact Us',
 			'Contact Us: Free Quote for Dubai Business Setup',
-			'Message us on WhatsApp, call or send a request for a free consultation on company formation, visas, attestation and document services in Dubai.',
+			'Message us on WhatsApp or send a request for a free consultation on company formation, visas, attestation and document services in Dubai.',
 			array(
-				array( 'page_hero', array( 'eyebrow' => 'Contact', 'title' => "Have Questions?\nGet in Touch", 'text' => 'Tell us what you need help with and our team will reply by email or phone as soon as possible. You can also message us on WhatsApp or call during office hours.', 'btn1' => 'Chat on WhatsApp', 'btn1_url' => 'whatsapp', 'icon' => 'headset' ) ), // phpcs:ignore WordPress.Arrays.ArrayDeclarationSpacing.AssociativeArrayFound
+				array( 'page_hero', array( 'eyebrow' => 'Contact', 'title' => "Have Questions?\nGet in Touch", 'text' => 'Tell us what you need help with and our team will reply by email or WhatsApp as soon as possible.', 'btn1' => 'Chat on WhatsApp', 'btn1_url' => 'whatsapp', 'icon' => 'headset' ) ), // phpcs:ignore WordPress.Arrays.ArrayDeclarationSpacing.AssociativeArrayFound
 				array( 'form' ),
 				array( 'faqs' ),
 			),

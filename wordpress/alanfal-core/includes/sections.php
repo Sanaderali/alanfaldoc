@@ -28,6 +28,7 @@ function aad_sections() {
 		$bg['default'] = $v;
 		return $bg;
 	};
+	$photo  = AAD_URL . 'assets/photos/';
 	$team   = AAD_URL . 'assets/img/hero-team.webp';
 	$t      = function ( $l, $d = '' ) {
 		return aad_f( 'text', $l, $d );
@@ -73,6 +74,7 @@ function aad_sections() {
 				'btn2_url'  => $u( __( 'Second link address', 'alanfal-core' ), '/services/' ),
 				'image'     => aad_f( 'image', __( 'Picture', 'alanfal-core' ), $team ),
 				'image_alt' => $t( __( 'Picture description', 'alanfal-core' ), 'About Al Anfal Doc: the team that handles your Dubai paperwork' ),
+				'scene'     => aad_f( 'switch', __( 'Show the 3D scene instead of the picture', 'alanfal-core' ), 'yes' ),
 				'video'     => $u( __( 'Video file (mp4), optional', 'alanfal-core' ) ),
 				'caption'   => $t( __( 'Line under the picture', 'alanfal-core' ), 'Checked before submission. No hidden costs.' ),
 				'items'     => aad_f(
@@ -97,11 +99,11 @@ function aad_sections() {
 					'repeater',
 					__( 'Cards', 'alanfal-core' ),
 					array(
-						array( 'label' => 'Business Owners', 'icon' => 'briefcase', 'url' => '/services/trade-license/' ),
-						array( 'label' => 'Investors from Abroad', 'icon' => 'earth-americas', 'url' => '/countries/' ),
-						array( 'label' => 'Expatriates & Families', 'icon' => 'people-roof', 'url' => '/services/family-visit-visa-documentation/' ),
-						array( 'label' => 'New Companies', 'icon' => 'building', 'url' => '/services/company-formation/' ),
-						array( 'label' => 'Employers', 'icon' => 'users', 'url' => '/services/amer-tasheel-tadbeer-services/' ),
+						array( 'label' => 'Business Owners', 'image' => $photo . 'business-owners.webp', 'icon' => 'briefcase', 'url' => '/services/trade-license/' ),
+						array( 'label' => 'Investors from Abroad', 'image' => $photo . 'investors.webp', 'icon' => 'earth-americas', 'url' => '/countries/' ),
+						array( 'label' => 'Expatriates & Families', 'image' => $photo . 'families.webp', 'icon' => 'people-roof', 'url' => '/services/family-visit-visa-documentation/' ),
+						array( 'label' => 'New Companies', 'image' => $photo . 'new-companies.webp', 'icon' => 'building', 'url' => '/services/company-formation/' ),
+						array( 'label' => 'Employers', 'image' => $photo . 'employers.webp', 'icon' => 'users', 'url' => '/services/amer-tasheel-tadbeer-services/' ),
 					),
 					array( 'label' => $t( __( 'Text', 'alanfal-core' ) ), 'image' => aad_f( 'image', __( 'Picture (optional)', 'alanfal-core' ) ), 'icon' => aad_f( 'icon', __( 'Icon', 'alanfal-core' ) ), 'url' => $u( __( 'Link', 'alanfal-core' ) ) )
 				),
@@ -436,10 +438,12 @@ function aad_sec_hero( $s ) {
 	echo '<section class="hero"><div class="wrap hero-grid"><div class="hero-copy">';
 	echo $s['eyebrow'] ? '<p class="eyebrow eyebrow-line">' . esc_html( $s['eyebrow'] ) . '</p>' : '';
 	echo '<h1>' . aad_title( $s['title'] ) . '</h1><p class="lead">' . esc_html( $s['text'] ) . '</p>';
-	echo '<div class="actions">' . aad_btn( $s['btn1'], $s['btn1_url'], 'primary' ) . aad_btn( $s['btn2'], $s['btn2_url'], 'link' ) . '</div></div><div class="hero-art">';
+	echo '<div class="actions">' . aad_btn( $s['btn1'], $s['btn1_url'], 'primary' ) . aad_btn( $s['btn2'], $s['btn2_url'], 'outline' ) . '</div></div><div class="hero-art">';
 	$video = aad_href( $s['video'] );
 	if ( $video ) {
 		echo '<div class="hero-media"><video controls playsinline preload="none" poster="' . esc_url( aad_href( $s['image'] ) ) . '" src="' . esc_url( $video ) . '"></video></div>';
+	} elseif ( ! isset( $s['scene'] ) || 'yes' === $s['scene'] ) {
+		echo '<div class="scene" role="img" aria-label="' . esc_attr( __( 'Dubai skyline with a passport, a stamp and approved documents', 'alanfal-core' ) ) . '"><div class="scene-in"><i class="scene-disc"></i>' . aad_obj( 'city', '', true ) . aad_obj( 'document', '', true ) . aad_obj( 'passport', '', true ) . aad_obj( 'stamp', '', true ) . aad_obj( 'plane', '', true ) . aad_obj( 'key', '', true ) . '</div></div>';
 	} else {
 		echo '<div class="hero-media">' . aad_img( $s['image'], $s['image_alt'], 'large', true ) . '</div>';
 	}
@@ -447,7 +451,7 @@ function aad_sec_hero( $s ) {
 	if ( $s['items'] ) {
 		echo '<ul class="hero-links">';
 		foreach ( $s['items'] as $i ) {
-			echo '<li><a href="' . esc_url( aad_href( isset( $i['url'] ) ? $i['url'] : '' ) ) . '">' . aad_icon( $i['icon'] ) . esc_html( $i['label'] ) . '</a></li>';
+			echo '<li><a href="' . esc_url( aad_href( isset( $i['url'] ) ? $i['url'] : '' ) ) . '">' . aad_icon3d( $i['icon'], 34 ) . esc_html( $i['label'] ) . '</a></li>';
 		}
 		echo '</ul>';
 	}
@@ -455,12 +459,20 @@ function aad_sec_hero( $s ) {
 }
 
 function aad_sec_cards( $s ) {
-	aad_open( $s, 'sec-slim sec-lined' );
+	aad_open( $s, 'sec-lined sec-people' );
 	echo $s['title'] ? '<h2 class="h-small">' . aad_title( $s['title'] ) . '</h2>' : '';
 	echo '<ul class="pic-cards">';
+	$own = aad_sections()['cards']['fields']['items']['default'];
 	foreach ( (array) $s['items'] as $n => $i ) {
-		$img = empty( $i['image'] ) ? '' : aad_img( $i['image'], '', 'medium_large' );
-		echo '<li><a href="' . esc_url( aad_href( isset( $i['url'] ) ? $i['url'] : '' ) ) . '">' . ( $img ? '<div class="cover">' . $img . '</div>' : aad_cover_art( $i['icon'], $n ) ) . '<span>' . esc_html( $i['label'] ) . '</span></a></li>';
+		$src = empty( $i['image'] ) || ( is_array( $i['image'] ) && empty( $i['image']['url'] ) ) ? '' : $i['image'];
+		if ( ! $src ) {
+			// Cards saved before they had pictures get the one that belongs to their name.
+			foreach ( $own as $d ) {
+				$src = $d['label'] === $i['label'] ? $d['image'] : $src;
+			}
+		}
+		$img = $src ? aad_img( $src, '', 'medium_large' ) : '';
+		echo '<li><a href="' . esc_url( aad_href( isset( $i['url'] ) ? $i['url'] : '' ) ) . '">' . ( $img ? '<div class="cover">' . $img . '</div>' : aad_cover_art( $i['icon'], $n ) ) . ( $img ? aad_icon3d( $i['icon'], 76 ) : '' ) . '<span>' . esc_html( $i['label'] ) . '<i class="arr" aria-hidden="true"></i></span></a></li>';
 	}
 	echo '</ul></div></section>';
 }
@@ -576,12 +588,40 @@ function aad_sec_process( $s ) {
 	aad_open( $s, 'sec-lined' );
 	$mark = 'yes' === $s['mark'];
 	echo '<div class="method' . ( $mark ? '' : ' method-plain' ) . '">';
-	echo $mark ? '<div class="method-mark"><span><img src="' . esc_url( AAD_URL . 'assets/img/mark.webp' ) . '" alt="" width="180" height="200" loading="lazy"></span></div>' : '';
+	echo $mark ? '<div class="method-mark">' . aad_obj( 'stamp' ) . '</div>' : '';
 	echo '<div>' . ( $s['eyebrow'] ? '<p class="eyebrow">' . esc_html( $s['eyebrow'] ) . '</p>' : '' ) . '<h2>' . aad_title( $s['title'] ) . '</h2><ol class="steps">';
 	foreach ( (array) $s['items'] as $i ) {
-		echo '<li>' . aad_icon( $i['icon'] ) . '<div><strong>' . esc_html( $i['label'] ) . '</strong><p>' . esc_html( $i['text'] ) . '</p></div></li>';
+		echo '<li>' . aad_icon3d( $i['icon'], 92 ) . '<div><strong>' . esc_html( $i['label'] ) . '</strong><p>' . esc_html( $i['text'] ) . '</p></div></li>';
 	}
 	echo '</ol></div></div></div></section>';
+}
+
+/** Place of a country on the globe: latitude,longitude. */
+function aad_country_spot( $p ) {
+	$at = array(
+		'united-arab-emirates' => '24,54',
+		'canada'               => '56,-106',
+		'united-kingdom'       => '54,-2',
+		'united-states'        => '39,-98',
+		'australia'            => '-25,134',
+		'saudi-arabia'         => '24,45',
+		'india'                => '22,79',
+		'china'                => '35,104',
+		'germany'              => '51,10',
+		'france'               => '46,2',
+		'singapore'            => '1,104',
+		'qatar'                => '25,51',
+		'oman'                 => '21,56',
+		'kuwait'               => '29,48',
+		'japan'                => '36,138',
+		'south-korea'          => '36,128',
+		'italy'                => '42,13',
+		'spain'                => '40,-4',
+		'netherlands'          => '52,5',
+		'switzerland'          => '47,8',
+		'south-africa'         => '-29,24',
+	);
+	return isset( $at[ $p->post_name ] ) ? $at[ $p->post_name ] : '';
 }
 
 function aad_sec_countries( $s ) {
@@ -589,18 +629,20 @@ function aad_sec_countries( $s ) {
 	if ( ! $list ) {
 		return;
 	}
-	aad_open( $s, 'slider' === $s['layout'] ? 'sec-slim' : '' );
+	$globe = 'slider' === $s['layout'];
+	aad_open( $s, $globe ? 'sec-globe' : '' );
+	echo $globe ? '<div class="globe-split"><div class="globe" data-globe="' . esc_attr( implode( ' ', array_filter( array_map( 'aad_country_spot', $list ) ) ) ) . '"><canvas width="520" height="520" aria-hidden="true"></canvas></div>' : '';
 	echo '<div class="slider">';
-	aad_head( $s, 'slider' === $s['layout'] ? aad_slider_nav() : '' );
-	echo 'slider' === $s['layout'] ? '<ul class="track track-flags" tabindex="0" aria-label="' . esc_attr__( 'Countries', 'alanfal-core' ) . '">' : '<ul class="grid grid-3">';
+	aad_head( $s );
+	echo $globe ? '<ul class="flag-grid" aria-label="' . esc_attr__( 'Countries', 'alanfal-core' ) . '">' : '<ul class="grid grid-3">';
 	foreach ( $list as $p ) {
 		if ( 'slider' === $s['layout'] ) {
-			echo '<li><a class="flag-card" href="' . esc_url( get_permalink( $p ) ) . '">' . aad_flag( $p->ID, 72 ) . '<span>' . esc_html( get_the_title( $p ) ) . '</span></a></li>';
+			echo '<li><a class="flag-card" data-spot="' . esc_attr( aad_country_spot( $p ) ) . '" href="' . esc_url( get_permalink( $p ) ) . '">' . aad_flag( $p->ID, 40 ) . '<span>' . esc_html( get_the_title( $p ) ) . '</span></a></li>';
 		} else {
 			echo '<li><a class="country-card" href="' . esc_url( get_permalink( $p ) ) . '">' . aad_flag( $p->ID, 48 ) . '<h3>' . esc_html( get_the_title( $p ) ) . '</h3><p>' . esc_html( wp_trim_words( get_the_excerpt( $p ), 22 ) ) . '</p><span class="text-link">' . esc_html__( 'Open the guide', 'alanfal-core' ) . '<i class="arr" aria-hidden="true"></i></span></a></li>';
 		}
 	}
-	echo '</ul></div></div></section>';
+	echo '</ul></div>' . ( $globe ? '</div>' : '' ) . '</div></section>';
 }
 
 function aad_sec_services( $s ) {
@@ -641,7 +683,7 @@ function aad_sec_features( $s ) {
 	aad_head( $s, $s['btn'] ? '<div>' . aad_btn( $s['btn'], $s['btn_url'], 'link' ) . '</div>' : '' );
 	echo '<ul class="grid grid-' . (int) $s['columns'] . '">';
 	foreach ( (array) $s['items'] as $i ) {
-		echo '<li class="feature">' . aad_icon( $i['icon'] ) . '<div><h3>' . esc_html( $i['label'] ) . '</h3><p>' . esc_html( $i['text'] ) . '</p></div></li>';
+		echo '<li class="feature">' . aad_icon3d( $i['icon'], 84 ) . '<div><h3>' . esc_html( $i['label'] ) . '</h3><p>' . esc_html( $i['text'] ) . '</p></div></li>';
 	}
 	echo '</ul></div></section>';
 }
@@ -772,23 +814,19 @@ function aad_sec_reviews( $s ) {
 }
 
 function aad_sec_connect( $s ) {
+	$own = array( 'free-quote', 'whatsapp' );
 	echo '<section class="connect"><div class="connect-grid">';
-	foreach ( (array) $s['items'] as $i ) {
-		$img = empty( $i['image'] ) ? '' : aad_img( $i['image'], '', 'large' );
-		echo '<div class="connect-card">' . ( $img ? '<div class="connect-pic">' . $img . '</div>' : '' ) . '<div class="connect-body"><div><h2>' . aad_title( $i['label'] ) . '</h2><p>' . esc_html( $i['text'] ) . '</p></div>' . aad_btn( $i['btn'], $i['url'], $i['style'] ) . '</div></div>';
+	foreach ( array_values( (array) $s['items'] ) as $n => $i ) {
+		$src = empty( $i['image'] ) || ( is_array( $i['image'] ) && empty( $i['image']['url'] ) ) || false !== strpos( aad_href( $i['image'] ), 'hero-team.webp' ) ? AAD_URL . 'assets/photos/' . $own[ $n % 2 ] . '.webp' : $i['image'];
+		echo '<div class="connect-card"><div class="connect-pic">' . aad_img( $src, '', 'large' ) . '</div>' . aad_obj( $n % 2 ? 'chat' : 'document' ) . '<div class="connect-body"><div><h2>' . aad_title( $i['label'] ) . '</h2><p>' . esc_html( $i['text'] ) . '</p></div>' . aad_btn( $i['btn'], $i['url'], 'light' ) . '</div></div>';
 	}
 	echo '</div></section>';
 }
 
 function aad_contact_list() {
 	$h = '<ul class="contact-list">';
-	if ( aad_opt( 'phone' ) ) {
-		$h .= '<li>' . aad_icon( 'phone' ) . '<a href="' . esc_url( aad_tel() ) . '">' . esc_html( aad_opt( 'phone' ) ) . '</a></li>';
-	}
-	$wa = preg_replace( '/\D+/', '', aad_opt( 'whatsapp' ) );
-	if ( $wa && preg_replace( '/\D+/', '', aad_opt( 'phone' ) ) !== $wa ) {
-		$show = preg_match( '/^971(\d{2})(\d{3})(\d{4})$/', $wa, $m ) ? "+971 $m[1] $m[2] $m[3]" : '+' . $wa;
-		$h   .= '<li>' . aad_icon( 'whatsapp' ) . '<a href="' . esc_url( aad_wa_link() ) . '" target="_blank" rel="noopener" aria-label="' . esc_attr( 'WhatsApp ' . $show ) . '"><bdi dir="ltr">' . esc_html( $show ) . '</bdi></a></li>';
+	if ( aad_wa_link() ) {
+		$h .= '<li>' . aad_icon( 'whatsapp' ) . '<a href="' . esc_url( aad_wa_link() ) . '" target="_blank" rel="noopener" aria-label="' . esc_attr( 'WhatsApp ' . aad_wa_show() ) . '"><bdi dir="ltr">' . esc_html( aad_wa_show() ) . '</bdi></a></li>';
 	}
 	if ( aad_opt( 'email' ) ) {
 		$h .= '<li>' . aad_icon( 'envelope' ) . '<a href="' . esc_url( 'mailto:' . aad_opt( 'email' ) ) . '">' . esc_html( aad_opt( 'email' ) ) . '</a></li>';
@@ -814,12 +852,18 @@ function aad_sec_form( $s ) {
 	echo '</div></div></div></section>';
 }
 
+/** Picture at the top of a page with a 3D object in front of it; without a picture the object stands alone. */
+function aad_art3( $picture, $obj ) {
+	$picture = trim( $picture );
+	return '<div class="art3' . ( $picture ? '' : ' art3-solo' ) . '"><div class="art3-in"><i class="scene-disc"></i>' . $picture . aad_obj( $obj, '', ! $picture ) . '</div></div>';
+}
+
 function aad_sec_page_hero( $s ) {
 	$img = empty( $s['image'] ) ? '' : aad_img( $s['image'], $s['image_alt'], 'large', true );
 	echo '<section class="page-hero"><div class="wrap"><div>' . ( $s['eyebrow'] ? '<p class="eyebrow">' . esc_html( $s['eyebrow'] ) . '</p>' : '' ) . '<h1>' . aad_title( $s['title'] ) . '</h1>' . ( $s['text'] ? '<p class="lead">' . esc_html( $s['text'] ) . '</p>' : '' );
 	$b = aad_btn( $s['btn1'], $s['btn1_url'], 'primary' ) . aad_btn( $s['btn2'], $s['btn2_url'], 'outline' );
 	echo $b ? '<div class="actions">' . $b . '</div>' : '';
-	echo '</div><div class="page-hero-art">' . ( $img ? '<div class="cover">' . $img . '</div>' : aad_cover_art( $s['icon'], 1 ) ) . '</div></div></section>';
+	echo '</div><div class="page-hero-art">' . aad_art3( $img ? '<div class="cover">' . $img . '</div>' : '', aad_obj_for( $s['icon'] ) ) . '</div></div></section>';
 }
 
 function aad_sec_stats( $s ) {

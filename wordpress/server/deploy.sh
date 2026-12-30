@@ -11,7 +11,7 @@ main() {
 	# Most visitors get finished pages from the cache, so WordPress itself is rarely asked to do its waiting work.
 	(
 		flock -n 8 || exit 0
-		wp cron event run --due-now; wp alanfal queue
+		wp cron event run --due-now; wp alanfal queue; wp alanfal translate
 		[ ! -f "$BASE/backup.sh" ] || bash "$BASE/backup.sh" daily >&7 2>&1
 	) 8>"$BASE/tasks.lock" 7>&1 >/dev/null 2>&1
 	exec 9>"$BASE/deploy.lock"; flock -n 9 || exit 0

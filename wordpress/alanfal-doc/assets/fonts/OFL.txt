@@ -1,3 +1,5 @@
+Cairo: Copyright 2016 The Cairo Project Authors (https://github.com/Gue3bara/Cairo), same licence as below.
+
 Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

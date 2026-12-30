@@ -7,11 +7,12 @@
 			"defaultPalette": false, "defaultGradients": false, "defaultDuotone": false,
 			"palette": [
 				{ "slug": "brand", "name": "Green", "color": "#0A5C36" },
-				{ "slug": "deep", "name": "Dark green", "color": "#062E1B" },
-				{ "slug": "accent", "name": "Red", "color": "#D32F2F" },
-				{ "slug": "pale", "name": "Light green", "color": "#EDF7F1" },
-				{ "slug": "canvas", "name": "Light grey", "color": "#F8F9FA" },
-				{ "slug": "ink", "name": "Text", "color": "#1A1A1A" },
+				{ "slug": "deep", "name": "Dark green", "color": "#04301C" },
+				{ "slug": "accent", "name": "Bright green", "color": "#12935A" },
+				{ "slug": "pale", "name": "Light green", "color": "#ECF7F1" },
+				{ "slug": "canvas", "name": "Very light green", "color": "#F6FBF8" },
+				{ "slug": "ink", "name": "Text", "color": "#14231B" },
+				{ "slug": "gold", "name": "Gold", "color": "#F0B13A" },
 				{ "slug": "white", "name": "White", "color": "#FFFFFF" }
 			]
 		},

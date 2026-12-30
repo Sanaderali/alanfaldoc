@@ -22,6 +22,7 @@ $aadt_menu = function ( $place, $title ) {
 };
 ?>
 <footer class="site-footer">
+	<?php echo aadt_core() ? '<div class="footer-city" aria-hidden="true">' . aad_obj( 'city' ) . '</div>' : ''; ?>
 	<div class="wrap footer-grid">
 		<section>
 			<h2><?php echo esc_html( get_bloginfo( 'name' ) ); ?></h2>
@@ -51,6 +52,7 @@ $aadt_menu = function ( $place, $title ) {
 	</div>
 	<div class="wrap footer-end">
 		<span>&copy; <?php echo esc_html( wp_date( 'Y' ) . ' ' . ( aadt_opt( 'legal_name' ) ? aadt_opt( 'legal_name' ) : get_bloginfo( 'name' ) ) ); ?></span>
+		<span class="made"><?php esc_html_e( 'Designed and developed with', 'alanfal-doc' ); ?> <svg class="heart" viewBox="0 0 24 24" role="img" aria-label="<?php esc_attr_e( 'love', 'alanfal-doc' ); ?>"><path d="M12 21s-7.5-4.6-10-9.3C.3 8.300 2 4.500 5.700 4.100 8.200 3.800 10.500 5.200 12 7.500c1.500-2.300 3.800-3.700 6.300-3.400C22 4.500 23.700 8.300 22 11.700 19.500 16.400 12 21 12 21z"/></svg> <?php esc_html_e( 'by', 'alanfal-doc' ); ?> <a href="https://www.linkedin.com/in/sundarali/" target="_blank" rel="noopener">Sanader</a></span>
 		<span><?php the_privacy_policy_link( '', ' ' ); ?><a href="#top"><?php esc_html_e( 'Back to top', 'alanfal-doc' ); ?></a></span>
 	</div>
 </footer>
