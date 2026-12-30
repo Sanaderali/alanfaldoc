@@ -3439,6 +3439,7 @@ return array(
 'f37aa571176fe8'=>'I bonifici tra le banche del Kuwait e quelle degli EAU sono pagamenti internazionali. Le banche chiedono la finalità e l\'origine dei fondi, e il cambio dinaro-dirham va verificato prima di importi più elevati.',
 'f38bdb21aa8055'=>'Le autorizzazioni basate sui locali richiedono di solito un\'ubicazione confermata, quindi normalmente vengono prima il contratto di locazione e la sua registrazione. Possiamo preparare in anticipo il resto della pratica così che la presentazione sia rapida una volta fissato l\'indirizzo.',
 'f391fff87e6d28'=>'Ad esempio, un proprietario che ha appena ottenuto una licenza necessita di un fascicolo di residenza per sé e per due dipendenti. Prepariamo tutti e tre i fascicoli contemporaneamente: gli stessi documenti aziendali, tre serie di passaporti e foto, un giorno medico e un acquisto di assicurazione.',
+'f3a04b2f270021'=>'Al Anfal Servizi di Gestione Documenti LLC',
 'f3b708803625c2'=>'Supporto per appuntamento e presentazione',
 'f3e334d42863e8'=>'Lingue',
 'f3e5a404902304'=>'Seguiamo l\'ortografia presente nel passaporto. I nomi devono corrispondere in tutti i documenti, quindi comunicaci se un certificato utilizza un\'ortografia diversa.',

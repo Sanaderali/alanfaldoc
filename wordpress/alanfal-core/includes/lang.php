@@ -186,8 +186,12 @@ function aad_lang_find( $t, $get, $lang, $deep = 0 ) {
 	if ( preg_match( "/^(\d{1,2} )?$month \d{4}$/", $t ) ) {
 		return aad_lang_date( $t, $lang );
 	}
-	if ( preg_match( '/^(Facebook|Instagram|LinkedIn|WhatsApp|YouTube|TikTok|X|Al Anfal Doc|Sanader)$/', $t ) || 0 === strpos( $t, '©' ) ) {
+	if ( preg_match( '/^(Facebook|Instagram|LinkedIn|WhatsApp|YouTube|TikTok|X|Al Anfal Doc|Sanader)$/', $t ) ) {
 		return $t;
+	}
+	if ( preg_match( '/^(© \d{4} )(.+)$/u', $t, $m ) ) {
+		$x = $get( aad_tx_key( $m[2] ) );
+		return $m[1] . ( null === $x ? $m[2] : $x );
 	}
 	foreach ( array( ' · ', ' | ' ) as $sep ) {
 		if ( false !== strpos( $t, $sep ) ) {
@@ -582,6 +586,12 @@ function aad_lang_scan( $max = 10 ) {
 	return $n;
 }
 
+/** The saved Groq key; anything that does not look like one is never sent. */
+function aad_lang_key() {
+	$key = defined( 'AAD_GROQ_KEY' ) ? AAD_GROQ_KEY : aad_opt( 'groq_key' );
+	return 0 === strpos( $key, 'gsk_' ) ? $key : '';
+}
+
 /** How far the translation is: one line for each step. */
 function aad_lang_status() {
 	global $wpdb;
@@ -594,6 +604,14 @@ function aad_lang_status() {
 		6 => __( 'Other', 'alanfal-core' ),
 	);
 	$out  = array();
+	$key  = aad_lang_key();
+	if ( ! $key ) {
+		$out[] = __( 'Off: no Groq key has been saved yet.', 'alanfal-core' );
+	} elseif ( 401 === (int) get_option( 'aad_tr_code' ) ) {
+		$out[] = __( 'Stopped: Groq does not accept this key. Please make a new one and save it here.', 'alanfal-core' );
+	} elseif ( 429 === (int) get_option( 'aad_tr_code' ) ) {
+		$out[] = __( 'Groq limit reached: it goes on by itself.', 'alanfal-core' );
+	}
 	foreach ( (array) $wpdb->get_results( 'SELECT prio, COUNT(*) n, SUM(tr IS NOT NULL) d, SUM(tr IS NULL AND tries >= 3) f FROM ' . aad_lang_table() . ' GROUP BY prio ORDER BY prio' ) as $r ) {
 		/* translators: 1: step, 2: done, 3: all */
 		$out[] = sprintf( __( '%1$s: %2$s of %3$s texts', 'alanfal-core' ), isset( $name[ $r->prio ] ) ? $name[ $r->prio ] : $r->prio, number_format_i18n( $r->d ), number_format_i18n( $r->n ) ) . ( $r->f ? ' (' . number_format_i18n( $r->f ) . ' ' . __( 'could not be translated', 'alanfal-core' ) . ')' : '' );
@@ -604,7 +622,7 @@ function aad_lang_status() {
 /** Translate noted texts with the company's own Groq key. Returns how many were done. */
 function aad_lang_work() {
 	global $wpdb;
-	$key = defined( 'AAD_GROQ_KEY' ) ? AAD_GROQ_KEY : aad_opt( 'groq_key' );
+	$key = aad_lang_key();
 	if ( ! $key || get_transient( 'aad_tr_rest' ) ) {
 		return 0;
 	}
@@ -653,6 +671,7 @@ function aad_lang_work() {
 		)
 	);
 	$code = (int) wp_remote_retrieve_response_code( $res );
+	update_option( 'aad_tr_code', $code, false );
 	if ( 200 !== $code ) {
 		// Limit reached or key refused: rest, and do not count it against the texts.
 		$wpdb->query( "UPDATE $t SET tries = GREATEST(0, CAST(tries AS SIGNED) - 1) WHERE id IN (" . implode( ',', array_map( 'intval', wp_list_pluck( $rows, 'id' ) ) ) . ')' );

@@ -3486,6 +3486,7 @@ return array(
 'f37aa571176fe8'=>'Las transferencias entre bancos kuwaitíes y de los EAU son pagos internacionales. Los bancos piden la finalidad y el origen de los fondos, y conviene comprobar el tipo dinar-dírham antes de importes mayores.',
 'f38bdb21aa8055'=>'Las aprobaciones basadas en un local suelen necesitar una ubicación confirmada, por lo que normalmente primero va el arrendamiento y su registro. Podemos preparar el resto del expediente por adelantado para que la presentación sea rápida una vez fijada la dirección.',
 'f391fff87e6d28'=>'Por ejemplo, un propietario que acaba de recibir una licencia necesita un expediente de residencia para él mismo y dos empleados. Preparamos los tres expedientes a la vez: los mismos documentos de la empresa, tres juegos de pasaportes y fotos, un día médico y una compra de seguro.',
+'f3a04b2f270021'=>'Al Anfal Servicios de Gestión de Documentos LLC',
 'f3b708803625c2'=>'Apoyo con la cita y la presentación',
 'f3e334d42863e8'=>'Idiomas',
 'f3e5a404902304'=>'Seguimos la ortografía del pasaporte. Los nombres deben coincidir en todos los documentos, así que indíquenos si un certificado utiliza una ortografía diferente.',

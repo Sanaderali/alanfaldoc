@@ -141,14 +141,14 @@ function aad_tx_page( $html, $look, &$missing = array(), &$count = 0 ) {
 
 	// 3. Texts inside tags: descriptions of pictures, hints in fields, names for screen readers, page description.
 	$html = preg_replace_callback(
-		'#<(?:img|input|button|a|nav|ul|ol|section|div|span|textarea|label|form|meta|figure|i)\b[^>]*>#i',
+		'#<(?:img|input|button|a|nav|ul|ol|section|div|span|textarea|label|form|meta|figure|i|optgroup)\b[^>]*>#i',
 		function ( $m ) use ( $one ) {
 			$meta = 0 === stripos( $m[0], '<meta' );
 			if ( $meta && ! preg_match( '#(?:name|property)="(?:description|og:title|og:description|og:image:alt|twitter:title|twitter:description)"#i', $m[0] ) ) {
 				return $m[0];
 			}
 			return preg_replace_callback(
-				$meta ? '#\b(content)="([^"]+)"#i' : '#\b(placeholder|alt|aria-label|title)="([^"]+)"#i',
+				$meta ? '#\b(content)="([^"]+)"#i' : '#\b(placeholder|alt|aria-label|title|label)="([^"]+)"#i',
 				function ( $a ) use ( $one ) {
 					$r = $one( $a[2] );
 					return null === $r ? $a[0] : $a[1] . '="' . htmlspecialchars( $r, ENT_QUOTES, 'UTF-8' ) . '"';

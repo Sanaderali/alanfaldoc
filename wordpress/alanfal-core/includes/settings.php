@@ -80,7 +80,17 @@ function aad_sanitize_settings( $in ) {
 			} elseif ( 'secret' === $f[1] ) {
 				// Shown as dots; left as it is unless a new one is typed. A single minus removes it.
 				$v         = sanitize_text_field( $v );
-				$out[ $k ] = '-' === $v ? '' : ( '' === $v ? aad_opt( $k ) : $v );
+				$old       = 'groq_key' === $k && 0 !== strpos( aad_opt( $k ), 'gsk_' ) ? '' : aad_opt( $k );
+				$out[ $k ] = '-' === $v ? '' : ( '' === $v ? $old : $v );
+				if ( 'groq_key' === $k && '' !== $v && '-' !== $v ) {
+					if ( preg_match( '/^gsk_\w{20,}$/', $v ) ) {
+						delete_transient( 'aad_tr_rest' );
+						delete_option( 'aad_tr_code' );
+					} else {
+						$out[ $k ] = $old;
+						add_settings_error( 'aad_settings', 'groq', __( 'The Groq key was not saved: a key starts with gsk_ and has no spaces. Please copy it again from console.groq.com/keys.', 'alanfal-core' ) );
+					}
+				}
 			} elseif ( 'check' === $f[1] ) {
 				$out[ $k ] = $v ? '1' : '0';
 			} elseif ( 'template' === $f[1] ) {
@@ -136,7 +146,7 @@ function aad_settings_page() {
 					}
 					echo '</select>';
 				} elseif ( 'secret' === $f[1] ) {
-					printf( '<input id="%s" type="password" name="%s" value="" autocomplete="new-password" placeholder="%s">', esc_attr( 'aad-' . $k ), esc_attr( $n ), esc_attr( $v ? __( 'Saved. Type a new key to change it, or - to remove it.', 'alanfal-core' ) : '' ) );
+					printf( '<input id="%s" type="password" name="%s" value="" autocomplete="new-password" placeholder="%s">', esc_attr( 'aad-' . $k ), esc_attr( $n ), esc_attr( ( 'groq_key' === $k ? aad_lang_key() : $v ) ? __( 'Saved. Type a new key to change it, or - to remove it.', 'alanfal-core' ) : '' ) );
 				} else {
 					printf( '<input id="%s" type="text" name="%s" value="%s">', esc_attr( 'aad-' . $k ), esc_attr( $n ), esc_attr( $v ) );
 				}

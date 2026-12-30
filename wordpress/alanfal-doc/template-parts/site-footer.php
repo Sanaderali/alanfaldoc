@@ -51,7 +51,7 @@ $aadt_menu = function ( $place, $title ) {
 		<?php endif; ?>
 	</div>
 	<div class="wrap footer-end">
-		<span><bdi dir="ltr">&copy; <?php echo esc_html( wp_date( 'Y' ) . ' ' . ( aadt_opt( 'legal_name' ) ? aadt_opt( 'legal_name' ) : get_bloginfo( 'name' ) ) ); ?></bdi></span>
+		<span><bdi>&copy; <?php echo esc_html( wp_date( 'Y' ) . ' ' . ( aadt_opt( 'legal_name' ) ? aadt_opt( 'legal_name' ) : get_bloginfo( 'name' ) ) ); ?></bdi></span>
 		<p class="made"><?php
 			/* translators: 1: heart, 2: name with link. One sentence, so every language can use its own word order. */
 			echo wp_kses_post( sprintf( __( 'Designed and developed with %1$s by %2$s', 'alanfal-doc' ), '<i class="heart">&#9829;&#65038;</i>', '<a href="https://www.linkedin.com/in/sundarali/" target="_blank" rel="noopener">Sanader</a>' ) );

@@ -3504,6 +3504,7 @@ return array(
 'f37aa571176fe8'=>'Überweisungen zwischen kuwaitischen und emiratischen Banken sind internationale Zahlungen. Banken fragen nach Zweck und Mittelherkunft, und der Kurs Dinar–Dirham sollte vor größeren Beträgen geprüft werden.',
 'f38bdb21aa8055'=>'Standortbezogene Genehmigungen setzen meist einen feststehenden Standort voraus, daher kommen Mietvertrag und dessen Registrierung normalerweise zuerst. Den Rest der Akte können wir vorab vorbereiten, damit die Einreichung schnell geht, sobald die Adresse feststeht.',
 'f391fff87e6d28'=>'Beispiel: Ein Eigentümer, der gerade eine Lizenz erhalten hat, benötigt eine Aufenthaltsakte für sich und zwei Mitarbeitende. Wir erstellen alle drei Akten gleichzeitig: dieselben Unternehmensunterlagen, drei Sätze von Pässen und Fotos, ein Medizintag und ein Versicherungsabschluss.',
+'f3a04b2f270021'=>'Al Anfal Dokumentenabwicklung LLC',
 'f3b708803625c2'=>'Unterstützung bei Terminen und Einreichung',
 'f3e334d42863e8'=>'Sprachen',
 'f3e5a404902304'=>'Wir übernehmen die Schreibweise aus dem Reisepass. Namen müssen in allen Dokumenten übereinstimmen, informieren Sie uns also, wenn ein Zertifikat eine andere Schreibweise verwendet.',

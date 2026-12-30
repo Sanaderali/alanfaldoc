@@ -3439,6 +3439,7 @@ return array(
 'f37aa571176fe8'=>'Overboekingen tussen Koeweitse en Emiratische banken zijn internationale betalingen. Banken vragen naar het doel en de herkomst van de middelen, en de koers dinar-dirham moet worden gecontroleerd voordat u grotere bedragen overmaakt.',
 'f38bdb21aa8055'=>'Voor goedkeuringen die aan een pand gebonden zijn is meestal een vaste locatie nodig, dus de huurovereenkomst en de registratie ervan komen normaal gesproken eerst. Wij kunnen de rest van het dossier vooraf voorbereiden, zodat de indiening snel gaat zodra het adres vaststaat.',
 'f391fff87e6d28'=>'Bijvoorbeeld, een eigenaar die net een licentie heeft verkregen heeft een verblijfsdossier nodig voor zichzelf en twee medewerkers. Wij bereiden alle drie de dossiers tegelijk voor: dezelfde bedrijfsdocumenten, drie sets paspoorten en foto’s, één medisch onderzoek en één verzekeringsaankoop.',
+'f3a04b2f270021'=>'Al Anfal Documentafhandeling LLC',
 'f3b708803625c2'=>'Ondersteuning bij afspraak en indiening',
 'f3e334d42863e8'=>'Talen',
 'f3e5a404902304'=>'Wij volgen de spelling in het paspoort. Namen moeten in elk document overeenkomen, dus laat ons weten als een certificaat een andere spelling gebruikt.',
