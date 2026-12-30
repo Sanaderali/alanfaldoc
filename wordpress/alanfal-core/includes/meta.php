@@ -110,6 +110,7 @@ function aad_fields( $type ) {
 			return array(
 				'_aad_role'   => array( __( 'Service or company', 'alanfal-core' ), 'text' ),
 				'_aad_rating' => array( __( 'Stars (1 to 5)', 'alanfal-core' ), 'number' ),
+				'_aad_email'  => array( __( 'Email of the client (never shown on the website)', 'alanfal-core' ), 'text' ),
 			);
 		case 'post':
 			return array_merge( $geo, $seo );

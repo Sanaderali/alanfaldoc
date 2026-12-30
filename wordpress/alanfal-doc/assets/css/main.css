@@ -322,6 +322,13 @@ body:has(form :is(input,textarea):focus) .dock{display:none}
 :is(.f,.search,.comment-form) :is(input,select,textarea):focus{outline:0;border-color:var(--brand);background-color:#fff;box-shadow:0 0 0 4px #0a5c3629}
 .f [aria-invalid=true]{border-color:var(--err);background-color:#fff8f8}.f [aria-invalid=true]:focus{box-shadow:0 0 0 4px #b3261e26}
 .f-err{display:block;margin:7px 20px 0;font-size:.84rem;font-weight:600;line-height:1.4;color:var(--err)}
+.rate{border:0;margin:0;padding:0;min-width:0}.rate legend{font-weight:700;font-size:.9rem;padding:0;margin:0 0 4px 20px;color:var(--dark)}[dir=rtl] .rate legend{margin:0 20px 4px 0}.rate legend span{color:var(--err)}
+.rate-row{display:flex;margin-inline-start:10px}.f .rate-row label{position:relative;display:grid;place-items:center;width:52px;height:52px;margin:0;border-radius:50%;cursor:pointer;color:#c9d6ce}
+.rate-row .aad-i{width:32px;height:32px;transition:color .15s,scale .15s}.f .rate-row input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer}
+.rate-row label:is(:has(:checked),:has(~label :checked)){color:#e0a100}.rate-row:hover label{color:#c9d6ce}.rate-row label:is(:hover,:has(~label:hover)){color:#f0b92a}.rate-row label:hover .aad-i{scale:1.15}
+.rate-row label:has(:focus-visible){outline:3px solid var(--brand);outline-offset:-3px}
+.f.agree label{display:flex;gap:12px;align-items:flex-start;margin:0 6px;font-weight:500;cursor:pointer}.f.agree b{font-weight:500;padding-top:2px}.f.agree input{flex:none;width:26px;height:26px;min-height:0;padding:0;margin:0;accent-color:var(--brand)}
+.hint{font-size:.86rem;color:var(--muted);padding-inline:6px}
 .form-note{font-weight:600;line-height:1.5;padding:14px 18px;border-radius:var(--r);background:var(--pale);color:var(--dark)}.form-note:empty{display:none}.form-note.ok{border:1.5px solid var(--brand)}.form-note.bad{border:1.5px solid var(--err);background:#fff5f5;color:var(--err)}
 .contact-list{list-style:none;display:grid;gap:15px;margin-top:24px}
 .contact-list li{display:flex;gap:14px;line-height:1.55}.contact-list .aad-i{margin-top:5px;color:var(--accent)}.contact-list a{color:inherit;font-weight:700;overflow-wrap:anywhere}

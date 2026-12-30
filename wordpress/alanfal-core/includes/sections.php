@@ -887,7 +887,7 @@ function aad_sec_sitemap( $s ) {
 	};
 	echo '<div><h2>' . esc_html__( 'Pages', 'alanfal-core' ) . '</h2><ul>';
 	foreach ( aad_posts( 'page' ) as $p ) {
-		echo $link( $p );
+		echo get_post_meta( $p->ID, '_aad_noindex', true ) ? '' : $link( $p );
 	}
 	echo '</ul></div>';
 	foreach ( array(

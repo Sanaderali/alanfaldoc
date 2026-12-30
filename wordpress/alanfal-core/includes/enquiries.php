@@ -355,7 +355,7 @@ add_action(
 function aad_enquiries_of( $email ) {
 	return get_posts(
 		array(
-			'post_type'   => 'aad_enquiry',
+			'post_type'   => array( 'aad_enquiry', 'aad_review' ),
 			'post_status' => 'any',
 			'numberposts' => 200,
 			'fields'      => 'ids',
@@ -376,7 +376,7 @@ add_filter(
 					foreach ( array( 'name', 'email', 'phone', 'topic', 'message' ) as $k ) {
 						$data[] = array(
 							'name'  => ucfirst( $k ),
-							'value' => get_post_meta( $id, "_aad_$k", true ),
+							'value' => 'aad_review' === get_post_type( $id ) && in_array( $k, array( 'name', 'message' ), true ) ? get_post_field( 'name' === $k ? 'post_title' : 'post_content', $id ) : get_post_meta( $id, "_aad_$k", true ),
 						);
 					}
 					$out[] = array(

@@ -30,6 +30,7 @@ require_once AAD_DIR . 'includes/meta.php';
 require_once AAD_DIR . 'includes/settings.php';
 require_once AAD_DIR . 'includes/events.php';
 require_once AAD_DIR . 'includes/enquiries.php';
+require_once AAD_DIR . 'includes/reviews.php';
 require_once AAD_DIR . 'includes/sections.php';
 require_once AAD_DIR . 'includes/seo.php';
 require_once AAD_DIR . 'includes/elementor.php';

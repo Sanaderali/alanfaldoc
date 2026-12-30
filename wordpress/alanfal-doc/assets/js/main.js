@@ -557,13 +557,13 @@
 	/* forms: each field says what is missing, right below it */
 	var opened = Date.now();
 	function check( el ) {
-		var f = el.form, say = f.getAttribute( 'data-say' ), v = el.validity, id, err;
+		var f = el.form, say = f.getAttribute( 'data-say' ), v = el.validity, host = /^(radio|checkbox)$/.test( el.type ) ? el.closest( '.f' ) : el.parentNode, id, err;
 		if ( ! say || ! v || el.type === 'hidden' || el.name === 'website' || el.name === 'service' || ! el.name || el.name === 'phone_cc' ) {
 			return true;
 		}
 		say = JSON.parse( say );
 		el.setAttribute( 'aria-invalid', ! v.valid );
-		id = el.id + '-e';
+		id = ( el.id || host.id ) + '-e';
 		err = d.getElementById( id );
 		if ( v.valid ) {
 			if ( err ) {
@@ -576,7 +576,7 @@
 			err = d.createElement( 'span' );
 			err.id = id;
 			err.className = 'f-err';
-			el.parentNode.appendChild( err );
+			host.appendChild( err );
 			el.setAttribute( 'aria-describedby', id );
 		}
 		err.textContent = v.valueMissing ? say.req : v.typeMismatch ? say.email : el.validationMessage;
@@ -635,7 +635,7 @@
 					x.removeAttribute( 'aria-invalid' );
 				} );
 				if ( window.gtag ) {
-					window.gtag( 'event', 'generate_lead' );
+					window.gtag( 'event', f.getAttribute( 'data-event' ) || 'generate_lead' );
 				}
 			} );
 		} ).catch( function ( err ) {
