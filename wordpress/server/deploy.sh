@@ -12,6 +12,14 @@ main() {
 	git fetch -q --depth 1 origin "$B" 2>/tmp/aad-git-$$ || { log "GitHub not reachable: $(tail -1 /tmp/aad-git-$$)"; rm -f /tmp/aad-git-$$; exit 1; }
 	rm -f /tmp/aad-git-$$
 	NEW=$(git rev-parse FETCH_HEAD); OLD=$(cat "$BASE/deployed" 2>/dev/null || echo none); BAD=$(cat "$BASE/failed" 2>/dev/null || echo none)
+	# Opens every page of the sitemap once, so visitors get finished pages from the cache instead of waiting for WordPress.
+	warm() {
+		touch "$BASE/warm"
+		curl -ks --max-time 40 "$URL/wp-sitemap.xml" | grep -oE '<loc>[^<]+' | cut -c6- | while read -r M; do curl -ks --max-time 40 "$M"; done | grep -oE '<loc>[^<]+' | cut -c6- | sort -u |
+			nice xargs -P 3 -n 1 curl -ks --compressed --max-time 40 -o /dev/null
+	}
+	# after a deploy and every 6 hours
+	if [ "$NEW" = "$OLD" ] && { [ ! -e "$BASE/warm" ] || [ -n "$(find "$BASE/warm" -mmin +360)" ]; }; then warm; fi
 	if [ "$NEW" = "$OLD" ] || [ "$NEW" = "$BAD" ]; then exit 0; fi
 	git reset -q --hard "$NEW" || exit 1
 	T="$DOCROOT/wp-content/themes/alanfal-doc"; P="$DOCROOT/wp-content/plugins/alanfal-core"
@@ -47,6 +55,8 @@ main() {
 	fi
 	echo "$NEW" > "$BASE/deployed"; rm -f "$BASE/failed"
 	cp wordpress/server/deploy.sh "$BASE/deploy.sh.new" && chmod 700 "$BASE/deploy.sh.new" && mv "$BASE/deploy.sh.new" "$BASE/deploy.sh"
+	rm -f "$BASE/warm"
 	log "deployed ${NEW:0:7}: $(git log -1 --format=%s)"
+	warm
 }
 main "$@"; exit

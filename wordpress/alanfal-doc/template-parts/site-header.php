@@ -19,6 +19,13 @@ $aadt_mail  = aadt_opt( 'email' );
 		<?php if ( $aadt_mail ) : ?>
 			<a class="hide-s" href="<?php echo esc_url( 'mailto:' . $aadt_mail ); ?>"><?php echo aadt_icon( 'envelope' ) . esc_html( $aadt_mail ); ?></a>
 		<?php endif; ?>
+		<?php if ( aad_social_links() ) : ?>
+			<span class="topbar-social">
+			<?php foreach ( aad_social_links() as $aadt_s ) : ?>
+				<a href="<?php echo esc_url( $aadt_s['url'] ); ?>" target="_blank" rel="noopener" aria-label="<?php echo esc_attr( $aadt_s['label'] ); ?>"><?php echo aadt_icon( $aadt_s['icon'] ); ?></a>
+			<?php endforeach; ?>
+			</span>
+		<?php endif; ?>
 	</span>
 </div></div>
 <?php endif; ?>

@@ -784,6 +784,11 @@ function aad_contact_list() {
 	if ( aad_opt( 'phone' ) ) {
 		$h .= '<li>' . aad_icon( 'phone' ) . '<a href="' . esc_url( aad_tel() ) . '">' . esc_html( aad_opt( 'phone' ) ) . '</a></li>';
 	}
+	$wa = preg_replace( '/\D+/', '', aad_opt( 'whatsapp' ) );
+	if ( $wa && preg_replace( '/\D+/', '', aad_opt( 'phone' ) ) !== $wa ) {
+		$show = preg_match( '/^971(\d{2})(\d{3})(\d{4})$/', $wa, $m ) ? "+971 $m[1] $m[2] $m[3]" : '+' . $wa;
+		$h   .= '<li>' . aad_icon( 'whatsapp' ) . '<a href="' . esc_url( aad_wa_link() ) . '" target="_blank" rel="noopener" aria-label="' . esc_attr( 'WhatsApp ' . $show ) . '"><bdi dir="ltr">' . esc_html( $show ) . '</bdi></a></li>';
+	}
 	if ( aad_opt( 'email' ) ) {
 		$h .= '<li>' . aad_icon( 'envelope' ) . '<a href="' . esc_url( 'mailto:' . aad_opt( 'email' ) ) . '">' . esc_html( aad_opt( 'email' ) ) . '</a></li>';
 	}

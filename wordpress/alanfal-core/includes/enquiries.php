@@ -70,8 +70,13 @@ function aad_form( $a = array() ) {
 		$h .= '<input type="hidden" name="event" value="' . (int) $a['event'] . '">';
 	} else {
 		$h .= '<p class="f"><label for="' . esc_attr( $u ) . '-service">' . esc_html__( 'Service', 'alanfal-core' ) . '</label><select id="' . esc_attr( $u ) . '-service" name="service"><option value="">' . esc_html__( 'Select a service', 'alanfal-core' ) . '</option>';
+		$groups = array();
 		foreach ( aad_posts( 'aad_service' ) as $s ) {
-			$h .= '<option' . selected( $a['service'], $s->post_title, false ) . '>' . esc_html( $s->post_title ) . '</option>';
+			$g                                = aad_group_of( $s );
+			$groups[ $g ? $g->name : '' ][] = '<option' . selected( $a['service'], $s->post_title, false ) . '>' . esc_html( $s->post_title ) . '</option>';
+		}
+		foreach ( $groups as $g => $rows ) {
+			$h .= '' === $g ? implode( '', $rows ) : '<optgroup label="' . esc_attr( $g ) . '">' . implode( '', $rows ) . '</optgroup>';
 		}
 		$h .= '</select></p>';
 	}

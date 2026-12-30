@@ -13,7 +13,7 @@ function aad_defaults() {
 		'tagline'      => 'Document Clearing & Business Setup in Dubai',
 		'phone'        => '+971 50 805 1192',
 		'email'        => 'info@alanfaldoc.com',
-		'whatsapp'     => '971508051192',
+		'whatsapp'     => '971509529201',
 		'wa_message'   => 'Hello Al Anfal Doc, I would like some help.',
 		'address'      => 'Dubai, UAE',
 		'hours'        => "Mon-Fri: 9:00AM - 6:30PM\nSaturday: 8:30AM - 3:30PM\nSunday: Closed",

@@ -71,6 +71,8 @@ add_action(
 			return AADT_VERSION . '.' . filemtime( get_template_directory() . $file );
 		};
 		wp_enqueue_style( 'alanfal-doc', $dir . '/assets/css/main.css', array(), $ver( '/assets/css/main.css' ) );
+		// Small enough to travel inside the page: the first view does not wait for a second file.
+		wp_style_add_data( 'alanfal-doc', 'path', get_template_directory() . '/assets/css/main.css' );
 		wp_enqueue_script(
 			'alanfal-doc',
 			$dir . '/assets/js/main.js',
@@ -95,6 +97,33 @@ add_action(
 		echo '<meta name="theme-color" content="#0A5C36">' . "\n";
 	},
 	1
+);
+
+add_filter(
+	'styles_inline_size_limit',
+	function ( $limit ) {
+		return max( (int) $limit, 60000 );
+	}
+);
+
+/** The browser fetches a page when the visitor points at its link, so the click opens at once. */
+add_filter(
+	'wp_speculation_rules_configuration',
+	function ( $config ) {
+		return is_array( $config ) ? array(
+			'mode'      => 'prefetch',
+			'eagerness' => 'moderate',
+		) : $config;
+	}
+);
+
+/** The logo is shown about 200 pixels wide. */
+add_filter(
+	'get_custom_logo_image_attributes',
+	function ( $attr ) {
+		$attr['sizes'] = '200px';
+		return $attr;
+	}
 );
 
 /** Files this theme does not need. */
@@ -137,11 +166,20 @@ add_action(
 	}
 );
 
-// Country links in the dropdown carry their flag, and a long list is shown in columns.
+// Links in the dropdowns carry their flag or icon, and a long list is shown in columns.
 add_filter(
 	'nav_menu_item_title',
 	function ( $title, $item, $args, $depth ) {
-		return $depth && 'aad_country' === $item->object && function_exists( 'aad_flag' ) ? aad_flag( (int) $item->object_id, 24 ) . '<span>' . $title . '</span>' : $title;
+		if ( ! $depth || ! function_exists( 'aad_flag' ) || empty( $args->theme_location ) || 'primary' !== $args->theme_location ) {
+			return $title;
+		}
+		$pic = '';
+		if ( 'aad_country' === $item->object ) {
+			$pic = aad_flag( (int) $item->object_id, 24 );
+		} elseif ( 'aad_service' === $item->object ) {
+			$pic = '<i class="menu-ico">' . aad_icon( (string) get_post_meta( (int) $item->object_id, '_aad_icon', true ) ) . '</i>';
+		}
+		return $pic . '<span>' . $title . '</span>';
 	},
 	10,
 	4
@@ -151,8 +189,9 @@ add_filter(
 	function ( $items ) {
 		$n = array_count_values( array_map( 'intval', wp_list_pluck( $items, 'menu_item_parent' ) ) );
 		foreach ( $items as $it ) {
-			if ( isset( $n[ $it->ID ] ) && $n[ $it->ID ] > 10 ) {
+			if ( isset( $n[ $it->ID ] ) && $n[ $it->ID ] > 5 ) {
 				$it->classes[] = 'menu-cols';
+				$it->classes[] = $n[ $it->ID ] > 10 ? 'menu-cols-3' : 'menu-cols-2';
 			}
 		}
 		return $items;

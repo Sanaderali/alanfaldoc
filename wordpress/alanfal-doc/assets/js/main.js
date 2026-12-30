@@ -113,6 +113,143 @@
 		}
 	} );
 
+	/* service list in the forms: drawn in the style of the site; the real <select> keeps the value */
+	var picks = 0;
+	function pick( sel ) {
+		var box = d.createElement( 'div' ), btn = d.createElement( 'button' ), txt = d.createElement( 'span' ), list = d.createElement( 'ul' ), label = sel.id && d.querySelector( 'label[for="' + sel.id + '"]' ), opts = [], at = -1, typed = '', timer, id = 'pick' + ( ++picks );
+		box.className = 'pick';
+		sel.parentNode.insertBefore( box, sel );
+		box.appendChild( btn );
+		box.appendChild( list );
+		box.appendChild( sel );
+		btn.type = 'button';
+		btn.appendChild( txt );
+		btn.setAttribute( 'role', 'combobox' );
+		btn.setAttribute( 'aria-haspopup', 'listbox' );
+		btn.setAttribute( 'aria-controls', id );
+		btn.setAttribute( 'aria-expanded', 'false' );
+		list.className = 'pick-list';
+		list.id = id;
+		list.hidden = true;
+		list.setAttribute( 'role', 'listbox' );
+		if ( label ) {
+			label.id = id + 'l';
+			btn.id = sel.id;
+			sel.removeAttribute( 'id' );
+			btn.setAttribute( 'aria-labelledby', id + 'l ' + id + 'v' );
+			list.setAttribute( 'aria-labelledby', id + 'l' );
+		}
+		txt.id = id + 'v';
+		sel.tabIndex = -1;
+		sel.setAttribute( 'aria-hidden', 'true' );
+		all( 'optgroup,option', sel ).forEach( function ( o ) {
+			var li = d.createElement( 'li' );
+			li.textContent = o.label;
+			if ( o.tagName === 'OPTGROUP' ) {
+				li.setAttribute( 'role', 'presentation' );
+			} else {
+				li.id = id + '-' + opts.length;
+				li.setAttribute( 'role', 'option' );
+				opts.push( li );
+			}
+			list.appendChild( li );
+		} );
+		function show() {
+			txt.textContent = opts[ sel.selectedIndex ].textContent;
+			btn.className = 'pick-btn' + ( sel.value ? '' : ' none' );
+			opts.forEach( function ( li, i ) {
+				li.setAttribute( 'aria-selected', !! sel.value && i === sel.selectedIndex );
+			} );
+		}
+		function mark( i, scroll ) {
+			if ( opts[ at ] ) {
+				opts[ at ].classList.remove( 'at' );
+			}
+			at = Math.max( 0, Math.min( opts.length - 1, i ) );
+			opts[ at ].classList.add( 'at' );
+			btn.setAttribute( 'aria-activedescendant', opts[ at ].id );
+			if ( scroll ) {
+				list.scrollTop = opts[ at ].offsetTop - list.clientHeight / 2;
+			}
+		}
+		function open( on ) {
+			var r = btn.getBoundingClientRect(), below = window.innerHeight - r.bottom;
+			list.hidden = ! on;
+			btn.setAttribute( 'aria-expanded', on );
+			if ( on ) {
+				list.classList.toggle( 'up', below < 350 && r.top > below );
+				mark( sel.selectedIndex, true );
+			} else {
+				btn.removeAttribute( 'aria-activedescendant' );
+			}
+		}
+		function choose( i ) {
+			sel.selectedIndex = i;
+			sel.dispatchEvent( new Event( 'change', { bubbles: true } ) );
+			open( false );
+		}
+		btn.addEventListener( 'click', function () {
+			open( list.hidden );
+		} );
+		btn.addEventListener( 'blur', function () {
+			open( false );
+		} );
+		list.addEventListener( 'mousedown', function ( e ) {
+			e.preventDefault();
+		} );
+		list.addEventListener( 'mousemove', function ( e ) {
+			var i = opts.indexOf( e.target );
+			if ( i > -1 && i !== at ) {
+				mark( i );
+			}
+		} );
+		list.addEventListener( 'click', function ( e ) {
+			var i = opts.indexOf( e.target );
+			if ( i > -1 ) {
+				choose( i );
+			}
+		} );
+		btn.addEventListener( 'keydown', function ( e ) {
+			var k = e.key, i;
+			if ( list.hidden ) {
+				if ( k === 'ArrowDown' || k === 'ArrowUp' ) {
+					e.preventDefault();
+					open( true );
+				}
+				return;
+			}
+			if ( k === 'Escape' || k === 'Tab' ) {
+				open( false );
+			} else if ( k === 'Enter' || ( k === ' ' && ! typed ) ) {
+				e.preventDefault();
+				choose( at );
+			} else if ( k === 'ArrowDown' || k === 'ArrowUp' || k === 'Home' || k === 'End' ) {
+				e.preventDefault();
+				mark( k === 'Home' ? 0 : k === 'End' ? opts.length - 1 : at + ( k === 'ArrowDown' ? 1 : -1 ), true );
+			} else if ( k.length === 1 && ! e.ctrlKey && ! e.metaKey ) {
+				e.preventDefault();
+				typed += k.toLowerCase();
+				clearTimeout( timer );
+				timer = setTimeout( function () {
+					typed = '';
+				}, 700 );
+				for ( i = 1; i < opts.length; i++ ) {
+					if ( opts[ i ].textContent.toLowerCase().indexOf( typed ) === 0 ) {
+						mark( i, true );
+						break;
+					}
+				}
+			}
+		} );
+		sel.addEventListener( 'change', show );
+		if ( sel.form ) {
+			sel.form.addEventListener( 'reset', function () {
+				setTimeout( show );
+			} );
+		}
+		show();
+	}
+
 	/* forms */
 	var opened = Date.now();
 	d.addEventListener( 'submit', function ( e ) {
@@ -148,6 +285,7 @@
 	} );
 
 	function start( root ) {
+		all( '.f > select', root ).forEach( pick );
 		all( '.slider .track', root ).forEach( ends );
 		all( '.cal', root ).forEach( function ( c ) {
 			var now = c.getAttribute( 'data-today' ), next = Object.keys( JSON.parse( c.getAttribute( 'data-cal' ) ) || {} ).sort().filter( function ( k ) {
@@ -164,6 +302,7 @@
 		new MutationObserver( function () {
 			clearTimeout( wait );
 			wait = setTimeout( function () {
+				all( '.f > select' ).forEach( pick );
 				all( '.cal' ).forEach( function ( c ) {
 					if ( ! c.querySelector( '.cal-grid' ).children.length ) {
 						calendar( c, 0 );
