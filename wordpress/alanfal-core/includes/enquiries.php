@@ -392,3 +392,21 @@ add_filter(
 		return $x;
 	}
 );
+
+/** Emails carry the company name and an address that can be answered, instead of "WordPress <wordpress@...>". */
+add_filter(
+	'wp_mail_from_name',
+	function ( $name ) {
+		return 'WordPress' === $name ? wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES ) : $name;
+	}
+);
+add_filter(
+	'wp_mail_from',
+	function ( $from ) {
+		$to   = explode( ',', aad_opt( 'notify_email' ) ? aad_opt( 'notify_email' ) : aad_opt( 'email' ) );
+		$mail = sanitize_email( $to[0] );
+		$host = preg_replace( '/^www\./', '', (string) wp_parse_url( home_url(), PHP_URL_HOST ) );
+		// Only an address of this website: mail in the name of another domain is treated as spam.
+		return 0 === strpos( $from, 'wordpress@' ) && $mail && substr( $mail, -strlen( '@' . $host ) ) === '@' . $host ? $mail : $from;
+	}
+);
