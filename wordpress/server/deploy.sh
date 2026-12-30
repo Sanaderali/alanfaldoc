@@ -22,7 +22,8 @@ main() {
 	done < <(find wordpress/alanfal-doc wordpress/alanfal-core -name '*.php' -print0)
 	wp() { "$PHP" -d memory_limit=512M "$BASE/wp-cli.phar" --path="$DOCROOT" "$@"; }
 	# The hosting keeps finished pages (LiteSpeed Cache); without this visitors would see the version before the deploy.
-	purge() { wp cache flush >/dev/null 2>&1; if wp plugin is-active litespeed-cache 2>/dev/null; then wp litespeed-purge all >/dev/null 2>&1; fi; }
+	# The order to clear it reaches the web server with the next page WordPress builds, so one is requested.
+	purge() { wp cache flush >/dev/null 2>&1; if wp plugin is-active litespeed-cache 2>/dev/null; then wp litespeed-purge all >/dev/null 2>&1; curl -ks --max-time 40 -o /dev/null "$URL/?purge=$RANDOM$RANDOM"; fi; }
 	# A page counts as working when it answers 200, is complete and shows no WordPress error message.
 	alive() {
 		for i in 1 2 3; do
