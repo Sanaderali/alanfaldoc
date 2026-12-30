@@ -268,6 +268,7 @@ function aad_cover( $post, $size = 'medium_large' ) {
 			$cats = get_the_category( $post->ID );
 			$map  = array(
 				'visa'                    => 'passport',
+				'customs-tax'             => 'file-invoice',
 				'banking'                 => 'building-columns',
 				'company-formation'       => 'building',
 				'licensing-ejari'         => 'id-card',

@@ -33,6 +33,7 @@ require_once AAD_DIR . 'includes/enquiries.php';
 require_once AAD_DIR . 'includes/reviews.php';
 require_once AAD_DIR . 'includes/sections.php';
 require_once AAD_DIR . 'includes/seo.php';
+require_once AAD_DIR . 'includes/indexnow.php';
 require_once AAD_DIR . 'includes/elementor.php';
 require_once AAD_DIR . 'includes/importer.php';
 

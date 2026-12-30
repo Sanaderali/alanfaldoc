@@ -563,7 +563,7 @@ add_action(
 			}
 		}
 		$o .= "\n## Articles\n\n";
-		foreach ( get_posts( array( 'numberposts' => 50 ) ) as $p ) {
+		foreach ( get_posts( array( 'numberposts' => 300 ) ) as $p ) {
 			$o .= '- [' . $p->post_title . '](' . get_permalink( $p ) . ")\n";
 		}
 		echo wp_strip_all_tags( html_entity_decode( $o, ENT_QUOTES, 'UTF-8' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- plain text.
