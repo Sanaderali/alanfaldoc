@@ -1,0 +1,460 @@
+=== company-formation
+D: Starting a Dubai company from the UK: Companies House papers, FCDO legalisation plus UAE embassy stamp, tax residence and the right licence for consultants.
+E: British founders can hold a Dubai licence with little ceremony. The harder question is where you, and the decisions, will actually be.
+A: A British national can own a Dubai mainland or free zone company in full for most activities. A passport is usually enough for an individual shareholder. If a UK limited company is the shareholder, its Companies House documents must be legalised by the FCDO and then by the UAE Embassy in London.
+K: Individuals need few papers; UK companies need legalised ones | A Dubai licence does not end UK tax residence | A company run from a UK kitchen table may be taxed in the UK | The UK-GCC trade deal was agreed in 2026 but still needs ratification
+B: Individual owner=Passport, address, business outline || UK company as owner=Legalised incorporation papers and resolution || Tax treaty=UK-UAE double taxation agreement || Time difference=Dubai is 3 hours ahead in summer, 4 in winter
+## Three kinds of British founder, three setups
+**The consultant who is moving.** One person, clients in London and Riyadh, no stock. A professional licence on the mainland or a small free zone package both work. The choice depends on whether you want to contract directly with government bodies and companies in Dubai.
+**The UK company that wants a Gulf arm.** Here the parent becomes the shareholder, or you open a branch. A branch carries the parent's name and liability. A subsidiary keeps risk apart and is easier to sell later.
+**The online seller who stays in Manchester.** This is legal, but think it through. If you make all decisions in Britain, HMRC may see the company as managed there, or tax you on its profits. A licence alone changes little.
+## What the UK side will ask
+Residence is decided by the Statutory Residence Test: days, home, work and family ties. The old non-domicile rules ended in April 2025, so UK residents are now generally taxed on worldwide income as it arises. Speak to a UK adviser before you resign as a director at home or appoint your spouse here. We provide them with the licence, memorandum and lease.
+## Paper route for a UK parent company
+1. Certificate of incorporation, articles and a recent certificate of good standing from Companies House.
+2. Board resolution naming the signatory, certified by a solicitor or notary.
+3. Legalisation at the FCDO Legalisation Office, then attestation by the UAE Embassy in London.
+4. UAE foreign ministry stamp and Arabic translation in Dubai.
+Step three is where many files stop. The FCDO certificate is an apostille, and the UAE is not in the Apostille Convention, so the embassy stamp is still required.
+Q: Can I set up before I move from the UK?
+R: Yes. Much of the process is online. You will need to be in the UAE for your medical and fingerprints if you want residence, and often for the bank.
+Q: Do I need a local Emirati partner?
+R: For most mainland activities, no. A few strategic or regulated activities still have ownership conditions, which we check by activity code.
+Q: Will my UK credit record help with a Dubai bank account?
+R: It is not used directly. Banks here look at your business plan, source of funds, contracts and statements. Six months of UK statements are a good start.
+Q: Should I close my UK limited company first?
+R: Not before you have advice. Contracts, VAT, pensions and tax reliefs may depend on it, and the Dubai company can start alongside it.
+S: det govuklegal hmrc
+
+=== moa-drafting-amendments
+D: Dubai memorandum of association for British shareholders: how it differs from UK articles, legalised resolutions, signing options and later share changes.
+E: If you are used to model articles and a quick filing at Companies House, a Dubai memorandum feels formal. What is different, and what to negotiate.
+A: In Dubai the memorandum is a signed, notarised or authority-approved contract that names shareholders, shares and managers, with Arabic as the leading text. We draft it for British owners, check it against any shareholders' agreement and handle amendments.
+K: There is no simple online share transfer as at Companies House | The manager in Dubai holds more personal power than a UK director | A side agreement in English must not contradict the Arabic memorandum | Shareholder changes need an amendment and signatures
+B: UK equivalent=Articles of association plus register of members || Leading language=Arabic || Ownership register=Real beneficial owner filing, comparable to the PSC register
+## What surprises British directors
+In the UK you can appoint a director or move shares with a form and a board minute. In a Dubai limited liability company the shareholders and the manager stand in the memorandum itself. Changing them means drafting an amendment, collecting signatures and updating the licence. So think ahead about who might join within the next two years.
+The second surprise is the manager. The person named there can bind the company with banks, landlords and authorities. If a British parent company wants two signatures above £50,000, that limit has to be written into the memorandum, in dirhams.
+## Shareholders' agreement and memorandum
+Investors from London usually bring a long shareholders' agreement with drag-along rights, vesting and reserved matters. It can sit beside the memorandum, but Dubai offices only look at the registered text. We compare both and list the points your lawyer should align, such as profit shares, transfer rules and deadlock.
+## Signing from Britain
+- Online, before a UAE notary or through the authority's portal, if your identity can be verified
+- In Dubai during a short visit
+- Through an attorney with a [legalised power of attorney](/services/online-poa-drafting-attestation/united-kingdom/)
+A UK company as shareholder needs its resolution legalised before any of these.
+Q: Can my solicitor in Leeds draft the memorandum?
+R: Your solicitor can define the commercial terms. The registered text has to follow the format of the UAE authority and include Arabic, so we turn the agreed terms into it.
+Q: Are different share classes possible?
+R: It depends on the company type and jurisdiction. Mainland rules have become more flexible, and some free zones offer more options. Bring the structure you want and we check where it fits.
+Q: How do I leave the company later?
+R: By selling your shares through an amendment, once visas, bank mandates and guarantees in your name are settled. Do not just stop attending.
+Q: Does a divorce or death in the UK affect the shares?
+R: It can. Foreign court orders and probate need legalisation and sometimes a local court step. A registered will for UAE assets avoids much of it.
+S: det govuklegal courts
+
+=== trade-license
+D: Dubai licence renewal for British-owned firms: renewing from the UK, new passports, leases, UAE corporate tax dates next to UK self-assessment.
+E: A Dubai licence does not renew like a confirmation statement. Miss the date and fines start. What British owners should line up beforehand.
+A: British-owned companies renew their Dubai licence once a year with a valid lease, current owner and manager data and no open fines. It can be done while you are in the UK. We check the file early and submit the renewal with any changes.
+K: Late renewal costs money each month and blocks visa work | Tell the authority about new UK passports | UAE corporate tax registration is separate from the licence | Tidy up unused activities at renewal
+B: Frequency=Usually yearly, some authorities offer longer terms || Not comparable with=Companies House confirmation statement || Tax return UAE=Nine months after the financial year ends
+## A yearly routine that works from Britain
+Set one appointment with yourself eight weeks before expiry. In that week, look at the lease, your passport, your residence date and the manager's contract. UK passports are valid for ten years, but when you renew yours the number changes, and the licence, immigration file and bank all hold the old one. Update them in one go.
+British owners often keep a Dubai company for one client project and then forget it. If the project is over, decide before the renewal date. Closing requires cancelling visas, the lease and the tax registration, and it is much simpler while everything is still valid.
+## The tax calendar beside it
+- UK self-assessment: 31 January for online returns
+- UAE corporate tax: return due nine months after the company's year end
+- UAE VAT: normally quarterly, if you are registered
+- Small Business Relief: available for periods ending by 31 December 2029 where revenue stays within AED 3 million, if you elect for it and qualify
+None of these is part of the licence renewal, though the authority and your bank may ask whether they are in order.
+## Changing course at renewal
+Good moments to combine: a new trade name after a rebrand in the UK, an added consultancy activity, a smaller office. A combined application needs one set of signatures. The details of activity changes are on our [DET page for the UK](/services/det-services/united-kingdom/).
+Q: I am in Scotland all winter. Can the renewal go ahead without me?
+R: Yes, in most cases. If a signature is needed, it is usually given online or by your attorney.
+Q: Does the bank need the renewed licence?
+R: Yes. Banks may restrict an account when the licence on file expires. Send it the same day.
+Q: Is there a grace period?
+R: Rules and penalties differ between authorities. Do not plan with a grace period; ask us for the exact position of your licence.
+Q: Can I renew for several years?
+R: Some free zones and the mainland authority offer multi-year licences for certain cases. This helps if your lease can match the term.
+S: det tax
+
+=== det-services
+D: DET licences for British consultants, estate agents, trainers and traders in Dubai: activity choice, name rules, RERA steps and amendments explained.
+E: UK businesses describe themselves in one line. DET wants the exact activity. We translate one into the other and flag regulated work.
+A: The Department of Economy and Tourism issues mainland licences by activity. For British owners we pick the activity that matches what will be invoiced, check regulated professions, reserve the trade name and file the application or change.
+K: "Limited" and UK brand rights do not carry over | Regulated UK professions need a UAE registration | One wrong activity can stop a bank payment | Influencer and media work has its own permits
+B: Authority=Department of Economy and Tourism (DET) || Popular activities=Management consultancy, marketing, real estate, training, recruitment || Extra regulator=For example RERA, KHDA, DHA
+## Matching UK work to the Dubai list
+A British "business services" company may do strategy, recruitment and web design under one SIC code. In Dubai these are three activities, and recruitment is regulated with its own guarantee requirements. We ask for your last ten invoices. They show better than a website what you really sell.
+Common cases:
+- **Estate agents:** brokerage needs registration with the Real Estate Regulatory Agency, training and broker cards. UK membership of a trade body is no substitute.
+- **Personal trainers and coaches:** sports or fitness activities can need consent from the Dubai Sports Council.
+- **Surveyors, architects, engineers:** office classification and qualified staff approvals apply.
+- **Social media creators:** paid promotion needs the proper licence and an advertiser permit.
+- **Financial advisers:** FCA permission does not count here. This work falls under UAE financial regulators, not under a simple consultancy licence.
+## Trade names
+Choose three options. A name that is fine at Companies House may fail in Dubai because it is already registered, contains "London" or "Royal", or abbreviates a personal name. Humour travels badly: swear words and references to alcohol or gambling are refused, even as puns.
+## When your work changes
+If you move from advising on products to selling them, the licence has to follow. Working outside your activity can mean fines, and a client's bank may question an invoice for "equipment" from a "consultancy". An amendment is usually quicker than explaining this afterwards. Regulated add-ons are covered under [government approvals](/services/official-government-approvals-clearances/united-kingdom/).
+Q: Can I keep "Ltd" in my Dubai company name?
+R: The Dubai company gets the legal form of its own licence, such as LLC. You can keep the brand word if it is free.
+Q: May a UK solicitor open a legal consultancy?
+R: Yes, under conditions set by the Dubai legal authorities, with proof of qualification and experience. It is a separate approval, not a normal consultancy.
+Q: How many activities can one licence carry?
+R: Several from related groups. Mixing trading, professional and industrial activities may need separate licences.
+Q: Is a freelance permit enough?
+R: For one person with a listed skill it can be. It does not suit hiring staff, holding stock or bidding for larger contracts.
+S: det rera
+
+=== visa-processing
+D: UAE residence for British founders and staff: entry without a prior visa, status change, degree legalisation via FCDO and embassy, dependants, limits.
+E: British visitors can enter easily, which leads some to start work too early. How the residence file runs, and what to prepare in the UK.
+A: British nationals can obtain UAE residence through their own company, an employer or another qualifying route. We prepare the work permit and residency file and follow the medical and Emirates ID. The authorities take the decision.
+K: Easy entry as a visitor is not permission to work | Legalise the degree before you leave the UK | Changing status inside the country is often possible | Married names must match across certificates
+B: Before travel=Degree and marriage certificate legalised || In Dubai=Medical, biometrics, Emirates ID || Deciding authorities=MOHRE, GDRFA, ICP
+## Before you leave Britain
+Collecting documents at home is cheap; doing it from Dubai is not. We suggest this list for the last month:
+- Degree certificate, certified by a solicitor or notary, then FCDO and the UAE Embassy in London
+- Full marriage certificate and the children's full birth certificates (the long version with parents' names)
+- Deed poll or old passport if your name has changed
+- Police certificate if the employer or profession asks for one
+- Reference letters for regulated jobs in health, education or engineering
+Schools, hospitals and larger employers check qualifications with the university. MOHRE has also introduced digital checks for skilled roles, so give the university's exact name and your student number.
+## Arriving and changing status
+Most British passport holders receive permission to visit on arrival. An approved residence or work file can often be joined to a change of status without leaving the country. The visit days keep counting meanwhile. We compare the last legal day with the expected approval, and tell you if a short exit is safer.
+## After approval
+Your residence can lapse if you stay outside the UAE too long; six months is the usual limit, with exceptions for some categories. That matters to people who divide the year between Dubai and Britain. Residence here also does not prove that you left the UK for tax. Those are separate tests.
+Next step: [medical test and Emirates ID](/services/emirates-id-medical-fitness/united-kingdom/).
+Q: Can I work remotely for my UK employer from Dubai?
+R: There is a remote work residence for people employed abroad, with income conditions. Ask your UK employer first, because payroll, insurance and tax may change.
+Q: Is my unmarried partner able to join me?
+R: Family sponsorship is based on marriage and parenthood. An unmarried partner normally needs their own visa through work, study, property or a company.
+Q: Do I need a lawyer for residence?
+R: Not for a standard file. If there was a past refusal, a ban or a court case, legal advice is wise.
+Q: Does a driving conviction in the UK matter?
+R: It usually plays no part in a standard application, but answer any question truthfully. The authority assesses each case.
+S: gdrfa mohre icp govuklegal
+
+=== emirates-id-medical-fitness
+D: Medical test and Emirates ID for British newcomers in Dubai: what is tested, NHS records, tattoos, children, swapping your UK driving licence after.
+E: Two short appointments stand between approval and normal life in Dubai. What British newcomers can expect, and what the card opens.
+A: After the entry permit or status change, British residents take a medical fitness test at an approved Dubai centre, give fingerprints and receive the Emirates ID. A UK medical or NHS letter cannot replace the test. We book, attend to corrections and track the card.
+K: It is a screening, not a check-up | An NHS record helps only with special questions | You need the card for banking, tenancy and the driving licence | Under-18s usually have an easier process
+B: Duration=Normally a short visit per appointment || Take along=Passport and application details || Afterwards=Digital ID in the official app and UAE Pass
+## What the appointment is like
+Expect a queue number, a blood sample and a chest X-ray. Nobody asks about your weight, your GP or old operations unless something shows on the X-ray. Centres with faster lanes charge more, and a standard slot is fine if you are not in a hurry.
+People sometimes worry about tattoos, contact lenses, or antidepressants prescribed in Britain. The first two are irrelevant to the test. Medicines are another subject: some common UK prescriptions are controlled in the UAE. Check the permit rules before you pack them, and carry the prescription.
+## Fingerprints and the photo
+If your fingerprints were never taken in the UAE, you visit an ICP or approved centre. The photo on the card stays with you for years, so check how your name is split there. British middle names are a frequent source of trouble: the passport has them, the employment contract does not, and the bank then sees two people.
+## What the card opens
+1. UAE Pass, for signing leases and applications online
+2. A bank account and a post-paid phone contract
+3. The exchange of a UK driving licence for a local one, for eligible licences, without a new driving test
+4. Ejari in your own name, and then [family sponsorship](/services/family-visit-visa-documentation/united-kingdom/)
+Q: Must I fast before the blood test?
+R: Usually not, because the test looks for specific infections. Follow the instruction in the booking message if it says otherwise.
+Q: Is my HIV status relevant?
+R: Yes. The residence screening includes it, and a positive result has serious consequences for residence. Please seek confidential advice before you apply.
+Q: Can my newborn get an Emirates ID?
+R: Yes. Babies born here first need the birth certificate, a British passport and then the residence application within the legal period.
+Q: I travel to London every month. Does that delay the card?
+R: Not once biometrics and the medical are finished. Avoid flights between these two steps.
+S: icp dha
+
+=== family-visit-visa-documentation
+D: Moving a family from the UK to Dubai: long birth certificates, FCDO and embassy stamps, blended families, school deadlines and visits by grandparents.
+E: British families usually have every document, only the wrong version. Which certificates to order from the GRO, and how to handle complex families.
+A: A resident in Dubai can sponsor a spouse and children with legalised UK marriage and birth certificates and proof of income and housing. We check which version is needed, arrange translation and prepare the file. The residency authority decides.
+K: Order full birth certificates, not the short form | Divorced parents need consent or a court order | Civil partnerships need an individual check | Grandparents are usually better off with visits
+B: Order certificates from=General Register Office, or the registers in Scotland and Northern Ireland || Legalise with=FCDO, then UAE Embassy in London || Income guide=AED 4,000, or AED 3,000 with housing
+## The version problem
+Britain issues short birth certificates that show only the child's name and date of birth. They are not enough, because the file has to prove who the parents are. A photocopy from the family folder will not work either. Order a new full certificate; it is inexpensive, and the legalisation office can recognise the registrar's signature.
+## Modern families, conservative rules
+- **Children from an earlier marriage:** expect to show a court order or a written consent of the other parent, legalised.
+- **Different surnames:** add the marriage certificate, deed poll or divorce papers that explain them.
+- **Children over eighteen:** daughters and studying sons may be covered under conditions. We need age and proof of study.
+- **Same-sex couples and civil partners:** these relationships are not recognised for family sponsorship in the ordinary way, so each partner normally needs an independent residence.
+We talk about this before you pay for stamps, not after.
+## Timing with school and movers
+Many British-curriculum schools begin at the end of August and fill popular years months in advance. They want transfer letters and reports from the UK school, and some of those need attestation too. If the working parent arrives in June and the family in August, there is just enough time for lease, sponsor's card and family files.
+Grandparents who want to escape the British winter can normally visit without a residence file. Insurance for older visitors is the item to arrange carefully; see [medical cover](/services/corporate-medical-insurance-processing/united-kingdom/).
+Q: Can my wife sponsor me?
+R: A working wife can sponsor her husband under certain conditions on income and profession. We check the present rules with her contract.
+Q: Our wedding was in Italy. Which certificate do you need?
+R: The Italian one, legalised in Italy for the UAE. A UK marriage entry does not exist in that case.
+Q: Does our au pair or nanny come under the family file?
+R: No. Domestic staff have their own route with contract and insurance.
+Q: Are adopted children accepted?
+R: Adoption is sensitive under UAE rules. Send us the order early, because an individual approval may be needed.
+S: gdrfa ugov govuklegal
+
+=== document-clearing
+D: Legalising UK documents for Dubai: solicitor or notary, FCDO Legalisation Office, UAE Embassy in London, MOFA. Why the apostille alone is not enough.
+E: The easy mistake with UK papers: stopping at the FCDO certificate. For Dubai, the embassy stamp comes after it.
+A: UK documents for Dubai are certified by a solicitor or notary where needed, legalised by the FCDO, attested by the UAE Embassy in London and confirmed by the UAE Ministry of Foreign Affairs. The UAE has not joined the Apostille Convention, so the FCDO certificate is only the middle step.
+K: Registry originals can go to the FCDO directly | Copies need a solicitor or notary first | Embassy fees and methods change, so check before posting | Scottish and Northern Irish papers follow the same principle with their own issuers
+B: Step 1=Solicitor or notary public, for copies and private papers || Step 2=FCDO Legalisation Office || Step 3=UAE Embassy, London || Step 4=UAE Ministry of Foreign Affairs, then Arabic translation
+## Which papers need a solicitor first?
+A marriage certificate from a register office carries a registrar's signature that the FCDO can check. A degree certificate, a passport copy or a letter from your employer does not. A solicitor or notary has to certify these, with name, signature, date and a statement such as "true copy of the original seen by me". A stamp from a bank or post office does not help.
+For universities, ask the registrar whether they confirm the award in writing. Older polytechnic degrees may need a note on which university holds the records today.
+## Company documents
+For a UK company we normally collect the certificate of incorporation, current articles, a certificate of good standing that lists directors, and the resolution for Dubai. Companies House can issue certified copies. PDF downloads from the public register are not certified and will be refused.
+## Paper or digital?
+Both the FCDO and the UAE mission have introduced electronic options for some papers. They save postage, but the receiving office in Dubai has to accept the format. A court, for example, may still ask for paper. We confirm this with the final user first.
+Do not send your only degree certificate by ordinary post before Christmas. Use tracked delivery and allow time for bank holidays in the UK and public holidays in the UAE. Papers you still have to sign are covered under [notary services](/services/notary-public-legal-attestations/united-kingdom/).
+Q: I already have an apostille. Do I start again?
+R: No. If the FCDO certificate is attached and intact, the next step is the UAE Embassy in London.
+Q: Can this be done from Dubai?
+R: The UK stages take place in the UK. You can post or courier the originals, or name someone there to act for you.
+Q: Does the document have to be recent?
+R: Certificates of good standing and police certificates age quickly, often within three to six months. Degrees and birth certificates do not.
+Q: My degree is from Ireland. Same route?
+R: No. It starts with the Irish authorities, not the FCDO.
+S: govuklegal mofalondon mofa
+
+=== notary-public-legal-attestations
+D: Notary services in Dubai for British clients: UK mortgage and property papers, statutory declarations, and signing UAE documents in Arabic and English.
+E: Selling a house in Kent while living in Dubai, or signing a Dubai lease from Kent: which notary, which wording and which witness.
+A: Documents for Dubai are signed before a UAE notary, in Arabic or in both languages. Documents for the UK follow the wording of the UK solicitor or lender, who also says whether a witness, a notary or a further certificate is needed. We sort the two and book the right appointment.
+K: The receiving office decides, not the signing office | A UK "witness" is not a UAE notary | Lenders reject the wrong certification word for word | The British Embassy does not offer every notarial service
+B: For Dubai=Dubai Courts or licensed private notary || For England and Wales=As the solicitor or lender instructs || For Scotland=Own rules on signing and witnesses
+## UK papers signed in Dubai
+Remortgaging, selling or adding a spouse to the title produces forms with precise instructions: "sign in the presence of a notary or solicitor who must add stamp and contact details". Follow them literally. HM Land Registry identity forms and lender declarations are returned if the certifier is not of the listed type. Send us the covering letter as well as the form.
+Statutory declarations, powers for a UK lawyer, pension papers and parental consent for a child's passport are other regular cases. Some only need an independent witness. Paying for a notary is then a waste.
+## Dubai papers for British clients
+A Dubai notary reads the Arabic text and wants to be sure you understand it. An English column next to it is welcome. A sworn interpreter may be called if the notary has doubts. Joint owners should appear together, or one with a valid power for the other.
+Bring these to the appointment:
+- The original passport, not the photo on your phone
+- Emirates ID if you are resident
+- Marriage or company papers that prove your right to sign
+- The draft with all names, amounts and unit numbers filled in
+## Mixed cases
+A guarantee for a Dubai company signed by a parent company in Birmingham is a UK signature for UAE use. It follows the [document route](/services/document-clearing/united-kingdom/) through solicitor, FCDO and embassy. When speed counts, ask whether a director can sign here instead.
+Q: Can a friend witness my UK deed in Dubai?
+R: English deeds generally need an independent adult witness who is present. Ask your solicitor whether a friend abroad is acceptable to the other side.
+Q: Are Dubai notaries available in the evening or online?
+R: Private notaries and online sessions extend the normal hours. Which document types they may handle differs.
+Q: Do I need a translation for the UK?
+R: Yes, if the notary's certificate is in Arabic. UK recipients expect a certified English translation.
+Q: Can you notarise a copy of my passport?
+R: Rules on certifying foreign passports are narrow. We look at who asks for the copy and find the form they accept.
+S: courts govuklegal
+
+=== online-poa-drafting-attestation
+D: Power of attorney for Dubai signed from the UK: why an LPA does not work here, online notary or FCDO plus embassy, property and company powers.
+E: A British lasting power of attorney and a Dubai power of attorney share a name and little else. We draft one that Dubai offices accept.
+A: For business in Dubai you need a power of attorney written for the UAE, in Arabic or bilingual, and either signed online before a UAE notary or signed in the UK, then legalised by the FCDO and the UAE Embassy. A UK lasting power of attorney is not a substitute.
+K: An LPA covers loss of capacity in England and Wales, not Dubai transactions | Name the exact unit, company or authority | Notary in the UK, not just a witness | Bring it to the UAE Ministry of Foreign Affairs before use
+B: Online=UAE notary by video, if you can be verified || On paper=UK notary or solicitor, FCDO, UAE Embassy, MOFA || Typical use=Buying off-plan, selling a flat, company signature
+## When British clients need one
+You bought an apartment in Dubai Marina as an investment and now sell it from Bristol. The buyer, the developer and the Land Department want someone at the trustee office who can sign and collect a manager's cheque. Your attorney's document must say so: sell unit X, receive the price, sign the transfer, settle service charges. "Manage my property" is not enough.
+Other cases are an off-plan handover, a tenancy dispute, closing a company or collecting a deceased parent's documents. For the last one, probate papers come first.
+## Drafting style
+English lawyers like broad powers with a list of exceptions. Dubai practice is the opposite: what is not listed is not granted. Our drafts have a short list of powers, the identity details of both persons, an expiry date and a line on whether the attorney may appoint someone else. For most owners the answer to that is no.
+## Signing in the UK
+If the online route is closed to you, sign before a notary public. A solicitor's certification can be enough in some cases, but notaries attach identity checks that travel better. Then the FCDO and the UAE Embassy in London follow. Leave two to four weeks in your sale contract for this, and longer around holidays.
+The finished paper is translated if needed and confirmed by the ministry in the UAE. Company signatures are described in the [memorandum guide](/services/moa-drafting-amendments/united-kingdom/).
+Q: Can both spouses sign one document?
+R: Yes, if they grant the same powers over the same property. Each one is identified separately.
+Q: Will my estate agent act as attorney?
+R: Some offer it. There is a conflict if the same person earns commission on the sale. A relative, lawyer or independent service is cleaner.
+Q: What happens if I return to Dubai before it is used?
+R: You can sign yourself. Cancel the power formally if you no longer want it to exist.
+Q: Does it end when I lose capacity or die?
+R: As a rule, yes. This is a reason to have a separate will or arrangement for UAE assets.
+S: courts mofalondon govuklegal
+
+=== legal-typing-form-drafting
+D: Forms and letters in Dubai for British residents: middle names, UK addresses, NOCs and declarations typed correctly in Arabic and English, plus checks.
+E: Government forms here ask for things British papers never mention, such as your mother's name in Arabic. We type them right the first time.
+A: We prepare application forms, declarations, no-objection letters and simple agreements in Arabic and English for British residents and business owners in Dubai. We do not give legal opinions; complex contracts go to a licensed lawyer.
+K: Middle names go in, or stay out, everywhere | Write dates so that nobody has to guess | A "to whom it may concern" letter needs a real purpose here | The Arabic text counts if the two versions differ
+B: Typical papers=NOC, salary letter, sponsor's undertaking, tenancy addendum || Languages=Arabic and English || Turnaround=Depends on length and missing data
+## The no-objection letter, explained
+Britain runs on policies; Dubai runs on letters. An NOC is a short statement by a landlord, employer, sponsor or developer that they do not object to something specific. You meet it when you sublet, register a car, build a pergola on a villa or start a side business. A good one contains the authority addressed, the exact act, unit or passport number, a validity and a stamp. We draft it so that the other party only has to print and sign.
+## Details that trip up British applicants
+- Double-barrelled surnames, where the hyphen vanishes in one system
+- "Place of birth: Newport", without saying which one or the country
+- UK mobile numbers entered without +44
+- A house name instead of a number, which the form cannot process
+- Titles such as Dr or Mrs typed as part of the name
+- Married women whose passport and degree have different surnames
+## Simple agreements
+We type addenda to leases, handover protocols, payment plans, receipts and partner letters from terms you give us. You get the English text to approve before the Arabic is finished. If there is a real dispute, or the value would hurt you, take a lawyer's advice first and let us do the clean final copy. Government centres then process the form; see [Amer and Tasheel](/services/amer-tasheel-tadbeer-services/united-kingdom/).
+Q: Can I write in English only?
+R: For private letters, often yes. Courts, notaries and many departments need Arabic. We ask who will read it.
+Q: Is an email from my landlord as good as an NOC?
+R: Rarely. Offices want a signed and stamped letter with ID or title deed attached.
+Q: Do you check that the Arabic matches the English?
+R: Yes, line by line for names, numbers and dates. You may also have a legal translator confirm it.
+Q: Can I use a UK template for an employment contract?
+R: Mainland employment follows the MOHRE format. Extra terms can be added if they do not conflict with UAE labour law.
+S: ugov mofa
+
+=== pro-services
+D: PRO services for British companies in Dubai: what a PRO is, which tasks to outsource, fee transparency and working with a UK head office or HR team.
+E: There is no British job title for it. A PRO is the person who gets government paperwork through. How UK firms use one well.
+A: A PRO, or public relations officer, handles government formalities: licences, work permits, residence, municipal and ministry stamps. We do this for British-owned companies in Dubai and send head office a written trail with receipts.
+K: It is administration, not publicity | Keep government fees and service fees apart | HR in the UK needs dates, not Arabic screenshots | Authority to act should be limited and written
+B: Comparable UK roles=Company secretary, HR administrator and visa agent in one || Handled here=DET, MOHRE, GDRFA, ICP, municipality, MOFA || Reporting=English, by email
+## Why UK head offices struggle with it
+Finance teams in Britain expect a VAT invoice and a purchase order before anything moves. In Dubai, an authority issues a payment voucher that has to be settled the same day, or the application falls away. We solve the clash with a small float or a pre-approved list of government fees, reconciled against official receipts.
+HR has another question: "Is Sarah legally allowed to start on Monday?" The answer is a yes or a no with a date, not a status code. We report in that form: permit approved, medical done, contract signed, may start.
+## What to outsource and what to keep
+Outsource: filings, renewals, collection and attestation, municipal visits, establishment card updates.
+Keep in-house: decisions on salaries, disciplinary matters, access to bank accounts and payroll. The UAE Wage Protection System needs your bank and payroll data on time each month. We can remind you, but the duty remains with the employer.
+## Setting it up properly
+1. A letter naming the people who may act, for which authorities and until when.
+2. A register of all licences, permits and leases with expiry dates.
+3. One contact in the UK and one in Dubai who can approve costs.
+4. A shared folder for permits and receipts, set up with data protection in mind.
+If you want someone to sign as well as submit, that needs a [power of attorney](/services/online-poa-drafting-attestation/united-kingdom/).
+Q: Do we need a PRO if we are in a free zone?
+R: Less often. The free zone handles many steps itself. Families, attestations and municipality matters remain.
+Q: Are "facilitation" payments part of the job?
+R: No. We pay official fees and show the receipt. This also protects you under the UK Bribery Act.
+Q: Can you take over from another provider?
+R: Yes. We ask for logins, originals and open applications, and check the real status with each authority first.
+Q: Are you available during UK office hours?
+R: The time zones overlap for most of the Dubai working day. Late afternoon in London is already evening here, so send urgent matters in the morning.
+S: det mohre gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel and Tadbeer explained for British residents in Dubai: which centre for family, staff or a nanny, what to bring and what is online.
+E: Forget the idea of one council office. Dubai has specialised service centres, and going to the wrong one costs a morning.
+A: Use Amer for residence and entry permits, Tasheel for company labour matters and Tadbeer for nannies, drivers and other domestic staff. We tell British residents which one applies, prepare the file and can submit most of it for them.
+K: Amer is about people, Tasheel about jobs, Tadbeer about homes | UAE Pass replaces many visits | Private staff need contract, insurance and a proper visa | Bring originals even if you uploaded scans
+B: Closest UK idea=Visa centre (Amer), employer portal (Tasheel), licensed agency (Tadbeer) || Opening=Varies by centre, shorter hours in Ramadan || Payment=Card
+## Which centre? Five British questions
+1. *"My husband arrives next week and needs residence."* Amer.
+2. *"I want to hire a second consultant."* Tasheel, after a quota check.
+3. *"Our au pair from the UK wants to continue here."* Tadbeer. There is no au pair category like in Europe; she needs a domestic worker or another lawful status.
+4. *"I need to cancel an employee's visa."* Tasheel first for the labour part, then immigration.
+5. *"My parents' visit visa expires on Friday."* Amer, today.
+## Household staff: the point British families overlook
+Paying a cleaner in cash is normal in Britain. In Dubai, the person must be sponsored by you or sent by a licensed company, and hiring someone who is sponsored by another household can bring heavy fines for you. If you only need help for a few hours, use a licensed cleaning company. A full-time nanny goes through Tadbeer with a standard contract, day off, insurance and annual ticket conditions.
+## Making the visit short
+- Check the exact application name in advance; staff will ask for it
+- Take printed copies as well as phone scans
+- Dress modestly; shorts can be unwelcome in government offices
+- Arrive early, especially before long weekends
+- Ask for the application number and keep the text message
+If a rejected file is behind your visit, let us read the rejection code first. The [typing page](/services/legal-typing-form-drafting/united-kingdom/) shows the most frequent causes.
+Q: Can I do everything on an app instead?
+R: Many standard cases, yes. Exceptions, name changes and first-time files often still end at a counter.
+Q: Will staff speak English?
+R: Yes, normally. The forms are bilingual.
+Q: Do I need to bring my spouse?
+R: Only for biometrics or if a signature is required. The sponsor is the one who applies.
+Q: Is there a fast lane?
+R: Some centres sell premium handling. It shortens waiting at the centre, not the authority's decision.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health insurance in Dubai for people used to the NHS: employer duty, networks, co-payments, pregnancy, UK private policies and visiting parents.
+E: There is no NHS behind you in Dubai. What British employers must buy and what families should read before they sign.
+A: Every resident of Dubai needs health insurance. Employers cover staff; sponsors cover their family. NHS entitlement does not follow you, and a UK private policy usually does not satisfy the visa rules. We help British companies and families compare local plans and connect them to the visa file.
+K: Moving abroad normally ends routine free NHS care | The network matters more than the logo | Co-payment is normal, even for a GP visit | Tell the insurer about past conditions
+B: Law=Dubai Health Insurance Law No. 11 of 2013 || Who pays=Employer for employees, sponsor for dependants || Supervised by=Dubai Health Authority
+## A quick dictionary for NHS patients
+- **Network:** the clinics where the insurer pays directly. Outside it, you pay first or are not covered.
+- **Direct billing:** you show the Emirates ID and pay only your share.
+- **Pre-approval:** the insurer agrees before a scan or operation. Without it, claims fail.
+- **Co-insurance:** your percentage of the bill, perhaps with a cap.
+- **Sub-limit:** a smaller ceiling for dental, physiotherapy, mental health or maternity.
+There is no gatekeeper GP. You can go straight to a dermatologist, which is pleasant and is also why premiums are what they are.
+## For British employers
+A UK firm that sends three people should not assume that the group policy at home extends here. Ask that insurer for a DHA-compliant certificate. If there is none, buy a local plan and keep the UK one as a supplement, if it still makes sense. Staff will compare your offer with those of other employers, and family cover is often worth more to them than a slightly higher salary.
+## Families, pregnancy and older visitors
+Check maternity waiting periods before the move, not after the scan. Mention asthma, back trouble, depression and medication honestly. Parents who fly in for the winter need travel insurance that covers existing illnesses; a UK GHIC card is meant for Europe and has no use in Dubai.
+The certificate is needed at the visa stage, so arrange it together with the [residence file](/services/visa-processing/united-kingdom/).
+Q: Can I fly home and use the NHS for an operation?
+R: Free hospital care depends on being ordinarily resident in the UK. After emigrating you may be charged, so do not plan on it.
+Q: Are mental health sessions covered?
+R: More plans include them now, often with a small limit. Compare the sub-limit if this matters to you.
+Q: What if my employer has not insured me?
+R: Raise it in writing. The employer has the legal duty, and the health authority can act on complaints.
+Q: Does travel insurance work while my visa is being processed?
+R: It covers emergencies as a visitor. Residence needs a proper local policy.
+S: dha
+
+=== dubai-municipality-approvals
+D: Dubai Municipality approvals for British brands: cosmetics and food registration, free sale certificates, cafe fit-outs, and why UK compliance is not enough.
+E: From chutney to skincare: how British goods and cafes pass Dubai Municipality, and where UK paperwork helps.
+A: Cosmetics, supplements, food and consumer goods from the UK need registration with Dubai Municipality before sale, and cafes, salons and shops need approved premises. We prepare product files and layouts for British brands and follow them to approval.
+K: UK safety reports support the file but do not replace registration | Vanilla extract, gelatine and pork traces need a check | A free sale certificate has to be legalised | Approve the layout before the fit-out quote
+B: Cosmetics=Montaji system, municipality guidelines || Food=Registration and label assessment before import || Premises=Layout, inspection, food safety person in charge
+## British products under the microscope
+A skincare brand from Brighton already has a cosmetic product safety report and an INCI list. Good: both save time. Then come the differences. Claims such as "heals eczema" move the product toward medicine. Cannabis-derived CBD is not a wellness ingredient here but a serious legal risk; leave it out of samples and hand luggage as well.
+Food needs a closer look at alcohol and animal ingredients. Christmas pudding, wine gums with gelatine, marinades with sherry and certain crisps can fail or need special handling. We go through recipes line by line before you print anything in Arabic.
+## Documents to request from the UK
+1. Free sale certificate, issued through a UK trade body or government department
+2. Certificate of analysis for the batch or product
+3. Good manufacturing practice certificate for cosmetics
+4. High-resolution artwork of every size
+5. Authorisation letter from the brand owner to the Dubai importer
+The first and last usually require legalisation, as described in [document clearing](/services/document-clearing/united-kingdom/).
+## Cafes, bakeries and salons
+A coffee shop that also bakes is a kitchen in the eyes of the inspector. Extraction, a grease trap and separate sinks have to fit into the unit. Landlords of trendy warehouses do not always know this. Pub-style concepts raise another issue: alcohol has its own licensing, linked to hotels, clubs and approved venues, and cannot be added as a normal activity.
+Q: Is UKCA or CE marking accepted?
+R: It can support a product file. Some categories also need UAE conformity certificates from the federal ministry responsible for standards.
+Q: May I sell samples at a market first?
+R: Temporary events need permits as well, and products should be registered or cleared for the event.
+Q: Who owns the registration, me or the distributor?
+R: The company that registers it here. If you use a distributor, put the transfer of registrations into the contract.
+Q: Do hand-made candles need approval?
+R: Consumer products such as candles and fragrances fall under municipality guidelines too. We check the category before import.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Regulated work in Dubai for British investors: nurseries, clinics, property, recruitment, events and finance. Which UAE body replaces the UK regulator.
+E: Ofsted, CQC and FCA have no effect here. Who takes their place in Dubai, and in which order to approach them.
+A: If your UK business is regulated, expect a second approval in Dubai: KHDA for nurseries and training, DHA for clinics, RERA for property, financial regulators for advice and investments. We identify the authority, collect documents and coordinate the steps with your licence.
+K: UK registration is evidence of experience, not a licence | Lead staff are assessed personally | Premises must fit the regulator's own standard | Budget for months, not weeks, in education and health
+B: Ofsted becomes=KHDA || CQC becomes=DHA || Letting and sales rules become=RERA, part of Dubai Land Department || FCA becomes=UAE federal or DIFC regulators
+## Translating the UK regulator
+**Nurseries and tutoring.** A strong Ofsted report impresses parents and helps your application, but KHDA looks at site, staff ratio, curriculum and ownership on its own terms. A manager needs qualifications that can be legalised.
+**Dental, physio and aesthetic clinics.** The facility licence and the professional licences run side by side. GDC, GMC and HCPC registration has to be verified at source. Ask your regulator for a certificate of good standing shortly before filing, because it expires.
+**Property management and holiday homes.** Managing units for other people is an activity with its own rules, and short lets need a holiday home permit per unit.
+**Financial services.** Pension transfers and investment advice to British expats are strictly regulated. This is a matter for specialist lawyers, and we say so at the first call.
+**Events.** A charity ball, a comedy night or a rugby tournament needs a permit, and artists' names are submitted in advance. Collecting donations without approval is an offence, including online fundraising.
+## A sensible order
+Start with a short written description of what you will do, for whom, where and with which staff. We take this to the authority for a first view. Then comes the premises check, the initial licence approval, the fit-out and the final inspection. The matching licence activity is covered on the [DET page](/services/det-services/united-kingdom/).
+Q: Can I run a JustGiving page for a cause while living in Dubai?
+R: Be careful. Fundraising is limited to authorised bodies. Ask first, even if the charity is British.
+Q: Does a UK DBS check count for teachers?
+R: Employers often ask for police certificates. They tell you which type, and it generally needs legalisation.
+Q: May I start fit-out while approval is pending?
+R: That is your risk. If the plan changes, you pay twice. We recommend waiting for the stamped layout.
+Q: Can one approval cover several branches?
+R: Usually each site is approved separately, though the second one is easier with a good record.
+S: khda dha rera det
+
+=== virtual-office-ejari-registration
+D: Office options in Dubai for British founders: flexi desk, serviced office or home licence, Ejari explained, visa quotas and proof for UK advisers.
+E: A registered office in the UK can be your accountant's address. In Dubai the address is a real lease. What that means for small firms.
+A: A Dubai licence needs a lease that the authority recognises. For consultants and small teams from the UK, a flexi desk or serviced office with Ejari, or a free zone desk package, is often enough. We review the contract, register it and connect it to the licence.
+K: A service address in the British sense does not exist | Ejari makes a lease official in Dubai | The lease size influences the number of visas | Genuine use helps with banks and tax questions
+B: UK habit=Accountant's address as registered office || Dubai rule=Own lease or accepted desk contract || Registration=Ejari on the mainland, own system in free zones
+## Choosing by how you work
+If you sit with clients all day, you need an address, a meeting room now and then, and post handling. A flexi desk is made for this. If three people take calls at once, a serviced office saves nerves. If you store samples, neither will do, because storage needs a unit with the right use.
+Home-based working is popular among British newcomers in villas. There are limited licences and permits for residents who work from home, but the landlord or community may have to agree. Do not simply list a villa as company premises.
+## What to read in the contract
+- The name of the tenant must be the licensed company, spelled the same way
+- The Ejari fee and the deposit: included or on top
+- Notice period, which can be three months before the end
+- Automatic price increases
+- Whether the provider's own head lease lasts long enough
+## Substance: a word for UK advisers
+British accountants ask whether the Dubai company has "substance". They mean people, decisions and premises in Dubai. A shared desk that nobody uses will not impress HMRC, a bank or the UAE tax authority. Board meetings held here, a resident manager and local costs tell a better story. We supply the lease, Ejari and access records for your file; the judgement is your adviser's.
+When the lease ends, so does the basis for the [licence renewal](/services/trade-license/united-kingdom/).
+Q: Can I sign a two-year lease to save fees?
+R: It can be a good idea if the provider allows a break clause. The licence itself may still be yearly.
+Q: Do free zones use Ejari?
+R: Normally they have their own lease registration. For you the effect is similar.
+Q: Is my home tenancy contract useful for the company?
+R: It proves your personal residence. It does not replace the company's lease.
+Q: What if the business centre closes?
+R: You need a new address and an amendment quickly. Choose a provider with several locations and check its licence.
+S: dld det

@@ -1,0 +1,446 @@
+=== company-formation
+D: Setting up in Dubai from China: 2026 outbound investment rules, notarised papers with UAE embassy attestation, and licences for trading and logistics firms.
+E: For Chinese investors the Chinese side sets the pace: outbound investment filing, foreign exchange registration and consular papers. Dubai follows quickly.
+A: A Chinese company or individual can own a Dubai company, but money may only leave China through the approved outbound investment route. New State Council rules apply from July 2026. Clear the filing with your Chinese adviser and bank, legalise the parent's papers, then register the Dubai company.
+K: Outbound filing before capital, not after | Notary office, foreign affairs office and UAE mission stamp company papers | An apostille is not accepted, because the UAE is not a member | The company chop does not replace a personal signature in Dubai
+B: Chinese authorities=NDRC, MOFCOM and SAFE, through your bank || New rule=State Council Regulations on Outbound Investment, from 1 July 2026 || Tax treaty=China-UAE agreement || Time difference=Dubai is 4 hours behind Beijing
+## Begin in China
+A Chinese company normally files its project with the development and reform authority, then with the commerce authority, and registers the foreign exchange through its bank. Sensitive sectors and countries need more. The 2026 regulation brings these rules under one roof and also mentions resident individuals. Detailed rules are still being issued, so ask for the position on the day you file.
+Private persons should be careful. The yearly personal exchange quota is meant for purposes such as travel and study, not for buying shares. Splitting transfers among friends can block accounts in China and raise questions at the bank in Dubai.
+## Which company in Dubai?
+- **Representative presence for a factory:** a branch or a small trading company that signs local orders and handles after-sales
+- **Wholesale showroom:** mainland trading licence with a unit in a wholesale area, such as the Chinese trading districts in International City
+- **Re-export hub:** a free zone near Jebel Ali or the airport, with storage and customs code
+- **E-commerce brand:** an online trading licence plus product registration and a local returns address
+- **Construction supplier or contractor:** contractor classification and engineers' approvals, which take longer
+## The papers of the parent company
+The business licence, articles and a resolution are notarised by a Chinese notary office, authenticated by the foreign ministry or an authorised provincial foreign affairs office, and attested by the UAE Embassy in Beijing or a UAE consulate. In Dubai, they receive the ministry stamp and an Arabic translation. Check that the English company name is written in the same way in all papers; Chinese registers know only the Chinese name.
+Q: Can a Chinese national fly in and open the company on a visit?
+R: Holders of ordinary Chinese passports benefit from the visa exemption agreed between the two countries. You can attend meetings and sign, but working in the company needs residence.
+Q: Do I need an ODI certificate to get the Dubai licence?
+R: The Dubai authority usually does not ask for it. Your bank in China and later auditors will, and without it profits are hard to bring back correctly.
+Q: Can a Hong Kong company be the shareholder?
+R: Yes. Its papers follow the Hong Kong route. Whether the structure meets mainland Chinese rules is a separate question for your adviser.
+Q: Is there a minimum capital?
+R: Many activities have no fixed minimum, but the amount should be realistic. It must match the figure declared in China.
+S: det ndrc mofcom safe
+
+=== moa-drafting-amendments
+D: Dubai memorandum for Chinese shareholders: Chinese, pinyin and Arabic names, legal representative versus manager, company chop and bilingual drafts.
+E: Three scripts, one contract. We keep the Chinese name, the passport pinyin and the Arabic text in line, and explain what the manager may do.
+A: The memorandum names shareholders by passport pinyin or by the attested English company name, with Arabic as the leading text. We draft it for Chinese owners, explain the manager's powers compared with a legal representative, and prepare later changes.
+K: Pinyin from the passport is the only valid personal name | Dubai has a manager, not a legal representative | The red seal has no automatic effect here | Capital in the text must match the filing in China
+B: Leading language=Arabic, with English; Chinese as a reading copy || Signature=Personal signature of an authorised person || Chinese register name=Needs one fixed English translation
+## Manager is not the same as legal representative
+In China the legal representative is recorded on the business licence and can bind the company by office. In Dubai the manager has the powers that the memorandum gives, no more and no less. If the text is silent, banks interpret it cautiously. Chinese groups often send a young manager and keep decisions in Shenzhen. In that case we set limits: orders up to a certain amount alone, loans and property only with a resolution from the parent.
+## Names in three scripts
+A person called 张伟 appears as ZHANG WEI in the passport. Some systems place the surname last, others join the given names. We use the order of the passport and repeat it in the Arabic. For companies, choose one English translation of the full name, including the city and legal form, and keep it on all attested papers. "Shenzhen XX Technology Co., Ltd." and "XX Tech Shenzhen" are two companies to an officer here.
+## Resolutions and seals
+A resolution with only a red company seal is often returned. Ask the authorised director to sign by hand, with passport name and position, and to seal it as well. Then it goes to the notary office. See [document clearing for China](/services/document-clearing/china/).
+## Changes after the first year
+Bringing in a second investor, moving shares from a founder to the group or raising the capital is an amendment in Dubai and may be a changed or new filing in China. Do both in parallel. Otherwise the Dubai register shows a structure your Chinese bank does not know.
+Q: Can we have an official Chinese version?
+R: You can have a Chinese translation for your board. The registered text is Arabic with English, and it decides in a dispute.
+Q: Is WeChat approval by the boss enough for a share transfer?
+R: No. It needs a signed document in the accepted form, by the owner or a legalised attorney.
+Q: Our shareholder in China changed its name. What must be updated?
+R: Attest the change certificate from the Chinese registry, then amend the memorandum and licence. Tell the bank as well.
+Q: May a shareholder hold shares for someone else?
+R: The UAE registers the real beneficial owner. Undisclosed holding agreements, common in some private businesses, are risky and hard to enforce.
+S: det courts
+
+=== trade-license
+D: Renewing a Dubai trade licence for Chinese-owned companies: plan around Spring Festival, warehouse leases, customs code and seasonal cash flow.
+E: Licences that expire in January or February meet Spring Festival. Chinese owners should move the renewal forward, not hope for an extension.
+A: Chinese-owned companies renew with a valid lease, updated passports and approvals and settled fines. When signatures from China are needed, plan before Spring Festival and National Day week, when notary offices and head offices close. We prepare the file two months ahead.
+K: Holidays on both sides shift the timetable | The customs code depends on a live licence | Warehouse and office may have separate leases | An expired licence can stop a container
+B: Critical weeks in China=Spring Festival and early October || Critical weeks in the UAE=Eid holidays, Ramadan working hours || Linked registrations=Customs code, product registrations, tax
+## Why the date matters more for traders
+A consultancy with an expired licence has an administrative problem. A trader has a container at Jebel Ali. Customs codes, delivery orders and product registrations hang on the licence. If it lapses while the goods are at sea, storage charges soon exceed the renewal cost. Tell us your shipping plan along with the licence date.
+## Review before renewing
+1. Do all products you sold this year fit the licensed activities? Suppliers often add phone accessories or toys to a hardware licence.
+2. Is the warehouse contract in the name of the same company, and is it registered?
+3. Has the manager changed? Managers sent from China often rotate after two years.
+4. Did the shareholder in China change its name, address or legal form?
+5. Are VAT and corporate tax returns filed? A missing return means penalties, even without profit.
+## Paying and proving it
+Fees are paid in dirhams, best from the UAE company account. If the parent in China pays, the bank there wants an invoice or voucher in the right name. Head offices usually ask for a formal receipt. A government receipt in Arabic and English is not a Chinese fapiao, so agree with your accountant on how to book it.
+If the branch or company is no longer needed, a proper liquidation protects the parent's record. For a new activity see [DET services for China](/services/det-services/china/).
+Q: Our manager went back to Guangzhou. Can the licence be renewed?
+R: Usually yes, if an authorised person can approve. Appoint a new manager in the same application, because banks and authorities need a contact here.
+Q: Is there any discount for a company without business this year?
+R: No. The licence is a yearly right, regardless of turnover.
+Q: Does renewal extend our product registrations?
+R: No. They have their own validity. We list both, so they do not lapse one after the other.
+Q: Can we change from yuan to dirham capital at renewal?
+R: The capital in the register is already in dirhams. Raising or lowering it is an amendment, not part of a simple renewal.
+S: det tax customs
+
+=== det-services
+D: DET activity codes for Chinese traders, contractors, e-commerce sellers and restaurants in Dubai, with name rules, showrooms and required approvals.
+E: One Chinese licence can list dozens of business lines. In Dubai each product group is an activity with its own consequences.
+A: DET issues mainland licences by activity. Chinese business licences often list a wide scope that cannot be copied. We select the lines you need, check approvals for electronics, vehicles, food or construction, and file the licence or amendment.
+K: Choose what you will sell this year, not everything possible | Electronics and telecom goods need type approval | Contracting is licensed by class | Trade names follow local rules, not the Chinese brand register
+B: Authority=Department of Economy and Tourism || Common choices=Building materials, electronics, auto parts, e-commerce, restaurants || Not needed=A Chinese-style business scope
+## From business scope to activity
+A typical licence from Yiwu lists household goods, hardware, clothing, lighting, technology development and import and export. In Dubai we ask which goods arrive in the first two containers. Those decide the activity. General trading covers many lines, but costs more and can lead to longer bank checks. A focused licence plus an amendment later often wins.
+## Goods with a second authority
+- Phones, routers, drones and radio devices: approval of the telecom regulator
+- Electric scooters, chargers, lamps and toys: conformity certificates and safety marks
+- Electric cars and spare parts: federal vehicle standards, showroom and workshop rules
+- Solar and electrical equipment: listing with the electricity authority for grid projects
+- Tea, snacks, hotpot sauce: [municipality registration](/services/dubai-municipality-approvals/china/)
+A CCC certificate proves compliance in China. It does not replace the UAE mark.
+## Contractors and engineers
+Chinese construction groups are known here for large projects. Even so, a new Dubai company starts with a classification that depends on engineers, experience and capital. References from China count only when legalised and translated. Subcontractors for fit-out, steel or aluminium need the right trade line, not a general contracting licence.
+## Names
+Pinyin names are possible if they are not offensive in Arabic or English and not already registered. Numbers such as 168 or 888, lucky in China, need individual acceptance. Protect your trademark here too: a distributor who registers your brand first can cause real trouble.
+Q: Can we open a showroom and sell wholesale and retail?
+R: Yes, if the activity and the unit allow both. Some wholesale centres restrict retail, so read the lease.
+Q: Is livestream selling covered by an e-commerce licence?
+R: The sale is, if the goods are covered. Paid promotion by hosts can need its own permit.
+Q: May our Chinese restaurant serve self-heating hotpots and import its own sauces?
+R: The restaurant activity covers serving. Import and retail of sauces need trading activity and registered products.
+Q: Can activity codes be added after opening the bank account?
+R: Yes. Inform the bank at once, because the first payments under a new line are often checked.
+S: det moiat tdra
+
+=== visa-processing
+D: UAE residence for Chinese managers, engineers and investors: visa-free entry versus work, degree authentication, name order and staff rotation planning.
+E: Chinese passport holders enter easily and are then tempted to start work. How to move from visit to lawful residence without a gap.
+A: Chinese citizens can enter the UAE under the mutual visa exemption, but working needs a permit and residence. We prepare MOHRE and residency files for managers, technicians and owners. The authorities decide. Degrees must be notarised and attested in China.
+K: Visa-free does not mean work-free | Technicians on short projects need a permit as well | Degree papers start at a Chinese notary office | Plan staff rotation three months ahead
+B: Entry=Mutual exemption for ordinary passports; check allowed days || Education proof=Notarised degree, foreign affairs office, UAE mission || Authorities=MOHRE, GDRFA, ICP
+## Installation teams: the frequent mistake
+A factory sells a machine and sends four technicians to install it. They come visa-free, wear work clothes and stand on a site. In an inspection, this counts as work without a permit, and the fine hits the company that lets them work. For short jobs there are temporary or mission-type permits. Tell us the dates before tickets are booked.
+## Degrees and job titles
+Chinese universities give two papers: the graduation certificate and the degree certificate. For a skilled role you may need both, notarised with an English translation, authenticated and attested. A graduate of a three-year college holds the first but not the second. We choose a job title that fits. Electronic verification reports from the Chinese education service help an employer, but do not replace the stamps.
+## Names on the ticket, permit and contract
+Pinyin without tone marks makes many people look identical. Two employees named LI NA in one application need care with passport numbers and birth dates. Names with ü can be printed as YU or V. Copy the passport's machine-readable line and nothing else.
+## Rotation
+Many Chinese companies change staff every two years. An orderly rotation has three steps: cancel, hand over, apply. If the new person arrives before the old visa is cancelled and the quota is full, there is a delay. Our [PRO service](/services/pro-services/china/) keeps the list.
+Q: Can a visitor from China change to residence inside the UAE?
+R: Often yes, if the visit is still valid and the file is approved in time. Otherwise a short exit and new entry may be needed.
+Q: Do investors need a degree?
+R: Usually not for residence as a partner. Some managerial titles in an employment file may ask for one.
+Q: Which documents must be in Chinese?
+R: None for the UAE. Keep Chinese originals, but submit certified English or Arabic translations.
+Q: How long may a resident stay in China without losing residence?
+R: Six months outside the UAE is the usual limit, with exceptions for certain categories. Head office postings should respect this.
+S: mohre gdrfa icp mofabeijing
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Chinese residents in Dubai: medical test, group bookings for project staff, phone and app setup, Arabic spelling of pinyin names, tips.
+E: For a single manager it is two visits. For thirty technicians it is a logistics project. How both run smoothly.
+A: Chinese residents complete a medical fitness test in the UAE, give biometrics and receive the Emirates ID. A health certificate for travel from a Chinese centre cannot replace it. We arrange single and group appointments, with lists matched to passports.
+K: Chinese travel health booklets do not count | Groups need a clean list in pinyin | A UAE SIM card is needed for codes | Check the Arabic form of names before printing
+B: Test=Approved centre in Dubai || Data=Fingerprints, photo, signature || Digital tools=UAE Pass and the ICP app, not WeChat
+## Group appointments for project teams
+With ten or more people, the weak points are always the same: photos with a coloured background, mixed-up passports and nobody who can translate. We use a table with passport number, pinyin name, birth date and phone number, and give each person a card in Chinese and English to show at each counter. Bring one bilingual colleague per group.
+Shift work matters too. Nobody should come straight from a night shift, and remember to plan the return trip to labour accommodation.
+## What the screening is about
+It looks for certain infectious diseases, with extra tests for some jobs such as food handling or childcare. Hepatitis B is a common question among Chinese applicants, because carriers are often anxious about it. The rules depend on job category; ask in confidence before the test, not in front of colleagues. A tuberculosis scar on an X-ray leads to further tests, so bring earlier images.
+## Life after the card
+The card is the key to a bank account, a salary under the wage protection system, a phone contract and an apartment lease. Mainland Chinese payment apps work in some shops, but they do not prove your identity. Install UAE Pass on the first day and keep the number active when you travel to China: codes arrive by SMS.
+Driving licences: exchange rules depend on the issuing country and have changed more than once. We check the current position for a Chinese licence, including the translation required.
+Q: Is the test available with a Chinese-speaking doctor?
+R: Some private clinics in Dubai have Chinese-speaking staff, but the residence test must take place at an approved centre. We help you prepare the few questions.
+Q: Can the company keep employees' ID cards?
+R: No. The card and passport belong to the person. Keep copies only.
+Q: One worker's photo was rejected. Does this stop the group?
+R: No, only his file. We separate it and submit a new photo.
+Q: Does the card show a Chinese name?
+R: No. It shows English and Arabic letters only.
+S: icp dha
+
+=== family-visit-visa-documentation
+D: Bringing a family from China to Dubai: hukou booklet, marriage and birth notarial certificates, UAE mission stamp, schools and visits by grandparents.
+E: The red marriage booklet and the hukou are understood in every Chinese office, but not in Dubai. Which notarial certificates you need instead.
+A: To sponsor a spouse and children from China, the resident needs notarial certificates of marriage and birth with translation, authenticated by the foreign affairs office and attested by the UAE mission. The hukou booklet alone is not enough. We check the set and prepare the file.
+K: Order notarial certificates, not photocopies of booklets | One certificate per relationship | Children born abroad follow another route | Grandparents visit more easily than they reside
+B: Marriage proof=Notarial certificate based on the marriage booklet || Birth proof=Notarial birth certificate naming both parents || Authority=GDRFA Dubai
+## Turning Chinese records into UAE documents
+A Chinese notary office issues a booklet with a statement, a copy of the original record and an English translation. That booklet, not the red marriage certificate, travels through authentication. State the purpose "for use in the United Arab Emirates" when you order it. Ask for a translation that writes names exactly as in the passports, especially when a child's passport is new.
+Older birth records can be incomplete. People born before medical birth certificates became standard in the 1990s use a certificate based on the family register. This matters if you wish to sponsor your parents and have to prove that you are their child.
+## The question of two family names
+In China a wife keeps her surname, and a child usually carries the father's. The officer in Dubai sees three people and two family names. That is no obstacle, but the certificates must make the connection plain. We add a short relationship note when we submit.
+## Grandparents and school
+Many Chinese families count on grandparents to look after small children. Their visa-free stay is limited in days, so plan alternating visits by both sides of the family. For children, compare the Chinese-curriculum school in Dubai with international schools. Transfer reports from China need translation, and vaccination booklets should be translated as well.
+Insurance is part of the file for everyone who becomes resident: [health cover](/services/corporate-medical-insurance-processing/china/).
+Q: Can I use the QR code certificate from my phone?
+R: Electronic marriage or birth records are practical in China. For UAE use, turn them into a notarial certificate first.
+Q: Our child was born in Hong Kong. Which papers apply?
+R: The Hong Kong birth certificate, processed through Hong Kong, not through a mainland notary office.
+Q: Must both parents agree to a child's residence in Dubai?
+R: If only one parent moves, a notarised consent of the other avoids questions. In divorce cases bring the judgment on custody.
+Q: Can my parents stay for six months to look after the baby?
+R: Not on one visa-free visit. We look at a visit visa, an extension or parent sponsorship, which has income and insurance conditions.
+S: gdrfa mofabeijing ugov
+
+=== document-clearing
+D: Legalising Chinese documents for Dubai: notary office, foreign affairs office, UAE Embassy or consulate, and why China's 2023 apostille does not apply.
+E: Since 2023 many Chinese agents recommend an apostille for everything. For the UAE this is the wrong product.
+A: Chinese documents for Dubai still need consular legalisation: a notary office, the foreign ministry or provincial foreign affairs office, and the UAE Embassy in Beijing or a UAE consulate. China joined the Apostille Convention in November 2023; the UAE has not, so an apostille is not enough.
+K: Tell the notary office "UAE, consular authentication" | Ask for an English translation inside the notarial booklet | Consular district may decide where you apply | Arabic translation comes last, in Dubai
+B: Step 1=Chinese notary office || Step 2=Ministry of Foreign Affairs or authorised provincial office || Step 3=UAE Embassy in Beijing or consulate || Step 4=UAE Ministry of Foreign Affairs
+## Two systems in one country
+Since the change in 2023, foreign affairs offices issue an apostille for member countries and keep the older double authentication for the rest. The forms look similar, and staff assume that you want the faster one. If the wrong one is chosen, the UAE mission cannot continue, and a new application is needed. Write the destination country on the form and check the result before the courier leaves.
+## Papers that need extra thought
+- **Business licence:** use a current extract; many companies updated their address or scope. The unified social credit code must be readable.
+- **Contracts between companies:** the notary confirms signatures or copies, not the content.
+- **Commercial invoices and certificates of origin:** trade papers have their own electronic attestation at the UAE foreign ministry. They do not go to the embassy like a diploma.
+- **Product test reports:** a report from a laboratory may first need confirmation from a trade council.
+- **Bank references:** banks prefer to send them directly; ask before you legalise one.
+## Translation
+English inside the notarial booklet is often translated word by word, with odd company names as a result. Agree on the English name and address before the booklet is printed. In Dubai, a licensed legal translator prepares the Arabic from the English or the Chinese. We check numbers and names between both. To sign documents instead of legalising copies, read about [notary services](/services/notary-public-legal-attestations/china/).
+Q: My document already has an apostille. Can it be reused?
+R: Usually not for the UAE. Ask the notary office for a new booklet for consular authentication.
+Q: Can an agent do it without me?
+R: In most cities yes, with an authorisation letter and copies of your ID. Original records are still needed.
+Q: Is a company seal on a copy enough?
+R: It works inside China. For a Dubai authority a notarial certificate is required.
+Q: Which UAE mission is responsible?
+R: There is an embassy in Beijing and there are consulates in other cities. Check with the mission which one handles your province.
+S: mofabeijing cnmfa mofa
+
+=== notary-public-legal-attestations
+D: Notary in Dubai for Chinese clients: interpreters, signatures instead of seals, declarations for China, consular services and off-plan property papers.
+E: The notary in Dubai wants to see you understand the paper. For Chinese speakers this usually means an interpreter and a draft read in advance.
+A: Chinese clients sign documents for Dubai before a UAE notary in Arabic, with English and, if necessary, a sworn interpreter for Chinese. Papers for use in China are arranged through the Chinese Consulate General or legalised here. We book the right appointment and prepare the text.
+K: The hand signature counts, not the seal | Book an interpreter together with the notary | Papers for China may need consular authentication | Read the Chinese draft at home, not at the counter
+B: For Dubai=Dubai Courts or private notary || For China=Chinese Consulate General in Dubai, by its rules || Language=Arabic, with interpreter when required
+## Differences to a Chinese notary office
+In China the notary office investigates facts and issues a certificate: this person was born, this diploma is genuine. In Dubai the notary mostly witnesses a signature under a text you bring. Do not expect him to confirm a kinship or a factory's ownership. For such facts you need a certificate from China, legalised for the UAE.
+## Before the appointment
+1. We send a draft in English with a Chinese reading version.
+2. You mark names, unit numbers, sums and dates, and ask questions by message.
+3. An interpreter is booked if you do not speak Arabic or English well.
+4. You bring the original passport. Seals can stay at the office.
+At the counter the notary may ask simple questions: What do you sign? Who gets the power? Answer in your own words.
+## What Chinese clients sign most
+Management powers for a company, handover papers for off-plan apartments, guarantees for a relative's rent, acknowledgements of debt between business partners, and declarations for a child's trip. For debts, write the currency clearly. "50万" in a chat is 500,000, not 50,000, so the number should appear in figures and words.
+If you cannot travel, use the [power of attorney route](/services/online-poa-drafting-attestation/china/).
+Q: Can I sign in Chinese characters?
+R: Yes, if your passport signature looks like that. Keep the same signature on all documents, including those at the bank.
+Q: Will a Dubai notarial paper be accepted by a housing office in Shanghai?
+R: Only after the steps for China: UAE foreign ministry, then the form the Chinese side requires. Many offices prefer a paper made at the Chinese Consulate.
+Q: Can my employee interpret for me?
+R: The notary decides. A person with an interest in the document is usually refused, so a licensed interpreter is safer.
+Q: Is video signing possible from China?
+R: Some services allow it if your identity can be verified. The connection and the document type must also be suitable, so we test this first.
+S: courts cnconsulate
+
+=== online-poa-drafting-attestation
+D: Power of attorney from China for Dubai: apartment handovers, company set-up by an agent, limits on copying powers and secure steps for payments.
+E: Many Chinese buyers never see their Dubai apartment before handover. A precise power of attorney keeps the process, and the money, under control.
+A: From China you can sign a power of attorney online before a UAE notary, if verification works, or on paper through a Chinese notary office, the foreign affairs office and the UAE mission. We draft it in Arabic and English with a Chinese reading copy and clear limits.
+K: Do not give the sales agent power over money | State project, tower and unit number | Allow or forbid sub-delegation expressly | Cancel it after the job is done
+B: Paper route=Notary office, foreign affairs office, UAE mission, MOFA || Common tasks=Unit handover, company registration, rent and resale || Not suited=Open-ended powers "for all matters in the UAE"
+## The off-plan case
+You bought a unit in a sales event in Chengdu. Two years later the developer invites you to inspect it, pay the final instalment and collect the keys. A relative or service company here can do that, but the document should separate the tasks:
+- Inspect the unit, sign the snag list and accept the keys: yes
+- Register with the Land Department and the electricity authority: yes
+- Receive the resale price or change the bank details: only to your own named account
+- Appoint another attorney: no, unless you name that person
+Agents sometimes suggest one wide power "to save cost". It saves cost for them.
+## The company case
+Head office asks an agent to form a company in Dubai. The power then comes from the Chinese company, not from the director as a private person. It needs the company's notarised licence and resolution behind it. We write the exact company name to be formed, shareholding and capital, so that nothing else can be signed with it.
+## Practical points in China
+Notary offices in smaller cities seldom see UAE cases. Take our bilingual draft with you, ask for the English version inside the booklet and have it authenticated for consular use, not as an apostille. Keep a scan of every page, including seals on the back. The original travels by tracked courier. When a [notary appointment in Dubai](/services/notary-public-legal-attestations/china/) is possible during a trip, it is the simpler choice.
+Q: Can husband and wife buy together and one sign for both?
+R: Yes, with a power from the other spouse that names this purchase. Developers have their own form requirements.
+Q: Is a power signed with a fingerprint accepted?
+R: In China a fingerprint is common. For Dubai a clear signature is needed; the fingerprint may be added.
+Q: Does the power expire automatically?
+R: Only if it states a date or the law ends it. We recommend a date that fits the job, for example the planned handover plus three months.
+Q: Can the attorney open a bank account for me?
+R: Banks usually want to meet or verify the account holder. A power alone is rarely enough.
+S: courts dld mofabeijing
+
+=== legal-typing-form-drafting
+D: Legal typing in Dubai for Chinese clients: addresses, pinyin, number units like 万 and 亿, warehouse and labour forms, all checked in two languages.
+E: Forms fail on small things: 万 and thousand, province before city, surname after given name. We type and check them for Chinese applicants.
+A: We complete government forms, declarations, letters and simple agreements in Arabic and English for Chinese residents and companies in Dubai, based on your originals. Translations with legal effect are done by licensed legal translators, and disputes belong to lawyers.
+K: Large numbers are the most expensive mistakes | Addresses are turned around for UAE forms | Use one English company name on everything | Chat agreements should be put on paper
+B: Input=Chinese or English originals || Output=Arabic and English forms and letters || Check=Names, numbers, dates and units
+## Five conversions we make every time
+1. **Numbers:** Chinese counts in 万 (ten thousand) and 亿 (hundred million). We write the dirham amount in figures and in words.
+2. **Addresses:** China goes from province to room number; UAE forms go the other way.
+3. **Names:** surname and given name fields, without a comma, as in the passport.
+4. **Dates:** 2026年3月4日 becomes 4 March 2026, never 04/03/26.
+5. **Units:** square metres and square feet. Dubai leases and sales often use square feet, and one mistaken unit changes a price tenfold.
+## Typical orders from Chinese businesses
+Warehouse and shop lease addenda, delivery and payment terms for local buyers, warning letters to staff, salary certificates, letters to customs about a wrong description of goods, and authorisation letters for drivers. We also convert WeChat arrangements into a short agreement that both sides sign. If a buyer refuses to sign a one-page order, that is useful to know before the goods leave the warehouse.
+## Language and trust
+Do not sign an Arabic page because someone says "it is the standard form". Ask for the English version, compare names, sums and duration, and take the time you need. Our draft includes a list of the main points in simple English, which you can translate quickly. Next steps such as sworn signatures are explained under [notary services](/services/notary-public-legal-attestations/china/).
+Q: Can you type directly from a Chinese contract?
+R: For a summary form, yes, with your help. If the contract itself must be filed, a licensed translator prepares it.
+Q: Is a contract with only a company chop valid with a Dubai buyer?
+R: Ask for a signature by a person who is authorised in the licence or by a power, together with the stamp.
+Q: Which law should our sales contract mention?
+R: That is a legal question with real consequences for collecting money. Ask a lawyer who works between China and the UAE.
+Q: Can you fix a form that was rejected?
+R: Yes. Send the rejection message and the old form. Often only one field is wrong.
+S: ugov mofa
+
+=== pro-services
+D: PRO support for Chinese companies in Dubai: staff rotation, labour camps, customs, government counters and reports to headquarters in plain English.
+E: A Chinese project office changes people faster than its papers. A PRO keeps licences, permits and cards in step.
+A: We act as government liaison for Chinese-owned companies in Dubai: licence, work permits, residence, customs code, municipality and attestations. Headquarters receives clear English lists of what is valid, what expires and what is needed next.
+K: One list for all staff, with pinyin and passport numbers | Hand over logins when a manager leaves | No informal shortcuts; official fees only | Reply times allow for the four-hour difference
+B: Main contacts=DET, MOHRE, GDRFA, ICP, Dubai Customs, municipality || Typical client=Trading firm, project office, restaurant group || Report language=English, simple wording
+## What usually goes wrong after two years
+The first manager set everything up with his own phone number and email. He returns to Hangzhou, his number is switched off, and no one can receive the codes for the labour portal, customs or tax. Our first task is to move these registrations to a company number and mailbox. Do this while the old manager is still here to approve it.
+## Staff housing and transport
+Companies with technicians and workers have duties beyond visas. Shared accommodation has to meet standards and be registered. Transport and midday break rules in summer apply on sites. Inspectors look at contracts, pay slips and beds. Rules of this kind differ from those in China, so newly arrived site managers should get a one-page briefing.
+## Working with headquarters
+Headquarters likes tables. We can send a status list with green, yellow and red items, the document needed and the person who must act. Decisions that take a week in China should be requested two weeks ahead. During Spring Festival only prepared files move.
+On fees: official payments are made against a government receipt. If someone offers to "arrange" an approval through a relationship, decline. The risk is criminal, not commercial.
+For approvals linked to goods, continue with the [municipality page](/services/dubai-municipality-approvals/china/).
+Q: Do you speak Chinese?
+R: Our reports and forms are in English and Arabic. Please ask in advance whether an interpreter can join a meeting.
+Q: Can you visit our site in an industrial area?
+R: Site visits for collecting documents and signatures can be agreed when needed.
+Q: Who is responsible if a permit expires?
+R: The employer, by law. We remind and prepare, but approval, payment and signatures must come in time.
+Q: Can one PRO serve several sister companies?
+R: Yes, with a separate authorisation and list for each company.
+S: mohre det customs
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel and Tadbeer centres explained for Chinese residents and employers in Dubai: which counter, which papers, which app, with worked examples.
+E: 签证, 劳工, 家政: visas, labour, home help. Three subjects, three kinds of centres in Dubai.
+A: Amer handles visas and residence, Tasheel handles company labour permits, Tadbeer handles domestic workers. For Chinese residents and employers we identify the right centre, prepare documents with correct pinyin and submit on your behalf where allowed.
+K: Visa questions go to Amer | Work permits go to Tasheel | Nannies and cooks go to Tadbeer | Chinese apps and payment codes may not work at the counter
+B: Amer (签证)=Residence, entry permits, extensions || Tasheel (劳工)=Offers, contracts, work permits || Tadbeer (家政)=Domestic staff
+## Which counter? Examples from Chinese companies
+- A restaurant hires a noodle chef from Lanzhou: Tasheel first, for the offer and permit. The immigration steps come next.
+- The restaurant owner's wife moves from China: Amer, with the attested marriage certificate.
+- A family looks for a Chinese-speaking nanny: Tadbeer. A person who stays visa-free may not work in a home.
+- A technician's visit ends tomorrow, but the machine is not ready: Amer for an extension, and a check whether he needed a permit.
+- A worker wants to change to another Chinese company: Tasheel, with notice period and cancellation in the right order.
+## Prepare on one page
+For each person write: passport number, pinyin name, nationality, birth date, UAE phone, address in Dubai, employer or sponsor. Staff at the counter type from this page. It avoids spelling out names in a noisy hall. Photos need a white background and must be recent; beauty filters lead to rejection.
+## Paying and following up
+Have a bank card ready, as not every centre takes mobile payment. Keep the receipt with the application number. Status messages arrive by SMS in English or Arabic. Send us a screenshot if the wording is unclear, because "returned for modification" and "rejected" are two very different things: the first needs a correction, the second a new decision.
+Contract details for employees are on the [visa page](/services/visa-processing/china/).
+Q: Is there a Chinese-language counter?
+R: Some centres have multilingual staff, but do not rely on it. Bring the prepared page.
+Q: Can a manager collect cards for the whole team?
+R: Delivery is often by courier. Biometrics always need the person.
+Q: Must the noodle chef have a diploma?
+R: Depending on the job title and level, experience can be enough. We check the title before the offer is issued.
+Q: What if two employees have the same name?
+R: Use passport number and birth date in every message, never the name alone.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health insurance in Dubai for Chinese employers and families: legal minimum, project staff, Chinese-speaking clinics, TCM cover and claims without fapiao.
+E: Social insurance in China does not cover a hospital in Dubai. What Chinese employers must arrange for each person here.
+A: Dubai law makes the employer insure each employee and the sponsor insure the family. Chinese social insurance or an accident policy bought for travel does not meet the rule. We collect the data, compare licensed plans and link the certificates to the residence files.
+K: A group accident policy from China is not health insurance here | Site staff and managers may have different plans | TCM is covered only if the plan says so | Keep itemised bills for refunds at home
+B: Basis=Dubai Health Insurance Law || Minimum=Essential Benefits Plan for eligible lower salaries || Bill language=English or Arabic, so arrange translation for claims in China
+## Project staff: three covers that are not the same
+Head offices often send workers with a travel or accident policy and think that it settles everything. In Dubai you separate:
+1. **Health insurance**, required for residence, for illness and basic treatment
+2. **Work injury cover**, because labour law makes the employer responsible for accidents at work
+3. **Repatriation or accident policy from China**, useful as an addition
+Ask who pays if a worker breaks an arm on site. If no one can answer in one sentence, a gap exists.
+## Choosing a network
+Managers with families look for clinics with Chinese-speaking doctors. There are some in Dubai, but not each insurer pays them directly. Give us the clinic names you like and we check them against the network list. For workers in Jebel Ali or an industrial area, distance and opening hours count more than a famous hospital.
+## Medicines and Chinese medicine
+Do not bring large amounts of medicine from home. Certain cold remedies contain controlled substances, and herbal products can be stopped at customs. Treatment such as acupuncture is offered by licensed practitioners. The plan must list alternative medicine for a refund.
+Family members are the sponsor's duty; see [family documents for China](/services/family-visit-visa-documentation/china/).
+Q: Can we insure staff only after the probation period?
+R: No. Cover belongs to the residence process from the beginning.
+Q: Will our insurer in China refund treatment in Dubai?
+R: Maybe, if the policy covers stays abroad. Ask which report and translated bills are needed. A Dubai clinic issues an invoice, not a fapiao.
+Q: Is the yearly health check from China included?
+R: A full check-up is usually not part of basic plans. Larger plans may contribute to it.
+Q: What happens when an employee leaves?
+R: Cancel the insurance with the visa and ask for the unused premium, if the contract allows a refund.
+S: dha mohre
+
+=== dubai-municipality-approvals
+D: Dubai Municipality registration for Chinese goods and restaurants: cosmetics, food, toys, Arabic labels, factory papers and hotpot kitchens done right.
+E: The goods are finished and the container is booked. Then someone asks for the Montaji number. How to avoid this moment.
+A: Cosmetics, food, supplements, detergents and similar consumer goods from China must be registered in Dubai before they are sold, and restaurants need approved kitchens. We check formulas and labels before shipment, register the products and follow restaurant inspections.
+K: Register first, ship second | Ask the factory for the real formula, in percent | OEM goods need a brand authorisation | Hotpot and barbecue concepts need strong extraction
+B: Consumer goods=Montaji system || Food=Food registration and import control || Label=Arabic and English information, dates printed clearly
+## Working with a factory in Guangdong
+Factories that sell worldwide are used to giving a certificate file in ten minutes. Look carefully: test reports for a similar product, an expired GMP certificate or a brand name that is not yours will be rejected. Request in writing:
+- Full ingredient list with INCI names and percentages, signed by the factory
+- Certificate of analysis with batch number
+- GMP certificate valid on the filing date
+- Free sale certificate, authenticated for the UAE
+- Authorisation letter if you use a brand that belongs to someone else
+## Labels
+Chinese production dates as 20260304 confuse shoppers and inspectors. Use day, month and year with "production" and "expiry" in words. Whitening, slimming and medical promises are the usual reasons for refusal. If only the Chinese label exists, plan the Arabic and English sticker before the goods arrive, because relabelling in a bonded warehouse costs more than printing.
+Food with pork, alcohol, insects or certain additives is a special case. Meat extracts in instant noodles and soup bases bring veterinary and halal requirements.
+## Restaurants and bubble tea
+A hotpot restaurant has gas or induction at each table, and that changes fire safety, ventilation and electricity load. Have an engineer look at the unit before you sign. Bubble tea shops are easier, but water, storage and food handling still get inspected. Staff who touch food need the corresponding health and training papers.
+The licence activity must cover all of it; see [DET services](/services/det-services/china/).
+Q: Do we need registration for re-export only?
+R: Goods in transit or re-export follow different rules. The moment you sell one box locally, registration applies.
+Q: Is each colour of a lipstick registered separately?
+R: Variants can often be grouped, depending on category. We check it at the start, since it affects fees.
+Q: Can our Dubai customer register the product instead?
+R: Yes, but then he controls the registration. Agree on what happens if you change distributor.
+Q: Are toys and lamps included?
+R: They mostly fall under federal conformity schemes, and some items under municipal rules. We sort your product list by authority.
+S: dm moiat
+
+=== official-government-approvals-clearances
+D: Approvals beyond the Dubai licence for Chinese investors: telecom devices, EVs, drones, contracting, tourism and training. Who decides and what to file.
+E: High-tech goods from China are popular in Dubai, and most of them touch a regulator. An overview by product and project.
+A: Telecom equipment, drones, vehicles, construction and tourism need approval from UAE bodies in addition to the DET licence. We match your products or project to the authority, prepare the documents and keep the order of steps clear.
+K: Type approval is per model, not per brand | Drones need permission to import and to fly | Contractor class limits building height or value | Start with technical files, not with brochures
+B: Telecom and radio=Telecommunications and Digital Government Regulatory Authority || Product safety=Ministry of Industry and Advanced Technology || Drones=Civil aviation authorities || Building=Dubai Municipality or the zone's authority
+## Products
+**Smart devices.** Anything with Wi-Fi, Bluetooth or a SIM card needs type approval. Give the exact model number: a changed radio module makes a new model. Hardware with calling or encryption functions gets more attention.
+**Electric vehicles and chargers.** Cars need conformity with Gulf specifications. A model made for the Chinese market can lack the right cooling, software language or approvals, and parallel imports are a frequent cause of refused registrations. Chargers involve the electricity authority.
+**Drones and cameras.** Import, sale and use have separate permissions. Tourists have lost drones at the airport; companies lose shipments.
+## Projects
+**Construction.** Classification depends on engineers registered here and on proven projects. Building permits come from the authority of the area: municipality, free zone or master developer.
+**Tour groups.** Inbound tourism for Chinese groups is a licensed activity with guide permits. Guides from China may not simply accompany and explain at sights.
+**Training and schools.** Language or technical training is supervised by KHDA.
+## Building the file
+We ask for technical data sheets, test reports by recognised laboratories, factory certificates and pictures of labels. Each item gets a line in a table: authority, form, fee, status. This also shows headquarters why a shipment should wait. Products for skin or food go to [municipality registration](/services/dubai-municipality-approvals/china/).
+Q: Is a CE certificate from our supplier enough?
+R: It helps only if it is genuine, belongs to the exact model and comes with the test report. The UAE procedure is still required.
+Q: Can we exhibit unapproved devices at a trade fair?
+R: Fairs use temporary import and special permission. Arrange this with the organiser and customs in advance.
+Q: How do we prove project experience in China?
+R: With completion certificates and contracts, notarised and legalised, plus client contacts.
+Q: May we begin selling after we have applied?
+R: No. Wait for the approval; platforms and customs check the number.
+S: tdra moiat dm khda
+
+=== virtual-office-ejari-registration
+D: Office, warehouse or virtual desk in Dubai for Chinese traders: which lease supports which licence, Ejari, customs needs and visas for project staff.
+E: A desk supports a licence. It does not store a container. Choosing the right space in Dubai for a Chinese trading or service company.
+A: Chinese service firms and first-year traders can often begin with a flexi desk registered in Ejari or a free zone desk. Companies that hold stock need a warehouse lease as well. We check authority, bank, customs and visa needs before you pay.
+K: Desk for paperwork, warehouse for goods | One lease per licence | Visa numbers follow the size of the space | Business centres sell different qualities under one name
+B: Desk is suitable for=Order handling, sourcing, design, agency work || Warehouse needed for=Stock, repacking, own distribution || Registration=Ejari on the mainland, zone lease in free zones
+## Three stages of a trading company
+**Stage one: testing the market.** Orders go straight from the factory to the buyer, and you need a licence, a bank account and a person. A desk is enough.
+**Stage two: small stock.** Use a logistics provider who stores under his own licence. You stay flexible, but clarify who appears as importer on the customs papers.
+**Stage three: own distribution.** A warehouse in Al Quoz, Dubai Investment Park or Jebel Ali, or a unit in a wholesale market. Here civil defence, loading and racks play a role, and more visas become possible.
+Going straight to stage three because "rent is only paid once a year" is a costly habit: with cheques in advance it binds a lot of cash.
+## Check the centre
+- Visit it, or ask someone to walk through on video
+- See the licence of the provider and a sample Ejari
+- Ask how many companies use the same room
+- Make sure your company name can be shown at the reception
+- Clarify whether mail and bank visits are answered in your name
+## Banks and Chinese owners
+Banks verify the address, the business and the source of funds with care. A desk without staff, a shareholder in China and large round payments together make a difficult file. A resident manager, a few purchase orders and a proper lease make a better one. Prepare it at the same time as [company formation](/services/company-formation/china/).
+Q: Can we live in the office at the start?
+R: No. Sleeping in an office or warehouse is prohibited and dangerous. Staff need registered accommodation.
+Q: Can several brands from our group share a showroom?
+R: One licensed company can show several brands. Different companies need their own leases or a clear sublease that is approved.
+Q: Is rent paid monthly?
+R: Often in one to four cheques for a year. Business centres are more flexible.
+Q: Does Ejari register the warehouse too?
+R: On the mainland, yes. In free zones the zone registers its own leases.
+S: dld det customs

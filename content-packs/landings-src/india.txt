@@ -1,0 +1,458 @@
+=== company-formation
+D: Setting up a Dubai company from India: FEMA and LRS rules on sending capital, which Indian papers need MEA attestation, and mainland or free zone.
+E: The Dubai licence is the easy half. For owners in India, the order in which capital, FEMA reporting and attested papers move decides how smooth the setup is.
+A: An Indian resident can own a Dubai company, but the investment counts as overseas direct investment under India's foreign exchange rules. Settle the bank route and reporting in India first, then reserve the name, sign the memorandum and collect the licence in Dubai.
+K: Capital leaves India through an authorised dealer bank, never through a friend's account | Individuals and companies in India follow different overseas investment rules | Company papers go through a chamber of commerce, the MEA and the UAE embassy | CEPA helps goods that qualify by origin, not every shipment
+B: India's rulebook=Overseas Investment Rules 2022, administered by the RBI || Annual limit for individuals=USD 250,000 per financial year under the Liberalised Remittance Scheme || Trade agreement=India-UAE CEPA, in force since May 2022 || Time difference=Dubai is 1.5 hours behind India
+## Decide who in India will be the shareholder
+This choice comes before the trade name, because it changes the paperwork on both sides. A resident individual invests within the Liberalised Remittance Scheme limit and, under the 2022 rules, faces restrictions on financial services businesses and on foreign entities that have their own subsidiaries. A private limited company or LLP uses the overseas investment route for Indian entities, with a board or partners' resolution and its own financial limits.
+Relatives often plan to pool their limits. Each person must then really be a shareholder and appear in the memorandum with the amount they paid. Tell us the final list before drafting starts: adding a brother or spouse later means an [amended memorandum](/services/moa-drafting-amendments/india/), not a quick correction.
+## How the money should travel
+Your bank in India reports the investment to the Reserve Bank and will ask for the draft memorandum, the licence application and the share value. We prepare those Dubai papers in the form a bank expects. Do not settle setup costs through informal transfers. The share capital in Dubai has to match what was declared in India, and gaps surface later, at the first annual report or when you want to bring profits home.
+Tax collected at source also applies to large remittances. For investment it has been 20 percent above Rs 10 lakh a year, and it is set off against your Indian tax. Plan your cash for it and check the current rate.
+## Mainland or free zone for the way Indian firms trade
+- Selling to shops, contractors or households in Dubai: a mainland licence is usually the straightforward choice.
+- Re-exporting Indian goods to Africa, the Gulf or Europe: a free zone near the port or airport can suit better.
+- Software, design or back-office work for clients abroad: a small free zone package is often enough, though Indian tax advice on where the company is managed matters more here.
+- Gold, diamonds and jewellery: the activity needs its own licence category and stricter anti-money-laundering checks.
+For CEPA duty rates, the Indian exporter obtains a certificate of origin. Owning a company in both countries does not by itself give any preference.
+Q: Can I use my LRS limit to buy shares in my own Dubai company?
+R: In general yes, as overseas direct investment by a resident individual, reported through your authorised dealer bank. The rules restrict financial services activities and some structures with subsidiaries, so let the bank or a chartered accountant clear the plan before you pay.
+Q: Is an Indian partner without a UAE visa allowed on the licence?
+R: Yes. A shareholder does not need UAE residence to own shares. A manager who signs at banks and authorities is far more practical if they are resident or visit often.
+Q: Does the Dubai company have to be declared in India?
+R: Residents generally disclose foreign shares and accounts in the Indian return, and controlling stakes bring yearly reporting to the Reserve Bank. Your chartered accountant should hold copies of the licence and accounts from the first year.
+Q: Can I start before my documents are attested?
+R: Individuals often can, because a passport is the main paper. If an Indian company is the shareholder, its attested incorporation documents and resolution are needed first, so begin those early.
+S: rbi mea det
+
+=== moa-drafting-amendments
+D: Dubai memorandum for Indian shareholders: passport names, family shareholdings, an Indian company as partner and changes that touch RBI reporting.
+E: A memorandum that suits an Indian family or company: correct names, clear shares and wording your bank in India can match with its overseas investment records.
+A: The memorandum of a Dubai company must show each Indian shareholder exactly as the passport does, with the share value that was remitted from India. We draft it in Arabic and English, arrange signature in person, online or by attorney, and prepare later amendments.
+K: Passport spelling wins over PAN, Aadhaar or degree spelling | A company in India needs an attested resolution naming who signs | Share transfers in Dubai can also need reporting in India | Management powers deserve more thought than the share split
+B: Languages=Arabic and English, with Arabic prevailing || Common Indian partners=Individuals, private limited companies, LLPs || Signing from India=Online notary or attested power of attorney
+## Names: small differences, long delays
+Indian documents often carry the same person in several forms: initials expanded in one place, a father's name in another, no surname at all in a third. The Dubai memorandum follows the passport. Where a passport shows a single name, we raise it at the start, because the licensing file, the bank and the immigration file all have to agree afterwards.
+## Clauses that matter in a family business
+Many Indian-owned companies in Dubai have two brothers, a parent and a cousin as partners, with one of them living here. The standard text rarely says what happens when the resident partner wants to leave. We ask about these points before drafting:
+- Who may sign cheques, leases and visa applications, and up to what amount
+- How profits are split when one partner works in the business and others only invest
+- What price applies if a partner sells, and whether the family has the first right to buy
+- What heirs receive if a partner dies, which should also be discussed with a lawyer
+## When the partner is a company in India
+The authority wants the certificate of incorporation, the memorandum and articles, and a resolution approving the investment and naming the signatory. The UAE missions treat a memorandum and articles as separate documents for attestation, so budget for two items. For an LLP, the LLP agreement takes the place of the articles.
+## Amendments and the Indian side
+Moving shares between an Indian resident and someone else is also a transaction under the overseas investment rules, with pricing and reporting conditions. We time the Dubai amendment so that you can show your bank the draft before it is signed. See also [company formation for Indian investors](/services/company-formation/india/).
+Q: My passport has no surname. Can I still be a shareholder?
+R: Usually yes, but every document has to repeat the name in the same way and some systems need the father's name as well. Send us the passport page first, so the file is opened correctly.
+Q: Can my wife in Mumbai sign the memorandum without travelling?
+R: She can normally sign before the notary online if identity checks succeed, or appoint an attorney through a power of attorney legalised for the UAE. We confirm which one the licensing authority accepts for your company type.
+Q: Do nominee arrangements with friends make sense?
+R: We advise against them. The UAE keeps a register of real beneficial owners, and Indian rules look at who actually invested. A hidden owner has weak protection in both countries.
+Q: We want to raise the capital. Is that only a Dubai change?
+R: No. New money from India is a fresh overseas investment and goes through your bank with its own reporting, before the amended memorandum shows the higher amount.
+S: det rbi courts
+
+=== trade-license
+D: Renewing a Dubai trade licence when the owners live in India: lease timing, absent partners, changes to file with the renewal and the Indian year-end.
+E: Renewal from India fails for ordinary reasons: an expired Ejari, a partner's old passport, or a manager who has left. We check them two months ahead.
+A: An Indian owner can renew a Dubai licence without flying in. The lease must be valid, partner and manager details current, and any fines or approvals settled. We run those checks about two months before expiry and send you one payment figure in dirhams.
+K: Start with the tenancy contract, not the licence | New Indian passports must be updated in the licence file | Changes are cheaper when filed together with the renewal | A dormant company still has yearly duties
+B: Best time to start=About 60 days before expiry || Usual blocker=Lease or Ejari that ends before the licence || Year ends to watch=Indian year ends in March, many Dubai companies use December
+## The five checks we run for owners in India
+1. Is the Ejari valid long enough for the renewal to be issued?
+2. Did any partner renew a passport? The number changes with every new Indian booklet.
+3. Is the named manager still employed and resident?
+4. Are there open fines at the municipality, labour or immigration authorities?
+5. Does an activity need a renewed approval, such as food, education or transport?
+Each of these can be solved from India. What cannot be solved quickly is finding all of them in the last week.
+## Two calendars, one business
+Many Indian owners look at their Dubai company in March, when the Indian financial year closes, and are surprised that the licence lapsed in January. Put three dates side by side: licence expiry, UAE corporate tax filing (due nine months after the company's own year end) and the Indian return, in which foreign shares and accounts are disclosed. We share the first date with you in writing after each renewal.
+## Renew, change or close
+Trading patterns shift. A company opened for textiles may now sell electronics, or the partner who ran it has moved back to Pune. Renewal is a sensible moment to add an activity, change the manager or reduce the office. If the business has stopped, a proper cancellation is better than silence: an expired licence keeps collecting penalties, and it stays on record against partners who later want a new company or a visa. Our [DET services page for India](/services/det-services/india/) covers amendments in detail.
+Q: Can I pay the renewal from an Indian bank account?
+R: The simplest way is from the company's own UAE account. Payment from India is a foreign remittance with its own purpose code, so ask your bank before the deadline is near.
+Q: I live in Chennai and my partner has the UAE Pass. Is that enough?
+R: Often a resident partner or manager can approve the renewal digitally. Some changes need all partners. We tell you which signatures your file needs before any payment.
+Q: The licence expired eight months ago. What now?
+R: It can usually still be renewed with penalties, or cancelled. We first get the exact outstanding amounts, because fines from other authorities may be larger than the licence penalty.
+Q: Do we need to renew if we had no sales this year?
+R: Yes, as long as you want to keep the company. No turnover does not suspend the licence, the lease or tax registration duties.
+S: det tax
+
+=== det-services
+D: DET licensing for Indian businesses: picking activity codes for trading, IT and jewellery, food approvals, trade names in Indian languages and amendments.
+E: The activity code on a DET licence decides approvals, visas and even bank questions. Here is how typical Indian businesses map to Dubai's list.
+A: Dubai's Department of Economy and Tourism licenses mainland companies by activity. We match your Indian business to the right activity codes, check which outside approvals they trigger, reserve the name and file the application or amendment.
+K: "Import export" is not one activity in Dubai | Jewellery, food, education and healthcare need further approvals | Brand names used in India still have to be free in Dubai | An activity can be added later, but the bank will ask why
+B: Authority=Department of Economy and Tourism (DET) || Licence types=Commercial, professional, industrial, tourism || Often confused with=A GST registration or shop licence in India
+## From an Indian business description to a DET activity
+In India, one GST registration may cover everything a trader does. DET works from a list, and each product group is its own line. "General trading" exists as a broad option, with different costs and closer bank questions. Typical matches we discuss:
+- A Surat textile house: textile and ready-made garment trading, sometimes with a tailoring line
+- An IT services firm from Bengaluru: IT consultancy or software development, a professional activity rather than trading
+- A jewellery family from Jaipur: gold and precious metals or jewellery trading, with anti-money-laundering registration
+- A caterer or sweet shop: a food activity that starts with premises and municipality approval
+## Names: what works and what is refused
+A family name is allowed when that person is a partner, and usually in full rather than as initials. Religious references, names of authorities and words that suggest banking or insurance without the licence are turned down. If you own a trademark in India, it protects you there, not here, so check the Dubai register before printing signboards.
+## Changing the licence later
+Indian groups often start with one line and add others within a year. Each new activity can bring a new approval, a higher share of premises or a different licence class. We check the effect on [municipality approvals](/services/dubai-municipality-approvals/india/) and visas first, then file the amendment. If a partner in India changes too, one combined application saves a round of signatures.
+Q: Which licence do I need to import spices and sell to supermarkets?
+R: A commercial licence with the matching foodstuff trading activity, a registered warehouse or store, and product registration with Dubai Municipality before the goods are sold.
+Q: Can a chartered accountant from India practise under a DET licence?
+R: Accounting and audit are regulated. Bookkeeping and consultancy have different conditions from audit, which needs registration of the practitioner with the UAE authorities. We check your exact service before you apply.
+Q: Is an e-commerce licence enough to sell on Indian and UAE marketplaces?
+R: It covers online selling from Dubai. Goods still need product registration where it applies, and sales into India follow Indian customs and tax rules.
+Q: Can I keep my Indian brand name if someone in Dubai already uses it?
+R: Usually not as a trade name. We search variations, and a trademark lawyer can advise whether the other use can be challenged.
+S: det dm
+
+=== visa-processing
+D: UAE residence for Indian owners and staff: degree attestation order, MOHRE steps, single-name passports and what we can and cannot do for you.
+E: For Indian candidates the visa steps in Dubai take less time than the degree attestation in India. We plan both together so nobody waits for a stamp.
+A: Indian owners can apply for residence through their own licensed company, and staff through a MOHRE work permit. We prepare and submit the file; the UAE authorities decide. For skilled jobs the degree should be attested in India before the work permit stage.
+K: Start degree attestation when the offer is signed | The passport name must match the degree, or be explained | Never let a candidate begin work on a visit visa | We support applications; we do not issue or guarantee visas
+B: Usual order=Work permit, entry or status change, medical, biometrics, Emirates ID || Paper from India=Degree attested by the state, MEA and UAE mission || Decided by=MOHRE, GDRFA and ICP
+## Where Indian files get stuck
+The bottleneck is seldom the embassy. It is the university or state department that has to confirm an older degree, sometimes in a state where the candidate no longer lives. MOHRE has started checking foreign qualifications digitally for jobs at skill levels 1 to 4, so an unattested or unverifiable degree is noticed early. Remove any lamination: the missions ask for unlaminated originals.
+The second cause is the name. A degree in the name "R. Suresh Kumar" and a passport for "Suresh Kumar Ramasamy" belong to the same person, but someone has to show it. An affidavit or a one-and-the-same certificate solves this if it is prepared before submission.
+## Owner, employee or freelancer
+- Partner in a Dubai company: a residence file based on the licence and shareholding
+- Employee: an offer letter through MOHRE, then the work permit; the employer pays the government costs of hiring
+- Professional without an employer: a freelance or self-sponsored route, with its own conditions
+- Long-term options such as the Golden Visa have separate tests for investors and skilled professionals
+## Before the candidate books a flight
+Indian passport holders need the right entry permit in advance unless they meet the conditions for a visa on arrival, which depend on certain foreign visas or residence permits and changed several times in 2026. We check the current position with the authority, so that your employee is not refused at check-in. After arrival come the [medical test and Emirates ID](/services/emirates-id-medical-fitness/india/).
+Q: Is a diploma from an Indian polytechnic accepted?
+R: For many technical jobs a diploma supports the skill level, if it is attested. The job title in the offer has to fit the qualification, so we compare them before filing.
+Q: Who pays for the visa of an Indian employee?
+R: UAE labour law puts recruitment and work permit costs on the employer. Agents in India who ask the worker for this money are a warning sign.
+Q: Does a police clearance certificate come from India or the UAE?
+R: It depends on the role and on where the person lived. When one is requested for a candidate in India, it is issued there and then legalised like other documents.
+Q: Can you promise approval if all papers are in order?
+R: No one can. A complete file avoids the usual reasons for refusal, and the authority makes the decision.
+S: mohre gdrfa icp mea
+
+=== emirates-id-medical-fitness
+D: Emirates ID and medical test for Indian residents in Dubai: what the screening covers, booking after arrival, name on the card and families with children.
+E: The last mile of an Indian resident's visa: medical fitness, fingerprints and the card. Mostly routine, if the name and the appointment order are right.
+A: Indian nationals complete a medical fitness test in the UAE, give biometrics if they have not done so before, and then receive the Emirates ID. Tests done in India are not used for residence. We book the appointments and follow the result and the card.
+K: The test must be done in the UAE at an approved centre | Adults are screened; young children normally are not | The card repeats the passport name, so check it first | Keep the Indian phone number, but register a UAE one
+B: Where=Approved medical fitness centres in Dubai || What to bring=Passport, entry permit or status change, photo || Issued by=Federal Authority for Identity and Citizenship (ICP)
+## What happens in which order
+1. The entry permit or change of status is active.
+2. We open the medical application and book a centre near your home or office.
+3. Blood sample and chest X-ray for adults, with the result sent electronically.
+4. Fingerprints and photo at an ICP point, unless your data is already stored from an earlier stay.
+5. Residence approval, then the printed card.
+## Health questions Indian applicants ask first
+Diabetes and high blood pressure are common worries and are not what this screening is about. It looks for a short list of communicable diseases. People who had tuberculosis years ago should tell us and bring treatment records, because an old scar on an X-ray can lead to extra tests and more days. Pregnant women should inform the centre, so that the X-ray is handled correctly.
+## The name on the card
+Bank accounts, tenancy contracts and the driving licence will all copy the Emirates ID. If your Indian passport shows given name and surname in an unusual split, look at the English and Arabic spelling on the application before it is submitted. The Arabic version is written by sound; two brothers can end up with two spellings of one family name if nobody compares them.
+## Families arriving together
+When a spouse and children join, their files usually follow yours, because your residence supports theirs. Plan for the school year: Indian-curriculum schools in Dubai start in April, and most ask for the child's Emirates ID or application receipt. The [family visa page for India](/services/family-visit-visa-documentation/india/) lists the certificates to attest beforehand.
+Q: I had a UAE visa in 2015. Do I need fingerprints again?
+R: Possibly not, because the authority may still hold your biometrics. The application shows whether a visit is required.
+Q: Can I travel to India while my card is being printed?
+R: Once the residence is approved you can usually travel, but check first that it appears in the system. Leaving before the medical and residence steps finish can restart part of the process.
+Q: Is a medical report from an Indian hospital useful?
+R: Not for the residence test itself. It helps if the centre asks about an old illness or surgery.
+Q: What if I lose the card in India?
+R: Report it and apply for a replacement through ICP. Carry a digital copy in the official app, and contact us before your return flight if you are unsure about re-entry.
+S: icp dha gdrfa
+
+=== family-visit-visa-documentation
+D: Bringing a spouse, children or parents from India to Dubai: marriage and birth certificate attestation, income proof, parents' rules and visit visas.
+E: Family files from India stand on two certificates: marriage and birth. We check format, spelling and attestation before anyone applies.
+A: Residents in Dubai can sponsor a spouse and children, and in some cases parents, from India. The marriage and birth certificates need legalisation for the UAE and an Arabic translation if asked. We prepare the file; the residency authority decides.
+K: A temple or church certificate alone is not enough: use the registrar's | Birth certificates should show both parents' names | Parents have a higher income test and yearly insurance | Visit visas suit short stays, not school admission
+B: Income guide=AED 4,000 a month, or AED 3,000 with housing, for spouse and children || Certificates=Registrar-issued, legalised for the UAE || Authority=GDRFA Dubai
+## The certificates, and why older ones fail
+Marriages in India may be recorded by a temple, church, gurdwara or kazi. For the UAE you need the certificate from the government marriage registrar. Couples who married long ago and never registered can usually still register now, but it takes a visit to the home district. Birth certificates from the 1980s and 1990s bring a different problem: no first name, or only the father's name. Ask the municipal office to issue a corrected version before you start attestation.
+## Bringing parents
+Parents are harder to sponsor than a spouse or child. The income requirement is higher than for a spouse; press reports in 2026 mention AED 10,000 a month, and the authority may want proof that you support them and that both come together. Health insurance for elderly parents is a real yearly cost, so ask for a quote before you promise a permanent move. Many families choose repeated visit visas instead, timed around the Indian summer or a birth.
+## Visit visas for relatives
+- Host in Dubai: resident with proof of relationship and sufficient income
+- Closer relatives have lower income requirements than cousins and friends
+- Passport with at least six months left, and a name that includes more than one word where the airline or authority asks for it
+- Return ticket and travel insurance ready before check-in
+Overstaying costs money every day and can harm a later residence file. We note the exit date for you when the visa is issued.
+Q: My wife's passport still has her maiden name. Is that a problem?
+R: No, if the marriage certificate links the two of you clearly. The names have to match between that certificate and both passports.
+Q: Can I sponsor my son who is studying in India?
+R: Sons can be sponsored up to a certain age, and longer in some study cases. He also needs to enter the UAE regularly to keep residence. Send us his age and course, and we check the current rule.
+Q: Can my family wait in Dubai on a visit visa while papers are attested?
+R: They can visit, but the residence application still needs finished certificates. Attestation takes place largely in India, so it is easier to complete it before they fly.
+Q: Does my brother qualify as family?
+R: Not for normal family residence. He can come on a visit visa, or on his own work or company residence.
+S: gdrfa ugov mea
+
+=== document-clearing
+D: Clearing Indian documents for Dubai: which state office stamps first, MEA through its agencies, UAE mission, MOFA and translations from Indian languages.
+E: Every Indian document has its own first stamp. Send a scan and we tell you which state office, chamber or department begins the chain.
+A: Indian documents for Dubai pass through a state authority or chamber of commerce, the Ministry of External Affairs, a UAE mission and finally the UAE foreign ministry. An apostille on its own does not complete the route, because the UAE is not a member of the Apostille Convention.
+K: Education, personal and commercial papers start at three different offices | The MEA takes documents through designated agencies, not from individuals | The apostille is for other countries; the UAE uses attestation | Translate at the end, so that stamps are translated too
+B: Education papers=State education (HRD) department first || Personal papers=State home department or sub-divisional magistrate || Commercial papers=Chamber of commerce || Last step=UAE Ministry of Foreign Affairs
+## One country, many first stamps
+A degree from Kerala, a birth certificate from Punjab and an invoice from Gujarat do not share a starting point. The Ministry of External Affairs only stamps a document after a state or chamber signature that it can recognise. That is why "just get it attested in Delhi" is poor advice: without the first signature the paper comes back.
+If the home state is far away, ask about the magistrate route for degrees. It can be quicker, though some employers and authorities prefer the education department stamp.
+## Documents that need more than a stamp
+- Certificates in Hindi, Tamil, Bengali or another Indian language: a certified English translation, and later an Arabic one
+- Laminated degrees: the lamination has to come off, carefully
+- Digital certificates with a QR code: a printed copy may need certification before the state accepts it
+- Affidavits: executed before a notary on the correct stamp paper of that state
+## Already in Dubai with unattested papers?
+You do not always have to fly back. A relative can hand over originals in India with an authority letter, and the Indian missions in the UAE offer attestation for some Indian documents used here. They have published special rules for birth, education and marriage certificates. Which route is accepted depends on the office that will receive the paper, so we ask that office first. For signed papers, see [notary and attestation](/services/notary-public-legal-attestations/india/).
+Q: My agent in India offers an "apostille for Dubai". Is that right?
+R: Be careful. India is in the Apostille Convention and the UAE is not, so a UAE file needs attestation by the UAE mission. Ask the agent which UAE stamp is included.
+Q: Do you need my original degree?
+R: The attestation offices do. Use an insured courier, keep a colour scan and never send the only copy with a passenger you do not know.
+Q: How long does the whole chain take?
+R: It differs by state and university more than by embassy. A degree that needs university verification takes longest. We give an estimate after seeing the scan.
+Q: Can several certificates be done in one go?
+R: Yes, if they start at the same office. We group them, which saves courier trips.
+S: mea mofa
+
+=== notary-public-legal-attestations
+D: Notary in Dubai for Indian clients: signing here for use in India, signing in India for Dubai, stamp paper, consulate or notary, and Arabic rules.
+E: Two directions, two procedures: a paper signed in Dubai for India, and one signed in India for Dubai. We sort out which notary or mission is right.
+A: For use in Dubai, Indian clients sign before a Dubai notary, online or in person, in Arabic or bilingual form. For use in India, a paper signed in Dubai is usually executed at the Indian Consulate or notarised here and legalised for India.
+K: Ask where the document will be used before asking who signs it | An Indian notary's seal alone has no effect in Dubai | Property papers for India usually go through the consulate | Dubai notaries need a text with Arabic
+B: Used in Dubai=Dubai Courts notary or licensed private notary || Used in India=Indian Consulate in Dubai, or notary plus legalisation || Bring=Original passport and Emirates ID, if resident
+## Papers going to India
+The classic case is the sale of a flat in Hyderabad while the owner works in Dubai. The buyer's lawyer and the sub-registrar decide what they accept, and most prefer a power of attorney executed at the Indian Consulate. After it arrives in India it normally has to be stamped there within a fixed time. Ask your Indian advocate for the exact draft: registrars return papers over a missing survey number, not over the seal.
+Other frequent papers for India: gift deeds between parents and children, consent for a child's passport, bank mandates and life certificates for pensions.
+## Papers coming to Dubai
+Here the direction changes. A board resolution or declaration signed in Ahmedabad is notarised there, passes the state or chamber level, then the MEA and the UAE mission, and is translated into legal Arabic in Dubai. Signing online before a UAE notary often avoids all of that, if the signatory can be identified and the document type is allowed.
+## What a Dubai notary will refuse
+- Blank spaces or amounts "to be filled later"
+- A text only in English or Hindi where Arabic is required
+- Someone who does not understand the language of the paper and has no interpreter
+- An expired passport, even if a new one has been applied for
+We read the draft for these points the day before the appointment. If someone else should act for you over a longer time, look at the [power of attorney page](/services/online-poa-drafting-attestation/india/).
+Q: Is an Indian lawyer's notary stamp accepted by a Dubai bank?
+R: Not by itself. Banks ask for a legalised document or for signing in front of their own officer. Check with the bank before you courier anything.
+Q: Can I write a will in Dubai for assets in India?
+R: Dubai has options for non-Muslims to register wills, mainly for assets here. For property in India, speak to an Indian lawyer, and make sure the two wills do not cancel each other.
+Q: Do both parents have to appear for a child's travel consent?
+R: The parent who gives consent has to sign. The airline or consulate defines the wording, so bring their form.
+Q: Does an old power of attorney from 2010 still work?
+R: It may be valid on paper and still be refused. Offices often ask for a recent one, or proof that it was not revoked.
+S: courts cgidubai mea
+
+=== online-poa-drafting-attestation
+D: Power of attorney between India and Dubai: online signing before a UAE notary, attestation from India, precise powers for property, visas and company work.
+E: Let someone in Dubai sign for you while you stay in India. We draft narrow, usable powers and pick the quickest valid way to sign.
+A: A person in India can give a power of attorney for Dubai in two ways: by signing online before a UAE notary, if identification succeeds, or on paper in India followed by attestation through the MEA and the UAE mission. We draft the Arabic and English text for either route.
+K: Online signing is fastest when the notary can verify you | One purpose per document is safer than "all my affairs" | Banks and the land department have their own wording | Revoking it properly matters as much as granting it
+B: Route 1=Video session with a UAE notary || Route 2=Indian notary, state, MEA, UAE embassy or consulate, MOFA || Text=Arabic with English
+## Which powers do you really need?
+Indian clients often arrive with a two-page general power of attorney used at home. In Dubai it creates suspicion and gets questions. We start from the task instead:
+- Company: sign the memorandum, apply for the licence, deal with the free zone or DET
+- Property: buy, sell or rent one named unit, and collect the title deed
+- Residence: submit applications and receive documents for named family members
+- Vehicle: sell or export one car with its plate and chassis number
+Selling, borrowing and giving gifts must be written out. A notary will not read them into a general phrase.
+## Choosing the route from India
+The video session needs a stable connection, a valid passport and, for some services, a UAE Pass, which former residents may still have. If the notary cannot confirm your identity, use paper. In that case sign on proper stamp paper before a notary in India, and let the state authority and the MEA confirm it before the UAE mission does. Two witnesses with ID are sensible, because several Indian states expect them.
+## Protecting yourself
+Name one person, or two who must sign together. Add an end date. Keep the original with someone other than the attorney until it is needed. If trust ends, cancel it before a notary in the UAE and tell the bank, the land department and the attorney in writing. A phone call does not cancel anything. For the documents your attorney will then carry, see [document clearing](/services/document-clearing/india/).
+Q: Can my father in Delhi, who has never been to the UAE, sign online?
+R: Sometimes. It depends on the notary service and on whether his passport can be verified. We ask for his passport copy and check before booking.
+Q: Must my attorney live in Dubai?
+R: No, but it helps. The attorney has to show identification at each office and often return the next day.
+Q: Is a power of attorney signed at the Indian Consulate in Dubai valid here?
+R: That document is meant for use in India. For Dubai offices, use a Dubai notary.
+Q: Can I give power of attorney for my child's visa?
+R: Yes, limited to that application. State the child's passport number and the authority concerned.
+S: courts mea mofa
+
+=== legal-typing-form-drafting
+D: Legal typing for Indian clients in Dubai: names transferred into Arabic, addresses with PIN codes, affidavits, tenancy and labour forms without errors.
+E: A wrong letter in an Indian name can cost a week. We type government forms and simple legal texts with the passport beside the keyboard.
+A: We type and check Dubai government forms, declarations, letters and simple contracts for Indian residents and owners, in Arabic and English. Legal advice stays with licensed lawyers; we make sure that what is submitted is complete and consistent.
+K: Bring the passport, not a business card | Initials must be expanded in the same way everywhere | Indian date and number styles are converted | Read the Arabic name aloud before signing
+B: Languages=Arabic and English; Hindi and Urdu spoken in many offices || Frequent papers=Declarations, no-objection letters, tenancy and staff forms || Not included=Court pleadings and legal opinions
+## Typical errors in Indian files
+A form asks for "family name" and the applicant writes the community name used at home, while the passport has the father's given name there. Or the address is typed as a door number and "near the temple", with no PIN code. The clerk accepts it, and the system rejects it two days later. We look for:
+- Given name and surname split exactly like the machine-readable line of the passport
+- Mother's name, which UAE forms ask for more often than Indian ones
+- Lakh and crore figures rewritten as dirham amounts with normal thousands separators
+- Dates as day, month, year with the month in letters if there is doubt
+- State names that changed, and birthplaces renamed since the passport was issued
+## Papers we draft most for Indian clients
+Undertakings for a relative's visit, salary letters for a school in Dubai, partners' letters to a bank, simple loan acknowledgements between friends and cover letters explaining a name difference. If a paper creates large obligations, we recommend a lawyer and can type the final text that the lawyer approves.
+## Arabic without surprises
+Arabic has no letter for some sounds in Indian names, so "Gopal", "Bhavesh" and "Chandran" can be written in several ways. Once an Emirates ID exists we copy its Arabic spelling into every later document. If the card is wrong, correct the card first. When the text is ready to be sworn, the next stop is the [notary](/services/notary-public-legal-attestations/india/).
+Q: Can you fill in Indian forms too, such as OCI or passport renewal?
+R: We can help with neat typing of supporting letters. The applications themselves belong to the Indian Consulate and its service provider.
+Q: I speak Malayalam and little English. How do I check the text?
+R: Bring a friend you trust, or tell us in advance and we will try to arrange a staff member or interpreter who speaks a language you know. Do not sign what you have not understood.
+Q: Is a typed rental agreement between two friends enough for a visa?
+R: No. Residence files need a registered tenancy, called Ejari, not a private paper.
+Q: Can I get only a review of my own draft?
+R: Yes. Send the text and passport copies, and we return a marked version with the points to fix.
+S: ugov mofa
+
+=== pro-services
+D: PRO support for Indian-owned companies in Dubai: one contact for DET, MOHRE and immigration while partners are in India, with clear reports and limits.
+E: When the partners sit in Mumbai or Kochi, someone in Dubai has to stand at the counter. That is our job, with written reports to India.
+A: Our PRO team handles licensing, labour, immigration and municipality tasks for Indian-owned companies in Dubai. Owners in India can agree a routine with us: a list of deadlines, regular updates and a clear split between government fees and our fee.
+K: A PRO acts with written authority, never with your bank access | Deadlines are tracked for company, staff and lease together | Government receipts are passed on as issued | Family-run firms gain most from a fixed routine
+B: Covers=Licence, labour, residence, municipality, attestation at MOFA || Reports to=Owners in India, by email or WhatsApp || Working week=Monday to Friday, Dubai time
+## Why Indian owners outsource this
+Many Indian companies here begin with a trusted cousin who "takes care of papers". It works until he changes jobs and nobody knows the portal passwords, the date of the next visa renewal or where the original memorandum is. We begin such cases with an inventory: licences, establishment cards, staff list, passports held by their owners, open fines and logins in the company's name.
+## How a monthly routine can look
+1. First week: we send the list of items that expire in the next 90 days.
+2. You approve what should proceed, and we quote anything outside the package.
+3. Applications are filed, and your manager gets reminders for medical tests and signatures.
+4. At month end you receive the receipts and a short status in plain English.
+Saturday is a normal working day for many offices in India and a weekend day for the Dubai government. We plan urgent filings around that and around Diwali and Eid, when either side is slow.
+## What a PRO should never do
+Do not hand over blank signed letterheads, your UAE Pass or online banking codes, however well you know the person. Employee passports stay with the employees. If a provider quotes one lump sum and will not show the government receipt, ask why. We work under an authorisation letter or a limited [power of attorney](/services/online-poa-drafting-attestation/india/).
+Q: We have only two visas. Is a monthly service worth it?
+R: Often not. Single tasks may be cheaper, with a yearly check before renewal. Ask us to compare both.
+Q: Can you deal with our Indian accountant directly?
+R: Yes, with your permission. Accountants usually need the licence copy, share certificate and receipts for the Indian return.
+Q: Do you also visit free zone authorities?
+R: Yes. Most free zone work is online, and we attend when originals or signatures are required.
+Q: What if a staff member runs away or stops coming?
+R: Tell us the same day. There is a formal procedure with MOHRE, and strict conditions for using it fairly.
+S: det mohre gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel or Tadbeer? A guide for Indian residents and employers in Dubai: families, staff contracts, home help from India and the usual mix-ups.
+E: Three names that sound alike and do different things. Here is which one an Indian family or employer needs, with the papers to carry.
+A: Amer centres handle residence matters, Tasheel centres serve companies with labour applications, and Tadbeer centres deal with domestic workers. We prepare the documents, choose the right centre and submit for Indian residents and employers.
+K: Family visa: Amer | Employee work permit: Tasheel | Maid, cook or nanny: Tadbeer | Indian domestic workers also need clearance from the Indian side
+B: Amer=Entry permits, residence, status change for GDRFA || Tasheel=Labour contracts and permits for MOHRE || Tadbeer=Domestic worker recruitment and visas
+## Three situations from Indian households and firms
+**A software engineer brings his wife.** The file goes to Amer with the attested marriage certificate, his salary proof and the tenancy contract. It does not matter who his employer is.
+**A grocery owner hires a cashier from Kerala.** The owner goes through Tasheel: offer letter, quota, labour contract, then the work permit. Immigration steps come afterwards.
+**A family wants a nanny from Andhra Pradesh.** This is Tadbeer. Employment of Indian domestic workers abroad is also regulated by India: the Protector of Emigrants system may apply, with age and contract conditions. Skipping it leaves the worker stuck at an Indian airport.
+## What to carry
+- Emirates ID and passport originals of the sponsor
+- For companies: the establishment card, trade licence and the authorised signatory's card
+- Certificates with their attestation stamps, not photographs of them
+- Photos in the UAE format, which is not the Indian passport size
+- A working UAE mobile number, because codes are sent to it
+## Queue or online?
+Many of these services now run through apps, and a resident with UAE Pass can do some at home. A centre is still helpful when a name does not match, a status is unclear or an old file blocks the new one. We check the system status first and go only when it is needed. Longer explanations of the residence steps are on the [visa page for India](/services/visa-processing/india/).
+Q: Can Tasheel issue my family's visas?
+R: No. Family residence belongs to the residency authority and is filed through Amer or its online channels.
+Q: May my cook from India work for my brother's house as well?
+R: Only within the rules of the permit. Working for someone other than the sponsor can lead to fines, so ask about part-time models at a Tadbeer centre.
+Q: Is typing included at the centre?
+R: Yes, the centre types the application. Errors in your documents are not corrected there, so we check them before the visit.
+Q: Do I have to go myself?
+R: For fingerprints or signatures, yes. Most submissions can be made by an authorised representative.
+S: mohre gdrfa emigrate
+
+=== corporate-medical-insurance-processing
+D: Health insurance in Dubai for Indian employers and families: who must pay, cover for parents, claims in India and why an Indian policy is not enough.
+E: Indian companies often budget salaries and forget cover. In Dubai, no residence visa moves without a valid local health policy.
+A: Employers in Dubai must insure their staff, and residents must insure the dependants they sponsor. A policy bought in India does not meet this duty. We compare plans with licensed insurers and brokers, collect the member data and link the policy to the visa files.
+K: Employer pays for the employee, sponsor pays for the family | Cover for parents is the biggest cost surprise | Ask whether treatment in India is included | Declare known illnesses, or claims may fail
+B: Rule=Dubai Health Insurance Law No. 11 of 2013 || Minimum=Essential Benefits Plan for lower salaries || Regulator=Dubai Health Authority (DHA)
+## Common misunderstandings among Indian employers
+In India, a small firm may offer group mediclaim as a benefit. Here it is a legal duty that starts with the first employee, including a partner's relative on the payroll. The premium may not be deducted from the salary. The certificate has to be active when the residence is issued or renewed, so insurance is not something to arrange afterwards.
+## Reading a plan with India in mind
+Many employees prefer to have planned surgery near their parents in Coimbatore or Lucknow. Check three lines in the table of benefits:
+- Territory: does it say UAE only, or also the Indian subcontinent?
+- Reimbursement: what share is paid for a hospital outside the network?
+- Maternity: what limit and waiting period apply, and is the newborn covered from the first day?
+A plan with treatment in India can cost less than one with a large Dubai hospital network. For some teams it is the better fit.
+## Parents and dependants
+Sponsoring parents means insuring them each year, and premiums rise steeply with age. Ask for a quote with their real dates of birth and diagnoses before you apply for residence. Diabetes, blood pressure and earlier heart treatment must be declared. A rejected claim later is worse than a higher premium now. The visa part is explained under [family documentation](/services/family-visit-visa-documentation/india/).
+Q: I already have a large family floater in India. Can I skip local insurance?
+R: No. The Dubai policy is needed for residence. You may keep the Indian one for treatment at home, but check that it still covers a person living abroad.
+Q: Must I insure my employee's wife?
+R: The law obliges you to cover the employee. Dependants are the sponsor's responsibility, though many employers include them to attract staff.
+Q: Can we change insurer in the middle of the year?
+R: Yes, but avoid gaps, and ask how existing illnesses and pregnancies are treated by the new insurer.
+Q: Does insurance cover Ayurvedic treatment?
+R: Only if the plan includes alternative medicine, usually with a limit and licensed clinics. Look for it in the benefits table.
+S: dha
+
+=== dubai-municipality-approvals
+D: Dubai Municipality approvals for Indian food, cosmetics and restaurants: product registration, Arabic labels, FSSAI limits and kitchen layout checks.
+E: Spices, sweets, hair oil and restaurants: the Indian businesses that meet Dubai Municipality first. What to prepare before goods or builders arrive.
+A: Indian food, cosmetics and supplements must be registered with Dubai Municipality before sale, and restaurants need approved plans and inspections. FSSAI or Indian cosmetic licences support a file but do not replace it. We prepare the registration and follow the inspections.
+K: Register products before the container is booked | Indian labels usually need changes or an approved Arabic sticker | Health claims on herbal goods cause most refusals | Sign a kitchen lease only after a layout check
+B: Cosmetics and supplements=Montaji registration || Food=Municipality food import and registration system || Restaurants=Layout approval, fit-out, inspection
+## Goods from India
+A label that is perfect in India can fail here. Typical points are "best before 9 months from packing" without an actual expiry date, a green vegetarian dot without the ingredient list in the required language, or an oil that promises to cure hair loss. We check label artwork against the municipality's guidelines before you print 20,000 pouches.
+For the file, ask your manufacturer for the ingredient list with percentages, a certificate of analysis, a free sale certificate and the label in high resolution. The free sale certificate usually has to be attested for the UAE. Products with ghee, meat or gelatine bring veterinary or halal questions as well.
+## Opening an Indian restaurant or sweet shop
+1. Check that the unit is allowed to have a kitchen, with an exhaust route to the roof.
+2. Submit the layout: separate washing, preparation and storage, a grease trap and staff facilities.
+3. Build to the approved plan. A tandoor or charcoal grill has extra fire and exhaust requirements.
+4. Pass the inspection, train the staff in food safety and appoint a person in charge.
+Many owners lose money at step one. A cheap former boutique in Karama may never be approved for deep frying. Send us the unit details before you pay the deposit.
+## Salons, clinics and herbal centres
+Beauty salons fall partly under the municipality. Ayurveda treatment is healthcare and belongs to the Dubai Health Authority. The wrong first application costs weeks, so we settle this with the [licensing activity](/services/det-services/india/).
+Q: Our product has an FSSAI licence. Why register again?
+R: FSSAI covers sale in India. Dubai checks ingredients, claims, additives and labels under its own rules.
+Q: Can we sell homemade pickles online from a flat?
+R: Not without a licence and an approved kitchen. There are options such as shared commercial kitchens, which we can discuss.
+Q: Are Hindi or Tamil labels allowed?
+R: They may appear as additional text. The mandatory information must be in the accepted language, and Arabic is the safe assumption.
+Q: How many products can be registered together?
+R: Each product, and often each variant, is registered individually. We prepare them as a batch to share common documents.
+S: dm dha
+
+=== official-government-approvals-clearances
+D: Special approvals in Dubai for Indian investors: education, transport, health, gold and events, plus clearances from India that partners forget.
+E: Schools, tour operators, clinics, transport and gold dealers need a second authority in Dubai. We map approvals before you rent or hire.
+A: Some activities need approval from an authority beyond the licensing department, such as KHDA for education, RTA for transport or DHA for healthcare. We identify them for your Indian business model, prepare the files and collect the clearances in the right order.
+K: The approval is tied to the activity, not to the investor's nationality | Indian accreditations help, but are not transferred | Key staff may need their own licence | Some approvals come before the lease, others after it
+B: Education=Knowledge and Human Development Authority (KHDA) || Health=Dubai Health Authority || Transport=Roads and Transport Authority || Gold=Anti-money-laundering registration as a dealer
+## Indian business models and their second authority
+- **Coaching centre for JEE or NEET:** a training institute under KHDA, with approved premises, programme and teachers. An affiliation in India or a well-known brand from Kota does not replace this.
+- **Clinic with doctors from India:** the facility and every doctor are licensed separately. Medical degrees go through primary source verification, which starts at the Indian university.
+- **Taxi, bus or rent-a-car:** RTA conditions on fleet size, vehicle age and parking.
+- **Travel agency:** a tourism activity under DET, with rules for Umrah and ticketing.
+- **Gold and jewellery wholesale:** customer checks, record keeping and reporting duties, also for family firms that know every customer.
+- **Bollywood night or cricket event:** event permits, venue approval, and artists who enter with the correct permit.
+## Clearances that must come from India
+Partners sometimes forget the home side. A regulated firm in India may need its own regulator's consent to open abroad. A listed company has disclosure duties. A government servant or a doctor in state service may need permission before becoming a partner. Ask at home first; we cannot obtain these for you.
+## How we run an approval file
+We begin with a one-page map: which authority, which documents, which fee and what depends on what. After that you know whether to sign the lease now or only after an initial approval. For premises that also need the city's consent, read about [municipality approvals](/services/dubai-municipality-approvals/india/).
+Q: Can an Indian CBSE school group open directly in Dubai?
+R: It needs KHDA approval and a substantial project file covering site, finance and leadership. This is a specialist project; we support documents and coordination, not the academic case.
+Q: Are Indian nurses and pharmacists able to work immediately?
+R: No. They need eligibility and a licence from the health authority first, based on verified qualifications and experience.
+Q: Does an initial approval allow me to start trading?
+R: No. It allows you to continue with the setup. Trading begins with the final licence.
+Q: What if an approval is refused?
+R: We read the reason with you. Often a changed layout, activity or manager solves it. If the model does not fit the rules, we say so early.
+S: khda rta dha det
+
+=== virtual-office-ejari-registration
+D: Virtual office and Ejari in Dubai for Indian owners: when a flexi desk is enough, what banks check, visa limits and avoiding address-only offers.
+E: A desk contract can carry a small licence, if it comes with a valid Ejari or a free zone lease. What Indian start-ups should check before paying.
+A: Indian owners who do not need a full office can often use a flexi desk or business centre address, as long as the licensing authority accepts it. On the mainland the tenancy must be registered in Ejari. We check the offer, the visa quota and the bank's view first.
+K: A mailbox is not an office for a licence | Ejari is mainland; free zones register their own leases | More space usually means more visas | Banks may visit the address
+B: Suits=Consultants, IT firms, small traders in the first year || Does not suit=Shops, kitchens, workshops, storage || Registered by=Dubai Land Department (Ejari)
+## The question behind the question
+When an owner in Pune asks for the cheapest address, we ask three things back. How many visas will you need within a year? Will customers or auditors come? Which bank do you want? The answers often rule out the lowest price. A desk that supports one visa is a bad deal if you plan to bring two engineers in six months.
+## Reading an offer from a business centre
+- Is the centre licensed to sublet, and will it issue an Ejari in your company's name?
+- How long does the contract run compared with the licence?
+- What happens at renewal, and is the second-year price stated?
+- Are meeting room hours included for the bank's visit?
+- Who receives post, and how is it sent to India?
+Watch for contracts of eleven months, the usual rental habit in India. For a yearly licence that is one month too short.
+## Banks look at the address
+Account opening is where a weak address shows. Compliance officers look for proof that the business has some reality in Dubai: a manager, a phone that is answered, contracts, a desk. An Indian company with staff and customers at home should present both sides clearly. We put together a short file with the lease, licence and invoices.
+## Moving up to a real office
+Changing the address is an amendment, with a new Ejari and an update of the licence. Do it at [renewal](/services/trade-license/india/) if you can, and tell the bank and the tax authority as well.
+Q: Can I use my flat in Bur Dubai as the office?
+R: Generally not for a normal company licence. Certain home-based licences exist for limited activities and residents. We check whether yours qualifies.
+Q: Can two Indian companies of the same family share one desk?
+R: Each licence needs its own valid tenancy. Some centres can issue two contracts for adjoining desks.
+Q: Do I have to be in Dubai to sign the lease?
+R: Many centres sign electronically. For others, a manager or attorney can sign for you.
+Q: Is a virtual office enough to prove tax residence?
+R: By itself, no. Tax residence depends on facts such as days, home and management. An Indian tax adviser should look at your case.
+S: dld det

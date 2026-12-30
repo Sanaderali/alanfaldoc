@@ -1,0 +1,451 @@
+=== company-formation
+D: Forming a Dubai company as a US citizen or LLC: state and State Department papers, Forms 5471, 8858 and 8865, FATCA questions at banks, licence choice.
+E: The Dubai licence is the easy half for Americans. The IRS follows you abroad, so the company form should be chosen with both countries in mind.
+A: US citizens can own most Dubai companies in full. An American LLC or corporation can also be the shareholder once its state documents are authenticated by the State Department and the UAE Embassy in Washington. Ask a US tax adviser about entity classification before you file, not after.
+K: US citizens are taxed on worldwide income | A foreign company usually means yearly IRS information returns | UAE banks will ask for a Form W-9 | Delaware papers start in Delaware, not in Washington
+B: Individual owner=US passport and business outline || US entity as owner=State certificate, resolution, federal authentication, embassy || Income tax treaty=No comprehensive US-UAE treaty || Time difference=Dubai is 8 to 12 hours ahead, by coast and season
+## Decide the tax form before the licence form
+A Dubai LLC can be treated by the IRS as a corporation, a partnership or a disregarded entity, depending on owners and on an election made in time. Each has its own form: 5471 for a foreign corporation, 8865 for a partnership, 8858 for a disregarded entity. Penalties for not filing start at $10,000, even if no tax is due. Because there is no comprehensive income tax treaty with the UAE, you rely on domestic rules, such as foreign tax credits and the earned income exclusion.
+We do not give US tax advice. What we can do is hold the UAE filing until your CPA has confirmed owners, percentages and year end.
+## Typical American projects
+- **Consultant or remote founder:** a small service licence, one visa, clients in several countries
+- **US brand entering the Gulf:** trading licence plus distributor or own stock
+- **Software company with a sales team:** free zone or mainland, depending on who the customers are
+- **Investor in property:** often better held personally or through a structure agreed with counsel, not a trading company
+## Papers for a US parent
+1. Certified formation document and certificate of good standing from the state.
+2. Board or member resolution, signed before a notary.
+3. Authentication by the Secretary of State, then by the US Department of State.
+4. Attestation by the UAE Embassy in Washington.
+5. UAE foreign ministry and Arabic translation in Dubai.
+Q: Can my single-member Wyoming LLC own the Dubai company?
+R: Usually yes, but the authority and the bank look through it to you. Ask whether it adds anything other than another set of papers and IRS forms.
+Q: Is the Dubai company tax-free for me?
+R: No. The UAE has a corporate tax with thresholds and reliefs, and the United States taxes its citizens wherever they live.
+Q: Why do some banks hesitate with US owners?
+R: FATCA obliges them to report accounts of US persons. Not every bank wants this work, so we ask about it first.
+Q: Can I set everything up from the US?
+R: Company registration often yes. Residence requires a visit, and many banks want to meet you.
+S: det irs statedept
+
+=== moa-drafting-amendments
+D: From operating agreement to Dubai memorandum: what US founders must change, managers, vesting, investors, Arabic text and authenticated US resolutions.
+E: Your operating agreement runs to forty pages and answers everything. The Dubai memorandum is shorter, formal and partly Arabic. How they fit together.
+A: A US operating agreement cannot be used as the memorandum of a Dubai company. We carry the main points, owners, shares, managers and limits, into the UAE format and check what should remain in a separate agreement between the owners.
+K: "Member-managed" does not exist in the same form | Vesting needs a separate mechanism | Signing by e-mail platform is not enough for registration | US resolutions need authentication
+B: US counterpart=Operating agreement or bylaws || Binding language=Arabic, with English || Changes=By signed amendment and registration
+## Translating American concepts
+**Member-managed LLC.** In Dubai a named manager acts for the company. If both owners are to act, both must be managers, and the text says whether they sign alone or together.
+**Units, classes and options.** Simple companies issue shares of equal value. Preferred stock, convertible notes and option pools need a jurisdiction that supports them or a holding company above.
+**Vesting.** Shares are registered on day one. If a founder leaves after three months, they do not return by themselves. A side agreement with a transfer duty or signed transfer papers in custody can help, and a lawyer should draft it.
+**Indemnification and fiduciary duties.** UAE law sets the manager's liability. Long American clauses about waivers may have no effect.
+## Before the investors arrive
+US investors usually invest in a Delaware corporation. If you plan a round, the common order is a US parent with a Dubai subsidiary. Reversing it later means valuations, amendments and tax questions on both sides. Talk to counsel before the first share is issued here.
+## Execution
+Owners in the US can sign online with a UAE notary, if their identity can be verified, or by an authenticated [power of attorney](/services/online-poa-drafting-attestation/united-states/). A DocuSign envelope is fine for the private side agreement, not for the registered memorandum.
+Q: Can we choose Delaware law for the Dubai company?
+R: Not for its corporate existence and register. A side contract may choose another law, with limits a lawyer should explain.
+Q: Do we need an EIN for the memorandum?
+R: No. The EIN matters for your US filings. The UAE company receives its own registration numbers.
+Q: How do we remove a manager who does not answer?
+R: By the majority the memorandum or the law requires. This is why a deadlock and removal rule is worth ten minutes at the start.
+Q: May the company be 50/50?
+R: Yes, but then agree in writing on who decides when you disagree. Otherwise neither can change the licence, bank or manager.
+S: det courts
+
+=== trade-license
+D: Dubai licence renewal for American owners: no registered agent reminder, tax dates in both countries, passport changes, leases and clean closures.
+E: In many US states an annual report takes five minutes. Dubai's renewal needs a lease, clean fines and a bit of preparation.
+A: US-owned Dubai companies renew the licence, usually each year, with a valid lease, current passport and manager data and no open fines. The renewal is separate from the UAE tax return and from your IRS forms. We prepare it ahead and file while you are in the US.
+K: No state sends you a simple annual report form | Close unused companies properly, for the IRS as well | Morning in New York is evening in Dubai | A new US passport has a new number
+B: Comparable to=Annual report, franchise tax and lease check in one || UAE corporate tax return=Within nine months after year end || US information forms=With your federal return
+## One calendar for two systems
+Put these dates into one list: licence expiry, lease expiry, establishment card, UAE tax return, US federal return with its foreign forms, and the FBAR if your foreign accounts together exceeded $10,000 at any time in the year. A Dubai financial year equal to the calendar year usually makes your CPA's work easier.
+## Working around the clock
+If the authority asks a question at 10 a.m. in Dubai, it is the middle of the night in Texas. A simple renewal can lose a day for each question. So we ask you all questions together, two months before expiry, and agree on who may approve fees while you sleep.
+## Renew, reduce or close
+Do you still need three visas and a private office? Renewal is the time to cut them. If the business has ended, do not just let the licence lapse. Fines grow, the manager's name may be flagged, and your US forms continue as long as the company exists. A proper closure gives you a certificate for your CPA.
+If you want to add activities instead, read our page on [DET services](/services/det-services/united-states/).
+Q: Will I get a reminder?
+R: The authority may send messages to the registered phone and e-mail. If that is an old US number, you will not see them. Keep the contacts current.
+Q: Can I pay with a US credit card?
+R: Online payment often works, though some US banks block it as unusual. Warn your bank or use the company account in Dubai.
+Q: Does a dormant company have to renew?
+R: As long as it exists, yes. There is no free dormant status by silence.
+Q: Do I send the renewed licence to the IRS?
+R: No. Keep it with your records. Your adviser needs the accounts, not the licence.
+S: det tax irs fincen
+
+=== det-services
+D: DET licences for American entrepreneurs in Dubai: consultants, coaches, e-commerce, franchises and real estate, with activity choice and local permits.
+E: "We do a bit of everything" works on a US website. On a Dubai licence, each part of everything has a name.
+A: DET licenses mainland businesses in Dubai by activity. We turn an American business description into the right activities, flag those with a second regulator, reserve a trade name and file new licences, permits and amendments.
+K: An "any lawful business" clause does not exist | US certifications do not replace local registration | Franchise agreements need review and legalised signatures | Giveaways and promotions can need a permit
+B: US habit=General purpose clause || Dubai rule=Listed activities only || Often requested=Consulting, marketing, coaching, online shops, franchises, brokerage
+## From pitch to activity list
+Take a coach from Austin who sells workshops, an online course, supplements and one-to-one calls. In Dubai this is up to four subjects: training, digital content, retail of a regulated product and consulting. We usually start with the one that pays the bills and add others when they are ready.
+Therapists and nutritionists should be especially careful. "Life coaching" does not cover treatment, and state licences from the US must first be verified by the health authority.
+## Franchise and retail
+American brands come here in two ways. A local operator buys the franchise and holds the licence, or the brand opens its own unit. In both cases the trademark should be registered in the UAE, and the franchise agreement should be signed in a form that can be used here. Menus, opening hours and prices will then be shaped by landlord, municipality and law, not only by the brand manual.
+## Rules Americans tend to overlook
+- Sweepstakes, raffles and discount campaigns can need a permit
+- Real estate agents need local training and a broker card; a US licence does not count
+- Podcasts and paid posts can come under media rules
+- Cold calls and text messages are strictly limited
+- Comparative advertising and jokes about religion are off limits
+Approvals from other bodies are explained under [government approvals](/services/official-government-approvals-clearances/united-states/).
+Q: Can I use "Inc." or "USA" in the name?
+R: The legal form follows the Dubai company type. Country names are restricted. Your brand alone usually works best.
+Q: Is firearms, vape or CBD business possible?
+R: CBD and similar products are a criminal risk here. Weapons are closed to normal trade. Vaping products have strict product and licence rules.
+Q: Can I freelance for US clients from Dubai without a licence?
+R: If you live here and work for yourself, you need a suitable permit, licence or remote work residence. The client's location does not change this.
+Q: How fast can activities be added?
+R: Ordinary ones quickly once lease and approvals fit. Regulated ones take as long as the second authority needs.
+S: det dha rera
+
+=== visa-processing
+D: UAE residence for Americans: work, company owner or remote work visa, degree authentication via the State Department, FBI check and tax status notes.
+E: Americans may enter easily and stay for a while. To work, rent and bank normally you need residence, and it starts with papers from home.
+A: US citizens can get UAE residence through an employer, their own company, remote work or other categories. We prepare the application, status change, medical and ID steps. Degrees need state, federal and UAE Embassy stamps. The authorities make the decision.
+K: Residence here does not end US tax filing | Get degrees authenticated before you move | An FBI check expires faster than a diploma | The remote visa needs proof of income and employment
+B: Employee=MOHRE permit, then residence || Founder=Residence through own company || Remote worker=Own category with income and insurance proof
+## Choose the right category
+**Hired by a Dubai company.** Your employer applies. Read the offer in the official system: salary, title and notice period count there, not in the welcome e-mail.
+**Owner.** Your visa rests on the company's licence and lease. If the licence lapses, so does the basis of your stay.
+**Remote worker for a US employer.** You may live here and keep the job, if you meet the conditions. Tell your employer, because payroll, health plan and data rules can be affected.
+**Retirees and property owners.** There are categories with financial or property conditions, checked individually.
+## Papers from the United States
+American diplomas usually need a notary step at the university or a notarised copy, then the Secretary of State of the state where the notary is commissioned, then the US Department of State and the UAE Embassy. An FBI background check is a federal document, so the state level is skipped. If an employer asks for a "police clearance", ask whether they want a federal or a state one.
+Your name must match: Robert on the passport, Bob on the offer and R. James on the diploma is a classic case for a correction letter.
+## Tax status, in one paragraph
+Living in Dubai may let you use the foreign earned income exclusion if you meet its tests, but you still file. Some states also continue to treat you as a resident until you break ties. Clarify it before moving. Then go on to the [Emirates ID steps](/services/emirates-id-medical-fitness/united-states/).
+Q: Do green card holders have the same process?
+R: The UAE looks at your passport, not your green card. For the US side, long stays abroad can endanger the green card.
+Q: Can I bring a prescription such as Adderall?
+R: Be very careful. Stimulants, opioids and other medicines can be controlled or banned. Check with the UAE health ministry before you fly.
+Q: Does an old DUI matter?
+R: It is not normally a listed document for residence, but answer truthfully and expect the authority to decide on its own checks.
+Q: Can I hold US and UAE residence at the same time?
+R: Yes. US citizenship is unaffected. Only your absence from the UAE can end the UAE residence.
+S: gdrfa mohre icp statedept irs
+
+=== emirates-id-medical-fitness
+D: Emirates ID and medical test for Americans in Dubai: what is screened, privacy, SSN confusion, driver's licence exchange, children and lost cards.
+E: It is not a physical, there is no co-pay, and nobody asks for your Social Security number. The first two weeks as a new resident.
+A: American residents take a blood test and chest X-ray at an approved centre in the UAE, give fingerprints and receive the Emirates ID. A physical from your doctor at home is not accepted. We book, prepare the data and follow up.
+K: The screening is public health, not general medicine | Never enter a SSN in place of the UAE number | ID number begins with 784 | Exchange your driver's licence once you have the card
+B: You bring=US passport, application details || You receive=Digital ID first, card by courier || Used for=Bank, lease, phone, UAE Pass
+## What Americans ask before the test
+**Is it private?** The centre reports fitness for residence to the authorities. Results that matter for public health, such as HIV or active tuberculosis, have consequences for residence. This is different from privacy rules at home. If you have a concern, get confidential advice first.
+**Can I see my results?** You receive the fitness result. It is not a full lab report.
+**What about drug tests?** The standard residence screening is for infectious diseases. Employers in aviation, security or oil may test separately. Substances that are legal in your state, cannabis included, are illegal here, and tests can detect past use.
+**Vaccines?** Adults rarely need proof for the visa. Schools do ask for children's records.
+## Data entry traps
+Forms offer "ID number" long before you have one. Leave it empty or use the application number. Do not type the SSN. Write your birth date as day, month and year: a birthday on 04/11 becomes November here. Put your middle name where the passport puts it.
+## Afterwards
+Residents with an eligible US driver's licence can usually exchange it without lessons, with an eye test and, if asked, a translation. The rules can depend on the licence and nationality. Then you can register the lease, connect utilities and start [family sponsorship](/services/family-visit-visa-documentation/united-states/).
+Q: Do children take the blood test?
+R: Younger children are usually exempt. The application for your child shows what is needed.
+Q: What if I lose the card on a trip to the US?
+R: Report it and apply for a replacement. For the return, airline and border may rely on your digital residence record, so check before you fly.
+Q: Is the Emirates ID proof of tax residence?
+R: No. A UAE tax residency certificate is separate, with its own conditions.
+Q: Do I carry the card at all times?
+R: You should be able to identify yourself. Many places accept the official digital ID.
+S: icp dha rta
+
+=== family-visit-visa-documentation
+D: Moving an American family to Dubai: state marriage and birth certificates, federal stamp, custody consent, same-sex couples, schools and pets checklist.
+E: Fifty states, fifty kinds of certificates. How to get your family's papers accepted in Dubai at the first try.
+A: To sponsor a spouse and children, order certified long-form certificates from the state where each event took place, then have them authenticated by that state, the US Department of State and the UAE Embassy. We check the versions, arrange Arabic translation and prepare the application.
+K: Each certificate goes back to its own state | A hospital birth souvenir is not a birth certificate | Custody orders should allow the move abroad | Start with the slowest state
+B: Marriage certificate=From the county or state, certified copy || Birth certificate=Long form with both parents || Next=Secretary of State, State Department, UAE Embassy
+## Why families with three states take longer
+Married in Nevada, first child born in Colorado, second in Virginia: that is three vital records offices and three Secretaries of State before everything meets in Washington. Some counties issue certificates signed by a clerk whose signature the state must confirm first. Ask for the version "for use abroad" and mention that the destination is the United Arab Emirates, so that you do not receive an apostille meant for treaty countries.
+## Situations that need a closer look
+- **Divorced or separated:** a custody order may restrict moving abroad. Dubai asks for the other parent's consent or a clear order, and a US court could too.
+- **Same-sex spouses:** marriage is not recognised for sponsorship here. Each adult generally needs an independent basis, and children's papers need individual advice.
+- **Stepchildren:** consent and proof of support by the sponsoring stepparent.
+- **Adoption and surrogacy:** sensitive under UAE law. Take legal advice before you travel.
+- **Unmarried parents:** the rules have changed in recent years; we check the current requirements for the child's file.
+## Settling in
+American-curriculum schools ask for transcripts, immunisation records and sometimes an authenticated last report. Pets need a microchip, vaccinations, an import permit and an accepted breed. Health cover must be active for each residence, see [insurance](/services/corporate-medical-insurance-processing/united-states/).
+Q: How much must I earn to sponsor my family?
+R: The usual guideline is AED 4,000 a month, or AED 3,000 with accommodation. Parents need far more. The authority applies the rules in force on the day.
+Q: Can my wife work on a family visa?
+R: Yes, with a work permit through her employer. She can often remain under your sponsorship.
+Q: Our baby was born in Dubai. What comes first?
+R: The UAE birth certificate, then the US report of birth abroad and passport, then the residence application within the deadline.
+Q: Can grandparents visit for a season?
+R: As US passport holders usually without much trouble within the permitted stay. For more time, look at a longer visit visa and suitable insurance.
+S: gdrfa statedept uaeusa
+
+=== document-clearing
+D: US documents for Dubai: notary, Secretary of State, US Department of State, UAE Embassy in Washington, MOFA. Federal papers and FBI checks explained.
+E: An apostille from your state looks official and has a gold seal. For the UAE it is the wrong certificate.
+A: US documents for Dubai go through four stages: notary or issuing office, Secretary of State, US Department of State, and the UAE Embassy in Washington, followed by the UAE foreign ministry. The UAE is not in the Apostille Convention, so ask each office for an authentication, not an apostille.
+K: Say "United Arab Emirates" on every form | State papers and federal papers start at different doors | Do not remove staples or ribbons | Plan weeks, not days
+B: State papers=Notary or registrar, then Secretary of State || Federal papers=Directly to the US Department of State || Both=UAE Embassy, Washington, then UAE MOFA
+## Two doors: state and federal
+**State door.** Birth, marriage and death certificates, diplomas, notarised letters, company certificates. The Secretary of State of the state in which it was issued or notarised confirms the official's signature. A notary commissioned in Florida cannot be confirmed by Georgia.
+**Federal door.** FBI background checks, documents from federal agencies, some certificates for food or drugs. They bypass the state and go directly to the State Department's Office of Authentications.
+After that the routes join at the UAE Embassy.
+## What delays American files
+- The county registrar's signature is not known to the state and needs a county clerk's certificate
+- A notary writes the certificate on the copy but forgets the expiry of the commission
+- A staple was removed to scan the page, which breaks the authentication
+- The request form names no country, so an apostille is issued
+- An FBI result was printed at home from an e-mail, without the certification needed
+## Company documents for Dubai
+Trade shipments have their own rules: commercial invoices and certificates of origin are attested through chambers and electronic systems, not like a diploma. For corporate records request a certified copy from the state and a recent certificate of good standing. A notarised statement by an officer covers what the state does not issue, for instance a resolution. How to sign that is on the [notary page](/services/notary-public-legal-attestations/united-states/).
+Q: How long does it all take?
+R: It depends on the state, the season and the federal queue. Several weeks are normal. Check the current processing times on the official pages before you book flights.
+Q: Can a courier service in Washington do it?
+R: Yes, many people use one for the federal and embassy stages. Check fees, tracking and who holds your originals.
+Q: Is my diploma from Puerto Rico handled like one from a state?
+R: The territory's own department confirms it first, then the federal stage follows.
+Q: Do you need my original diploma?
+R: Often a notarised copy or a registrar's certified copy is used. The receiving authority decides, so we ask before you mail anything.
+S: statedept uaeusa mofa
+
+=== notary-public-legal-attestations
+D: Notaries for Americans in Dubai: US closings, medallion guarantees, remote online notarisation, affidavits and UAE notary papers compared in simple words.
+E: At home a notary sits in every bank and shipping store. In Dubai notarising is a formal act, and US forms need their own solution.
+A: Documents for Dubai are notarised by a UAE notary in Arabic or bilingual form. Documents for the US should follow the instructions of the title company, bank or court there: US consular notary, remote online notary or a UAE notary with further attestation. We help you find the accepted way before you pay.
+K: Ask the receiver which notary is accepted | A medallion signature guarantee is not a notary stamp | A US online notary does not solve Dubai papers | Consular appointments fill up
+B: For US real estate=As the title company instructs || For US securities=Often medallion guarantee, only from a participating institution || For Dubai=UAE notary, Arabic text
+## US papers signed in Dubai
+Selling a house in Ohio, a deed of trust, a divorce affidavit, a car title: each comes with an acknowledgement or jurat in the language of the state. The US Consulate General in Dubai offers notarial services by appointment. Many states also allow remote online notarisation over video, and some title companies prefer it. Others refuse it for signers abroad. One e-mail to the title officer with the question "Which of these do you accept?" saves a week.
+For brokerage and stock transfers, institutions insist on a medallion guarantee. No notary in Dubai can give it. Ask the transfer agent for its alternative for residents abroad.
+## Dubai papers signed by Americans
+A local notary first reads the document's subject, checks your authority and identity, and then witnesses your signature. He will not notarise a text that conflicts with UAE law, and he does not simply stamp an English form. Bring your passport, Emirates ID if you have one, and the draft in Arabic.
+Frequent texts are undertakings, guarantees, partner resolutions, settlement agreements and consent for a child's travel.
+## A signature given in the US for Dubai
+It begins with a notary in your state and goes through all stages of [document clearing](/services/document-clearing/united-states/). Ask the notary to add a complete certificate, with venue, date, printed name, seal and commission expiry.
+Q: Can a UAE notary certify my US tax form?
+R: IRS forms rarely need it. For an ITIN or passport copy, look for the IRS's own accepted certifiers.
+Q: Is a remote online notarisation from Virginia valid in Dubai?
+R: It is a US notarisation and must pass the authentication route. Whether the final office accepts the format should be asked first.
+Q: Can two witnesses replace a notary for my will?
+R: Your state law decides for a US will. For assets in the UAE there are separate registries.
+Q: Does the consulate give legal advice?
+R: No. It notarises signatures and does not check the content.
+S: courts usmission
+
+=== online-poa-drafting-attestation
+D: Power of attorney for Dubai from the US: durable and springing powers do not fit, how to name UAE acts, online signing and authentication route.
+E: The statutory short form of your state was written for your state. Dubai offices want to read exactly what your agent may do here.
+A: Americans can give a power of attorney for Dubai by video before a UAE notary, if they can be verified, or by signing before a US notary and completing state, State Department and embassy authentication. State short forms, durable and springing powers seldom fit UAE practice.
+K: List acts, not categories | Leave out "durable" and "springing" language | "Attorney" here means agent, not lawyer | Allow several weeks for the paper route
+B: Video route=UAE notary, identity check || Paper route=US notary, state, State Department, UAE Embassy, MOFA || Also needed=Arabic text and agent's ID details
+## What goes wrong with US forms
+A typical state form lists "real property transactions" with a box to initial. The Dubai Land Department looks for: sell unit 1204 in the named tower, sign the sale agreement, receive the price by manager's cheque in my name, sign the transfer at the trustee office. The box says less than the officer needs, so the answer is no.
+"Durable" powers continue when you lose capacity, "springing" ones start then. Both depend on concepts of state law that a Dubai clerk will not examine. Keep them for home and use a separate document here.
+## Risk control
+Americans often appoint the broker, because they know no one else. Consider these protections:
+- A minimum sale price in dirhams
+- Payment only to your own account
+- No right to appoint others
+- An end date
+- A copy of every signed paper to you within two days
+## Using it for a company
+If your corporation sends someone to set up a subsidiary, the power is signed by an officer and supported by a resolution. The title "Managing Member" or "President" should appear in both. Afterwards the agent can sign the [memorandum](/services/moa-drafting-amendments/united-states/), provided this is mentioned.
+Q: Can I sign at the UAE Embassy in Washington?
+R: Consular services and who may use them change. Look at the embassy's current list or ask us to check it for your case.
+Q: Does my agent need to live in Dubai?
+R: He has to appear where the act takes place. A US friend can do it, if he travels with his passport.
+Q: How do I revoke the power?
+R: By a formal revocation, communicated to the agent and the offices that hold a copy. Do it the same day you lose trust.
+Q: Is a scan enough to start?
+R: For checking the draft, yes. The transaction itself needs the original or a verifiable digital version.
+S: courts dld statedept
+
+=== legal-typing-form-drafting
+D: Forms and letters for Americans in Dubai: day-month dates, metric sizes, state names, plain NOC letters, and Arabic text checked against the English.
+E: 03/04 is March to you and April to the clerk. Small American habits create big form errors. We catch them before submission.
+A: We fill in UAE forms and prepare letters, declarations, NOCs and simple agreements in Arabic and English for American residents and business owners. We are not a law firm, so disputes and high-value contracts go to a licensed lawyer.
+K: Months in words, always | Square feet and square metres side by side | State and country as separate fields | One signature style on all papers
+B: Drafts=English first for your approval, then Arabic || Typical papers=NOC, sponsor letter, salary letter, lease addendum || Not included=Legal opinions and court pleadings
+## American habits, local forms
+1. **Dates.** We write 4 March 2027. This ends the discussion.
+2. **Place of birth.** "Paris, TX" becomes France in a hurry. City, state and country are entered.
+3. **ZIP codes.** Dubai does not use them; P.O. boxes or Makani numbers help here.
+4. **Phone numbers.** With +1 and without brackets.
+5. **Suffixes.** Jr., III and Sr. are part of some passports and missing in others.
+6. **Measurements.** Leases use square feet, building files square metres, kitchens Celsius.
+## Letters with a purpose
+American letters explain; UAE letters request. "We hereby have no objection that Ms X, passport number …, registers a freelance permit" is complete. Reasons and compliments may stay in the e-mail. We match the wording to the authority and give you an English version, so that you know exactly what you sign.
+## Contracts we type, and those we do not
+Handover notes, payment plans, simple service orders and lease addenda are fine. Non-compete clauses, share deals, settlements after a dispute and anything with "indemnify" in the title belong to a lawyer. If the signature then needs a stamp, see [notary services](/services/notary-public-legal-attestations/united-states/).
+Q: Can I use a contract from an American template site?
+R: As a list of ideas, perhaps. Clauses on arbitration, jury trial or at-will employment do not fit here.
+Q: Is my DocuSign signature accepted on forms?
+R: Between private parties often. Authorities use UAE Pass, wet signatures or their own system.
+Q: Can you type in English for the IRS or a US bank?
+R: We can prepare factual letters, for example confirming a lease. Tax forms are for your CPA.
+Q: Who checks the Arabic?
+R: We compare names, numbers and dates line by line with your documents. For sworn use a licensed legal translator signs.
+S: ugov mofa
+
+=== pro-services
+D: PRO services in Dubai for US companies: what a PRO does, FCPA-safe fees, clear authority limits, reporting across time zones and compliance records.
+E: US legal teams ask two things first: who is this person, and are the payments clean? Good questions, with simple answers.
+A: A PRO files and collects government paperwork for your company in Dubai: licence, permits, residence, municipal and ministry steps. We work with written authority, official receipts and a status log that a US finance or compliance team can audit.
+K: Government fees at cost, with receipt | No facilitation payments, whatever the reason | Requests in one daily message bridge the time gap | Payroll and HR decisions stay with you
+B: US equivalent=Permit expediter, corporate paralegal and immigration coordinator || Compliance=Receipts, authority letter, audit trail || Daily overlap=Early morning in New York, late afternoon in Dubai
+## Compliance first
+A person who deals with government offices on your behalf is a third party of interest under the Foreign Corrupt Practices Act. We suggest:
+- A service agreement with an anti-bribery clause
+- Fee categories: official fee, typing centre fee, our service fee
+- Receipts from official systems, not handwritten notes
+- Approval by e-mail before any unusual cost
+- Copies of filings for your records
+If a vendor offers "special fast processing" without an official tariff, walk away.
+## What the first ninety days look like
+**Weeks 1 to 3:** collect the licence, lease, memorandum, card and logins; compare with the real register. **Weeks 4 to 8:** complete the visas of the first employees and set up the wage system with your payroll provider. **Weeks 9 to 13:** hand over the calendar with deadlines for the year.
+## Working across the ocean
+We send one message at the end of the Dubai day: done, open, needs you. When your office opens in Chicago, everything is there. If you answer by evening, we continue the next morning, and a question costs no extra day.
+Applications for individual employees are described on the [visa page](/services/visa-processing/united-states/).
+Q: Can our US employment lawyer review the offers?
+R: Of course. The mainland contract follows the MOHRE format, so changes go into permitted additional terms.
+Q: At-will employment: can we keep it?
+R: No. UAE labour law has notice periods, end-of-service benefits and rules for dismissal.
+Q: Do you need access to our bank account?
+R: No. Fees can be paid by you, by a float or against an approved list.
+Q: Can we get W-9 or vendor forms from you?
+R: We complete reasonable vendor onboarding forms. As a UAE business we would usually provide the form for foreign vendors, not a W-9.
+S: mohre det gdrfa
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel, Tadbeer: a guide for Americans to Dubai's service centres, with the closest US comparison, documents to bring and common wrong turns.
+E: Think of USCIS, the labour department and a licensed nanny agency, in small centres across the city. Which one you need today.
+A: Amer centres process residence and entry permits, Tasheel centres process company labour services, Tadbeer centres handle domestic workers. For American residents we identify the correct one, check the documents and submit or book for you.
+K: Amer comes closest to immigration services | Tasheel is for employers, not job seekers | A babysitter paid in cash can be a legal problem | Tell the counter the service name, not your story
+B: Amer=Residence, visit extensions, status changes || Tasheel=Offers, permits, cancellations || Tadbeer=Nannies, housekeepers, drivers, cooks
+## Find your centre by the sentence you would say
+*"My daughter turned eighteen."* Amer, with proof of study if requested.
+*"We hired our first employee."* Tasheel, after the establishment file is open.
+*"Our nanny's contract ends in May."* Tadbeer, for renewal or cancellation.
+*"I quit and found a new job."* The employers start it; you confirm in the official app.
+*"I overstayed two days."* Amer or the airport authority, with a card for the fine.
+*"I need a Social Security type number."* None of them. That is the Emirates ID, through ICP.
+## Domestic help without surprises
+In many US cities people find a sitter through an app and pay by phone. In Dubai the helper needs a lawful sponsor or a licensed company, a written contract, insurance and rest days. Hiring someone else's employee privately, even for a Saturday evening, can lead to heavy penalties. For occasional help, book a licensed company. For full-time help, sponsor through Tadbeer.
+## Five minutes of preparation
+Write down passport and Emirates ID numbers, download the PDF of your residence, bring the lease and an extra photo. Have the phone that receives your codes with you, on a UAE number. A US number often fails to receive them. For a prepared form, see [legal typing](/services/legal-typing-form-drafting/united-states/).
+Q: Do I need an appointment?
+R: Many centres take walk-ins. Medical and biometrics are usually scheduled.
+Q: Can I complain if a centre made a typing error?
+R: Yes, ask for a correction at once and keep the receipt. Errors found the same day are easiest to fix.
+Q: Are these centres government offices?
+R: They are authorised service centres, often run by private operators. The authority behind them makes the decision.
+Q: Can my assistant go for me?
+R: For submissions often, with copies and authority. Not for fingerprints or your own signature.
+S: gdrfa mohre icp
+
+=== corporate-medical-insurance-processing
+D: Health insurance in Dubai for Americans: Medicare and Marketplace gaps, deductibles, networks, home-country cover, and what employers must provide.
+E: You know deductibles, networks and prior authorisation better than anyone. What is different is who must buy the plan, and that Medicare stays home.
+A: In Dubai the employer must insure employees and the sponsor must insure dependants. Medicare generally does not pay for care outside the US, and most US plans are not accepted for UAE residence. We compare local and international plans and tie them to the visa files.
+K: Coverage is a condition of residence | US treatment is the expensive option in any plan | Local premiums are often lower than US ones | COBRA and Dubai cover are not alternatives for the visa
+B: Employer duty=Cover for each employee || Family=Sponsor's duty, or employer benefit || Key choice=Plan with or without the United States
+## Reading a Dubai plan with American eyes
+**Deductible** here is often a small amount per visit, not a yearly sum of thousands. **Co-insurance** can apply to consultations, medicines or maternity. **Area of cover** is the big switch: "worldwide excluding USA" can cost far less than "worldwide". Decide honestly how often you want treatment at home. For a summer visit, travel cover may be enough.
+**Network tiers** decide which hospital you can use. Some American-affiliated hospitals sit only in higher tiers.
+## US programmes and what they do abroad
+- **Medicare:** almost no cover outside the US. If you will be 65 soon, ask about late enrolment before you leave.
+- **Marketplace plans:** tied to living in the state.
+- **COBRA:** can bridge the time until departure or an uncompleted treatment.
+- **HSA:** the money remains yours; contributions depend on having an eligible plan.
+- **VA care:** has its own rules for veterans abroad.
+Your US adviser can confirm the details. We only compare the UAE side.
+## For employers
+A US company with four people in Dubai is usually too small for the corporate plan at home to extend. A local group policy satisfies the health authority. State clearly in the offer whether spouse and children are included; American candidates ask about it first. The residence steps are under [visa processing](/services/visa-processing/united-states/).
+Q: Are pre-existing conditions covered?
+R: They must be declared. Plans differ in waiting periods, limits and price. Hiding them can cost you the claim.
+Q: Can I keep seeing my US therapist by video?
+R: Licensing rules in both places may limit it, and a local plan rarely pays. Ask the therapist first.
+Q: Is ambulance and emergency care covered?
+R: Emergencies are part of regular plans. Outside your network, notify the insurer quickly.
+Q: What about an accident in the desert or while diving?
+R: Hazardous sports are often excluded or limited. Read that line if you plan such weekends.
+S: dha medicare
+
+=== dubai-municipality-approvals
+D: Dubai Municipality approval for US products and restaurants: FDA status explained, supplements, cosmetics, BBQ smokers, labels and franchise layouts.
+E: "FDA registered" sounds strong on a label, but it does not decide anything here. How American products and restaurants get approved in Dubai.
+A: US food, supplements and cosmetics must be registered with the competent Dubai or federal authority before sale, whatever their FDA status. Restaurants and salons need approved premises. We check formula, label and layout, build the file and follow the approval.
+K: FDA facility registration is not product approval | Many US supplements contain substances restricted here | Labels need Arabic, metric units and clear dates | Smokers and open flames need design approval
+B: Supplements=Strict ingredient and claim check || Cosmetics=Montaji registration || Food=Label and ingredient assessment, halal where relevant || Restaurants=Layout, exhaust, inspection
+## What FDA papers can and cannot do
+A US factory registers with the FDA; that proves its existence in a database. For Dubai we need more useful things: a certificate for export or free sale, a certificate of analysis and proof of good manufacturing practice. Some come from a federal agency, others from a state department or a chamber. The [authentication route](/services/document-clearing/united-states/) depends on which.
+## Ingredients to check first
+- **Melatonin, DHEA, high-dose vitamins:** may be medicine here, not supplements
+- **CBD and hemp:** do not ship, sample or carry
+- **Pre-workout stimulants:** several are banned
+- **Gelatine, lard, bacon flavour, vanilla extract with alcohol:** religious and labelling rules
+- **Colours and preservatives:** Gulf limits differ from US ones
+"Supports immunity" can still be a health claim. "Burns fat" almost surely is.
+## Labels
+Nutrition facts in cups and ounces should be shown in metric units as well. "Best by 06/07/27" is ambiguous; write the month in letters. Arabic can often go on a sticker, but it must not cover ingredients, and it has to be approved before import.
+## American restaurants
+A Texas barbecue lives on its smoker. In a Dubai unit this means fire safety, ducting and neighbours above. Diners and burger brands should adapt the brand manual to local kitchen zones before they order equipment. Pork needs separate storage and permission, and alcohol a separate licence.
+Q: Does Amazon or a platform check the registration?
+R: Marketplaces can ask for it, and the seller is responsible either way.
+Q: Can I bring supplements for personal use?
+R: Small amounts of permitted products usually pass. For commercial quantities you need registration.
+Q: Is USDA organic recognised?
+R: "Organic" is a controlled claim. The certificate supports it, but local rules on the label apply.
+Q: Do you know in advance if a formula will pass?
+R: We can spot common problems. The assessment itself is made by the authority.
+S: dm fda moiat
+
+=== official-government-approvals-clearances
+D: Regulated business in Dubai for US investors: crypto, finance, health, drones, defence goods, schools and events, and where US rules still apply too.
+E: Some American businesses are regulated twice: here, by a UAE authority, and at home, by export or securities rules that travel with you.
+A: We identify which UAE body must approve your activity and prepare the file: virtual assets, finance, health, education, drones, events and more. US export controls and securities law may apply in parallel, and those questions go to your US counsel.
+K: Two legal systems can apply to one product | Crypto business in Dubai has its own regulator | US medical boards do not license you here | Approval before advertising
+B: Virtual assets=VARA in Dubai, outside DIFC || Finance=Federal regulators, or DIFC's own authority || Health=Dubai Health Authority || Education=KHDA
+## Fields where American businesses should check first
+**Crypto and token projects.** Dubai has a dedicated regulator, the Virtual Assets Regulatory Authority, with separate permissions for advice, exchange, custody and other services, and marketing rules. A normal IT licence does not cover any of it. US securities law may still apply if US persons invest.
+**Telehealth and clinics.** Doctors, dentists and psychologists have credentials verified at source, may take an exam and work under a licensed facility. Treating Dubai patients from a US office is not a loophole.
+**Drones, optics, encryption, defence-related parts.** Import and use need local permission. On the American side, export licences may be needed even for a sample in your luggage.
+**Schools, camps and coaching academies.** KHDA or sports authorities supervise them; staff need background checks.
+**Events and religious gatherings.** Concerts, conferences and worship outside recognised places need permits. Charity fundraising is restricted to authorised organisations.
+## How we proceed
+We write a one-page description of the business in neutral words, without marketing. It goes to the possible authority with the question whether it is responsible. Its answer decides licence type, premises and budget. Only then do we begin with [DET](/services/det-services/united-states/) or a free zone.
+Q: Can I test the market with a waitlist before approval?
+R: In finance, crypto and health even advertising can be regulated. Ask first.
+Q: Is my FINRA registration of any use?
+R: It shows experience. It grants no permission in the UAE.
+Q: Do US sanctions matter for a Dubai company?
+R: For US persons, yes, wherever they are. Your counsel should set the rules for customers and payments.
+Q: How long does a VARA licence take?
+R: Considerably longer than an ordinary licence, with several stages and capital requirements. Take specialist advice.
+S: vara dha khda dm
+
+=== virtual-office-ejari-registration
+D: Dubai office for US founders: why a mailbox or registered agent is not enough, Ejari, flexi desk or office, bank checks and records for US taxes.
+E: In the US a registered agent and a mailbox give a company an address. Dubai wants a lease. The affordable versions of one.
+A: Dubai has no registered agent system on the mainland. Your licence rests on a lease that is registered in Ejari or by the free zone. For many US founders a flexi desk is enough at first. We check the offer against licence, visa and bank needs.
+K: A virtual mailbox cannot support a licence | Ask what the package registers in your name | Read cancellation terms, they are not month to month | Keep lease and receipts for your CPA
+B: US version=Registered agent plus mailbox || Dubai version=Desk, office or zone package with registered lease || Usual term=One year, matching the licence
+## Compare three offers
+**The bargain:** a "virtual office" with address and mail scanning, but no Ejari. Useful as a second address, useless for a new licence.
+**The practical one:** a desk contract with Ejari, some meeting hours and visits by officials handled at reception. This suits consultants, agencies and holding entities.
+**The private office:** your own door, more visas, more substance. It makes sense when the second or third employee arrives.
+Ask each provider the same question: "Will a tenancy contract in the name of my company be registered, and may I see a sample?" The answer sorts the market quickly.
+## Banks and American owners
+Because of FATCA, a bank already has extra work with a US owner. Do not add doubt about the address. A real desk, a UAE phone number, a website and two or three contracts are a better start than a prestigious tower name.
+## For your records
+US rules allow a deduction of ordinary business costs if they are documented. Your CPA also has to know where work is done and who decides. Keep the lease, invoices, travel days and meeting notes in one folder from the first month. When the lease approaches its end, start with the [licence renewal](/services/trade-license/united-states/).
+Q: Can I use a UPS-type mailbox as my UAE address?
+R: Only for post. It does not count as business premises.
+Q: May I work from my apartment?
+R: Remote work for yourself may be tolerated by the building, but a licence needs its own accepted address or home business permit.
+Q: What is the security deposit?
+R: Often around five percent of the yearly rent for unfurnished commercial space, though centres set their own terms. Ask for the refund conditions.
+Q: Can I cancel after three months if business is slow?
+R: Only if the contract allows it. Without a lease, the licence also loses its basis.
+S: dld det irs

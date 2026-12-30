@@ -1,0 +1,446 @@
+=== company-formation
+D: Opening a Dubai company as a Saudi citizen or company: GCC status, commercial registration papers, zakat and tax treaty, branch or new LLC in Dubai.
+E: Saudi citizens skip several steps that others need, such as a residence visa. The points that remain are commercial papers, zakat and the bank.
+A: Saudi citizens can own a Dubai company and enter the UAE with a national ID or passport, without a visa or sponsor. A Saudi company needs its commercial registration and resolution attested by the Saudi foreign ministry and the UAE mission. We prepare the Dubai licence, memorandum and lease.
+K: GCC citizenship removes the visa step, not the licence | Expatriates living in Riyadh or Jeddah follow the normal rules | Arabic papers need no Arabic translation, only attestation | Zakat and tax should be planned with a Saudi adviser
+B: Entry for citizens=National ID card or passport || Company papers=Commercial registration, articles, resolution || Tax=UAE-Saudi double taxation agreement || Currency=Riyal and dirham are both pegged to the US dollar
+## Citizen or resident of the Kingdom?
+This is the first question we ask, because the paths differ. A Saudi citizen is a GCC national with rights to work, trade and own property in the UAE that go beyond those of other foreigners. An Egyptian engineer who lives in Jeddah with an iqama is not, whatever the length of his stay. He can still own a Dubai company, but as an ordinary foreign investor, with visa and residence steps.
+## Three routes for a Saudi business
+- **Branch of a Saudi establishment or company:** same name, same liability, quick to explain to customers
+- **New limited liability company:** separate risk, open to partners in Dubai
+- **Free zone company:** useful for re-export or a holding structure, less so for shops in the city
+Many families operate an individual establishment (mu'assasa) at home. It has no shareholders and no separate legal personality. When it wants to own shares in Dubai, the owner usually appears as a person, not the establishment. We settle this before papers are attested for nothing.
+## Zakat, tax and transfers
+The UAE levies corporate tax at 9 percent on taxable profit above AED 375,000, with reliefs for small businesses. Saudi shareholders look at zakat, and at the treaty between the two states for income tax. Transfers between the countries are simple compared with other corridors, but banks still ask for contracts and origin of funds. Keep the capital transfer separate from family transfers and label it.
+Q: Do I need an Emirati partner as a Saudi citizen?
+R: For most activities no. GCC citizens have long had wide access to business in the UAE, and foreign ownership in general is now open for most mainland activities. Some strategic sectors stay limited.
+Q: Can I sign the memorandum in Riyadh?
+R: Online signing before a UAE notary may be possible, or a power of attorney attested for the UAE. Many Saudi owners simply fly in for a day.
+Q: Is my Saudi commercial registration valid in Dubai?
+R: No. It proves your business at home. In Dubai you need a local licence, for a branch as well.
+Q: Will my Saudi bank card and account be enough?
+R: For costs at the beginning, perhaps. A company account in the UAE is needed for salaries, tax refunds and most suppliers.
+S: det ugov zatca
+
+=== moa-drafting-amendments
+D: Memorandum for Dubai companies with Saudi partners: Arabic drafting, family holding structures, inheritance shares, limits for managers and amendments.
+E: Saudi partners read the binding Arabic text themselves. This makes drafting faster, and the discussion about family and control more important.
+A: We draft Arabic memoranda, with English where partners need it, for Saudi individuals, families and companies in Dubai. Terms known from Saudi articles are adapted to UAE law, and manager powers and family succession are written out before signing.
+K: Similar words can have different legal effects in the two countries | Settle the manager's powers in writing | Think about heirs while everybody agrees | Attest the Saudi resolution first
+B: Text=Arabic is decisive, English on request || Typical partners=Families, establishments' owners, Saudi companies || Saudi paper needed=Resolution and articles for corporate partners
+## The false friend: familiar Arabic terms
+Because both texts are in Arabic, partners assume that the UAE memorandum works like the articles filed with the Saudi Ministry of Commerce. The words for manager, general assembly, reserve or withdrawal are similar. Majorities, notice periods and duties come from UAE law. We mark each point where our draft differs from your Saudi articles, so that your lawyer in the Kingdom can comment.
+## Family businesses in the second generation
+Brothers who opened a company together in Khobar in the 1990s now have fourteen children between them. In Dubai they have a chance to begin with clear rules:
+- Who becomes manager, and how is he replaced?
+- May shares go to spouses or only to descendants?
+- How is the price set if one branch wants to leave?
+- What happens on death? Heirs receive shares under inheritance rules, and the company needs someone who can sign on the next day.
+A separate family agreement can cover dividends and employment of relatives. Sensitive content does not have to be in the registered memorandum.
+## Changes later
+Selling a share, increasing capital or replacing a manager is an amendment signed by the partners or their attorneys. For a Saudi company as partner, a new resolution is attested each time. Keep a signed set in Riyadh and one in Dubai. How to authorise someone is described on the [power of attorney page](/services/online-poa-drafting-attestation/saudi-arabia/).
+Q: Can minors be shareholders?
+R: It is possible in certain cases through a guardian and with court control. It makes later sales harder, so consider alternatives.
+Q: Do female partners sign themselves?
+R: Yes, exactly like every other partner. They may also appoint an attorney.
+Q: Can we record that profit is shared differently from the shares?
+R: Often it can be agreed, if the text says so clearly and the company type allows it.
+Q: Is an English version needed at all?
+R: Not for the authority if all partners read Arabic. Banks and foreign suppliers often ask for one, so a bilingual form is practical.
+S: det courts
+
+=== trade-license
+D: Renewing a Dubai licence for Saudi-owned businesses: weekend differences, branch updates after CR changes, leases, tax registration and quick fixes.
+E: Saudi offices work Sunday to Thursday, Dubai government offices Monday to Friday. Four shared days, and one deadline.
+A: Saudi owners renew the Dubai licence with a valid lease, updated ID and settled fines, usually without travelling. Branches must also mirror changes in the Saudi commercial registration. We check both registers before we file.
+K: Only Monday to Thursday are common working days | Changes in the Saudi register do not update Dubai | Renew the lease first | GCC status does not cancel fines
+B: Saudi working week=Sunday to Thursday || UAE government week=Monday to Friday, Friday until midday || Extra check for branches=Current Saudi commercial registration
+## Plan around the calendar
+If your general manager in Riyadh returns a signed page on Thursday evening, Dubai sees it on Friday morning and may only file it on Monday. In Ramadan and around both Eids this gap grows. Move the internal deadline to two weeks before the licence date, and nobody has to work through the weekend.
+## Branches: two registers, one truth
+A Dubai branch exists because the parent exists. If the parent in Saudi Arabia changed its legal form, name, address, activities or general manager, the branch file in Dubai has to follow. This is overlooked especially after companies adapted their articles to the new Saudi companies law. We compare the extract of the commercial registration with the Dubai licence line by line.
+## Review points for owners who visit by car
+Some Saudi owners run a workshop, a restaurant or a transport business and drive over every month. In these firms, traffic and municipal fines in the name of the company or its vehicles are frequently what blocks renewal. Ask for a fine check early. Also look at staff: expired labour cards add their own penalties.
+Would you rather change activity or manager? This can be filed together, as explained in [DET services](/services/det-services/saudi-arabia/).
+Q: My national ID was renewed. Does Dubai need the new copy?
+R: Yes. The ID number stays, but the expiry date on file should be current, and banks ask for it as well.
+Q: Can I pay in riyals?
+R: Fees are in dirhams. A card from a Saudi bank normally works, with conversion by your bank. The company's UAE account is cleaner for accounting.
+Q: What if the lease ends one month after renewal?
+R: The authority may ask for a longer validity. Extend the lease first, or agree on a new contract that starts directly after it.
+Q: Must zakat be paid before renewing the licence?
+R: No, zakat in Saudi Arabia is separate from the Dubai licence. Your own adviser decides how the Dubai company is treated.
+S: det zatca tax
+
+=== det-services
+D: DET licensing for Saudi businesses expanding to Dubai: restaurants, perfumes, contracting and retail, GCC conditions, names and activity changes.
+E: Saudi restaurant, coffee and perfume brands are at home in Dubai. The licence still asks for the exact activity, the unit and the brand rights.
+A: We match Saudi business activities to the DET list, clarify what GCC citizenship changes for that activity, reserve the name and file licence or amendment. Activities with food, health, transport or education need a second approval.
+K: A Saudi activity code has no automatic equivalent | GCC conditions depend on activity and ownership | Franchise and trademark papers should be ready | Mall units have their own rules on top
+B: Authority=Department of Economy and Tourism (DET) || Frequent requests=Restaurants, cafes, oud and perfume, abayas, contracting, transport || Bring=Saudi ID, commercial registration, brand registration
+## Expanding a known brand from Riyadh or Jeddah
+Do you open yourself, or through a franchisee? If you open yourself, the licence shows your company. If a partner in Dubai operates the branch, he holds the licence, and you need a contract and a registered trademark in the UAE. Saudi trademark registration does not reach across the border. Register before the first photograph of the new shop appears on social media.
+## Activities with special points
+- **Speciality coffee:** cafe activity, plus roasting as a separate activity if you roast here
+- **Oud, incense and perfume:** trading or blending; mixing on site is production and requires suitable premises
+- **Abayas and tailoring:** retail and tailoring are two activities
+- **Transport of goods:** vehicle rules, drivers' permits and cross-border papers
+- **Contracting:** class, engineers and proven projects, even for companies with large projects in the Kingdom
+## Where GCC citizenship helps
+Citizens of GCC states are treated like UAE nationals for many economic activities. It can matter for professions, retail shops or real estate that carry conditions for other foreigners. It applies to citizens and to companies wholly owned by them, and proof is required. If a non-GCC partner joins, check the effect first.
+Later changes run as an amendment, ideally with the [annual renewal](/services/trade-license/saudi-arabia/).
+Q: May I use the same shop name as in Saudi Arabia?
+R: Yes, if it is free in Dubai and does not infringe a registered brand. We check the trade name and advise you to have the trademark searched.
+Q: Do Saudi employees count toward Emiratisation?
+R: No. Emiratisation targets concern UAE nationals. GCC citizens are a separate category at the ministry.
+Q: Can I open a kiosk for the season only?
+R: Seasonal and event permits exist. They need an organiser or landlord and a fixed period.
+Q: Is it possible to sell online from Dubai into the Kingdom?
+R: Yes. Pay attention to customs, VAT and product rules on the Saudi side, because delivery across the border is an import.
+S: det ugov
+
+=== visa-processing
+D: Do Saudi citizens need a UAE visa? Residence, work permits for GCC nationals, foreign spouses, domestic staff and iqama holders moving to Dubai, explained.
+E: Citizens of Saudi Arabia do not need a visa for Dubai. Their employees, foreign spouses and household staff often do. Here we help.
+A: Saudi citizens may enter, live and work in the UAE without a visa or sponsor. For a job in the private sector the employer obtains a work permit for GCC nationals. We mainly process files for foreign staff, family members with other passports and residents of the Kingdom who are not citizens.
+K: No residence visa for Saudi citizens | A work permit for GCC nationals is still needed in private companies | Iqama holders need an entry permit or visa | Pension registration belongs to hiring a Saudi
+B: Saudi citizen=Free entry and stay, ID card or passport || Foreign resident of Saudi Arabia=Entry permit for GCC residents or another visa || Employer duty=MOHRE permit and pension registration
+## Four people, four answers
+**A Saudi manager who joins a Dubai company.** No visa and no medical for residence. The employer applies to MOHRE for the permit for GCC nationals, signs a contract and registers him for pension under the GCC scheme that extends home-country cover.
+**His Lebanese wife.** She needs a residence permit. Dubai offers a service for foreign family members of GCC citizens.
+**The Indian accountant he brings from the Dammam office.** Iqama and final exit are Saudi matters. For Dubai he needs a new work permit and residence, with degree attestation.
+**The family driver.** A domestic worker visa in Saudi Arabia does not allow work here. For visits with the family there is a permit for companions of GCC nationals.
+## Hiring Saudis in your Dubai company
+The employer and employee contributions follow the Saudi social insurance rules, up to the limits of the extension scheme, and rates have been changing. Payroll should not simply copy the Emirati percentages. Register from the first month, because later corrections are laborious.
+## Transfers from a Saudi office
+Coordinate the final exit in the Kingdom with the entry permit here. Without planning, the employee is left with neither. Bank liabilities, car and rent in Saudi Arabia should be settled before the exit is stamped. The steps after arrival are on the [Emirates ID page](/services/emirates-id-medical-fitness/saudi-arabia/).
+Q: Can I live in Dubai all year as a Saudi citizen?
+R: Yes. For practical life, such as services and contracts, you can apply for an Emirates ID as a resident GCC citizen.
+Q: Does a Saudi citizen need a Golden Visa?
+R: Not to live here. Foreign relatives and staff are a different matter.
+Q: Can an iqama holder get a permit online before travelling?
+R: There is an electronic entry permit for residents of GCC states, with conditions on the validity of residence and passport. Apply before you leave.
+Q: May I work in Dubai and stay on the payroll in Riyadh?
+R: That raises questions of labour law, social insurance and tax. Clarify it with both employers before you start.
+S: ugov mohre gpssa gdrfa
+
+=== emirates-id-medical-fitness
+D: Emirates ID for Saudi citizens living in Dubai: who can apply, proof of residence, no visa medical, and the different process for foreign spouses.
+E: Saudi citizens can live here on their national ID. An Emirates ID makes daily life easier. Foreign family members and staff follow the full process.
+A: Saudi citizens who live in the UAE can apply for an Emirates ID as GCC nationals, with their national ID or passport and proof that they live here. The residence medical is part of the visa process for foreigners. Foreign spouses and employees therefore need medical fitness, biometrics and card.
+K: Two groups in one family can follow two processes | Proof of living in the UAE is central for GCC citizens | Job-related health checks may still apply | The Saudi ID does not open UAE Pass by itself
+B: GCC citizen=Emirates ID on the basis of residence in the UAE || Foreign family member=Residence permit, medical, biometrics, card || Authority=ICP
+## What the card is good for
+Your Saudi ID takes you across the border and into a hotel. It is less useful for a tenancy contract, a school portal, a phone contract or a government app that asks for fifteen digits starting with 784. UAE Pass, which replaces signatures on many documents, is built around the Emirates ID. If you only visit, your Saudi ID is enough. If you live here or your children go to school here, ask ICP which rules apply to your family and apply early.
+## Documents for a Saudi family
+- National ID or passport of each person, and the family register for children
+- Birth certificates for young children
+- Recent photograph according to UAE rules
+- Evidence of life in the UAE: work contract, trade licence, title deed, registered lease or school confirmation
+The list varies with age and reason for residence. We ask the authority for the current one before you come to the centre.
+## Employees and foreign spouses
+They go through the standard steps in Dubai: entry permit, blood test and X-ray at an approved centre, biometrics and residence approval. A medical certificate for a Saudi iqama is not transferable. Persons who handle food or care for children need an extra occupational health card, and this also concerns GCC citizens who do such work.
+Foreign relatives begin with [family documentation](/services/family-visit-visa-documentation/saudi-arabia/).
+Q: Do I have to give up my Saudi address?
+R: No. Many people keep homes in both countries. Report your living situation truthfully in each.
+Q: Can I drive in Dubai with a Saudi licence?
+R: Visitors and GCC citizens can generally use it. If you settle here, a local licence can become necessary; we check the current practice.
+Q: Is fingerprinting needed for Saudi citizens?
+R: It is normally part of the identity card application for adults.
+Q: How long is the card valid for a GCC citizen?
+R: Validity and fee depend on age and category. The application shows both before payment.
+S: icp ugov
+
+=== family-visit-visa-documentation
+D: Families from Saudi Arabia in Dubai: foreign spouse of a citizen, children with other passports, domestic staff, iqama families and visiting relatives.
+E: A Saudi family with Saudi passports needs no visa file. Mixed families, helpers and iqama holders do.
+A: Foreign wives and children of Saudi and other GCC citizens can obtain a residence permit in Dubai. Expatriates who move here from the Kingdom sponsor their families under the general rules. We check the marriage and birth papers and prepare the right application.
+K: Passport decides, not place of birth | Marriage permission and registration in Saudi Arabia should be complete | Domestic staff travel on a special permit | Iqama families should not cancel too early
+B: Citizens' foreign relatives=Residence for family members of GCC citizens || Expatriate families=General sponsorship with income proof || Household staff=Entry permit for companions of GCC nationals
+## Mixed families
+A Saudi husband, a Moroccan wife and three children with Saudi passports: only the wife needs a file. With a Saudi mother and a Jordanian father, the children may hold their father's passport, and several files are needed. We collect passports, the marriage contract, the family register and proof of relationship. If the marriage took place in a third country without registration in the Kingdom, complete this first, because an unregistered marriage causes difficulty in both countries.
+## Travelling with helpers and drivers
+Families often drive to Dubai for the winter season or school holidays. The nanny holds an iqama and needs a permit linked to the family. She should enter and leave together with the sponsor. Check the validity of iqama, passport and exit and re-entry visa before departure, since the last one is what lets her return to Saudi Arabia.
+## Expatriates moving from Riyadh to Dubai
+Sequence matters:
+1. The working parent receives residence in Dubai.
+2. The lease is registered and school places confirmed.
+3. Marriage and birth papers from the home country are attested for the UAE. Saudi stamps on them do not replace this.
+4. The family receives entry permits, then finally leaves Saudi Arabia.
+Children born in the Kingdom to foreign parents have a Saudi birth certificate. It passes through the Saudi foreign ministry and the UAE mission; see [document clearing](/services/document-clearing/saudi-arabia/).
+Q: Must my foreign wife live in Dubai all the time?
+R: No, but long absence can end a residence permit. We note the limits that apply to her category.
+Q: Can my mother, who has a Syrian passport and an iqama, visit me?
+R: She may qualify for the entry permit for GCC residents or a visit visa. It depends on passport and iqama validity.
+Q: Is an engagement or a customary contract sufficient?
+R: No. The authority wants an official, attested marriage certificate.
+Q: Do Saudi children need a permit for school?
+R: Not for staying here. The school asks for ID, previous certificates and vaccination records.
+S: gdrfa ugov mofariyadh
+
+=== document-clearing
+D: Attesting Saudi documents for Dubai: Saudi foreign ministry, UAE Embassy in Riyadh or Consulate in Jeddah, digital service and foreign-language papers.
+E: Saudi documents come in Arabic with a barcode, and this misleads people into thinking that Dubai accepts them as they are.
+A: Saudi documents for Dubai are confirmed by the issuing body, attested by the Saudi Ministry of Foreign Affairs and then by the UAE Embassy in Riyadh or the Consulate General in Jeddah. Arabic papers need no translation for UAE offices. The UAE mission also offers digital attestation.
+K: Saudi foreign ministry first, UAE mission second | A QR code proves origin but not acceptance | Degrees from abroad go back to their own country | Saudi Arabia's apostille membership does not help in the UAE
+B: Step 1=Issuing authority or chamber of commerce || Step 2=Saudi Ministry of Foreign Affairs || Step 3=UAE Embassy in Riyadh or Consulate in Jeddah || Translation=Only for non-Arabic papers
+## Which Saudi papers are concerned?
+- Commercial registration, articles and resolutions, with chamber confirmation where required
+- Marriage contracts and family registers
+- Birth and death certificates
+- School reports and degrees from Saudi universities
+- Employment certificates for people who move to a UAE employer
+Many of these exist only electronically. Print them from the official platform, not from a screenshot, so that the code can be read. For some, the mission asks for the original, even in the digital process.
+## The expatriate's trap
+A Filipino nurse has worked in Riyadh for ten years. Her diploma carries Philippine stamps and those of the Saudi mission in Manila. For Dubai this chain is worthless: it was made for Saudi Arabia. The diploma needs attestation for the UAE in the Philippines. Only documents issued in the Kingdom, such as the experience certificate, go through the Saudi route. We sort papers by country of issue on the first day.
+## Going the other way
+Documents issued in Dubai for use in the Kingdom, for example a trade licence for a Saudi tender, run through the UAE foreign ministry and the Saudi mission in the UAE. Since Saudi Arabia joined the Apostille Convention in December 2022, some agents offer an apostille for this. The UAE cannot issue one, because it is not a member.
+Documents that are still unsigned belong to the [notary service](/services/notary-public-legal-attestations/saudi-arabia/).
+Q: Is there no exemption between GCC countries?
+R: Cooperation makes many things easier, but authorities usually still want the foreign ministry's confirmation. We ask the receiving office first.
+Q: Can I submit online from Dammam?
+R: The UAE mission's digital service exists for this. Follow its instructions on originals and courier.
+Q: Does an English contract from Saudi Arabia need translation?
+R: For courts and notaries in Dubai yes, by a licensed legal translator. Some departments accept English.
+Q: Is a chamber of commerce stamp enough?
+R: It is a first confirmation for commercial papers, not the last. The ministry and the mission follow.
+S: mofariyadh mofa mofaksa
+
+=== notary-public-legal-attestations
+D: Notary matters between Saudi Arabia and Dubai: Najiz documents, guarantees, vehicle and property papers, witnesses and Arabic drafts without surprises.
+E: Saudi clients are used to Najiz: a few taps, and the document exists. Dubai is digital as well, but the systems do not talk to each other.
+A: For use in Dubai, Saudi clients sign before a Dubai notary in person or online, in Arabic. A deed or authority issued through the Saudi Ministry of Justice needs attestation, and the receiving office must accept it. We draft, check and book the correct form.
+K: Najiz records are not visible to Dubai offices | GCC national ID identifies you, but ask if a passport is wanted | Women and men sign on equal terms | Arabic drafting saves translation, not checking
+B: In Dubai=Dubai Courts notary or licensed private notary || In the Kingdom=Ministry of Justice services and notaries || Bridge=Foreign ministry and mission attestation
+## When a Saudi deed is good enough
+An inheritance deed from a Saudi court, naming the heirs, is the usual case. If the deceased had an apartment or a bank account in Dubai, the deed has to be attested, and often a Dubai court opens its own short procedure on this basis. Start with the list of assets: bank, property, vehicle and company shares each have a different procedure and pace.
+A guardian's authority, divorce deeds and custody decisions work in a similar way. A photograph of the electronic deed does not help at a counter.
+## When it is better to sign here
+Selling a car registered in Dubai, giving a guarantee to a Dubai landlord or settling with a local supplier: these texts are shorter and clearer if they are prepared for a Dubai notary from the beginning. With Arabic as mother tongue you read the draft yourself, and errors in plate number, plot or sum are found early.
+## Points to check in an Arabic draft
+- Is the amount in dirhams or riyals? The values are close, and mix-ups go unnoticed.
+- Hijri and Gregorian dates: write both, or only Gregorian for the UAE.
+- Name with father, grandfather and family name, as on the ID, in the same order.
+- Commercial registration number and city for companies.
+- The end date of any undertaking.
+Long-term representation is a matter for a [power of attorney](/services/online-poa-drafting-attestation/saudi-arabia/).
+Q: Do I need two male witnesses in Dubai?
+R: The notary follows the UAE procedure, which for most documents relies on identification and signature. If witnesses are needed, we tell you beforehand.
+Q: Can a non-Muslim resident of Saudi Arabia register a will in Dubai?
+R: There are registries in Dubai for this purpose, especially for assets in the UAE. Conditions and costs differ, so obtain legal advice.
+Q: Is a debt acknowledgement signed in Riyadh enforceable in Dubai?
+R: It can be evidence. For quick enforcement a lawyer will prefer a document notarised here or a proper judgment.
+Q: Can my agent collect the notarised paper?
+R: Digital copies are sent to the parties. Paper copies can be released according to the notary's rules.
+S: courts mojksa
+
+=== online-poa-drafting-attestation
+D: Saudi power of attorney for Dubai: does a Najiz wakala work, how to attest it, when to sign online here, and powers for property, cars and companies.
+E: The wakala on your phone works in the Kingdom. In Dubai the clerk needs one that he can verify and that names the UAE transaction.
+A: An electronic power of attorney from Najiz is made for use in Saudi Arabia. For Dubai, sign either online before a UAE notary or before a Saudi notary with attestation by the Saudi foreign ministry and the UAE mission. The text must describe the act in Dubai.
+K: Ask the Dubai office before relying on a Najiz wakala | General family powers rarely mention foreign property | Banks and developers have own rules | Revoke it in both countries if it was used in both
+B: Quickest where possible=Video signing with a UAE notary || Paper route=Saudi notary, foreign ministry, UAE mission || Language=Arabic, no translation needed
+## Three common situations
+**A father in Buraidah bought a flat for his son's studies in Dubai.** The son is to collect the keys, connect electricity and rent it out in summer. The power names the unit, these acts and an end date after graduation. Selling is excluded.
+**Heirs of a merchant.** Seven heirs own a shop in Deira. One of them is to deal with all offices. Each heir grants the power, based on the attested inheritance deed. A sale needs express mention of the price or of a minimum.
+**A company in Jeddah sends a representative.** Here the company grants the power, signed by the person authorised in the commercial registration. The articles have to be attached if they limit this person.
+## Wording that Dubai offices look for
+Broad Arabic formulas such as "and everything that this requires" are common in Saudi powers. In Dubai the acts that matter must be listed: sell, mortgage, receive the price, waive, settle, appoint others. Put the authority's name beside each: Land Department, DET, courts, police traffic department.
+## Before you send someone
+Send us a copy of the draft and your ID. We ask the receiving office whether it accepts the form. A trip of an hour and forty minutes by plane is short, but annoying when the document says "Abu Dhabi" and the property is in Dubai. For the company side, look at the [memorandum page](/services/moa-drafting-amendments/saudi-arabia/).
+Q: Can my wife grant me a power for her apartment in Dubai?
+R: Yes, of course. She signs herself and is identified separately. A family relationship alone does not give you this right.
+Q: Does the attorney have to be a GCC citizen?
+R: No. Any adult with valid identification may be appointed, subject to rules for special professions.
+Q: Does the validity shown in Najiz also apply here?
+R: Dubai looks at the document presented and may ask for proof that it is still in force. A fresh one avoids debate.
+Q: Can a lawyer in Dubai appear in court with this power?
+R: Court representation needs specific powers for litigation. Your lawyer will give you the wording.
+S: courts mofariyadh mojksa
+
+=== legal-typing-form-drafting
+D: Arabic typing and forms in Dubai for Saudi clients: Hijri dates, national ID fields, riyal or dirham, letters to authorities and clean English copies.
+E: You could write the letter yourself, in good Arabic. The trick is to use the form, terms and addressee that the Dubai office expects.
+A: We type forms, letters, undertakings and simple agreements for Saudi citizens and companies in Dubai, in Arabic with English on request. We adapt Saudi terms and dates to UAE usage and check every number against your documents.
+K: Hijri dates are converted | UAE terms differ from Saudi ones | Say clearly if an amount is in dirhams | English copies help with banks and landlords
+B: Main language=Arabic || Added when needed=English || Conversion=Hijri to Gregorian, riyal to dirham
+## Same language, different forms
+A Saudi applicant writes "sijill tijari", and the Dubai form has a field for "rukhsa tijariya". He enters the ten-digit national ID, and the system expects an Emirates ID beginning with 784. He dates the letter 15 Ramadan and the clerk looks for a month. None of this is dramatic. Each point means one more trip.
+Typical adjustments:
+- National ID numbers go into the field for passport or GCC ID
+- Hijri dates of birth on older papers are converted like those in your passport, not by calculator
+- District and short address codes from the Kingdom are written out
+- "Establishment" is distinguished from "company"
+- Riyal amounts are shown as such and, where asked, in dirhams
+## Letters that get an answer
+A letter to a Dubai authority should be short: who writes, reference number, one request, attachments. Long greetings and explanations are polite, but the clerk needs the request in the first lines. We draft complaints about fines, requests for instalments, objections to an invoice or explanations of a delay in this form.
+## Contracts
+Simple agreements for rent, sale of equipment or commission can be typed from your terms. Disputes between partners, employment conflicts and larger loans need a lawyer. If a form is to be submitted at a counter, see [Amer and Tasheel for Saudi clients](/services/amer-tasheel-tadbeer-services/saudi-arabia/).
+Q: Can you send the draft to me by WhatsApp to read?
+R: Yes. Please confirm the final version in writing before it is submitted.
+Q: Do Dubai offices accept handwritten letters?
+R: Rarely. A typed letter with signature and ID copy is the standard.
+Q: Will a stamp from my Saudi establishment help?
+R: It shows who writes. In official files your authority to sign must be proven as well.
+Q: Can you prepare an English version for a foreign supplier?
+R: Yes, as a reading copy. For court or tax, a licensed translation may be required.
+S: ugov courts
+
+=== pro-services
+D: PRO service in Dubai for Saudi companies: mu'aqqib, but with UAE rules. Branch files, GCC staff pensions, vehicles, fines and government visits.
+E: In the Kingdom you call him mu'aqqib. In Dubai he is a PRO, and he works with different portals, terms and deadlines.
+A: We represent Saudi-owned companies in Dubai before the licensing, labour, immigration, traffic and municipal authorities. You approve costs in advance and receive official receipts. Tasks for GCC employees and for foreign staff are kept apart, because the rules are different.
+K: Absher, Qiwa and Muqeem have UAE counterparts, not copies | Saudi employees need pension registration | Company vehicles bring their own duties | Written authority instead of verbal instructions
+B: Counterpart to Qiwa=MOHRE systems || Counterpart to Absher and Muqeem=GDRFA and ICP services || Counterpart to Balady=Dubai Municipality
+## From Saudi platforms to UAE ones
+Managers who know the Saudi platforms understand the logic quickly: employer file, quota, permit, residence, renewal. What differs are the details. There is no Saudisation level that opens or blocks services in the same way, but there are Emiratisation duties for larger firms. Exit and re-entry visas do not exist for ordinary UAE residents. Wages pass through a protection system, as in the Kingdom, with its own file format.
+## Typical tasks in a Saudi-owned firm
+1. Adding a Saudi manager with a permit for GCC nationals and pension registration
+2. Residence files for accountants, drivers and sales staff
+3. Registration and renewal of vehicles that cross the border
+4. Updating the branch after a change in the Saudi commercial registration
+5. Objections and payment of municipal and traffic fines
+## How to give instructions
+A voice message on Thursday night, "please finish the licence", leaves open which one, up to what cost and by when. We answer with a short written summary and start after your confirmation. This protects both sides. The PRO has no power to sign unless you grant it, and should never hold the owner's phone or codes.
+Preparation of the annual file is described under [licence renewal](/services/trade-license/saudi-arabia/).
+Q: Can our mu'aqqib from Riyadh do the work in Dubai?
+R: He may accompany a file, but regular work here needs local permission, authorisation and knowledge of the systems.
+Q: Can you help with vehicles that stay in Dubai with Saudi plates?
+R: There are limits on how long foreign-registered vehicles may be used here. We check them with the traffic authority and customs.
+Q: Who registers our Saudi staff for pension?
+R: The employer, with the UAE pension authority's procedure for GCC nationals. We prepare the documents; payroll makes the payments.
+Q: Is the service available on Friday?
+R: Dubai government offices work on Friday morning. Private counters vary. Plan important appointments from Monday to Thursday.
+S: gpssa mohre rta
+
+=== amer-tasheel-tadbeer-services
+D: Amer, Tasheel and Tadbeer for Saudi families and firms in Dubai: foreign spouses, GCC staff permits, household workers, extensions and typical mistakes.
+E: A Saudi citizen seldom needs Amer for himself. He goes there for his foreign wife, his driver or a guest.
+A: Amer deals with residence and entry permits for foreigners, Tasheel with labour matters including permits for GCC employees, Tadbeer with domestic workers hired in the UAE. We choose the route for Saudi families and companies and prepare the documents.
+K: Citizens: usually nothing at Amer for themselves | GCC employees: labour permit through the ministry's channels | Workers with a Saudi iqama cannot simply work here | Watch the days of accompanying staff
+B: Amer=Foreign relatives, guests, companions || Tasheel=Company staff, also GCC nationals || Tadbeer=Household staff under a UAE contract
+## Household staff: visiting or living here?
+If your family spends two weeks in Dubai, your housemaid accompanies you with an entry permit and remains under Saudi sponsorship. If you move here, this arrangement ends. She needs a new contract and visa in the UAE, or she returns. People drift from one situation into the other: the holiday becomes a school year and the permit expired in October. The fines count per day.
+Tadbeer centres can place new staff or, in suitable cases, support a transfer from another UAE sponsor. A direct transfer of a Saudi iqama is not possible.
+## Companies
+Tasheel processes offers, contracts and cancellations. For a Saudi salesperson choose the category for GCC nationals and add the national ID, qualification if required and bank details. Mistakes happen when staff put him into the form for expatriates and the system asks for a visa number that does not exist.
+## Ready for the counter
+- National ID and passport, both, as some systems read only one
+- Attested marriage contract for a foreign spouse
+- Iqama, passport and exit and re-entry visa of accompanying workers
+- Address and phone number in the UAE
+- Trade licence and establishment card for company cases
+More on relatives is under [family documents](/services/family-visit-visa-documentation/saudi-arabia/).
+Q: Can I sponsor a friend with an iqama?
+R: He can apply for his own GCC resident permit or a visit visa. Sponsorship by a friend has conditions on income and relationship.
+Q: My driver's permit has expired. What should I do?
+R: Come at once. Fines grow daily, and leaving with unsettled fines can block the next entry.
+Q: Is there a separate queue for GCC citizens?
+R: Some offices offer one. Do not rely on it during holiday seasons.
+Q: Does Tasheel register pension for my Saudi employee?
+R: No. Pension runs separately with the pension authority. Do it right after the permit.
+S: gdrfa mohre
+
+=== corporate-medical-insurance-processing
+D: Health cover in Dubai for Saudi citizens and companies: who must be insured, limits of Saudi policies, families across the border and treatment trips.
+E: Your Saudi employer insurance is built around hospitals in the Kingdom. What applies when you live, employ or seek treatment in Dubai.
+A: Companies in Dubai must insure their employees, whatever their nationality. Saudi policies under the Kingdom's system usually do not satisfy a UAE residence or employment file. We gather staff data, compare plans of licensed insurers and explain gaps for people who live in both countries.
+K: The employer's duty includes Saudi staff in Dubai | Emergency cover abroad is not full cover | Free public care at home stays at home | Compare networks if you live between two cities
+B: Dubai rule=Employer insures employees, sponsor insures dependants || Saudi system=Cooperative insurance, supervised in the Kingdom || Question to ask=Does the plan cover both countries?
+## People with two homes
+Many Saudi owners spend three days in Dubai and four in Riyadh. They have three options: a Dubai plan with Gulf coverage, a Saudi plan with an extension for the UAE, or two plans. The third sounds excessive, but can be cheapest if the family remains in the Kingdom and only one person works here. Compare what happens in planned treatment, not just in an emergency.
+## Employers from the Kingdom
+A Saudi company that opens a Dubai branch sometimes adds the new staff to its group contract at home. This is usually not accepted for the Dubai files. Ask the insurer for a product recognised by the Dubai Health Authority. Check too:
+- Is a foreign employee's cover active on the day the residence is issued?
+- Is the family included, and who pays?
+- What happens in a transfer from Riyadh to Dubai in the middle of the year?
+- Are existing illnesses from the old contract recognised?
+## Coming to Dubai for treatment
+Medical travel is a different matter: fertility treatment, orthopaedics or dentistry. Get a written estimate from the hospital, and ask your Saudi insurer for approval before you go. Refund after the event is often refused. For a companion with an iqama, arrange the entry permit in good time.
+Residence questions of staff are covered on the [visa page](/services/visa-processing/saudi-arabia/).
+Q: Do I, as a Saudi citizen living in Dubai without a job, need insurance?
+R: Residents of Dubai are expected to be covered. We check which category applies to a GCC citizen without employer, and what is on offer.
+Q: Does pension registration include health insurance?
+R: No. Pension under the GCC scheme and health cover are two separate duties.
+Q: Can my parents from Saudi Arabia be added?
+R: Some insurers accept them if they live here. For visits, a travel policy with cover for existing illness is more realistic.
+Q: Are prescriptions from Riyadh valid in Dubai?
+R: A pharmacy may ask for a local prescription, particularly for controlled medicines. Carry the original and a report.
+S: dha chiksa
+
+=== dubai-municipality-approvals
+D: Dubai Municipality approvals for Saudi brands: dates, perfumes, coffee and restaurants. SFDA papers help, but Dubai registers products itself.
+E: Dates, Saudi coffee, oud and burgers: strong brands from the Kingdom still pass through Dubai Municipality before the first sale.
+A: Food, perfume, cosmetics and household products from Saudi Arabia need the Dubai registration for their category, even with approval from the Saudi Food and Drug Authority. Restaurants need approved plans and inspections. We prepare the files and follow them through.
+K: SFDA approval supports, but does not replace | Gulf standards help with labels | Check the lease and exhaust before the design | Mobile kitchens and seasonal stands need separate permits
+B: Food=Registration and import control || Perfume and cosmetics=Montaji system || Restaurants=Plan approval, inspection, trained staff
+## Goods with an advantage
+Products made in the Kingdom usually follow Gulf standards, are labelled in Arabic and state production and expiry dates correctly. Much of the work that other exporters have is done. What remains:
+- **Dates and date products:** filled dates with nuts or chocolate need complete allergen information
+- **Saudi coffee:** mixtures with saffron and cardamom list each ingredient; "helps digestion" is a health claim
+- **Oud and perfume oils:** composition, safety data and packaging sizes, plus alcohol content for sprays
+- **Honey:** laboratory analysis, and caution with healing claims
+- **Meat products:** veterinary and halal certificates for every consignment
+The customs union simplifies duty on goods of Gulf origin. It does not remove product control.
+## From one successful restaurant to the next
+The kitchen layout that Balady approved in Jeddah can fail in Dubai due to the size of the preparation area, position of sinks or missing extraction. In malls, the mall's own manual and civil defence come on top. We recommend one meeting on site with designer, landlord and our coordinator before the rent-free period begins, for that period is always shorter than planned.
+## Family sections, shisha, drive-through
+Separate family sections are not required. Shisha needs its own permit and suitable distance and ventilation. Drive-through lanes concern traffic approval. The matching licence activities are under [DET services](/services/det-services/saudi-arabia/).
+Q: We hold an SFDA product number. Can we ship tomorrow?
+R: Only if the product is also registered in Dubai or its category does not need it. Send us the list first.
+Q: Can we use our central kitchen in Dammam to supply Dubai?
+R: Chilled food across a border means import with health certificates each time. A local kitchen or licensed producer is usually more practical.
+Q: Do our Saudi chefs need a health card?
+R: Everyone who handles food needs the required health and training papers, whatever their nationality.
+Q: May we give away samples in a mall?
+R: With permission of the mall and the authority, and with registered products.
+S: dm sfda
+
+=== official-government-approvals-clearances
+D: Special approvals for Saudi investors in Dubai: transport, property, charities, events, health and media, plus what GCC citizenship changes or does not.
+E: GCC citizenship opens doors in business and property. It does not exempt anyone from sector approvals.
+A: We identify which Dubai or federal authority must approve a Saudi investor's activity, from transport and real estate to education, media and events. We gather the documents from both countries and file them in the order the authorities require.
+K: Citizenship helps with ownership, not with technical standards | Donation campaigns require authorised bodies | Cross-border transport involves both states | Saudi professional licences are verified again
+B: Transport=Roads and Transport Authority, federal ministry for cross-border || Property=Dubai Land Department || Health=Dubai Health Authority || Media and events=Media regulator and DET
+## Property and holiday homes
+GCC citizens may buy property in more areas of Dubai than other foreigners, not only in designated freehold zones. Confirm it for the particular plot with the Land Department. If you want to rent your villa by the night when you are in Riyadh, a holiday home permit is necessary, as for every other owner. If you want to buy and resell land in the name of a company, this is a licensed activity.
+## Transport over the border
+Lorries between Dammam and Jebel Ali need vehicles, drivers, insurance and customs papers for both sides. The driver's nationality, the transit rules and the age of the vehicle may each decide. We handle the Dubai part and tell you which confirmation you must obtain in the Kingdom.
+## Charity, lectures and religious activity
+Generous intentions can break the law here. Collecting zakat or donations, distributing food in public, holding religious lessons or inviting a speaker requires permission of the competent body. This also applies to appeals in a WhatsApp group. Use registered charities.
+## Health, education, media
+Saudi classification of a doctor or pharmacist is good evidence of practice, but the Dubai authority verifies the qualification again. Training centres need KHDA. Filming a commercial in the desert or on a public road needs a film permit. For product and restaurant matters go to [municipality approvals](/services/dubai-municipality-approvals/saudi-arabia/).
+Q: Is a security clearance required for Saudi shareholders?
+R: Some activities and authorities run background checks for all partners. We tell you if your activity is among them.
+Q: Can I open a law office with my Saudi licence?
+R: Legal practice has its own regulator in Dubai with conditions on ownership and advocates. Ask for the current rules before you rent.
+Q: How do I bring falcons or horses to Dubai?
+R: They need veterinary papers, and falcons a passport under wildlife protection rules. Apply to the federal authority before the trip.
+Q: Who approves a wedding in the desert?
+R: Depending on size and place: the landowner, police and civil defence. Venues generally arrange it for you.
+S: rta dld dha khda
+
+=== virtual-office-ejari-registration
+D: Virtual office and Ejari for Saudi companies in Dubai: do you need a desk without needing visas, branch addresses, showrooms and family property as office.
+E: Most foreigners rent a bigger office to get more visas. Saudi owners do not need a visa, so the calculation changes.
+A: A Saudi owner needs a recognised address for the licence, but not visa quota for himself. A flexi desk or small office with Ejari is often sufficient for a branch, holding or consultancy. We check authority, staff plans and bank before you sign.
+K: Count foreign staff, not Saudi owners | A branch needs its own Dubai address | Owning property here does not make it an office | Ejari must be in the company's name
+B: Desk is enough for=Branch office, holding, consultancy, sales team on the road || Office or shop for=Customers, showroom, several foreign staff || Registration=Ejari for mainland leases
+## Calculate from real needs
+Count the people who sit in the office each day and those who need residence. A Saudi family holding with one accountant from Pakistan needs a single visa. A trading branch with six sales staff needs more, even if they are always travelling. A company whose three partners commute from Riyadh and employ nobody needs only an address, a meeting room and somebody who accepts mail.
+Do not economise in one place: if customers expect a majlis and samples, a shared desk harms the impression. Several business centres rent representative rooms by the hour.
+## "We already own an apartment"
+Many Saudi families own property in Dubai. Residential property remains residential property: a company licence cannot simply be registered there. If you own an office unit personally and your company uses it, a lease between you and the company is necessary, and Ejari records it. This also makes the cost visible in the accounts, at a market price.
+## Branch of a Saudi company
+The lease is in the name of the branch, as printed on the initial approval. For the signature, the lessor wants to see the parent's resolution or a power. Have it attested at the same time as the commercial registration; it saves a second round through the foreign ministry.
+Renew lease and licence in one step: see [renewal for Saudi-owned firms](/services/trade-license/saudi-arabia/).
+Q: Can the lease be paid from a Saudi account?
+R: Yes, though lessors often ask for UAE cheques. Clarify it before the reservation fee is paid.
+Q: Is a virtual office accepted for a branch in the first year?
+R: Often, if the provider issues an accepted lease. The authority and activity decide.
+Q: Do we need to register the villa we use at weekends?
+R: Private use by the owner is not a tenancy. If you rent a villa, the lease should be registered.
+Q: Can one address be used for the company and for a foundation?
+R: Each licence needs its own basis. A foundation or non-profit has other approvals altogether.
+S: dld det
