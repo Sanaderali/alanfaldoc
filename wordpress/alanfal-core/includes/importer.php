@@ -478,7 +478,7 @@ function aad_pages() {
 		),
 		'about'     => array(
 			'About Us',
-			'About Us: Dubai PRO & Document Clearing Team',
+			'About Al Anfal Doc: Dubai PRO & Document Clearing',
 			'Learn about Al Anfal Doc: a Dubai team for company formation, licence renewals, government approvals, attestation and visa application support.',
 			array(
 				array( 'page_hero', array( 'eyebrow' => 'About Al Anfal Doc', 'title' => "Dubai Paperwork,\nHandled End to End", 'text' => 'Al Anfal Doc (Al Anfal Documents Clearing Services LLC) helps business owners, investors and expatriates with company formation, licence renewals, government approvals, notary and attestation, Ejari, insurance, Emirates ID and residence file support in Dubai.', 'btn1' => 'Contact us', 'btn1_url' => '/contact/', 'image' => array( 'url' => AAD_URL . 'assets/img/hero-team.webp' ), 'image_alt' => 'The Al Anfal Doc team' ) ), // phpcs:ignore WordPress.Arrays.ArrayDeclarationSpacing.AssociativeArrayFound
@@ -518,7 +518,7 @@ function aad_pages() {
 		),
 		'contact'   => array(
 			'Contact Us',
-			'Contact Us: Free Quote for Dubai Business Setup',
+			'Contact Al Anfal Doc: Free Quote for Dubai Setup',
 			'Message us on WhatsApp or send a request for a free consultation on company formation, visas, attestation and document services in Dubai.',
 			array(
 				array( 'page_hero', array( 'eyebrow' => 'Contact', 'title' => "Have Questions?\nGet in Touch", 'text' => 'Tell us what you need help with and our team will reply by email or WhatsApp as soon as possible.', 'btn1' => 'Chat on WhatsApp', 'btn1_url' => 'whatsapp', 'icon' => 'headset' ) ), // phpcs:ignore WordPress.Arrays.ArrayDeclarationSpacing.AssociativeArrayFound

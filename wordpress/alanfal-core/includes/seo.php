@@ -361,6 +361,14 @@ function aad_hours_schema() {
 	return $out;
 }
 
+/**
+ * Other ways people write the name: without the space, in Arabic (as in the logo) and as the domain.
+ * Search engines use them to tell the company apart from other things called Al Anfal.
+ */
+function aad_brand_names() {
+	return array( 'AlAnfal Doc', 'Al Anfal Documents', 'الأنفال دوك', (string) wp_parse_url( home_url(), PHP_URL_HOST ) );
+}
+
 function aad_schema() {
 	$org  = home_url( '/#organization' );
 	$out  = array();
@@ -371,6 +379,7 @@ function aad_schema() {
 			'@id'         => $org,
 			'name'        => get_bloginfo( 'name' ),
 			'legalName'   => aad_opt( 'legal_name' ),
+			'alternateName' => aad_brand_names(),
 			'url'         => home_url( '/' ),
 			'logo'        => AAD_URL . 'assets/img/logo.webp',
 			'image'       => AAD_URL . 'assets/img/hero-team.webp',
@@ -405,6 +414,7 @@ function aad_schema() {
 			'@id'       => home_url( '/#website' ),
 			'url'       => home_url( '/' ),
 			'name'      => get_bloginfo( 'name' ),
+			'alternateName' => aad_brand_names(),
 			'publisher' => array( '@id' => $org ),
 		);
 		if ( ! is_front_page() && ! is_404() ) {
