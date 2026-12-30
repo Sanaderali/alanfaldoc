@@ -170,7 +170,19 @@ add_action(
 				'set-up-business-dubai-from-([a-z-]+)'         => '/countries/%s',
 			) as $old => $new ) {
 				if ( preg_match( '#/blog/' . $old . '/?$#', $path, $m ) && aad_by_slug( 'aad_country', $m[1] ) ) {
-					wp_safe_redirect( home_url( user_trailingslashit( sprintf( $new, $m[1] ) ) ), 301 );
+					// An article that is waiting for its day comes back to this address, so the browser must not remember the detour.
+					$wait = get_posts(
+						array(
+							'name'        => basename( $path ),
+							'post_status' => 'future',
+							'numberposts' => 1,
+							'fields'      => 'ids',
+						)
+					);
+					if ( $wait ) {
+						nocache_headers();
+					}
+					wp_safe_redirect( home_url( user_trailingslashit( sprintf( $new, $m[1] ) ) ), $wait ? 302 : 301 );
 					exit;
 				}
 			}
