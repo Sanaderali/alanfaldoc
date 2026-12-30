@@ -45,6 +45,7 @@ function aad_setting_groups() {
 			'header_tpl' => array( __( 'Header: use an Elementor template instead', 'alanfal-core' ), 'template' ),
 			'footer_tpl' => array( __( 'Footer: use an Elementor template instead', 'alanfal-core' ), 'template' ),
 			'fast_mode'  => array( __( 'Fast mode: pages made only of Al Anfal sections are shown to visitors without loading Elementor files', 'alanfal-core' ), 'check' ),
+			'motion'     => array( __( 'Animations: sections, cards and buttons move gently (visitors who switched animations off on their device never see them)', 'alanfal-core' ), 'check' ),
 		),
 	);
 }

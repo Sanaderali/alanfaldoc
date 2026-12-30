@@ -840,7 +840,7 @@ function aad_sec_sitemap( $s ) {
 	$link = function ( $p, $title = '' ) {
 		return '<li><a href="' . esc_url( get_permalink( $p ) ) . '">' . esc_html( $title ? $title : get_the_title( $p ) ) . '</a></li>';
 	};
-	echo '<div><h3>' . esc_html__( 'Pages', 'alanfal-core' ) . '</h3><ul>';
+	echo '<div><h2>' . esc_html__( 'Pages', 'alanfal-core' ) . '</h2><ul>';
 	foreach ( aad_posts( 'page' ) as $p ) {
 		echo $link( $p );
 	}
@@ -850,7 +850,7 @@ function aad_sec_sitemap( $s ) {
 		'aad_country' => __( 'Countries', 'alanfal-core' ),
 		'aad_region'  => __( 'Regions', 'alanfal-core' ),
 	) as $type => $name ) {
-		echo '<div><h3>' . esc_html( $name ) . '</h3><ul>';
+		echo '<div><h2>' . esc_html( $name ) . '</h2><ul>';
 		foreach ( aad_posts( $type ) as $p ) {
 			echo $link( $p );
 		}

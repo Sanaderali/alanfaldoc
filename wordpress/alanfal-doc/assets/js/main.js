@@ -296,6 +296,90 @@
 		} );
 	}
 	start( d );
+
+	/* motion: what lies below the first screen comes in as it is reached. Without this script everything is simply visible. */
+	function motion() {
+		var h = window.innerHeight, still = window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches, seen, raf, items;
+		if ( still || ! d.body.classList.contains( 'mo' ) || ! window.IntersectionObserver ) {
+			return;
+		}
+		function count( el ) {
+			var full = el.textContent, m = full.match( /^(\D*)(\d[\d,]*)([^\d.]*)$/ ), end, t0;
+			if ( ! m ) {
+				return;
+			}
+			end = +m[ 2 ].replace( /,/g, '' );
+			requestAnimationFrame( function step( t ) {
+				var p = Math.min( 1, ( t - ( t0 = t0 || t ) ) / 1300 ), n = Math.round( end * ( 1 - Math.pow( 1 - p, 3 ) ) );
+				el.textContent = p < 1 ? m[ 1 ] + ( m[ 2 ].indexOf( ',' ) > 0 ? n.toLocaleString( 'en-US' ) : n ) + m[ 3 ] : full;
+				if ( p < 1 ) {
+					requestAnimationFrame( step );
+				}
+			} );
+		}
+		function show( el ) {
+			seen.unobserve( el );
+			el.classList.add( 'in' );
+			if ( el.closest( '.stats' ) ) {
+				all( 'strong', el ).forEach( count );
+			}
+		}
+		seen = new IntersectionObserver( function ( list ) {
+			var n = 0;
+			list.forEach( function ( x ) {
+				/* also what was jumped over (End key, anchor link) */
+				if ( x.isIntersecting || x.boundingClientRect.top < 0 ) {
+					x.target.style.setProperty( '--d', Math.min( n++, 5 ) * 0.08 + 's' );
+					show( x.target );
+				}
+			} );
+		}, { rootMargin: '0px 0px -6% 0px' } );
+		items = all( 'main :is(.sec-head,.group-title,.grid>*,.track,.pic-cards,.split>*,.method,.duo-head,.duo>*,.steps>li,.form-split>*,.acc,.event-row,.stats li),.connect-card,.footer-box' ).filter( function ( el ) {
+			return ! el.parentNode.closest( '.track,.acc,.side,.method' );
+		} );
+		/* measure first, then change: one layout only */
+		items.filter( function ( el ) {
+			return el.getBoundingClientRect().top > h;
+		} ).forEach( function ( el ) {
+			var p = el.parentNode.classList, first = el === el.parentNode.firstElementChild;
+			el.classList.add( 'rv' );
+			if ( window.innerWidth > 1000 && ( p.contains( 'split' ) || p.contains( 'form-split' ) || p.contains( 'connect-grid' ) ) ) {
+				el.classList.add( first ? 'rv-l' : 'rv-r' );
+			}
+			seen.observe( el );
+		} );
+		d.addEventListener( 'animationend', function ( e ) {
+			if ( e.target.classList.contains( 'rv' ) ) {
+				e.target.classList.remove( 'rv', 'in', 'rv-l', 'rv-r' );
+				e.target.style.removeProperty( '--d' );
+			}
+		} );
+		/* keyboard users never land on something that is still hidden */
+		d.addEventListener( 'focusin', function ( e ) {
+			var el = e.target.closest( '.rv:not(.in)' );
+			if ( el ) {
+				show( el );
+			}
+		} );
+
+		/* cards lean a little towards the mouse */
+		if ( window.matchMedia( '(hover:hover) and (pointer:fine)' ).matches ) {
+			d.addEventListener( 'pointermove', function ( e ) {
+				var c = e.target.closest && e.target.closest( '.card,.feature,.country-card,.flag-card,.duo a,.pic-cards a' );
+				if ( ! c || raf ) {
+					return;
+				}
+				raf = requestAnimationFrame( function () {
+					var r = c.getBoundingClientRect();
+					raf = 0;
+					c.style.setProperty( '--ry', ( ( e.clientX - r.left ) / r.width - 0.5 ) * 6 + 'deg' );
+					c.style.setProperty( '--rx', ( 0.5 - ( e.clientY - r.top ) / r.height ) * 6 + 'deg' );
+				} );
+			}, { passive: true } );
+		}
+	}
+	motion();
+
 	/* sections that are re-drawn while editing in Elementor */
 	if ( d.body.classList.contains( 'elementor-editor-active' ) && window.MutationObserver ) {
 		var wait;

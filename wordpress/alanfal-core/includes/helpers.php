@@ -35,6 +35,7 @@ function aad_defaults() {
 		'header_tpl'   => '',
 		'footer_tpl'   => '',
 		'fast_mode'    => '1',
+		'motion'       => '1',
 	);
 }
 

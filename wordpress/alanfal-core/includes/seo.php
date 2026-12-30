@@ -13,7 +13,32 @@ function aad_seo_plugin() {
 }
 
 function aad_seo_title() {
-	return is_singular() ? get_post_meta( get_queried_object_id(), '_aad_seo_title', true ) : '';
+	if ( is_singular() ) {
+		return get_post_meta( get_queried_object_id(), '_aad_seo_title', true );
+	}
+	$t = '';
+	if ( is_home() ) {
+		$t = get_post_meta( get_queried_object_id(), '_aad_seo_title', true );
+		$t = $t ? $t : __( 'Dubai Business Setup & Visa Guides', 'alanfal-core' );
+	} elseif ( is_category() || is_tag() ) {
+		$n = html_entity_decode( single_term_title( '', false ), ENT_QUOTES, 'UTF-8' );
+		/* translators: %s: topic. */
+		$t = sprintf( false === stripos( $n, 'dubai' ) ? __( '%s in Dubai: Guides & Articles', 'alanfal-core' ) : __( '%s: Guides & Articles', 'alanfal-core' ), $n );
+	}
+	if ( $t && is_paged() ) {
+		/* translators: %d: page number. */
+		$t .= ' - ' . sprintf( __( 'Page %d', 'alanfal-core' ), (int) get_query_var( 'paged' ) );
+	}
+	return $t && false === strpos( $t, '|' ) ? $t . ' | ' . wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES ) : $t;
+}
+
+/** Cut a description at the end of a word. */
+function aad_seo_cut( $d, $max = 158 ) {
+	$d = trim( preg_replace( '/\s+/u', ' ', wp_strip_all_tags( $d ) ) );
+	if ( mb_strlen( $d ) <= $max ) {
+		return $d;
+	}
+	return rtrim( preg_replace( '/\s+\S*$/u', '', mb_substr( $d, 0, $max - 2 ) ), ' ,;:-' ) . '...';
 }
 
 function aad_seo_desc() {
@@ -26,12 +51,12 @@ function aad_seo_desc() {
 		if ( ! $d && $id && has_excerpt( $id ) ) {
 			$d = get_the_excerpt( $id );
 		}
-		return $d ? wp_html_excerpt( wp_strip_all_tags( $d ), 158, '...' ) : '';
+		return $d ? aad_seo_cut( $d ) : '';
 	}
 	if ( is_category() || is_tag() ) {
 		$d = wp_strip_all_tags( term_description() );
 		/* translators: 1: topic, 2: site name. */
-		return $d ? $d : sprintf( __( 'Articles about %1$s from %2$s.', 'alanfal-core' ), single_term_title( '', false ), get_bloginfo( 'name' ) );
+		return $d ? $d : sprintf( __( '%1$s: practical guides on Dubai and the UAE from %2$s, with the steps, the documents to prepare and answers to common questions.', 'alanfal-core' ), html_entity_decode( single_term_title( '', false ), ENT_QUOTES, 'UTF-8' ), get_bloginfo( 'name' ) );
 	}
 	return '';
 }
@@ -51,6 +76,12 @@ add_filter(
 add_filter(
 	'wp_robots',
 	function ( $r ) {
+		// Tags repeat the categories, and a category with one or two articles is a thin page: visitors keep them, search engines get the articles.
+		if ( ! aad_seo_plugin() && ( is_tag() || ( is_category() && get_queried_object()->count < 3 ) ) ) {
+			$r['noindex'] = true;
+			$r['follow']  = true;
+			return $r;
+		}
 		if ( is_singular() && get_post_meta( get_queried_object_id(), '_aad_noindex', true ) ) {
 			return array(
 				'noindex' => true,
@@ -72,6 +103,53 @@ add_filter(
 			),
 		);
 		return $a;
+	}
+);
+add_filter(
+	'wp_sitemaps_taxonomies',
+	function ( $t ) {
+		unset( $t['post_tag'] );
+		return $t;
+	}
+);
+add_filter(
+	'wp_sitemaps_taxonomies_query_args',
+	function ( $a, $tax ) {
+		if ( 'category' === $tax ) {
+			$thin = array();
+			foreach ( get_terms( array( 'taxonomy' => 'category' ) ) as $c ) {
+				if ( $c->count < 3 ) {
+					$thin[] = $c->term_id;
+				}
+			}
+			$a['exclude'] = $thin; // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_exclude
+		}
+		return $a;
+	},
+	10,
+	2
+);
+
+/** /page/2/ would show the home page again under a second address. */
+add_action(
+	'template_redirect',
+	function () {
+		if ( is_front_page() && ! is_home() && ( get_query_var( 'paged' ) > 1 || get_query_var( 'page' ) > 1 ) ) {
+			wp_safe_redirect( home_url( '/' ), 301 );
+			exit;
+		}
+	},
+	1
+);
+
+/** Login names are nobody's business: the public user list is only for signed-in staff. */
+add_filter(
+	'rest_endpoints',
+	function ( $e ) {
+		if ( ! is_user_logged_in() ) {
+			unset( $e['/wp/v2/users'], $e['/wp/v2/users/(?P<id>[\d]+)'] );
+		}
+		return $e;
 	}
 );
 add_filter(
@@ -100,7 +178,7 @@ add_action(
 		$desc  = aad_seo_desc();
 		$title = wp_get_document_title();
 		$url   = is_singular() ? get_permalink( get_queried_object_id() ) : aad_current_url();
-		$img   = is_singular() && has_post_thumbnail( get_queried_object_id() ) ? get_the_post_thumbnail_url( get_queried_object_id(), 'large' ) : AAD_URL . 'assets/img/hero-team.webp';
+		$img   = is_singular() && has_post_thumbnail( get_queried_object_id() ) ? get_the_post_thumbnail_url( get_queried_object_id(), 'large' ) : AAD_URL . 'assets/img/share.jpg';
 		if ( $desc ) {
 			echo '<meta name="description" content="' . esc_attr( $desc ) . '">' . "\n";
 		}
@@ -114,6 +192,7 @@ add_action(
 			'og:description' => $desc,
 			'og:url'         => $url,
 			'og:image'       => $img,
+			'og:locale'      => str_replace( '-', '_', get_locale() ),
 		) as $p => $v ) {
 			if ( $v ) {
 				echo '<meta property="' . esc_attr( $p ) . '" content="' . esc_attr( $v ) . '">' . "\n";
@@ -178,6 +257,30 @@ function aad_page_faqs() {
 	return $rows;
 }
 
+/** "Mon-Fri: 9:00AM - 6:30PM" lines of the settings as structured data. Lines that cannot be read are left out. */
+function aad_hours_schema() {
+	$days = array( 'mon' => 'Monday', 'tue' => 'Tuesday', 'wed' => 'Wednesday', 'thu' => 'Thursday', 'fri' => 'Friday', 'sat' => 'Saturday', 'sun' => 'Sunday' );
+	$keys = array_keys( $days );
+	$out  = array();
+	foreach ( preg_split( '/\R/', (string) aad_opt( 'hours' ) ) as $line ) {
+		if ( ! preg_match( '/^\s*([a-z]+)(?:\s*-\s*([a-z]+))?\s*:\s*(\d{1,2}(?::\d\d)?\s*[ap]m)\s*-\s*(\d{1,2}(?::\d\d)?\s*[ap]m)\s*$/i', $line, $m ) ) {
+			continue;
+		}
+		$a = array_search( strtolower( substr( $m[1], 0, 3 ) ), $keys, true );
+		$b = $m[2] ? array_search( strtolower( substr( $m[2], 0, 3 ) ), $keys, true ) : $a;
+		if ( false === $a || false === $b || $b < $a ) {
+			continue;
+		}
+		$out[] = array(
+			'@type'     => 'OpeningHoursSpecification',
+			'dayOfWeek' => array_values( array_slice( $days, $a, $b - $a + 1 ) ),
+			'opens'     => gmdate( 'H:i', strtotime( $m[3] . ' UTC' ) ),
+			'closes'    => gmdate( 'H:i', strtotime( $m[4] . ' UTC' ) ),
+		);
+	}
+	return $out;
+}
+
 function aad_schema() {
 	$org  = home_url( '/#organization' );
 	$out  = array();
@@ -201,6 +304,7 @@ function aad_schema() {
 				'addressCountry'  => 'AE',
 			),
 			'areaServed'  => array( 'United Arab Emirates', 'Dubai', 'Abu Dhabi', 'Sharjah' ),
+			'openingHoursSpecification' => aad_hours_schema(),
 			'sameAs'      => wp_list_pluck( aad_social_links(), 'url' ),
 		)
 	);

@@ -89,6 +89,18 @@ add_action(
 	}
 );
 
+/** Animations can be switched off in Al Anfal > Settings; they rest while a page is edited in Elementor. */
+add_filter(
+	'body_class',
+	function ( $c ) {
+		$editing = isset( $_GET['elementor-preview'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- only read.
+		if ( ! $editing && ( ! function_exists( 'aad_opt' ) || aad_opt( 'motion' ) ) ) {
+			$c[] = 'mo';
+		}
+		return $c;
+	}
+);
+
 /** The one font file is on this server and is requested early, so text does not jump. */
 add_action(
 	'wp_head',
