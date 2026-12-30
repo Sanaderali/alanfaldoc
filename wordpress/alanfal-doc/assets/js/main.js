@@ -6,24 +6,104 @@
 		return Array.prototype.slice.call( ( c || d ).querySelectorAll( s ) );
 	}
 
-	/* menu on small screens */
+	/* menu on small screens: a panel from the side; the page behind it rests */
+	var root = d.documentElement, nav = d.getElementById( 'menu' ), menuBtn = d.querySelector( '.menu-btn' );
+	function menu( on ) {
+		if ( ! nav || ! menuBtn || on === root.classList.contains( 'menu-open' ) ) {
+			return;
+		}
+		root.classList.toggle( 'menu-open', on );
+		menuBtn.setAttribute( 'aria-expanded', on );
+		all( 'main,.topbar,.site-footer,.dock,.wa,.skip,.nav>:not(.menu)' ).forEach( function ( x ) {
+			x.inert = on;
+		} );
+		if ( on ) {
+			nav.querySelector( '.menu-close' ).focus( { preventScroll: true } );
+		} else {
+			menuBtn.focus( { preventScroll: true } );
+		}
+	}
 	d.addEventListener( 'click', function ( e ) {
-		var b = e.target.closest( '.menu-btn' );
-		if ( b ) {
-			b.setAttribute( 'aria-expanded', b.getAttribute( 'aria-expanded' ) !== 'true' );
+		var b = e.target.closest( '.sub-btn' ), was;
+		if ( e.target.closest( '.menu-btn' ) ) {
+			menu( true );
+		} else if ( e.target === nav || e.target.closest( '.menu-close' ) ) {
+			menu( false );
+		} else if ( b ) {
+			was = b.getAttribute( 'aria-expanded' ) === 'true';
+			all( '.sub-btn', nav ).forEach( function ( x ) {
+				x.setAttribute( 'aria-expanded', x === b && ! was );
+			} );
+			if ( ! was ) {
+				b.parentNode.scrollIntoView( { block: 'start', behavior: 'smooth' } );
+			}
 		}
 	} );
 	d.addEventListener( 'keydown', function ( e ) {
 		if ( e.key === 'Escape' ) {
-			var b = d.querySelector( '.menu-btn[aria-expanded=true]' );
-			if ( b ) {
-				b.setAttribute( 'aria-expanded', 'false' );
-				b.focus();
+			if ( root.classList.contains( 'menu-open' ) ) {
+				menu( false );
 			} else if ( d.activeElement && d.activeElement.closest( '.menu' ) ) {
 				d.activeElement.blur();
 			}
 		}
 	} );
+	window.matchMedia( '(min-width:1121px)' ).addEventListener( 'change', function ( e ) {
+		if ( e.matches ) {
+			menu( false );
+		}
+	} );
+
+	/* pictures that are still loading show a moving placeholder; the first picture of the page is never held back */
+	all( 'main :is(.cover,.split figure,.connect-pic) img[loading=lazy]:not(.flag)' ).forEach( function ( img ) {
+		var box = img.parentNode;
+		function done() {
+			box.classList.remove( 'sk' );
+		}
+		if ( ! img.complete || ! img.naturalWidth ) {
+			box.classList.add( 'sk' );
+			img.addEventListener( 'load', done );
+			img.addEventListener( 'error', done );
+		}
+	} );
+
+	/* going to the next page: a thin bar at once, and the outline of a page if it takes longer */
+	var bar, shape, slow, stop;
+	function arrived() {
+		clearTimeout( slow );
+		clearTimeout( stop );
+		[ bar, shape ].forEach( function ( x ) {
+			if ( x ) {
+				x.remove();
+			}
+		} );
+		bar = shape = 0;
+	}
+	function leaving() {
+		arrived();
+		bar = d.createElement( 'div' );
+		bar.className = 'load-bar';
+		d.body.appendChild( bar );
+		slow = setTimeout( function () {
+			var h = d.querySelector( '.site-header' );
+			menu( false );
+			shape = d.createElement( 'div' );
+			shape.className = 'sk-page';
+			shape.setAttribute( 'aria-hidden', 'true' );
+			shape.style.top = ( h ? Math.max( 0, h.getBoundingClientRect().bottom ) : 0 ) + 'px';
+			shape.innerHTML = '<div class="wrap"><i></i><i></i><i></i><p><i></i><i></i><i></i></p></div>';
+			d.body.appendChild( shape );
+		}, 600 );
+		stop = setTimeout( arrived, 12000 );
+	}
+	d.addEventListener( 'click', function ( e ) {
+		var a = e.target.closest && e.target.closest( 'a[href]' );
+		if ( a && ! e.defaultPrevented && ! e.button && ! e.metaKey && ! e.ctrlKey && ! e.shiftKey && ! e.altKey && ( ! a.target || a.target === '_self' ) && ! a.hasAttribute( 'download' ) && a.origin === location.origin && ! /\.\w{2,4}$/.test( a.pathname ) && a.pathname.indexOf( '/wp-' ) !== 0 && ( a.pathname !== location.pathname || a.search !== location.search ) ) {
+			leaving();
+		}
+	} );
+	window.addEventListener( 'pageshow', arrived );
+	window.addEventListener( 'pagehide', arrived );
 
 	/* sliders (delegated, so they also work inside the Elementor editor) */
 	function ends( track ) {
@@ -250,18 +330,72 @@
 		show();
 	}
 
-	/* forms */
+	/* forms: each field says what is missing, right below it */
 	var opened = Date.now();
+	function check( el ) {
+		var f = el.form, say = f.getAttribute( 'data-say' ), v = el.validity, id, err;
+		if ( ! say || ! v || el.type === 'hidden' || el.name === 'website' || el.name === 'service' || ! el.name ) {
+			return true;
+		}
+		say = JSON.parse( say );
+		el.setAttribute( 'aria-invalid', ! v.valid );
+		id = el.id + '-e';
+		err = d.getElementById( id );
+		if ( v.valid ) {
+			if ( err ) {
+				err.remove();
+				el.removeAttribute( 'aria-describedby' );
+			}
+			return true;
+		}
+		if ( ! err ) {
+			err = d.createElement( 'span' );
+			err.id = id;
+			err.className = 'f-err';
+			el.parentNode.appendChild( err );
+			el.setAttribute( 'aria-describedby', id );
+		}
+		err.textContent = v.valueMissing ? say.req : v.typeMismatch ? say.email : el.validationMessage;
+		return false;
+	}
+	d.addEventListener( 'focusout', function ( e ) {
+		if ( e.target.form && e.target.form.classList.contains( 'aad-form' ) && ( e.target.value || e.target.getAttribute( 'aria-invalid' ) ) ) {
+			check( e.target );
+		}
+	} );
+	d.addEventListener( 'input', function ( e ) {
+		if ( e.target.getAttribute( 'aria-invalid' ) === 'true' ) {
+			check( e.target );
+		}
+	} );
 	d.addEventListener( 'submit', function ( e ) {
-		var f = e.target, note, btn;
+		var f = e.target, note, btn, label, say, bad;
 		if ( ! f.classList.contains( 'aad-form' ) ) {
+			if ( ! e.defaultPrevented && f.classList.contains( 'search' ) ) {
+				leaving();
+			}
 			return;
 		}
 		e.preventDefault();
+		bad = all( 'input,textarea', f ).filter( function ( x ) {
+			return ! check( x );
+		} )[ 0 ];
 		note = f.querySelector( '.form-note' );
 		btn = f.querySelector( '[type=submit]' );
+		if ( bad || btn.disabled ) {
+			if ( bad ) {
+				bad.focus();
+			}
+			return;
+		}
+		say = JSON.parse( f.getAttribute( 'data-say' ) || '{}' );
+		label = btn.firstChild;
+		btn.text0 = label.textContent;
 		f.elements.t.value = Math.round( ( Date.now() - opened ) / 1000 );
 		btn.disabled = true;
+		btn.classList.add( 'busy' );
+		label.textContent = say.wait || btn.text0;
+		f.setAttribute( 'aria-busy', 'true' );
 		note.className = 'form-note f-wide';
 		note.textContent = '';
 		fetch( f.getAttribute( 'data-rest' ), { method: 'POST', body: new FormData( f ) } ).then( function ( r ) {
@@ -272,19 +406,29 @@
 				note.classList.add( 'ok' );
 				note.textContent = j.message;
 				f.reset();
+				all( '[aria-invalid]', f ).forEach( function ( x ) {
+					x.removeAttribute( 'aria-invalid' );
+				} );
 				if ( window.gtag ) {
 					window.gtag( 'event', 'generate_lead' );
 				}
 			} );
 		} ).catch( function ( err ) {
 			note.classList.add( 'bad' );
-			note.textContent = err.message;
+			note.textContent = err instanceof TypeError || err instanceof SyntaxError ? say.net : err.message;
 		} ).then( function () {
 			btn.disabled = false;
+			btn.classList.remove( 'busy' );
+			label.textContent = btn.text0;
+			f.removeAttribute( 'aria-busy' );
+			note.scrollIntoView( { block: 'nearest', behavior: 'smooth' } );
 		} );
 	} );
 
 	function start( root ) {
+		all( '.aad-form', root ).forEach( function ( f ) {
+			f.noValidate = true;
+		} );
 		all( '.f > select', root ).forEach( pick );
 		all( '.slider .track', root ).forEach( ends );
 		all( '.cal', root ).forEach( function ( c ) {

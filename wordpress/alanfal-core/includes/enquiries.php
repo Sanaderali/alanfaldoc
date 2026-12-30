@@ -59,7 +59,13 @@ function aad_form( $a = array() ) {
 	$input = function ( $name, $label, $type, $auto, $req ) use ( $u ) {
 		return '<p class="f"><label for="' . esc_attr( "$u-$name" ) . '">' . esc_html( $label ) . ( $req ? ' <span aria-hidden="true">*</span>' : '' ) . '</label><input id="' . esc_attr( "$u-$name" ) . '" type="' . esc_attr( $type ) . '" name="' . esc_attr( $name ) . '" autocomplete="' . esc_attr( $auto ) . '" maxlength="120"' . ( $req ? ' required' : '' ) . '></p>';
 	};
-	$h     = '<form class="aad-form' . ( $full ? '' : ' aad-form-quick' ) . '" method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" data-rest="' . esc_url( rest_url( 'aad/v1/enquiry' ) ) . '">';
+	$say   = array(
+		'req'   => __( 'Please fill in this field.', 'alanfal-core' ),
+		'email' => __( 'Please enter a valid email address, for example name@example.com.', 'alanfal-core' ),
+		'wait'  => __( 'Sending...', 'alanfal-core' ),
+		'net'   => __( 'No connection. Please check your internet and try again, or contact us on WhatsApp.', 'alanfal-core' ),
+	);
+	$h     = '<form class="aad-form' . ( $full ? '' : ' aad-form-quick' ) . '" method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" data-rest="' . esc_url( rest_url( 'aad/v1/enquiry' ) ) . '" data-say="' . esc_attr( wp_json_encode( $say ) ) . '">';
 	$h    .= '<input type="hidden" name="action" value="aad_enquiry"><input type="hidden" name="t" value=""><input type="hidden" name="page" value="' . esc_url( aad_current_url() ) . '">';
 	$h    .= '<p class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>';
 	$h    .= $input( 'name', __( 'Your name', 'alanfal-core' ), 'text', 'name', true ) . $input( 'email', __( 'Email', 'alanfal-core' ), 'email', 'email', true );
@@ -114,11 +120,9 @@ function aad_save_enquiry( $in ) {
 	if ( substr_count( strtolower( $message ), 'http' ) > 3 ) {
 		return new WP_Error( 'spam', __( 'Please remove some of the links from your message.', 'alanfal-core' ), array( 'status' => 400 ) );
 	}
-	$ip   = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
-	$rate = 'aad_rl_' . substr( wp_hash( $ip ), 0, 20 );
-	$hits = (int) get_transient( $rate );
-	if ( $hits >= 8 ) {
-		return new WP_Error( 'rate', __( 'Too many requests. Please try again later or contact us on WhatsApp.', 'alanfal-core' ), array( 'status' => 429 ) );
+	$rate = aad_limit_key( 'form' );
+	if ( aad_limit_count( $rate ) >= 8 || aad_limit_count( aad_limit_key( 'forms', 'all' ) ) >= 100 ) {
+		return new WP_Error( 'rate', aad_limit_text(), array( 'status' => 429 ) );
 	}
 	if ( $event ) {
 		if ( 'aad_event' !== get_post_type( $event ) || 'publish' !== get_post_status( $event ) || 'open' !== aad_event_state( $event ) ) {
@@ -147,7 +151,8 @@ function aad_save_enquiry( $in ) {
 			return new WP_Error( 'event', __( 'This email address is already registered for the event.', 'alanfal-core' ), array( 'status' => 400 ) );
 		}
 	}
-	set_transient( $rate, $hits + 1, HOUR_IN_SECONDS );
+	aad_limit_hit( $rate, HOUR_IN_SECONDS );
+	aad_limit_hit( aad_limit_key( 'forms', 'all' ), HOUR_IN_SECONDS );
 	$topic = $event ? get_post_field( 'post_title', $event ) : ( $service ? $service : __( 'General enquiry', 'alanfal-core' ) );
 	$id    = wp_insert_post(
 		wp_slash(
@@ -180,12 +185,15 @@ function aad_save_enquiry( $in ) {
 	}
 
 	$to = array_filter( array_map( 'sanitize_email', explode( ',', aad_opt( 'notify_email' ) ? aad_opt( 'notify_email' ) : aad_opt( 'email' ) ) ) );
-	wp_mail(
-		$to ? $to : get_option( 'admin_email' ),
-		/* translators: 1: number, 2: topic. */
-		sprintf( __( 'New enquiry #%1$d: %2$s', 'alanfal-core' ), $id, $topic ),
-		"Name: $name\nEmail: $email\nPhone: $phone\nTopic: $topic\n\n$message\n\nPage: " . $meta['_aad_page'] . "\n" . admin_url( "post.php?post=$id&action=edit" ),
-		array( 'Reply-To: ' . str_replace( array( '<', '>', '"', ',' ), '', $name ) . " <$email>" )
+	aad_queue_add(
+		'email',
+		array(
+			'to'      => $to ? array_values( $to ) : get_option( 'admin_email' ),
+			/* translators: 1: number, 2: topic. */
+			'subject' => sprintf( __( 'New enquiry #%1$d: %2$s', 'alanfal-core' ), $id, $topic ),
+			'body'    => "Name: $name\nEmail: $email\nPhone: $phone\nTopic: $topic\n\n$message\n\nPage: " . $meta['_aad_page'] . "\n" . admin_url( "post.php?post=$id&action=edit" ),
+			'headers' => array( 'Reply-To: ' . str_replace( array( '<', '>', '"', ',' ), '', $name ) . " <$email>" ),
+		)
 	);
 	if ( '1' === (string) aad_opt( 'autoreply' ) ) {
 		$body = sprintf( "Hello %s,\n\nThank you for contacting %s. We have received your request about \"%s\" (reference #%d) and will reply as soon as possible.\n", $name, get_bloginfo( 'name' ), $topic, $id );
@@ -196,7 +204,14 @@ function aad_save_enquiry( $in ) {
 			$body .= $join ? "\nJoin online: $join" : '';
 			$body .= "\nDetails: " . get_permalink( $event ) . "\n";
 		}
-		wp_mail( $email, sprintf( '%s: we received your request (#%d)', wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES ), $id ), $body . "\n" . aad_opt( 'legal_name' ) . "\n" . aad_opt( 'phone' ) . "\n" . home_url( '/' ) );
+		aad_queue_add(
+			'email',
+			array(
+				'to'      => $email,
+				'subject' => sprintf( '%s: we received your request (#%d)', wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES ), $id ),
+				'body'    => $body . "\n" . aad_opt( 'legal_name' ) . "\n" . aad_opt( 'phone' ) . "\n" . home_url( '/' ),
+			)
+		);
 	}
 	return $id;
 }

@@ -34,6 +34,9 @@ aadt_hero(
 	<div>
 		<?php
 		if ( have_posts() ) {
+			if ( aadt_core() ) {
+				aad_prime_covers( $GLOBALS['wp_query']->posts );
+			}
 			echo '<div class="grid grid-2">';
 			while ( have_posts() ) {
 				the_post();

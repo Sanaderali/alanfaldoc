@@ -209,3 +209,30 @@ add_filter(
 		return $items;
 	}
 );
+
+// On a phone the name opens the page and the arrow next to it opens the list below.
+add_filter(
+	'walker_nav_menu_start_el',
+	function ( $html, $item, $depth, $args ) {
+		if ( $depth || empty( $args->theme_location ) || 'primary' !== $args->theme_location || ! in_array( 'menu-item-has-children', (array) $item->classes, true ) ) {
+			return $html;
+		}
+		/* translators: %s: menu item. */
+		return $html . '<button class="sub-btn" type="button" aria-expanded="false" aria-label="' . esc_attr( sprintf( __( 'Show the list: %s', 'alanfal-doc' ), wp_strip_all_tags( $item->title ) ) ) . '"><i aria-hidden="true"></i></button>';
+	},
+	10,
+	4
+);
+
+// WordPress marks the blog as the parent of services, countries and events too; only articles belong to it.
+add_filter(
+	'nav_menu_css_class',
+	function ( $classes, $item ) {
+		if ( (int) get_option( 'page_for_posts' ) === (int) $item->object_id && ! is_home() && ! is_singular( 'post' ) && ! is_category() && ! is_tag() && ! is_date() ) {
+			$classes = array_diff( $classes, array( 'current_page_parent' ) );
+		}
+		return $classes;
+	},
+	10,
+	2
+);

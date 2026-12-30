@@ -671,6 +671,7 @@ function aad_sec_posts( $s ) {
 	if ( ! $list ) {
 		return;
 	}
+	aad_prime_covers( $list );
 	aad_open( $s );
 	aad_head( $s, $s['link'] ? '<div>' . aad_btn( $s['link'], $s['link_url'], 'link' ) . '</div>' : '' );
 	echo '<div class="grid grid-4">';

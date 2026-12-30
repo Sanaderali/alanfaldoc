@@ -127,7 +127,7 @@ function aad_list( $post_id, $key ) {
 	return is_array( $v ) ? $v : array();
 }
 
-/** Published posts of a type, cached per request. */
+/** Published posts of a type, cached per request, with their pictures. */
 function aad_posts( $type, $args = array() ) {
 	static $cache = array();
 	$args = wp_parse_args(
@@ -145,9 +145,22 @@ function aad_posts( $type, $args = array() ) {
 	);
 	$key  = md5( wp_json_encode( $args ) );
 	if ( ! isset( $cache[ $key ] ) ) {
-		$cache[ $key ] = get_posts( $args );
+		$cache[ $key ] = aad_prime_covers( get_posts( $args ) );
 	}
 	return $cache[ $key ];
+}
+
+/** Read the pictures of many items with two queries instead of two for each card. */
+function aad_prime_covers( $posts ) {
+	$ids = array();
+	foreach ( $posts as $p ) {
+		$ids[] = (int) get_post_thumbnail_id( $p );
+	}
+	$ids = array_filter( array_unique( $ids ) );
+	if ( $ids ) {
+		_prime_post_caches( $ids, false, true );
+	}
+	return $posts;
 }
 
 /** Find a published item by its URL slug. */

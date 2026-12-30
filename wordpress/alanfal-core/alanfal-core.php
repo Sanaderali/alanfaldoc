@@ -22,6 +22,8 @@ define( 'AAD_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AAD_URL', plugin_dir_url( __FILE__ ) );
 
 require_once AAD_DIR . 'includes/helpers.php';
+require_once AAD_DIR . 'includes/guard.php';
+require_once AAD_DIR . 'includes/queue.php';
 require_once AAD_DIR . 'includes/post-types.php';
 require_once AAD_DIR . 'includes/meta.php';
 require_once AAD_DIR . 'includes/settings.php';
