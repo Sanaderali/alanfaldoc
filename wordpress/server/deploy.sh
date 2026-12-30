@@ -21,6 +21,8 @@ main() {
 		E=$("$PHP" -l "$f" 2>&1) || reject "PHP error: $(grep -m1 -i 'error' <<<"$E")"
 	done < <(find wordpress/alanfal-doc wordpress/alanfal-core -name '*.php' -print0)
 	wp() { "$PHP" -d memory_limit=512M "$BASE/wp-cli.phar" --path="$DOCROOT" "$@"; }
+	# The hosting keeps finished pages (LiteSpeed Cache); without this visitors would see the version before the deploy.
+	purge() { wp cache flush >/dev/null 2>&1; if wp plugin is-active litespeed-cache 2>/dev/null; then wp litespeed-purge all >/dev/null 2>&1; fi; }
 	# A page counts as working when it answers 200, is complete and shows no WordPress error message.
 	alive() {
 		for i in 1 2 3; do
@@ -36,9 +38,10 @@ main() {
 	rsync -a --delete wordpress/alanfal-core/ "$P/" && rsync -a --delete wordpress/alanfal-doc/ "$T/"
 	# Started from the terminal PHP reads the new files at once; the web server may use its copy for a few seconds, so wait before asking it.
 	C="PHP error"; FINE=""
-	if wp eval 'echo "fine";' 2>/dev/null | grep -q fine; then wp rewrite flush >/dev/null 2>&1; sleep 5; alive / && alive /services/ && alive /blog/ && FINE=1; fi
+	if wp eval 'echo "fine";' 2>/dev/null | grep -q fine; then wp rewrite flush >/dev/null 2>&1; purge; sleep 5; alive / && alive /services/ && alive /blog/ && FINE=1; fi
 	if [ -n "$WAS" ] && [ -z "$FINE" ]; then
 		rsync -a --delete "$BASE/previous/plugin/" "$P/"; rsync -a --delete "$BASE/previous/theme/" "$T/"
+		purge
 		reject "the website did not work after the update ($C), the previous version was put back"
 	fi
 	echo "$NEW" > "$BASE/deployed"; rm -f "$BASE/failed"
