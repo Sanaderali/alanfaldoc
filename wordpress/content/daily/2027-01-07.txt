@@ -1,0 +1,155 @@
+=== change-trade-name-dubai-company | Licensing & Ejari | Licensing & company changes | 2027-01-07 10:40
+T Changing Your Trade Name in Dubai: Everything That Has to Follow
+S Changing a Trade Name in Dubai: Steps and Follow-Ups
+D New name for a Dubai company? The order of the licence change, plus the signboard, bank, tax records, contracts, visas and website that must follow it.
+E The new licence takes days. The old name can live on for months in places you forgot.
+A To change a trade name in Dubai, reserve the new name, apply for a licence amendment, sign an amended memorandum if the name appears in it, and pay the fees. Then update the bank, lease, signboard, establishment and labour files and contracts. The Federal Tax Authority must be told within 20 business days of the change.
+K The company stays the same, only its name changes | The tax record has a limit of 20 business days | Order the new sign after the licence, not before
+Q Do my contracts end when the trade name changes? => Normally not, because the legal person is the same. Send each party a short notice with the old and new licence, and check contracts that mention a name change.
+Q Can I keep using the old name as a brand? => Only if you have the right to use it. A brand on a sign or website may need its own registration, so ask before you print.
+Q Does my licence number change? => A name amendment normally keeps the licence number. Check it on the new licence, because banks and customers will compare it.
+Q Must the change be published in a newspaper? => Advisers report that a notice is usual for Dubai mainland companies. The voucher or the authority will tell you whether it applies to you.
+X Federal Tax Authority: tax records amendment <https://tax.gov.ae/en/services/tax.records.amendment.2023.aspx>
+X Federal Tax Authority: VAT records amendment <https://tax.gov.ae/en/services/vat.amendment.aspx>
+X Invest in Dubai: licence services <https://www.investindubai.gov.ae/en/business-setup/business-setup-services>
+## Before you fall in love with a name
+Check three places on the same day: the official name search, the trademark register and the internet domain. A name can be free on the licence side and still belong to somebody as a trademark. Say it aloud in Arabic too. The Arabic version goes on the licence and on the sign.
+
+## The licence part
+1. Reserve the new name.
+2. Prepare the partners' decision.
+3. Amend the memorandum before a notary, where the name is written in it.
+4. File the amendment and pay.
+5. Compare the new licence with the passport of the company: number, activity, address, partners.
+
+Free zone companies do the same through their own authority, with its own forms.
+
+## The part nobody plans
+| Who | What they want |
+| --- | --- |
+| Bank | New licence, memorandum, sometimes a new signature card |
+| Tax authority | Amendment within 20 business days |
+| Landlord | Lease and Ejari in the new name |
+| Residence and labour files | Updated establishment and company records |
+| Customs | Amended importer record |
+| Insurer | Corrected policies |
+| Customers | Letter with old and new name, new invoice details |
+
+Start with the bank. Transfers sent to the old name can be stopped when the name on the invoice and the account differ.
+
+## Signboard and print
+Ask for the sign permit with the new licence in your hand. Many owners order the sign early to save a week and then find a different spelling on the licence. The same is true for the company stamp, vehicles and packaging.
+
+## Website, email and search results
+Keep the old domain and forward it to the new one, page by page. Keep the old mailboxes alive for a year. Change the name on your map listing, social profiles and directories within the same week, so that customers do not find two companies. Write "formerly ..." on the contact page for some months.
+
+## An invented example
+A cleaning company becomes "Blue Palm Facilities". The licence is ready on 3 March. The owner tells customers, but not the tax authority. In May a big client returns two invoices, because the tax number still shows the old name. One form in March would have avoided it.
+
+## A letter you can copy
+*From [date] our company [old name], licence number [number], is called [new name]. The company, its owners, its bank account and all agreements remain unchanged. The new licence is attached.*
+
+Remove the words about the bank account if your account number changes.
+
+We prepare the amendment and the list of follow-ups together: see [trade licence services](trade-license) and [MOA amendments](moa-drafting-amendments).
+=== marriage-certificate-attestation-family-visa-uae | Documents & Attestation | Attestation & legal docs | 2027-01-07 14:40
+T Marriage Certificate Attestation for a UAE Family Visa: Getting It Right the First Time
+S Marriage Certificate Attestation for a UAE Family Visa
+D Sponsoring your spouse in the UAE? Which marriage certificate to use, the attestation chain, the Arabic translation and what to do when names differ.
+E Most families have a marriage certificate. Fewer have the one that the visa counter accepts.
+A For a UAE family visa, the marriage certificate normally has to be attested in the country where the marriage was registered, then by the UAE mission for that country, then by the UAE Ministry of Foreign Affairs, and translated into Arabic by a licensed legal translator. Use the official state certificate and not a ceremonial one.
+K The country of marriage decides the chain, not your nationality | A religious certificate alone is often not enough | Fix name differences before the first stamp
+Q We married in a third country. Where do we attest? => In the country that issued the certificate. Two Indians who married in Sri Lanka begin in Sri Lanka.
+Q What salary do I need to sponsor my wife? => GDRFA Dubai's page mentions AED 4,000, or AED 3,000 with housing. Check the current rule for your case before you apply.
+Q Can a wife sponsor her husband? => It is possible under conditions that depend on salary, job and approval. Ask the residence authority first, because the published figures differ.
+Q Does the attestation expire? => The stamp itself normally has no end date, but an authority may ask for a recently issued certificate. Keep the attested original for renewals.
+X GDRFA Dubai: entry permit for family residence <https://www.gdrfad.gov.ae/en/services/d551ce7b-52e8-11ea-0320-0050569629e8>
+X MOFA: attestation guide <https://www.mofa.gov.ae/en/services/forms/attestations-guide>
+X Gulf News: how to sponsor your wife <https://gulfnews.com/living-in-uae/visa-immigration/how-to-sponsor-your-wife-for-a-uae-residence-visa-1.500223090>
+## Which paper is the right one?
+Couples often own two or three: the paper from the ceremony, a short extract, and the full certificate from the civil registry. The full one is the safest choice, because it shows both names, dates of birth, the date and place of marriage and the registry number.
+
+If the marriage was only religious, register it with the state first, where that country allows it. Without the registration, the ministry there has nothing to confirm.
+
+## The chain in one view
+| Stage | Where |
+| --- | --- |
+| Certified copy or new original | Civil registry |
+| Confirmation by the state | Home or foreign ministry of that country |
+| UAE mission | Embassy, consulate or its service centre |
+| Ministry of Foreign Affairs | In the UAE or online |
+| Legal translation into Arabic | Licensed translator |
+
+The middle steps have different names in each country. For a UAE marriage the way is shorter, as there is no foreign chain. For use in another country, that country's rules apply.
+
+## Names: the usual reason for a second trip
+Lay the two passports beside the certificate and compare every letter.
+
+- Was the wife's surname changed after the wedding?
+- Is a father's name written on one paper only?
+- Do the passports show a different birthplace?
+- Does the translation use the same spelling as the visa?
+
+A small difference can sometimes be explained with a "one and the same person" statement from the consulate. A wrong date of birth needs a corrected certificate.
+
+## Earlier marriages and children
+If one of you was married before, keep the divorce decree or death certificate ready. For a child from an earlier marriage, the residence authority can ask for the consent of the other parent, attested as well. Birth certificates need their own chain, so send all family documents together and pay for one courier.
+
+## When to start
+Begin before the sponsor's own residence is ready. The attestation does not depend on the visa, but the family application depends on the attestation. Couples who wait lose exactly the weeks that they could have used.
+
+## Do not laminate it
+A sealed original often cannot be stamped. Keep it in a flat folder, scan both sides, and carry it in hand luggage when you travel.
+
+## What we do
+We read the certificate and both passports, name the chain for your country and prepare the translation and the visa file. See [attestation support](notary-public-legal-attestations), [legal translation](legal-translation) and [family visa documents](family-visit-visa-documentation).
+=== corporate-tax-late-registration-penalty-waiver | Customs & Tax | Customs & tax liaison | 2027-01-07 20:40
+T The AED 10,000 Late Registration Penalty: How the UAE Waiver Works and Your Last Date
+S AED 10,000 Corporate Tax Penalty: The Waiver Dates
+D Registered late for UAE corporate tax? The waiver depends on one date: your first return within seven months. A date table, refunds and typical mistakes.
+E One date decides whether the AED 10,000 stays with you. Most people look at the wrong one.
+A The UAE waives the AED 10,000 penalty for late corporate tax registration if the first tax return is filed within seven months of the end of the first tax period, instead of the usual nine. It is automatic, applies only to the first period, and a penalty that was already paid is credited to the EmaraTax account.
+K Seven months and not nine | Only the first tax period counts | No separate waiver request is needed
+Q I already paid the AED 10,000. Is it lost? => Not if you meet the condition. The FTA says that the amount is credited to your corporate tax account, where it can cover other tax or be claimed through a refund application.
+Q I have not registered at all. Can I still benefit? => According to the FTA, people who have not yet applied are covered as well, provided that the first return is filed in time. You must register before you can file.
+Q Does the waiver cover late VAT registration? => No. It concerns the penalty for late corporate tax registration only.
+Q What about exempt organisations? => They file an annual declaration instead. The FTA counts seven months from the end of their first financial year.
+X Federal Tax Authority: waiver of penalties <https://tax.gov.ae/en/about.fta/waiver.of.penalties.aspx>
+X WAM: FTA to waive penalty for late registration <https://www.wam.ae/en/article/bjjz9w0-federal-tax-authority-waive-penalty-for-late>
+X Federal Tax Authority: beneficiaries of the waiver <https://tax.gov.ae/en/media.centre/news/more.than.33.9.thousand.beneficiaries.from.corporate.tax.late.registration.penalty.waiver.initiative.aspx>
+## Look up your last date
+| First tax period ended or ends | File the first return by |
+| --- | --- |
+| 30 June 2026 | 31 January 2027 |
+| 30 September 2026 | 30 April 2027 |
+| 31 December 2026 | 31 July 2027 |
+| 31 March 2027 | 31 October 2027 |
+
+The dates are our own count of seven months. Your EmaraTax account shows the period that is registered for you, and that period is the one that matters.
+
+For a company whose first period closed in June 2026, January is the last month. If this is you, stop reading and call your accountant.
+
+## Which period is the first?
+It is the first financial year that falls under the tax, not the year in which you registered. A company from 2022 with a calendar year normally had 2024 as its first period, and its seven months ended in July 2025. A company formed in 2026 may have its first period running until the end of 2026 or later, depending on its financial year.
+
+Look at the memorandum. The first financial year of a new company is often written there and can be longer than twelve months.
+
+## Four mistakes
+1. **Counting from the penalty notice.** The date of the penalty has no meaning for the waiver.
+2. **Using the normal nine months.** The return is then on time, but the penalty stays.
+3. **Waiting for a profit.** A company without income still files a return.
+4. **Submitting a guess.** A quick wrong return creates the next problem. Leave time for real accounts.
+
+## A working plan for the seven months
+- Month 1: collect bank statements, invoices and contracts
+- Months 2 and 3: bookkeeping, open questions to customers and suppliers
+- Month 4: draft accounts, decision on reliefs with a tax agent
+- Month 5: return prepared and checked
+- Month 6: filed and any tax paid
+- Month 7: reserve
+
+## If the seven months have passed
+File and pay anyway, because further penalties can follow for a late return or late payment. If you had a serious reason for the late registration, ask a registered tax agent whether a reconsideration request is still open to you. Those requests have their own deadlines.
+
+## Who can help with what
+We collect and correct the company papers that the registration needs, such as the licence, memorandum and authorisations. We do not calculate tax. For the papers see [document clearing](document-clearing), and for a company that is still being formed see [company formation](company-formation).
