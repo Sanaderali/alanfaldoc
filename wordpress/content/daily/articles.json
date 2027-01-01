@@ -729,5 +729,152 @@
 "No separate waiver request is needed"
 ],
 "content": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Look up your last date</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>First tax period ended or ends</th><th>File the first return by</th></tr></thead><tbody><tr><td>30 June 2026</td><td>31 January 2027</td></tr><tr><td>30 September 2026</td><td>30 April 2027</td></tr><tr><td>31 December 2026</td><td>31 July 2027</td></tr><tr><td>31 March 2027</td><td>31 October 2027</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p>The dates are our own count of seven months. Your EmaraTax account shows the period that is registered for you, and that period is the one that matters.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>For a company whose first period closed in June 2026, January is the last month. If this is you, stop reading and call your accountant.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Which period is the first?</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>It is the first financial year that falls under the tax, not the year in which you registered. A company from 2022 with a calendar year normally had 2024 as its first period, and its seven months ended in July 2025. A company formed in 2026 may have its first period running until the end of 2026 or later, depending on its financial year.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Look at the memorandum. The first financial year of a new company is often written there and can be longer than twelve months.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Four mistakes</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list {\"ordered\":true} -->\n<ol class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Counting from the penalty notice.</strong> The date of the penalty has no meaning for the waiver.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Using the normal nine months.</strong> The return is then on time, but the penalty stays.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Waiting for a profit.</strong> A company without income still files a return.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Submitting a guess.</strong> A quick wrong return creates the next problem. Leave time for real accounts.</li>\n<!-- /wp:list-item --></ol>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">A working plan for the seven months</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Month 1: collect bank statements, invoices and contracts</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Months 2 and 3: bookkeeping, open questions to customers and suppliers</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Month 4: draft accounts, decision on reliefs with a tax agent</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Month 5: return prepared and checked</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Month 6: filed and any tax paid</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Month 7: reserve</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">If the seven months have passed</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>File and pay anyway, because further penalties can follow for a late return or late payment. If you had a serious reason for the late registration, ask a registered tax agent whether a reconsideration request is still open to you. Those requests have their own deadlines.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Who can help with what</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We collect and correct the company papers that the registration needs, such as the licence, memorandum and authorisations. We do not calculate tax. For the papers see <a href=\"/services/document-clearing/\">document clearing</a>, and for a company that is still being formed see <a href=\"/services/company-formation/\">company formation</a>.</p>\n<!-- /wp:paragraph -->"
+},
+{
+"slug": "document-expiry-tracker-uae-company",
+"cat": "Company Formation",
+"keyword": "Retainer management",
+"date": "2027-01-08 10:40",
+"faqs": [
+{
+"question": "How late can an Emirates ID be renewed?",
+"answer": "ICP gives 30 days after expiry. After that, the published late fee is AED 20 a day, up to AED 1,000."
+},
+{
+"question": "Is Excel good enough, or do we need software?",
+"answer": "A shared sheet is enough for most companies with fewer than fifty people. Software helps when several offices work on the same files."
+},
+{
+"question": "Should employees see the tracker?",
+"answer": "Show people their own dates only. The full list contains personal data and belongs to the few who work with it."
+},
+{
+"question": "Who should own the tracker?",
+"answer": "One person, with a named deputy. The deputy must really do it once a month, or holidays will break the system."
+}
+],
+"sources": [
+{
+"title": "ICP: frequently asked questions",
+"url": "https://icp.gov.ae/en/faq/"
+},
+{
+"title": "UAE Government portal: Emirates ID",
+"url": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id"
+},
+{
+"title": "UAE Government portal: data protection",
+"url": "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws"
+}
+],
+"title": "A Document Expiry Tracker Your Team Will Really Use: A Model for UAE Companies",
+"seotitle": "Document Expiry Tracker for UAE Companies: A Model",
+"desc": "Build a document expiry tracker for your UAE company in an hour: eight columns, the right warning days, one owner per line and a ten-minute weekly routine.",
+"excerpt": "Every company has a list of expiry dates. In most of them, the list expired first.",
+"answer": "A useful document expiry tracker for a UAE company has one row per document and eight columns: document, holder, number, issue date, expiry date, start-work date, responsible person and status. Sort it by the start-work date and not by expiry. Check it for ten minutes each week, and give every line one named owner.",
+"takeaways": [
+"Sort by the day work must begin, not by the day of expiry",
+"One name per line, never a department",
+"A plain shared sheet is enough at the start"
+],
+"content": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Why most lists die</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>They are built once, by an eager person, with thirty columns. Nobody fills them in. After two months one date is wrong, somebody notices, and from then on nobody trusts the rest. A short list that is right beats a complete one that is doubtful.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The eight columns</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Column</th><th>Example</th></tr></thead><tbody><tr><td>Document</td><td>Residence permit</td></tr><tr><td>Holder</td><td>Employee 014</td></tr><tr><td>Number</td><td>Last four digits</td></tr><tr><td>Issued</td><td>12 May 2025</td></tr><tr><td>Expires</td><td>11 May 2027</td></tr><tr><td>Start work on</td><td>12 March 2027</td></tr><tr><td>Owner</td><td>Rana</td></tr><tr><td>Status</td><td>Not started, sent, returned, done</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p>The row is invented. The sixth column is the one that most lists do not have, and the one that prevents trouble.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">How many days before?</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>These are our working suggestions and not legal limits:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Passport: 240 days, because other documents need its validity</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Office lease: 90 days</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Trade licence: 60 days</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Residence and Emirates ID: 60 days</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Establishment card: 45 days</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Health insurance: 45 days</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Vehicle, sign and professional permits: 30 days</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>In the sheet, \"start work on\" is simply the expiry date minus this number. Let the sheet calculate it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Fill it in one hour</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list {\"ordered\":true} -->\n<ol class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Put all company papers on one table.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Type the company rows first. There are seldom more than twelve.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Ask every employee for a photo of passport, residence and card.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Enter the dates from the documents and never from memory.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Let a second person read the dates aloud against the papers.</li>\n<!-- /wp:list-item --></ol>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Step five feels silly. It finds the 2026 that should have been 2027.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Ten minutes on Monday</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Open the sheet, filter on \"start work on\" up to today, and ask three questions. Has it been sent? Is somebody waiting for a paper? Has a finished line received its new date? The last question matters most, because a renewed document with an old date in the list causes false alarms.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Connected dates</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Some documents pull others with them. A new passport means an update of the residence record. A new lease must come before the licence. Mark such pairs with the same colour, so nobody starts the second before the first.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Protect the file</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Store copies in a separate folder with limited access. Keep passport scans out of chat groups. When somebody leaves the company, remove the rows after the period for which you must keep records.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">When the sheet is not enough</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>If more than five lines start in the same week, the problem is no longer the list but the hands. Then compare the cost of a part-time person with outside help. We can take over the list, or only the filings behind it: see <a href=\"/services/pro-services/\">government transactions liaison</a> and <a href=\"/services/corporate-medical-insurance-processing/\">medical insurance processing</a>.</p>\n<!-- /wp:paragraph -->"
+},
+{
+"slug": "investor-partner-visa-dubai-shareholding",
+"cat": "Visa",
+"keyword": "Visas & immigration",
+"date": "2027-01-08 14:40",
+"faqs": [
+{
+"question": "What is the minimum share for an ordinary partner visa?",
+"answer": "We found no single official figure. Advisers mention amounts such as AED 72,000, and free zones have their own rules. Ask the authority for your licence before you sign the memorandum."
+},
+{
+"question": "Can a partner sponsor a spouse and children?",
+"answer": "Yes, with conditions. The GDRFA family page mentions a partner's share of AED 48,000 in the partnership agreement."
+},
+{
+"question": "Can the owner of a sole establishment get the green residence as a partner?",
+"answer": "The federal guide says that the company must not be a sole proprietorship for this route. Other routes may fit."
+},
+{
+"question": "Do I lose the visa if I sell my shares?",
+"answer": "The basis of the residence ends with the shareholding. Plan a change of status before the transfer is signed."
+}
+],
+"sources": [
+{
+"title": "GDRFA Dubai: green visa for a partner or investor",
+"url": "https://gdrfad.gov.ae/en/services/2b2f69af-408c-11ed-4fe5-0050569629e8"
+},
+{
+"title": "GDRFA Dubai: golden residence for investors",
+"url": "https://www.gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8"
+},
+{
+"title": "GDRFA Dubai: family entry permit",
+"url": "https://www.gdrfad.gov.ae/en/services/d551ce7b-52e8-11ea-0320-0050569629e8"
+}
+],
+"title": "Investor and Partner Visa in Dubai: What Your Shareholding Must Show",
+"seotitle": "Investor or Partner Visa in Dubai: Shares and Papers",
+"desc": "Own a share in a UAE company? The published share values for the green, golden and family routes, the documents checked, and what weakens an application.",
+"excerpt": "Owning a company and proving that you own it are two different files.",
+"answer": "For a partner or investor residence in Dubai, your share must be visible in the trade licence or its partners' appendix and in the memorandum. GDRFA lists a paid share of at least AED 1 million for the five-year green residence, and AED 2 million for the golden one. Ordinary partner visas follow lower requirements that you should confirm first.",
+"takeaways": [
+"The licence and the memorandum must show the same share",
+"Paid capital counts, a promised figure does not",
+"Ask about the value rule before you fix the capital"
+],
+"content": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Three levels, three numbers</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Route</th><th>Published share</th><th>Length</th></tr></thead><tbody><tr><td>Ordinary partner or investor</td><td>Confirm with the authority</td><td>Usually two years</td></tr><tr><td>Green residence, partner</td><td>AED 1 million, paid</td><td>Up to five years</td></tr><tr><td>Golden residence, company share</td><td>AED 2 million, value of the share</td><td>Ten years</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p>Property owners have separate rules, which changed in 2026. Do not mix them with the company route.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What the officer compares</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list {\"ordered\":true} -->\n<ol class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Name.</strong> Spelled as in the passport, on every paper.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Percentage.</strong> The same in the licence appendix and the memorandum.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Value.</strong> Capital multiplied by your percentage.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Payment.</strong> Evidence that the capital was paid, where it is asked for.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Status.</strong> A valid licence and an active establishment card.</li>\n<!-- /wp:list-item --></ol>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>A quick sum: a company with a capital of AED 300,000 and a partner with 20 percent gives a share of AED 60,000. The percentage looks fine. The value may still be too small for the route you have in mind.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Partner, investor or manager?</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The word on the residence follows the papers. A person with shares appears as partner or investor. A person who runs the company without shares is an employee with a work permit. Somebody who is both should decide which basis is used, because it affects the family file, the salary papers and what happens on leaving.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What weakens a file</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Capital written high in the memorandum without any sign of payment</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>A share transfer signed last week and a licence that still shows the old partner</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>A visa application while the licence is about to expire</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>A corporate shareholder in between, so the person is not named at all</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>The last point surprises many founders. If a holding company owns the shares, you own them only indirectly, and the partner route may not see you.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Before you fix the capital</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Founders often choose a low capital to keep things simple and raise it a year later for a visa. That means a second notary appointment and another licence amendment. Spend ten minutes on this question at the start: who needs a residence, for how long, and with which family members?</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Choose a real figure. A high capital that exists only on paper creates questions at the bank and between partners.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Papers to prepare</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Passport, photo, licence with partners' appendix, memorandum, establishment card, proof of payment if requested, medical result and health insurance.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We check the shareholding papers against the route before anything is paid. See <a href=\"/services/visa-processing/\">visa processing</a> and <a href=\"/services/moa-drafting-amendments/\">MOA drafting and amendments</a>.</p>\n<!-- /wp:paragraph -->"
+},
+{
+"slug": "new-employee-first-two-weeks-dubai",
+"cat": "Visa",
+"keyword": "ID, medical & labour coordination",
+"date": "2027-01-08 20:40",
+"faqs": [
+{
+"question": "Can the person work while the residence is being processed?",
+"answer": "Work has to be covered by the employer's work permit. Check that the permit is issued before the first shift, and not only applied for."
+},
+{
+"question": "Who pays for the visa and the work permit?",
+"answer": "The employer. Recruitment and permit costs should not be passed on to the worker or taken from the salary."
+},
+{
+"question": "Is the job-loss insurance part of health insurance?",
+"answer": "No. It is a separate scheme called ILOE. Gulf News reports four months from the work permit to subscribe, and a fine of AED 400 for failing to do so."
+},
+{
+"question": "What if the medical needs a repeat?",
+"answer": "Keep the other steps moving where possible and wait for the centre's instructions. Do not book travel in that time."
+}
+],
+"sources": [
+{
+"title": "MOHRE: employment contracts",
+"url": "https://www.mohre.gov.ae/en/services/issuancerenewal-of-employment-contracts-2022"
+},
+{
+"title": "UAE Government portal: recruiting on the mainland",
+"url": "https://u.ae/en/information-and-services/business/doing-business/doing-business-on-the-mainland/recruiting-on-the-mainland-"
+},
+{
+"title": "UAE Government portal: insurance against job loss",
+"url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme"
+}
+],
+"title": "A New Employee's First Two Weeks in Dubai: The Day-by-Day Paper Plan",
+"seotitle": "New Employee in Dubai: First Two Weeks of Paperwork",
+"desc": "A day-by-day plan for a new employee in Dubai: documents, medical test, Emirates ID, contract, health and job-loss insurance, bank and payroll.",
+"excerpt": "The laptop is ready on day one. The paper file often is not.",
+"answer": "In the first two weeks, a new employee in Dubai should complete the medical test, give Emirates ID biometrics if they are requested, and sign the registered contract, while the employer arranges health insurance and payroll. MOHRE allows 60 days from entry or change of status for the contract, but an early start leaves room for corrections.",
+"takeaways": [
+"Book the medical before the person lands",
+"Use the employee's own mobile number on every form",
+"The legal limit is 60 days, the sensible target is 14"
+],
+"content": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Before the first day</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Send one message with four requests: passport scan, photo with a white background, attested certificate if the position needs it, and a local mobile number as soon as there is one. Tell the person what to carry in the hand luggage. A certificate in a suitcase that is lost in transit cannot be stamped or checked.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The plan</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Day</th><th>Employee</th><th>Employer</th></tr></thead><tbody><tr><td>1</td><td>Brings originals, buys a SIM card</td><td>Checks entry stamp or status change, starts the file</td></tr><tr><td>2 or 3</td><td>Medical test</td><td>Pays and sends the appointment</td></tr><tr><td>4</td><td>Checks the spelling of the name</td><td>Emirates ID application</td></tr><tr><td>5 to 7</td><td>Biometrics, if requested</td><td>Health insurance request</td></tr><tr><td>8 to 10</td><td>Reads and signs the contract</td><td>Registers the contract</td></tr><tr><td>11 to 14</td><td>Bank account papers</td><td>Payroll set-up, residence application followed</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p>This is a target for an ordinary case. Results and appointments can move each line by some days.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Give the newcomer one page</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>People who have just arrived are polite and do not ask. Write for them:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>The name and number of the one person who handles the file</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>The address of the medical centre, with a map link</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>What each appointment is for</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Which message may come from an authority, and that codes are never passed on</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>When they will get their passport copy and card</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>That page removes most of the calls during the first week.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Read the contract together</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Compare the contract with the signed offer: salary split, position, working hours, notice, leave. If something differs, stop and correct it. A correction before registration is a small thing. Afterwards it is an amendment.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Keep the passport with its owner</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>An employer may need the passport for a step, but should return it straight away. Keep a scan and not the book.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">If the first two weeks slip</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Look at the reason and not at the person. Typical ones are a wrong mobile number, a photo that was refused, a name with a missing middle part, or a company card that expired. Three of these four can be seen before the flight.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">For small companies</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Hiring only one person a year? Then the order is new to you every time. Save the plan with your real dates next to it. The next hire will take half the effort.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We coordinate appointments and follow each file: see <a href=\"/services/emirates-id-medical-fitness/\">Emirates ID and medical fitness</a>, <a href=\"/services/visa-processing/\">visa processing</a> and <a href=\"/services/corporate-medical-insurance-processing/\">corporate medical insurance</a>.</p>\n<!-- /wp:paragraph -->"
 }
 ]

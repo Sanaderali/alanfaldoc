@@ -1,0 +1,169 @@
+=== document-expiry-tracker-uae-company | Company Formation | Retainer management | 2027-01-08 10:40
+T A Document Expiry Tracker Your Team Will Really Use: A Model for UAE Companies
+S Document Expiry Tracker for UAE Companies: A Model
+D Build a document expiry tracker for your UAE company in an hour: eight columns, the right warning days, one owner per line and a ten-minute weekly routine.
+E Every company has a list of expiry dates. In most of them, the list expired first.
+A A useful document expiry tracker for a UAE company has one row per document and eight columns: document, holder, number, issue date, expiry date, start-work date, responsible person and status. Sort it by the start-work date and not by expiry. Check it for ten minutes each week, and give every line one named owner.
+K Sort by the day work must begin, not by the day of expiry | One name per line, never a department | A plain shared sheet is enough at the start
+Q How late can an Emirates ID be renewed? => ICP gives 30 days after expiry. After that, the published late fee is AED 20 a day, up to AED 1,000.
+Q Is Excel good enough, or do we need software? => A shared sheet is enough for most companies with fewer than fifty people. Software helps when several offices work on the same files.
+Q Should employees see the tracker? => Show people their own dates only. The full list contains personal data and belongs to the few who work with it.
+Q Who should own the tracker? => One person, with a named deputy. The deputy must really do it once a month, or holidays will break the system.
+X ICP: frequently asked questions <https://icp.gov.ae/en/faq/>
+X UAE Government portal: Emirates ID <https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id>
+X UAE Government portal: data protection <https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws>
+## Why most lists die
+They are built once, by an eager person, with thirty columns. Nobody fills them in. After two months one date is wrong, somebody notices, and from then on nobody trusts the rest. A short list that is right beats a complete one that is doubtful.
+
+## The eight columns
+| Column | Example |
+| --- | --- |
+| Document | Residence permit |
+| Holder | Employee 014 |
+| Number | Last four digits |
+| Issued | 12 May 2025 |
+| Expires | 11 May 2027 |
+| Start work on | 12 March 2027 |
+| Owner | Rana |
+| Status | Not started, sent, returned, done |
+
+The row is invented. The sixth column is the one that most lists do not have, and the one that prevents trouble.
+
+## How many days before?
+These are our working suggestions and not legal limits:
+
+- Passport: 240 days, because other documents need its validity
+- Office lease: 90 days
+- Trade licence: 60 days
+- Residence and Emirates ID: 60 days
+- Establishment card: 45 days
+- Health insurance: 45 days
+- Vehicle, sign and professional permits: 30 days
+
+In the sheet, "start work on" is simply the expiry date minus this number. Let the sheet calculate it.
+
+## Fill it in one hour
+1. Put all company papers on one table.
+2. Type the company rows first. There are seldom more than twelve.
+3. Ask every employee for a photo of passport, residence and card.
+4. Enter the dates from the documents and never from memory.
+5. Let a second person read the dates aloud against the papers.
+
+Step five feels silly. It finds the 2026 that should have been 2027.
+
+## Ten minutes on Monday
+Open the sheet, filter on "start work on" up to today, and ask three questions. Has it been sent? Is somebody waiting for a paper? Has a finished line received its new date? The last question matters most, because a renewed document with an old date in the list causes false alarms.
+
+## Connected dates
+Some documents pull others with them. A new passport means an update of the residence record. A new lease must come before the licence. Mark such pairs with the same colour, so nobody starts the second before the first.
+
+## Protect the file
+Store copies in a separate folder with limited access. Keep passport scans out of chat groups. When somebody leaves the company, remove the rows after the period for which you must keep records.
+
+## When the sheet is not enough
+If more than five lines start in the same week, the problem is no longer the list but the hands. Then compare the cost of a part-time person with outside help. We can take over the list, or only the filings behind it: see [government transactions liaison](pro-services) and [medical insurance processing](corporate-medical-insurance-processing).
+=== investor-partner-visa-dubai-shareholding | Visa | Visas & immigration | 2027-01-08 14:40
+T Investor and Partner Visa in Dubai: What Your Shareholding Must Show
+S Investor or Partner Visa in Dubai: Shares and Papers
+D Own a share in a UAE company? The published share values for the green, golden and family routes, the documents checked, and what weakens an application.
+E Owning a company and proving that you own it are two different files.
+A For a partner or investor residence in Dubai, your share must be visible in the trade licence or its partners' appendix and in the memorandum. GDRFA lists a paid share of at least AED 1 million for the five-year green residence, and AED 2 million for the golden one. Ordinary partner visas follow lower requirements that you should confirm first.
+K The licence and the memorandum must show the same share | Paid capital counts, a promised figure does not | Ask about the value rule before you fix the capital
+Q What is the minimum share for an ordinary partner visa? => We found no single official figure. Advisers mention amounts such as AED 72,000, and free zones have their own rules. Ask the authority for your licence before you sign the memorandum.
+Q Can a partner sponsor a spouse and children? => Yes, with conditions. The GDRFA family page mentions a partner's share of AED 48,000 in the partnership agreement.
+Q Can the owner of a sole establishment get the green residence as a partner? => The federal guide says that the company must not be a sole proprietorship for this route. Other routes may fit.
+Q Do I lose the visa if I sell my shares? => The basis of the residence ends with the shareholding. Plan a change of status before the transfer is signed.
+X GDRFA Dubai: green visa for a partner or investor <https://gdrfad.gov.ae/en/services/2b2f69af-408c-11ed-4fe5-0050569629e8>
+X GDRFA Dubai: golden residence for investors <https://www.gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8>
+X GDRFA Dubai: family entry permit <https://www.gdrfad.gov.ae/en/services/d551ce7b-52e8-11ea-0320-0050569629e8>
+## Three levels, three numbers
+| Route | Published share | Length |
+| --- | --- | --- |
+| Ordinary partner or investor | Confirm with the authority | Usually two years |
+| Green residence, partner | AED 1 million, paid | Up to five years |
+| Golden residence, company share | AED 2 million, value of the share | Ten years |
+
+Property owners have separate rules, which changed in 2026. Do not mix them with the company route.
+
+## What the officer compares
+1. **Name.** Spelled as in the passport, on every paper.
+2. **Percentage.** The same in the licence appendix and the memorandum.
+3. **Value.** Capital multiplied by your percentage.
+4. **Payment.** Evidence that the capital was paid, where it is asked for.
+5. **Status.** A valid licence and an active establishment card.
+
+A quick sum: a company with a capital of AED 300,000 and a partner with 20 percent gives a share of AED 60,000. The percentage looks fine. The value may still be too small for the route you have in mind.
+
+## Partner, investor or manager?
+The word on the residence follows the papers. A person with shares appears as partner or investor. A person who runs the company without shares is an employee with a work permit. Somebody who is both should decide which basis is used, because it affects the family file, the salary papers and what happens on leaving.
+
+## What weakens a file
+- Capital written high in the memorandum without any sign of payment
+- A share transfer signed last week and a licence that still shows the old partner
+- A visa application while the licence is about to expire
+- A corporate shareholder in between, so the person is not named at all
+
+The last point surprises many founders. If a holding company owns the shares, you own them only indirectly, and the partner route may not see you.
+
+## Before you fix the capital
+Founders often choose a low capital to keep things simple and raise it a year later for a visa. That means a second notary appointment and another licence amendment. Spend ten minutes on this question at the start: who needs a residence, for how long, and with which family members?
+
+Choose a real figure. A high capital that exists only on paper creates questions at the bank and between partners.
+
+## Papers to prepare
+Passport, photo, licence with partners' appendix, memorandum, establishment card, proof of payment if requested, medical result and health insurance.
+
+We check the shareholding papers against the route before anything is paid. See [visa processing](visa-processing) and [MOA drafting and amendments](moa-drafting-amendments).
+=== new-employee-first-two-weeks-dubai | Visa | ID, medical & labour coordination | 2027-01-08 20:40
+T A New Employee's First Two Weeks in Dubai: The Day-by-Day Paper Plan
+S New Employee in Dubai: First Two Weeks of Paperwork
+D A day-by-day plan for a new employee in Dubai: documents, medical test, Emirates ID, contract, health and job-loss insurance, bank and payroll.
+E The laptop is ready on day one. The paper file often is not.
+A In the first two weeks, a new employee in Dubai should complete the medical test, give Emirates ID biometrics if they are requested, and sign the registered contract, while the employer arranges health insurance and payroll. MOHRE allows 60 days from entry or change of status for the contract, but an early start leaves room for corrections.
+K Book the medical before the person lands | Use the employee's own mobile number on every form | The legal limit is 60 days, the sensible target is 14
+Q Can the person work while the residence is being processed? => Work has to be covered by the employer's work permit. Check that the permit is issued before the first shift, and not only applied for.
+Q Who pays for the visa and the work permit? => The employer. Recruitment and permit costs should not be passed on to the worker or taken from the salary.
+Q Is the job-loss insurance part of health insurance? => No. It is a separate scheme called ILOE. Gulf News reports four months from the work permit to subscribe, and a fine of AED 400 for failing to do so.
+Q What if the medical needs a repeat? => Keep the other steps moving where possible and wait for the centre's instructions. Do not book travel in that time.
+X MOHRE: employment contracts <https://www.mohre.gov.ae/en/services/issuancerenewal-of-employment-contracts-2022>
+X UAE Government portal: recruiting on the mainland <https://u.ae/en/information-and-services/business/doing-business/doing-business-on-the-mainland/recruiting-on-the-mainland->
+X UAE Government portal: insurance against job loss <https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme>
+## Before the first day
+Send one message with four requests: passport scan, photo with a white background, attested certificate if the position needs it, and a local mobile number as soon as there is one. Tell the person what to carry in the hand luggage. A certificate in a suitcase that is lost in transit cannot be stamped or checked.
+
+## The plan
+| Day | Employee | Employer |
+| --- | --- | --- |
+| 1 | Brings originals, buys a SIM card | Checks entry stamp or status change, starts the file |
+| 2 or 3 | Medical test | Pays and sends the appointment |
+| 4 | Checks the spelling of the name | Emirates ID application |
+| 5 to 7 | Biometrics, if requested | Health insurance request |
+| 8 to 10 | Reads and signs the contract | Registers the contract |
+| 11 to 14 | Bank account papers | Payroll set-up, residence application followed |
+
+This is a target for an ordinary case. Results and appointments can move each line by some days.
+
+## Give the newcomer one page
+People who have just arrived are polite and do not ask. Write for them:
+
+- The name and number of the one person who handles the file
+- The address of the medical centre, with a map link
+- What each appointment is for
+- Which message may come from an authority, and that codes are never passed on
+- When they will get their passport copy and card
+
+That page removes most of the calls during the first week.
+
+## Read the contract together
+Compare the contract with the signed offer: salary split, position, working hours, notice, leave. If something differs, stop and correct it. A correction before registration is a small thing. Afterwards it is an amendment.
+
+## Keep the passport with its owner
+An employer may need the passport for a step, but should return it straight away. Keep a scan and not the book.
+
+## If the first two weeks slip
+Look at the reason and not at the person. Typical ones are a wrong mobile number, a photo that was refused, a name with a missing middle part, or a company card that expired. Three of these four can be seen before the flight.
+
+## For small companies
+Hiring only one person a year? Then the order is new to you every time. Save the plan with your real dates next to it. The next hire will take half the effort.
+
+We coordinate appointments and follow each file: see [Emirates ID and medical fitness](emirates-id-medical-fitness), [visa processing](visa-processing) and [corporate medical insurance](corporate-medical-insurance-processing).
