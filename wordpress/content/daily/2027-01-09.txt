@@ -1,0 +1,173 @@
+=== uae-pass-for-company-owners | Company Formation | PRO services UAE | 2027-01-09 10:40
+T UAE Pass for Company Owners: Signing, Access and What to Do When the Phone Is Gone
+S UAE Pass for Company Owners: Signing and Lost Phones
+D How UAE Pass works for business owners: what your signature means, who should never have your PIN, and how to get back in after a lost phone.
+E Your company's most important key fits in a pocket, and it can be left in a taxi.
+A UAE Pass is the personal digital identity that a company owner uses to log in to government services and sign documents. It belongs to the person and not to the company, so it should never be shared. After losing a phone, install the app on another device, choose the option for an existing account and remove the old device.
+K It is your identity, not a company login | Approving a request can have the weight of a signature | Recover first, then remove the lost device
+Q Can two partners share one UAE Pass? => No. Each person has an own identity. Where a document needs two signatures, both partners sign with their own account.
+Q Does UAE Pass work outside the UAE? => The app can be used abroad, but codes need your registered number to receive messages. Test roaming before a long trip.
+Q Is a digital signature valid in the UAE? => Federal Decree-Law 46 of 2021 gives a qualified electronic signature the same effect as a handwritten one if its conditions are met. The receiving office can still require a notary for certain documents.
+Q Is my UAE Pass number updated when I change it at ICP? => Do not count on it. Guides describe the two records as separate, so check the number in the app as well.
+X UAE Pass <https://uaepass.ae/>
+X TDRA: trust services, questions and answers <https://tdra.gov.ae/en/About/tdra-sectors/information-and-digital-government/policy-and-programs-department/trust-services/faqs>
+X Gulf News: do not share your UAE Pass login <https://gulfnews.com/living-in-uae/safety-security/do-not-share-your-uae-pass-login-details-with-anyone--digital-dubai-issues-warning-1.1716817595360>
+## Three things owners use it for
+**Login.** Licence portals, residence services and many other government sites accept it in place of a password.
+
+**Signing.** Documents and applications are sent to the phone, and you confirm them with your PIN or face.
+
+**Sharing documents.** Some services ask for permission to read your Emirates ID or other stored documents. You see what is requested before you agree.
+
+## Read before you tap
+A request on the phone is short. The document behind it can be long. Before you approve, answer three questions:
+
+1. Did I start this, or did somebody tell me that it would come?
+2. Which authority or company is named?
+3. What will change once I agree?
+
+If the first answer is no, decline. A genuine request can be sent again in a minute.
+
+## Your PRO needs authority, not your phone
+Owners who are busy sometimes hand over the phone, or read out a code in a call. It feels efficient. It also means that somebody else can sign as you.
+
+There are cleaner ways. A representative can be given a user of their own in many portals. For counters, an authorisation letter or a limited power of attorney names exactly what may be done. Agree on a fixed time for approvals, for example at noon, so requests do not catch you while driving.
+
+## The phone is lost: first hour
+| Minute | Do this |
+| --- | --- |
+| 0 to 10 | Lock the phone with the maker's "find my device" service |
+| 10 to 20 | Ask the mobile company to block the SIM and prepare a new one |
+| 20 to 40 | Install UAE Pass on another phone and choose the existing account option |
+| 40 to 50 | Remove the old device from the account |
+| 50 to 60 | Inform the bank and the person who files for the company |
+
+According to Gulf News, the recovery asks for Emirates ID number, mobile number and email address. If the app does not let you remove the old device, a UAE Pass kiosk can do it. Take your Emirates ID.
+
+## Prepare while nothing is wrong
+- Use an email address that you can open from a computer.
+- Check the registered number twice a year.
+- Set up a second device that stays at home or in the office safe.
+- Know where the nearest kiosk is.
+
+## When the signatory is away
+One owner, one phone, one long flight: that is how a licence renewal misses its day. If only one person can sign, tell your office when you will be offline, and have urgent requests sent before you leave. Companies with two managers can check whether the memorandum allows either of them to sign alone.
+
+## What it does not replace
+A notary, where the law asks for one. Original foreign certificates. And your own reading of the document.
+
+We prepare filings so that you receive a clear request with a short explanation. See [government transactions liaison](pro-services) and [POA drafting](online-poa-drafting-attestation).
+=== construction-maintenance-company-permits-dubai | Licensing & Ejari | PRO services Dubai | 2027-01-09 14:40
+T Construction and Maintenance Firms in Dubai: The Permits Behind the Trade Licence
+S Dubai Construction Firms: Permits and Renewal Dates
+D The trade licence is only the first paper for a Dubai contractor. Registration, staff certificates, site permits and safety approvals, with who tracks what.
+E On a building site, a missing paper stops more work than a missing crane.
+A A construction company in Dubai needs more than its trade licence. Law No. 7 of 2025 brings contractors into one register managed by Dubai Municipality, with classification and competency certificates for technical staff. Each project adds its own permits. Existing firms were given until 8 January 2027 to comply, a period that the committee may extend.
+K The register and classification come on top of the licence | Staff certificates expire separately from the company's papers | Subcontractors need checking too
+Q Has the deadline of 8 January 2027 been extended? => The law allows an extension of up to one more year. We had not found an announcement when this was written, so ask Dubai Municipality about your own registration.
+Q Does the law apply to free zone contractors? => Yes, reports describe it as covering contractors in Dubai including free zones and the DIFC. Certain airport-related work is treated separately.
+Q Is a small maintenance company a contractor? => It depends on the licensed activity. Painting or air-conditioning service can fall under other rules than building work. Ask with the exact activity name.
+Q What are the penalties? => Gulf News reports fines from AED 1,000 to AED 100,000, and up to AED 200,000 for repeated violations within a year.
+X Dubai Media Office: law regulating contracting activities <https://mediaoffice.ae/en/news/2025/july/12-07/mohammed-bin-rashid-contracting-activities-law>
+X Gulf News: new law for Dubai contracting sector <https://gulfnews.com/uae/government/sheikh-mohammed-approves-new-legal-framework-for-dubais-contracting-industry-1.500196118>
+X Khaleej Times: new law to regulate the contracting sector <https://www.khaleejtimes.com/uae/dubai-sheikh-mohammed-new-law-contracting-sector>
+## Four layers of paper
+| Layer | Examples | Belongs to |
+| --- | --- | --- |
+| Company | Trade licence, lease, contractor registration, classification | The office |
+| People | Competency certificates, engineers' registration, work permits | Each employee |
+| Project | Building permit, site permits, utility approvals | Each site |
+| Equipment | Vehicle registration, lifting equipment inspections | Each item |
+
+An ordinary company watches the first layer and part of the second. A contractor has to watch all four, and each layer has its own dates.
+
+## What changed with the contractor law
+The law creates an integrated electronic system for contracting activities, a single register and a common classification. A company is expected to work within its class and field. Technical employees need certificates of competency, and subcontracting is regulated more closely.
+
+For an owner this means one practical question: does the work we quote for match the class in which we are registered? If not, the tender is lost before the price is read.
+
+## Maintenance firms: read the activity twice
+"Building maintenance" sounds broad. Yet electrical work, air conditioning, fire systems, pest control and swimming pools can each bring an approval of their own. Fire and safety systems involve Civil Defence. Electricity and water connections involve DEWA.
+
+Write down the ten jobs you did last month. Put the licensed activity next to each. A job without an activity is the next thing to fix.
+
+## Before a subcontractor starts
+- Licence and registration valid on the start date
+- Activity and class suit the work
+- Insurance covers the site
+- Workers hold valid permits with that company
+- Any approval for the subcontract is in writing
+
+Keep copies per project. When an inspector asks, "it is with the subcontractor" is a weak answer.
+
+## The three dates that hurt most
+**The engineer leaves.** If a registration depends on a named engineer, the resignation letter starts a clock. Ask at once how long you have for a replacement.
+
+**Forty visas in one month.** Workers hired together expire together. Spread the renewals over two months before the dates arrive.
+
+**The site permit ends before the site does.** Delays are normal in construction, so ask for the extension while the permit is still valid.
+
+## Who should track it
+The site engineer knows the project. The office knows the company and the people. Someone has to join the two lists once a week, for twenty minutes, with the next ninety days on the screen. Whether that person is employed or external matters less than the fixed appointment.
+
+We follow municipality, licence and staff files for companies that have no office team. See [Dubai Municipality approvals](dubai-municipality-approvals), [DET services](det-services) and [Amer, Tasheel and Tadbeer services](amer-tasheel-tadbeer-services).
+=== corporate-shareholder-documents-uae-company | Company Formation | UAE company registration | 2027-01-09 20:40
+T A Foreign Parent Company as Shareholder in the UAE: The Papers It Has to Send
+S Foreign Parent Company as UAE Shareholder: Documents
+D Your foreign company will own the UAE company? The document pack, the board resolution, the attestation order and the beneficial owner register.
+E When a person invests, you need a passport. When a company invests, you need its whole life story.
+A A foreign company that becomes a shareholder in a UAE company usually sends its certificate of incorporation, articles, a current register extract or good standing certificate, a board resolution and identification of its signatory and owners. These are normally attested in the home country, by the UAE mission and by MOFA, then translated into Arabic where required.
+K Settle the wording of the resolution before attesting it | The people behind the parent must be named | Fewer papers in better order save a second round
+Q Do I need to attest every document of the parent company? => Not always. Ask the licensing authority for its list first. Some free zones accept less than the mainland.
+Q How old may the documents be? => Certificates about the current status are normally expected to be recent. Ask for the limit in writing, as authorities and banks use different ones.
+Q Who counts as the beneficial owner? => Under Cabinet Decision 109 of 2023, a person who holds 25 percent or more, directly or through other companies, or who controls the company in another way.
+Q Can the parent company's lawyer sign for it? => Yes, if a power of attorney gives this right clearly. It has to pass through the same attestation chain.
+X Ministry of Economy and Tourism: beneficial owner procedures <https://www.moet.gov.ae/en/-/ministry-of-economy-reviews-cabinet-resolution-on-the-organization-of-real-beneficiary-procedures-and-its-role-in-supporting-the-competitiveness-of-the-business-environment>
+X MOFA: attestation guide <https://www.mofa.gov.ae/en/services/forms/attestations-guide>
+X Invest in Dubai: business setup <https://www.investindubai.gov.ae/business-setup>
+## The pack
+| Document | What it proves |
+| --- | --- |
+| Certificate of incorporation | The parent exists |
+| Articles or memorandum | Who may decide, and for what purpose |
+| Register extract or good standing | It is active today |
+| Board resolution | It wants this investment |
+| Power of attorney | Who signs in the UAE |
+| Owners' chart and passports | The people at the end of the chain |
+
+## The resolution: one page, seven facts
+Most delays begin here. A general sentence such as "the board approves expansion to the Middle East" does not help a registrar. The text should state:
+
+1. Full name and registration number of the parent
+2. The decision to set up, or buy shares in, a UAE company
+3. Proposed name, legal form and place
+4. Share percentage and amount of capital
+5. Name and passport number of the manager
+6. Name and passport number of the person who signs
+7. What that person may sign: memorandum, lease, bank papers
+
+Send the draft to the UAE side for a check **before** it goes to the notary. A missing percentage found after attestation costs the whole chain again.
+
+## The order of stamps
+The usual way is: notary or registry in the home country, foreign ministry there, UAE embassy or consulate, then the Ministry of Foreign Affairs in the UAE, and finally legal translation. Countries organise the first two steps differently. The UAE ministry's guide lists AED 2,000 for the attestation of a commercial document, so each extra paper has a price.
+
+Ask whether several documents may be bound together under one notarial certificate. In some countries this is accepted and reduces the number of stamps.
+
+## The chain behind the chain
+Suppose a German company belongs to a Dutch holding, and the holding belongs to two sisters. The UAE register wants to see the sisters. Draw the chart once, with percentages at each level, and give the same version to the licensing authority and the bank.
+
+After registration, a new company has 60 days to file its beneficial owner data, and changes are to be reported within 15 days of learning of them. Put someone in charge of that on the UAE side, because news from the parent travels slowly.
+
+## A realistic calendar
+- Week 1: list of documents from the authority, draft resolution
+- Week 2: corrections and signatures
+- Weeks 3 to 6: attestation abroad
+- Week 7: MOFA and translation
+- Week 8: signing of the memorandum in the UAE
+
+It can be quicker, and for some countries slower. Plan the lease and the manager's travel around week 8 and not around week 2.
+
+## Or a person instead?
+Some groups let a director hold the shares to avoid this work. It is quick, and it creates a question of ownership that can become very expensive. Take legal and tax advice before you choose that road.
+
+We check the drafts before they are attested and prepare the UAE side: see [company formation](company-formation), [attestation support](notary-public-legal-attestations) and [legal translation](legal-translation).

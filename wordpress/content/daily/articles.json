@@ -876,5 +876,152 @@
 "The legal limit is 60 days, the sensible target is 14"
 ],
 "content": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Before the first day</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Send one message with four requests: passport scan, photo with a white background, attested certificate if the position needs it, and a local mobile number as soon as there is one. Tell the person what to carry in the hand luggage. A certificate in a suitcase that is lost in transit cannot be stamped or checked.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The plan</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Day</th><th>Employee</th><th>Employer</th></tr></thead><tbody><tr><td>1</td><td>Brings originals, buys a SIM card</td><td>Checks entry stamp or status change, starts the file</td></tr><tr><td>2 or 3</td><td>Medical test</td><td>Pays and sends the appointment</td></tr><tr><td>4</td><td>Checks the spelling of the name</td><td>Emirates ID application</td></tr><tr><td>5 to 7</td><td>Biometrics, if requested</td><td>Health insurance request</td></tr><tr><td>8 to 10</td><td>Reads and signs the contract</td><td>Registers the contract</td></tr><tr><td>11 to 14</td><td>Bank account papers</td><td>Payroll set-up, residence application followed</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p>This is a target for an ordinary case. Results and appointments can move each line by some days.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Give the newcomer one page</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>People who have just arrived are polite and do not ask. Write for them:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>The name and number of the one person who handles the file</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>The address of the medical centre, with a map link</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>What each appointment is for</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Which message may come from an authority, and that codes are never passed on</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>When they will get their passport copy and card</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>That page removes most of the calls during the first week.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Read the contract together</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Compare the contract with the signed offer: salary split, position, working hours, notice, leave. If something differs, stop and correct it. A correction before registration is a small thing. Afterwards it is an amendment.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Keep the passport with its owner</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>An employer may need the passport for a step, but should return it straight away. Keep a scan and not the book.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">If the first two weeks slip</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Look at the reason and not at the person. Typical ones are a wrong mobile number, a photo that was refused, a name with a missing middle part, or a company card that expired. Three of these four can be seen before the flight.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">For small companies</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Hiring only one person a year? Then the order is new to you every time. Save the plan with your real dates next to it. The next hire will take half the effort.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We coordinate appointments and follow each file: see <a href=\"/services/emirates-id-medical-fitness/\">Emirates ID and medical fitness</a>, <a href=\"/services/visa-processing/\">visa processing</a> and <a href=\"/services/corporate-medical-insurance-processing/\">corporate medical insurance</a>.</p>\n<!-- /wp:paragraph -->"
+},
+{
+"slug": "uae-pass-for-company-owners",
+"cat": "Company Formation",
+"keyword": "PRO services UAE",
+"date": "2027-01-09 10:40",
+"faqs": [
+{
+"question": "Can two partners share one UAE Pass?",
+"answer": "No. Each person has an own identity. Where a document needs two signatures, both partners sign with their own account."
+},
+{
+"question": "Does UAE Pass work outside the UAE?",
+"answer": "The app can be used abroad, but codes need your registered number to receive messages. Test roaming before a long trip."
+},
+{
+"question": "Is a digital signature valid in the UAE?",
+"answer": "Federal Decree-Law 46 of 2021 gives a qualified electronic signature the same effect as a handwritten one if its conditions are met. The receiving office can still require a notary for certain documents."
+},
+{
+"question": "Is my UAE Pass number updated when I change it at ICP?",
+"answer": "Do not count on it. Guides describe the two records as separate, so check the number in the app as well."
+}
+],
+"sources": [
+{
+"title": "UAE Pass",
+"url": "https://uaepass.ae/"
+},
+{
+"title": "TDRA: trust services, questions and answers",
+"url": "https://tdra.gov.ae/en/About/tdra-sectors/information-and-digital-government/policy-and-programs-department/trust-services/faqs"
+},
+{
+"title": "Gulf News: do not share your UAE Pass login",
+"url": "https://gulfnews.com/living-in-uae/safety-security/do-not-share-your-uae-pass-login-details-with-anyone--digital-dubai-issues-warning-1.1716817595360"
+}
+],
+"title": "UAE Pass for Company Owners: Signing, Access and What to Do When the Phone Is Gone",
+"seotitle": "UAE Pass for Company Owners: Signing and Lost Phones",
+"desc": "How UAE Pass works for business owners: what your signature means, who should never have your PIN, and how to get back in after a lost phone.",
+"excerpt": "Your company's most important key fits in a pocket, and it can be left in a taxi.",
+"answer": "UAE Pass is the personal digital identity that a company owner uses to log in to government services and sign documents. It belongs to the person and not to the company, so it should never be shared. After losing a phone, install the app on another device, choose the option for an existing account and remove the old device.",
+"takeaways": [
+"It is your identity, not a company login",
+"Approving a request can have the weight of a signature",
+"Recover first, then remove the lost device"
+],
+"content": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Three things owners use it for</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><strong>Login.</strong> Licence portals, residence services and many other government sites accept it in place of a password.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>Signing.</strong> Documents and applications are sent to the phone, and you confirm them with your PIN or face.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>Sharing documents.</strong> Some services ask for permission to read your Emirates ID or other stored documents. You see what is requested before you agree.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Read before you tap</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A request on the phone is short. The document behind it can be long. Before you approve, answer three questions:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list {\"ordered\":true} -->\n<ol class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Did I start this, or did somebody tell me that it would come?</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Which authority or company is named?</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>What will change once I agree?</li>\n<!-- /wp:list-item --></ol>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>If the first answer is no, decline. A genuine request can be sent again in a minute.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Your PRO needs authority, not your phone</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Owners who are busy sometimes hand over the phone, or read out a code in a call. It feels efficient. It also means that somebody else can sign as you.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>There are cleaner ways. A representative can be given a user of their own in many portals. For counters, an authorisation letter or a limited power of attorney names exactly what may be done. Agree on a fixed time for approvals, for example at noon, so requests do not catch you while driving.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The phone is lost: first hour</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Minute</th><th>Do this</th></tr></thead><tbody><tr><td>0 to 10</td><td>Lock the phone with the maker's \"find my device\" service</td></tr><tr><td>10 to 20</td><td>Ask the mobile company to block the SIM and prepare a new one</td></tr><tr><td>20 to 40</td><td>Install UAE Pass on another phone and choose the existing account option</td></tr><tr><td>40 to 50</td><td>Remove the old device from the account</td></tr><tr><td>50 to 60</td><td>Inform the bank and the person who files for the company</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p>According to Gulf News, the recovery asks for Emirates ID number, mobile number and email address. If the app does not let you remove the old device, a UAE Pass kiosk can do it. Take your Emirates ID.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Prepare while nothing is wrong</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Use an email address that you can open from a computer.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Check the registered number twice a year.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Set up a second device that stays at home or in the office safe.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Know where the nearest kiosk is.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">When the signatory is away</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>One owner, one phone, one long flight: that is how a licence renewal misses its day. If only one person can sign, tell your office when you will be offline, and have urgent requests sent before you leave. Companies with two managers can check whether the memorandum allows either of them to sign alone.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What it does not replace</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A notary, where the law asks for one. Original foreign certificates. And your own reading of the document.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We prepare filings so that you receive a clear request with a short explanation. See <a href=\"/services/pro-services/\">government transactions liaison</a> and <a href=\"/services/online-poa-drafting-attestation/\">POA drafting</a>.</p>\n<!-- /wp:paragraph -->"
+},
+{
+"slug": "construction-maintenance-company-permits-dubai",
+"cat": "Licensing & Ejari",
+"keyword": "PRO services Dubai",
+"date": "2027-01-09 14:40",
+"faqs": [
+{
+"question": "Has the deadline of 8 January 2027 been extended?",
+"answer": "The law allows an extension of up to one more year. We had not found an announcement when this was written, so ask Dubai Municipality about your own registration."
+},
+{
+"question": "Does the law apply to free zone contractors?",
+"answer": "Yes, reports describe it as covering contractors in Dubai including free zones and the DIFC. Certain airport-related work is treated separately."
+},
+{
+"question": "Is a small maintenance company a contractor?",
+"answer": "It depends on the licensed activity. Painting or air-conditioning service can fall under other rules than building work. Ask with the exact activity name."
+},
+{
+"question": "What are the penalties?",
+"answer": "Gulf News reports fines from AED 1,000 to AED 100,000, and up to AED 200,000 for repeated violations within a year."
+}
+],
+"sources": [
+{
+"title": "Dubai Media Office: law regulating contracting activities",
+"url": "https://mediaoffice.ae/en/news/2025/july/12-07/mohammed-bin-rashid-contracting-activities-law"
+},
+{
+"title": "Gulf News: new law for Dubai contracting sector",
+"url": "https://gulfnews.com/uae/government/sheikh-mohammed-approves-new-legal-framework-for-dubais-contracting-industry-1.500196118"
+},
+{
+"title": "Khaleej Times: new law to regulate the contracting sector",
+"url": "https://www.khaleejtimes.com/uae/dubai-sheikh-mohammed-new-law-contracting-sector"
+}
+],
+"title": "Construction and Maintenance Firms in Dubai: The Permits Behind the Trade Licence",
+"seotitle": "Dubai Construction Firms: Permits and Renewal Dates",
+"desc": "The trade licence is only the first paper for a Dubai contractor. Registration, staff certificates, site permits and safety approvals, with who tracks what.",
+"excerpt": "On a building site, a missing paper stops more work than a missing crane.",
+"answer": "A construction company in Dubai needs more than its trade licence. Law No. 7 of 2025 brings contractors into one register managed by Dubai Municipality, with classification and competency certificates for technical staff. Each project adds its own permits. Existing firms were given until 8 January 2027 to comply, a period that the committee may extend.",
+"takeaways": [
+"The register and classification come on top of the licence",
+"Staff certificates expire separately from the company's papers",
+"Subcontractors need checking too"
+],
+"content": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Four layers of paper</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Layer</th><th>Examples</th><th>Belongs to</th></tr></thead><tbody><tr><td>Company</td><td>Trade licence, lease, contractor registration, classification</td><td>The office</td></tr><tr><td>People</td><td>Competency certificates, engineers' registration, work permits</td><td>Each employee</td></tr><tr><td>Project</td><td>Building permit, site permits, utility approvals</td><td>Each site</td></tr><tr><td>Equipment</td><td>Vehicle registration, lifting equipment inspections</td><td>Each item</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p>An ordinary company watches the first layer and part of the second. A contractor has to watch all four, and each layer has its own dates.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What changed with the contractor law</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The law creates an integrated electronic system for contracting activities, a single register and a common classification. A company is expected to work within its class and field. Technical employees need certificates of competency, and subcontracting is regulated more closely.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>For an owner this means one practical question: does the work we quote for match the class in which we are registered? If not, the tender is lost before the price is read.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Maintenance firms: read the activity twice</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>\"Building maintenance\" sounds broad. Yet electrical work, air conditioning, fire systems, pest control and swimming pools can each bring an approval of their own. Fire and safety systems involve Civil Defence. Electricity and water connections involve DEWA.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Write down the ten jobs you did last month. Put the licensed activity next to each. A job without an activity is the next thing to fix.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Before a subcontractor starts</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Licence and registration valid on the start date</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Activity and class suit the work</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Insurance covers the site</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Workers hold valid permits with that company</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Any approval for the subcontract is in writing</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Keep copies per project. When an inspector asks, \"it is with the subcontractor\" is a weak answer.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The three dates that hurt most</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><strong>The engineer leaves.</strong> If a registration depends on a named engineer, the resignation letter starts a clock. Ask at once how long you have for a replacement.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>Forty visas in one month.</strong> Workers hired together expire together. Spread the renewals over two months before the dates arrive.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>The site permit ends before the site does.</strong> Delays are normal in construction, so ask for the extension while the permit is still valid.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Who should track it</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The site engineer knows the project. The office knows the company and the people. Someone has to join the two lists once a week, for twenty minutes, with the next ninety days on the screen. Whether that person is employed or external matters less than the fixed appointment.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We follow municipality, licence and staff files for companies that have no office team. See <a href=\"/services/dubai-municipality-approvals/\">Dubai Municipality approvals</a>, <a href=\"/services/det-services/\">DET services</a> and <a href=\"/services/amer-tasheel-tadbeer-services/\">Amer, Tasheel and Tadbeer services</a>.</p>\n<!-- /wp:paragraph -->"
+},
+{
+"slug": "corporate-shareholder-documents-uae-company",
+"cat": "Company Formation",
+"keyword": "UAE company registration",
+"date": "2027-01-09 20:40",
+"faqs": [
+{
+"question": "Do I need to attest every document of the parent company?",
+"answer": "Not always. Ask the licensing authority for its list first. Some free zones accept less than the mainland."
+},
+{
+"question": "How old may the documents be?",
+"answer": "Certificates about the current status are normally expected to be recent. Ask for the limit in writing, as authorities and banks use different ones."
+},
+{
+"question": "Who counts as the beneficial owner?",
+"answer": "Under Cabinet Decision 109 of 2023, a person who holds 25 percent or more, directly or through other companies, or who controls the company in another way."
+},
+{
+"question": "Can the parent company's lawyer sign for it?",
+"answer": "Yes, if a power of attorney gives this right clearly. It has to pass through the same attestation chain."
+}
+],
+"sources": [
+{
+"title": "Ministry of Economy and Tourism: beneficial owner procedures",
+"url": "https://www.moet.gov.ae/en/-/ministry-of-economy-reviews-cabinet-resolution-on-the-organization-of-real-beneficiary-procedures-and-its-role-in-supporting-the-competitiveness-of-the-business-environment"
+},
+{
+"title": "MOFA: attestation guide",
+"url": "https://www.mofa.gov.ae/en/services/forms/attestations-guide"
+},
+{
+"title": "Invest in Dubai: business setup",
+"url": "https://www.investindubai.gov.ae/business-setup"
+}
+],
+"title": "A Foreign Parent Company as Shareholder in the UAE: The Papers It Has to Send",
+"seotitle": "Foreign Parent Company as UAE Shareholder: Documents",
+"desc": "Your foreign company will own the UAE company? The document pack, the board resolution, the attestation order and the beneficial owner register.",
+"excerpt": "When a person invests, you need a passport. When a company invests, you need its whole life story.",
+"answer": "A foreign company that becomes a shareholder in a UAE company usually sends its certificate of incorporation, articles, a current register extract or good standing certificate, a board resolution and identification of its signatory and owners. These are normally attested in the home country, by the UAE mission and by MOFA, then translated into Arabic where required.",
+"takeaways": [
+"Settle the wording of the resolution before attesting it",
+"The people behind the parent must be named",
+"Fewer papers in better order save a second round"
+],
+"content": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The pack</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Document</th><th>What it proves</th></tr></thead><tbody><tr><td>Certificate of incorporation</td><td>The parent exists</td></tr><tr><td>Articles or memorandum</td><td>Who may decide, and for what purpose</td></tr><tr><td>Register extract or good standing</td><td>It is active today</td></tr><tr><td>Board resolution</td><td>It wants this investment</td></tr><tr><td>Power of attorney</td><td>Who signs in the UAE</td></tr><tr><td>Owners' chart and passports</td><td>The people at the end of the chain</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The resolution: one page, seven facts</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Most delays begin here. A general sentence such as \"the board approves expansion to the Middle East\" does not help a registrar. The text should state:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list {\"ordered\":true} -->\n<ol class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Full name and registration number of the parent</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>The decision to set up, or buy shares in, a UAE company</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Proposed name, legal form and place</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Share percentage and amount of capital</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Name and passport number of the manager</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Name and passport number of the person who signs</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>What that person may sign: memorandum, lease, bank papers</li>\n<!-- /wp:list-item --></ol>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Send the draft to the UAE side for a check <strong>before</strong> it goes to the notary. A missing percentage found after attestation costs the whole chain again.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The order of stamps</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The usual way is: notary or registry in the home country, foreign ministry there, UAE embassy or consulate, then the Ministry of Foreign Affairs in the UAE, and finally legal translation. Countries organise the first two steps differently. The UAE ministry's guide lists AED 2,000 for the attestation of a commercial document, so each extra paper has a price.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Ask whether several documents may be bound together under one notarial certificate. In some countries this is accepted and reduces the number of stamps.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The chain behind the chain</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Suppose a German company belongs to a Dutch holding, and the holding belongs to two sisters. The UAE register wants to see the sisters. Draw the chart once, with percentages at each level, and give the same version to the licensing authority and the bank.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>After registration, a new company has 60 days to file its beneficial owner data, and changes are to be reported within 15 days of learning of them. Put someone in charge of that on the UAE side, because news from the parent travels slowly.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">A realistic calendar</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Week 1: list of documents from the authority, draft resolution</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Week 2: corrections and signatures</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Weeks 3 to 6: attestation abroad</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Week 7: MOFA and translation</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Week 8: signing of the memorandum in the UAE</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>It can be quicker, and for some countries slower. Plan the lease and the manager's travel around week 8 and not around week 2.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Or a person instead?</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Some groups let a director hold the shares to avoid this work. It is quick, and it creates a question of ownership that can become very expensive. Take legal and tax advice before you choose that road.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We check the drafts before they are attested and prepare the UAE side: see <a href=\"/services/company-formation/\">company formation</a>, <a href=\"/services/notary-public-legal-attestations/\">attestation support</a> and <a href=\"/services/legal-translation/\">legal translation</a>.</p>\n<!-- /wp:paragraph -->"
 }
 ]
